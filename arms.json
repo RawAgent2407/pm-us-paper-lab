@@ -1,0 +1,6 @@
+[
+  {"name": "base",           "params": {}},
+  {"name": "no_live",        "params": {"skip_live": true}},
+  {"name": "active_only",    "params": {"min_recent_trades": 3}},
+  {"name": "no_live_active", "params": {"skip_live": true, "min_recent_trades": 3}}
+]
