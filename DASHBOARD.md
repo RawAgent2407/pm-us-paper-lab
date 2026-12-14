@@ -1,11 +1,32 @@
-DASHBOARD (2026-12-14 ~15:00 UTC) - paper only, no live trading
+DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
+Updated: 2026-12-14 15:03 UTC (20:33 IST). The Manager agent rewrites this every ~3h; check the date above.
 
-Champion: {skip_live: true} (unchanged; no promotions so far).
-Data: 1 run, ~10 minutes, 25 trades seen, 0 units (need >=100). NOT enough to trust anything.
-P&L per arm: base NO TRADES, no_live NO TRADES, active_only NO TRADES, no_live_active NO TRADES, champion NO TRADES (all $0.00, no fills).
-Skeptic: no SKEPTIC.md exists yet - no verdict, no objections.
-Chain health: alive. Latest recording ~83 min old, stop=time, no halts or errors. Main imports fine. rec/ is 16K.
-Gate: no candidate arms (no x_* arms, no explorer/analyst output), optimizer says WAIT (needs 6 recordings).
-Agents last 24h: manager = health check only. Researcher/Explorer/Analyst/Skeptic/Data engineer = no output files found on data branch.
-Next: wait for more recordings (optimizer runs every 4h); first gate possible after ~6 recordings.
-Problems for human: none blocking. Note: team agents have not produced any files yet (no NOTES/SKEPTIC/DATA/research/explore).
+=== BOTTOM LINE ===
+No profit/loss verdict yet. Data so far: 1 test of 10 minutes (25 trades, 0 fills, 0 units; need >=100 units).
+Last real result: run4 (30 min, old version) = LOSS -$2.33.  Expect LOSS or INCONCLUSIVE first; that is normal, not a bug.
+
+=== IS IT RUNNING? ===
+Paper chain (GitHub Actions): YES. Job 49311095554 started 14:37 UTC (20:07 IST); each job ~5.5h and starts the next.
+  First job ends ~20:10 UTC (01:40 IST). Newest finished recording so far is only the 10-min test.
+Optimizer script (GitHub, every 4h): YES. Result so far: WAIT (needs 6 recordings, has 1).
+Claude agents (all can push to the repo now): Manager 3h | Analyst 6h | Skeptic 6h | Explorer 8h | Researcher 12h | Data engineer 12h.
+Problems needing you: NONE.
+
+=== ARMS (strategy variants on the same feed) ===
+base, no_live, active_only, no_live_active, champion(skip_live=true; never promoted). All show NO TRADES (quiet hour, 0 fills).
+
+=== CHANGES (each needs changes/NNN-*.md: needed? enhances? Skeptic CLEAR? Manager decision?) ===
+None yet. The Analyst has not proposed any change; nothing has been promoted.
+
+=== RESEARCH (4 specs by the Researcher, queue by expected value; all UNVERIFIED web ideas) ===
+1 toxicity-cooldown (back off after price moves)   2 favourite-band (price/spread filters, arms only)
+3 inventory-skew (likely inert at $10 max position)   4 lead-time-window (live_lead_hours sweep)
+
+=== HONEST CAVEATS FROM THE TEAM ===
+- Recordings have no book depth (sizes), so exchange liquidity-reward programmes cannot be modelled yet.
+- The Polymarket US fee schedule is unconfirmed; the bot assumes 0.0695*q*p*(1-p) taker, 0 maker (conservative).
+- Every test is underpowered until >=100 units exist (about 1-2 days of data).
+
+=== WHEN TO CHECK ===
+Tomorrow morning: confirm a 2nd job started and files appear in results/.   In ~2 days: first real P/L per arm.
+In 4-7 days: is any champion CLEAR by the Skeptic and holding up on new data?   Stop all: add file STOP to the data branch.
