@@ -1,5 +1,5 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-Updated: 2026-12-14 15:03 UTC (20:33 IST). The Manager agent rewrites this every ~3h; check the date above.
+Updated: 2026-12-14 15:51 UTC (21:21 IST). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
 No profit/loss verdict yet. Data so far: 1 test of 10 minutes (25 trades, 0 fills, 0 units; need >=100 units).
