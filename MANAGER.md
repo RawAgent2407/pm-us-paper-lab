@@ -8,3 +8,6 @@ no change. Chain alive (results written 15:50), main imports OK, rec/ 16K, no ch
 
 ## 2026-12-14 18:55 UTC manager pass
 Chain alive (job 49311095554 in progress since 14:37, ends ~20:10); optimizer last ran 14:36 WAIT. main imports OK; rec/ 16K, 1 file. Change 001 REJECT confirmed (Skeptic CLEAR, 0 fills). No promotion, arms unchanged, no post-deploy reviews due. Dashboard changes table and agent cadence refreshed.
+
+## 2026-12-14 21:55 UTC manager pass
+First real run landed (job 49311095554, 335 min): all 5 arms LOSS (base -4.44/166 fills, no_live & champion -0.85/48, no_live_active -0.82/43, active_only -9.71/304 and HALTED). Replay on main reproduces. main imports OK, rec/ 124K. Next job 49381942796 started 20:12. Optimizer not run since 14:37 (WAIT, 1 rec). 001 stays REJECT (needs >=6 recordings for a validate split); no promotion, arms unchanged; no post-deploy reviews due. Hint to Analyst: live-game markets drive most of the base loss; test with more data, not now.
