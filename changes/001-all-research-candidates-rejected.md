@@ -23,7 +23,10 @@ Author: analyst   Date: 2026-12-14 UTC   Touches: none (main untouched)   Paper-
 - None (no code change). Revisit when >=6 recordings and >=100 fills; priority order per research/INDEX.md (favourite-band is zero-code, test first). Also request recording bid_sz/ask_sz (DATA).
 
 ## 6. Independent cross-check (SKEPTIC)
-- pending
+- Recomputed 2026-12-14: results/1797254591.json -> 4 arms (base, no_live, active_only, no_live_active) all pnl 0.0, fills 0, per_market {}; rec/ has 1 file (547 lines). Same as author.
+- NEEDED: no problem is demonstrable (0 fills); correct to reject. ENHANCES: untestable, no variants tried (good, no multiple-testing). SAFE: no code change on main. REGIME: one 10-min recording, single hour/day; nothing can be generalised.
+- Note: the "favourite-band is zero-code, test first" ordering rests on research text only, not data; do not treat as evidence.
+- VERDICT: CLEAR (rejection is sound; no objection to waiting for >=6 recordings and >=100 fills)
 
 ## 7. Decision (MANAGER)
 - pending
