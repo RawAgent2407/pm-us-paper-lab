@@ -1,0 +1,21 @@
+{"event": "start", "n_markets": 400, "arms": [{"name": "base", "params": {}}, {"name": "no_live", "params": {"skip_live": true}}, {"name": "active_only", "params": {"min_recent_trades": 3}}, {"name": "no_live_active", "params": {"skip_live": true, "min_recent_trades": 3}}], "minutes": 10.0, "t": 1797254591.291338}
+{"event": "tick", "updates": 340, "trades": 0, "equity": {"base": 0.0, "no_live": 0.0, "active_only": 0.0, "no_live_active": 0.0}, "t": 1797254621.384981}
+{"event": "tick", "updates": 348, "trades": 1, "equity": {"base": 0.0, "no_live": 0.0, "active_only": 0.0, "no_live_active": 0.0}, "t": 1797254651.387471}
+{"event": "tick", "updates": 351, "trades": 1, "equity": {"base": 0.0, "no_live": 0.0, "active_only": 0.0, "no_live_active": 0.0}, "t": 1797254681.388975}
+{"event": "tick", "updates": 362, "trades": 1, "equity": {"base": 0.0, "no_live": 0.0, "active_only": 0.0, "no_live_active": 0.0}, "t": 1797254711.3900287}
+{"event": "tick", "updates": 377, "trades": 2, "equity": {"base": 0.0, "no_live": 0.0, "active_only": 0.0, "no_live_active": 0.0}, "t": 1797254741.391512}
+{"event": "tick", "updates": 381, "trades": 3, "equity": {"base": 0.0, "no_live": 0.0, "active_only": 0.0, "no_live_active": 0.0}, "t": 1797254771.392139}
+{"event": "tick", "updates": 384, "trades": 3, "equity": {"base": 0.0, "no_live": 0.0, "active_only": 0.0, "no_live_active": 0.0}, "t": 1797254801.3931916}
+{"event": "tick", "updates": 402, "trades": 3, "equity": {"base": 0.0, "no_live": 0.0, "active_only": 0.0, "no_live_active": 0.0}, "t": 1797254831.3941724}
+{"event": "tick", "updates": 417, "trades": 3, "equity": {"base": 0.0, "no_live": 0.0, "active_only": 0.0, "no_live_active": 0.0}, "t": 1797254861.3953164}
+{"event": "tick", "updates": 420, "trades": 8, "equity": {"base": 0.0, "no_live": 0.0, "active_only": 0.0, "no_live_active": 0.0}, "t": 1797254891.3962831}
+{"event": "tick", "updates": 429, "trades": 9, "equity": {"base": 0.0, "no_live": 0.0, "active_only": 0.0, "no_live_active": 0.0}, "t": 1797254921.3968923}
+{"event": "tick", "updates": 441, "trades": 9, "equity": {"base": 0.0, "no_live": 0.0, "active_only": 0.0, "no_live_active": 0.0}, "t": 1797254951.3980443}
+{"event": "tick", "updates": 452, "trades": 10, "equity": {"base": 0.0, "no_live": 0.0, "active_only": 0.0, "no_live_active": 0.0}, "t": 1797254981.39893}
+{"event": "tick", "updates": 464, "trades": 11, "equity": {"base": 0.0, "no_live": 0.0, "active_only": 0.0, "no_live_active": 0.0}, "t": 1797255011.3999944}
+{"event": "tick", "updates": 473, "trades": 11, "equity": {"base": 0.0, "no_live": 0.0, "active_only": 0.0, "no_live_active": 0.0}, "t": 1797255041.4006162}
+{"event": "tick", "updates": 484, "trades": 15, "equity": {"base": 0.0, "no_live": 0.0, "active_only": 0.0, "no_live_active": 0.0}, "t": 1797255071.401668}
+{"event": "tick", "updates": 499, "trades": 18, "equity": {"base": 0.0, "no_live": 0.0, "active_only": 0.0, "no_live_active": 0.0}, "t": 1797255101.4030397}
+{"event": "tick", "updates": 509, "trades": 18, "equity": {"base": 0.0, "no_live": 0.0, "active_only": 0.0, "no_live_active": 0.0}, "t": 1797255131.404075}
+{"event": "tick", "updates": 518, "trades": 22, "equity": {"base": 0.0, "no_live": 0.0, "active_only": 0.0, "no_live_active": 0.0}, "t": 1797255161.4046292}
+{"event": "tick", "updates": 521, "trades": 25, "equity": {"base": 0.0, "no_live": 0.0, "active_only": 0.0, "no_live_active": 0.0}, "t": 1797255191.405492}
