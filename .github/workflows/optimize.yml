@@ -1,0 +1,59 @@
+name: optimize
+# PAPER ONLY. Every 4h: (1) rule-based optimizer replays recordings, promotes a better 'champion' arm to main only if it
+# wins on unseen data; (2) keeper restarts the paper chain if it died. Stop everything: add a file STOP to the `data` branch.
+on:
+  schedule:
+    - cron: "17 */4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: optimize
+  cancel-in-progress: false
+
+jobs:
+  optimize:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: data
+          path: databranch
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: pip install -r requirements.txt
+      - name: Stop switch
+        id: stop
+        run: if [ -f databranch/STOP ]; then echo "stop=1" >> "$GITHUB_OUTPUT"; fi
+      - name: Optimize
+        if: steps.stop.outputs.stop != '1'
+        run: python optimizer.py databranch --arms arms.json --apply
+      - name: Commit new champion to main
+        if: steps.stop.outputs.stop != '1'
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add arms.json
+          git commit -m "optimizer: promote champion (validated on unseen data)" || exit 0
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 5; done
+      - name: Save status to data branch
+        if: always()
+        run: |
+          cd databranch
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A; git commit -m "optimizer status" || exit 0
+          for i in 1 2 3; do git pull --rebase origin data && git push origin data && break; sleep 5; done
+      - name: Keeper (restart chain if it died)
+        if: steps.stop.outputs.stop != '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          n=$(gh run list --workflow paper.yml --json status --jq '[.[] | select(.status=="in_progress" or .status=="queued" or .status=="waiting" or .status=="pending")] | length')
+          echo "active paper runs: $n"
+          if [ "$n" = "0" ]; then gh workflow run paper.yml --ref main -f minutes=335 -f runs_left=11; echo restarted; fi
