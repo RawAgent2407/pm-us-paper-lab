@@ -168,6 +168,11 @@ async def run(a):
     from polymarket_us import PolymarketUS
     from polymarket_us.websocket import MarketsWebSocket
     load_env()
+    import base64
+    try: nb = len(base64.b64decode(os.environ.get("POLYMARKET_SECRET_KEY", "").strip()))
+    except Exception: nb = -1
+    if nb not in (32, 64) or not os.environ.get("POLYMARKET_KEY_ID", "").strip():
+        sys.exit(f"bad credentials: secret decodes to {nb} bytes (need 32 or 64) or key id empty. Re-set the secret; nothing was printed.")
     outdir = pathlib.Path(a.outdir); outdir.mkdir(parents=True, exist_ok=True)
     run_id = int(time.time()); log = open(outdir / f"{run_id}.log.jsonl", "a")
     def L(**k): k["t"] = time.time(); log.write(json.dumps(k) + "\n"); log.flush()

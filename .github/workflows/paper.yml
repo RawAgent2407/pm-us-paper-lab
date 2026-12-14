@@ -41,6 +41,7 @@ jobs:
         if: steps.stop.outputs.stop != '1'
         run: pip install -r requirements.txt
       - name: Run paper lab
+        id: run
         if: steps.stop.outputs.stop != '1'
         env:
           POLYMARKET_KEY_ID: ${{ secrets.POLYMARKET_KEY_ID }}
@@ -62,7 +63,7 @@ jobs:
           git commit -m "run ${GITHUB_RUN_ID}" || exit 0
           for i in 1 2 3; do git pull --rebase origin data && git push origin data && break; sleep 5; done
       - name: Chain next run
-        if: always() && steps.stop.outputs.stop != '1'
+        if: always() && steps.stop.outputs.stop != '1' && steps.run.outcome == 'success'
         env:
           GH_TOKEN: ${{ github.token }}
           LEFT: ${{ inputs.runs_left }}
