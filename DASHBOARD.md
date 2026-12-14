@@ -1,5 +1,5 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-Updated: 2026-12-14 15:51 UTC (21:21 IST). The Manager agent rewrites this every ~3h; check the date above.
+Updated: 2026-12-14 18:55 UTC (00:25 IST Dec 15). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
 No profit/loss verdict yet. Data so far: 1 test of 10 minutes (25 trades, 0 fills, 0 units; need >=100 units).
@@ -9,14 +9,16 @@ Last real result: run4 (30 min, old version) = LOSS -$2.33.  Expect LOSS or INCO
 Paper chain (GitHub Actions): YES. Job 49311095554 started 14:37 UTC (20:07 IST); each job ~5.5h and starts the next.
   First job ends ~20:10 UTC (01:40 IST). Newest finished recording so far is only the 10-min test.
 Optimizer script (GitHub, every 4h): YES. Result so far: WAIT (needs 6 recordings, has 1).
-Claude agents (all can push to the repo now): Manager 3h | Analyst 6h | Skeptic 6h | Explorer 8h | Researcher 12h | Data engineer 12h.
+Claude agents: Manager 3h (this pass 18:50 UTC) | Analyst last push 18:20 | Skeptic last push 18:35 | Explorer last push 16:40 (waiting for data) | Researcher 12h | Data engineer 12h.
 Problems needing you: NONE.
 
 === ARMS (strategy variants on the same feed) ===
 base, no_live, active_only, no_live_active, champion(skip_live=true; never promoted). All show NO TRADES (quiet hour, 0 fills).
 
 === CHANGES (each needs changes/NNN-*.md: needed? enhances? Skeptic CLEAR? Manager decision?) ===
-None yet. The Analyst has not proposed any change; nothing has been promoted.
+id | what | needed? | enhances? | Skeptic | decision | forward
+001 (changes/001-all-research-candidates-rejected.md) | 4 research candidates | no (0 fills) | untestable | CLEAR | REJECT (wait for data) | n/a
+Nothing promoted; champion unchanged.
 
 === RESEARCH (4 specs by the Researcher, queue by expected value; all UNVERIFIED web ideas) ===
 1 toxicity-cooldown (back off after price moves)   2 favourite-band (price/spread filters, arms only)
