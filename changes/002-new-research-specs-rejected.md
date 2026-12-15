@@ -31,6 +31,6 @@ Reviewed 2026-12-15 (SKEPTIC), recomputed from results/1797259046.json and repla
 4. REGIME: single 335-min window, NFL/futures-heavy, one tennis live market produced active_only's entire loss (-9.61 of -9.71, 3 markets).
 VERDICT: CLEAR (rejection sound; reservations on 'fee drag' wording and active_only replay mismatch)
 ## 7. Decision (MANAGER)
-(pending)
+REJECT confirmed (2026-12-15 00:55 UTC). Skeptic CLEAR; author/Skeptic tables agree. Nothing needed or proven (1 fill file, champion 12 market-units, loss is 222% one market). No champion change, no risk limits touched. Revisit when >=6 recordings and >=100 champion units. Note Skeptic's open item: active_only live vs replay mismatch (halt path); DATA/Analyst to look. Research A needs bs/as sizes in rec/ (DATA request: record sizes).
 ## 8. Post-deployment review
 N/A
