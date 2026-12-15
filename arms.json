@@ -27,5 +27,52 @@
   "params": {
    "skip_live": true
   }
+ },
+ {
+  "name": "x_no_sports",
+  "params": {
+   "skip_cats": [
+    "sports"
+   ]
+  }
+ },
+ {
+  "name": "x_boring",
+  "params": {
+   "skip_cats": [
+    "sports",
+    "culture"
+   ]
+  }
+ },
+ {
+  "name": "x_crypto",
+  "params": {
+   "only_cats": [
+    "crypto"
+   ]
+  }
+ },
+ {
+  "name": "x_fillcap",
+  "params": {
+   "skip_live": true,
+   "max_fills_per_hour": 6
+  }
+ },
+ {
+  "name": "x_poscap",
+  "params": {
+   "skip_live": true,
+   "max_pos_usd": 5.0
+  }
+ },
+ {
+  "name": "x_band",
+  "params": {
+   "skip_live": true,
+   "min_bid": 0.15,
+   "max_bid": 0.85
+  }
  }
 ]

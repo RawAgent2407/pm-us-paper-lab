@@ -26,7 +26,22 @@ BASE = dict(                    # per-arm defaults; arms.json overrides any of t
     live_lead_hours=2.0,
     min_recent_trades=0,        # require this many real trades in the last window_min minutes (0 = off)
     window_min=30,
+    skip_cats=[],               # never buy in these market categories (see category()): sports, crypto, culture, other
+    only_cats=[],               # if set, buy only in these categories
+    max_fills_per_hour=0,       # per market: stop buying after this many fills in the last hour (0 = off)
 )
+MARKOUT_H = (60, 300, 1800)     # after-fill price check horizons, seconds (1m, 5m, 30m)
+
+SPORT = set("nfl nba nhl mlb atp wta ucl epl cfb cbb ncaa lal sea lg1 bun mls ufc lmx wnba pga f1 fifa nascar boxing golf".split())
+CRYPTO = set("btc eth sol xrp doge crypto cryptoleg bitcoin ethereum memecoin".split())
+CULTURE = set("oscars grammy emmy goldenglobes".split())
+def category(slug):
+    """Coarse market category from the slug: sports, crypto, culture or other (politics/business/economy/tech)."""
+    parts = slug.split("-"); toks = set(parts[:3])
+    if toks & SPORT: return "sports"
+    if toks & CRYPTO or parts[0] == "cpc": return "crypto"
+    if toks & CULTURE: return "culture"
+    return "other"
 
 def px(d): return float(d["value"]) if d else None
 
@@ -64,7 +79,7 @@ def strategy(cfg, s: Snap, pos: dict, expo: float, allowed: bool) -> list:
 # ---------------- paper broker ----------------
 class Paper:
     def __init__(s):
-        s.cash = 0.0; s.pos = {}; s.rest = []; s.last_bid = {}; s.mcash = {}; s.vol = 0.0; s.nfills = 0; s.log = None
+        s.cash = 0.0; s.pos = {}; s.rest = []; s.last_bid = {}; s.mcash = {}; s.vol = 0.0; s.nfills = 0; s.log = None; s.fill_cb = None
     def on_snap(s, snap: Snap):                       # book crossed through our quote
         s.last_bid[snap.slug] = snap.bid
         for o in list(s.rest):
@@ -89,6 +104,7 @@ class Paper:
         s.pos[o.slug] = s.pos.get(o.slug, 0) + sign * q
         s.vol += q * o.price; s.nfills += 1
         if s.log: s.log(event="fill", slug=o.slug, side=o.side, qty=q, price=o.price)
+        if s.fill_cb: s.fill_cb(o, q)
     def requote(s, slug, orders): s.rest = [o for o in s.rest if o.slug != slug] + orders
     def exposure(s): return sum(q * s.last_bid.get(k, 0) for k, q in s.pos.items() if q > 0)
     def equity(s): return s.cash + sum(q * s.last_bid.get(k, 0) for k, q in s.pos.items())
@@ -107,10 +123,36 @@ class Engine:
         s.cfg = {a["name"]: {**BASE, **a.get("params", {})} for a in arms}
         s.b = {n: Paper() for n in s.cfg}; s.halted = set(); s.quoted = {n: set() for n in s.cfg}
         s.tr = collections.defaultdict(collections.deque); s.book = {}
-        s.updates = s.trades = s.in_book = s.inverted = 0
+        s.updates = s.trades = s.in_book = s.inverted = 0; s.now = 0.0
+        s.ft = {n: collections.defaultdict(collections.deque) for n in s.cfg}      # fill times per arm/market
+        s.pend = {h: collections.deque() for h in MARKOUT_H}                      # fills waiting for their markout
+        s.mk = {n: {} for n in s.cfg}                                             # arm -> (h, cat) -> [value $, qty]
         for n, b in s.b.items():
             if log: b.log = (lambda _n=n, **k: log(arm=_n, **k))
-    def allowed(s, cfg, slug, now):
+            b.fill_cb = (lambda o, q, _n=n: s._on_fill(_n, o, q))
+    def _on_fill(s, n, o, q):
+        s.ft[n][o.slug].append(s.now); sign = 1 if o.side == "BUY_LONG" else -1
+        for h in MARKOUT_H: s.pend[h].append((s.now + h, n, o.slug, sign, o.price, q))
+    def _mark(s, now):
+        """Markout: (mid h seconds after the fill - fill price) * side * qty. Negative = price moved against us."""
+        for h, dq in s.pend.items():
+            while dq and dq[0][0] <= now:
+                _, n, slug, sign, p, q = dq.popleft(); bk = s.book.get(slug)
+                if not bk: continue
+                for c in ("all", category(slug)):
+                    acc = s.mk[n].setdefault((h, c), [0.0, 0.0]); acc[0] += sign * ((bk[0] + bk[1]) / 2 - p) * q; acc[1] += q
+    def markouts(s, n):
+        out = {}
+        for (h, c), (v, q) in sorted(s.mk[n].items()):
+            out.setdefault(f"{h // 60}m", {})[c] = dict(qty=round(q, 2), usd=round(v, 4), c_per_share=round(100 * v / q, 3) if q else None)
+        return out
+    def allowed(s, cfg, slug, now, n=None):
+        cat = category(slug) if (cfg["skip_cats"] or cfg["only_cats"]) else None
+        if cat and (cat in cfg["skip_cats"] or (cfg["only_cats"] and cat not in cfg["only_cats"])): return False
+        if cfg["max_fills_per_hour"] > 0 and n is not None:
+            dq = s.ft[n][slug]
+            while dq and dq[0] < now - 3600: dq.popleft()
+            if len(dq) >= cfg["max_fills_per_hour"]: return False
         if cfg["skip_live"]:
             ev = s.meta.get(slug)
             if ev and now >= ev - cfg["live_lead_hours"] * 3600: return False
@@ -119,16 +161,16 @@ class Engine:
             if sum(1 for t in s.tr[slug] if t >= cut) < cfg["min_recent_trades"]: return False
         return True
     def snap(s, sn: Snap, now):
-        s.updates += 1; s.book[sn.slug] = (sn.bid, sn.ask)
+        s.now = now; s._mark(now); s.updates += 1; s.book[sn.slug] = (sn.bid, sn.ask)
         for n, b in s.b.items():
             b.on_snap(sn)
             if n in s.halted: b.requote(sn.slug, []); continue
             c = s.cfg[n]
-            orders = strategy(c, sn, b.pos, b.exposure(), s.allowed(c, sn.slug, now))
+            orders = strategy(c, sn, b.pos, b.exposure(), s.allowed(c, sn.slug, now, n))
             if any(o.side == "BUY_LONG" for o in orders): s.quoted[n].add(sn.slug)
             b.requote(sn.slug, orders)
     def trade(s, slug, price, qty, now):
-        s.trades += 1; dq = s.tr[slug]; dq.append(now)
+        s.now = now; s._mark(now); s.trades += 1; dq = s.tr[slug]; dq.append(now)
         while dq and dq[0] < now - 3600: dq.popleft()
         bk = s.book.get(slug)
         if bk:                                            # convention check: print priced like the long-side book?
@@ -147,13 +189,15 @@ class Engine:
             v = "NO TRADES" if b.nfills == 0 else ("PROFIT" if total > 0 else "LOSS" if total < 0 else "BREAK-EVEN")
             res[n] = dict(params={k: s.cfg[n][k] for k in s.cfg[n] if s.cfg[n][k] != BASE[k]}, pnl=round(total, 4), fees=round(fees, 4),
                           fills=b.nfills, volume=round(b.vol, 2), verdict=v, halted=n in s.halted,
-                          quoted_markets=len(s.quoted[n]), per_market=per, open_pos={k: round(q, 2) for k, q in b.pos.items() if q > 1e-9})
+                          quoted_markets=len(s.quoted[n]), per_market=per, markout=s.markouts(n), open_pos={k: round(q, 2) for k, q in b.pos.items() if q > 1e-9})
         return res
 
 def print_results(res, out):
     out("=" * 72)
     for n, r in res.items():
         out(f"FINAL [{n}]: {r['verdict']} ${r['pnl']:+.4f}  fills={r['fills']} volume=${r['volume']:.2f} flatten_fee=${r['fees']:.4f} markets={r['quoted_markets']}{' HALTED' if r['halted'] else ''}")
+        mk = r.get("markout", {})
+        if mk: out("    markout c/share (all): " + "  ".join(f"{h}={v['all']['c_per_share']}" for h, v in mk.items() if "all" in v))
 
 def lite_to_snap(msg):
     d = msg["marketDataLite"]; b, a = px(d.get("bestBid")), px(d.get("bestAsk"))
