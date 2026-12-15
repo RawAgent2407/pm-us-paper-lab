@@ -1,5 +1,5 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-Updated: 2026-12-15 18:55 UTC (00:25 IST Dec 16). The Manager agent rewrites this every ~3h; check the date above.
+Updated: 2026-12-15 21:52 UTC (03:22 IST Dec 16). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
 Last real result: run 6 (job 49545513072, 335 min, ID 1797339540, replay on main reproduces): base LOSS -7.97 (170 fills) | no_live = champion LOSS -1.60 (128) | active_only LOSS -2.21 (55, not halted) | no_live_active LOSS -0.33 (7 fills).
@@ -41,6 +41,6 @@ Explore: explore/INDEX.md only, no ideas tested yet.
 - active_only live (halted) and replay differ; 'fees' in tables = flatten fee on open inventory (hypothetical).
 
 === WHEN TO CHECK ===
-Dec 16 ~00:10 UTC (05:40 IST): job 49616466181 lands. Next Manager pass ~21:55 UTC Dec 15 (03:25 IST Dec 16).
-Next optimizer decision: any run after 18:35 UTC (it can now run with 6 recordings).
+Dec 16 ~00:10 UTC (05:40 IST): job 49616466181 lands. Next Manager pass ~00:55 UTC Dec 16 (06:25 IST).
+Next optimizer decision: any run after 18:35 UTC (6 recordings now); no optimizer run since 12:47 UTC as of 21:52.
 In 4-7 days: does any arm hold up on new data with Skeptic CLEAR? Stop all: add file STOP to the data branch.
