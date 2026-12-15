@@ -5,5 +5,12 @@
   "champion": {
    "skip_live": true
   }
+ },
+ {
+  "t": "2026-12-15 12:47 UTC",
+  "decision": "WAIT",
+  "champion": {
+   "skip_live": true
+  }
  }
 ]
