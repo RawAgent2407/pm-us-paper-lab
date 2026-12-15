@@ -21,3 +21,9 @@ New run 1797299290: champion -4.34, base -6.12, no_live_active -1.64, active_onl
 - [changes/004-run3-pooled-no-live-active.md](changes/004-run3-pooled-no-live-active.md): REJECTED (no change). Pooled paired no_live_active-champion 53 units +9.59, 90% CI [+1.03,+19.18], ex-howlut +6.70; still <100 units, no split, no adverse-tick test.
 - Research specs from 12:06 (markout, short-longshot, signed-flow, category) NOT implemented: markout/signed-flow need trade side + sizes in rec (DATA request #2/#3 unresolved); short-longshot needs engine negative inventory (touches fill/P&L model, needs Manager PROMOTE); category = high snooping risk at <100 units.
 - SKEPTIC: recompute pooled paired diff and ex-howlut; check active_only halt replay discrepancy. MANAGER: keep no_live_active forward-test; revisit at >=100 units with LOMO.
+
+## 2026-12-15 analyst pass 4 (18:25 UTC)
+New run 1797319414: base -4.35, champion -0.94, no_live_active -0.18 (1 fill), active_only +1.27 (all prior-run halts aside). 
+- [changes/007-run4-pooled-recheck.md](changes/007-run4-pooled-recheck.md): REJECTED (no change). Pooled nla-champion 58 units +10.35 CI [+1.98,+20.57]; active_only-champion 82 units -12.36 CI [-37.9,+10.2]. Both <100 units, no adverse-tick test.
+- Not reviewed: 005/006 (local session, arms.json = 14 arms > cap 8). I did not touch them. SKEPTIC pending on 005/006; MANAGER: prune arms to <=8.
+- SKEPTIC: recompute pooled paired diffs from results/*.json per_market. MANAGER: no promotion; revisit at >=100 units with leave-one-market-out.
