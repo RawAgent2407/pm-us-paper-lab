@@ -1,0 +1,36 @@
+# 006 - skip_live age fix (x_livefix) and Polymarket swing mode (x_swing_mom, x_swing_fade)
+
+Status: IMPLEMENTED (forward test only; champion unchanged)
+Author: Claude Code (local session, user-requested)   Date: 2026-12-15 UTC   Touches: bot.py, arms.json   Paper-only: yes
+
+## 1. Problem (NEEDED?)
+- changes/005 found skip_live treats long-dated futures (gameStartTime months in the past) as permanently live, so champion skips most futures. Unknown whether champion's gain vs base comes from skipping live games or from skipping futures.
+- The only large win so far (+4.63, apdc-trumpadmin-2026-howlut) was a directional hold during an 18c -> 31c move. User asked to test swing (directional, hold for hours) on Polymarket.
+
+## 2. Change
+- `live_max_age_hours` (0 = off = old rule): with skip_live, an event time older than N hours is treated as a long-dated future, not live. Arm x_livefix: skip_live, live_max_age_hours=6.
+- `mode="swing"` (default "mm"): taker entry at ask + sw_slip (0.5c) when mid moved >= sw_move (3c) over sw_lookback_min (30 min) and the book spread <= 3c; exit at bid - slip on +5c take / -4c stop / 240 min / halt; 120 min cooldown per market; full taker fee on both legs; $5 per trade, exposure and daily-loss limits unchanged. No book depth is recorded, so taker fills assume enough size (optimistic) offset by slippage (conservative).
+  - x_swing_mom: buy after a rise; x_swing_fade: buy after a drop; both skip sports.
+- Existing arms unchanged: replay of all 5 recordings reproduces base -22.34, champion -8.39 and all 005 arms exactly.
+
+## 3. Evidence (in-sample replay of 5 recordings; no validate split)
+| arm | P&L | fills | per run |
+|---|---|---|---|
+| champion | -8.39 | 144 | 0, -0.85, -2.25, -4.34, -0.94 |
+| x_livefix | -27.42 | 492 | 0, -6.37, -7.44, -8.68, -4.93 |
+| x_swing_mom | -6.42 | 11 | 0, -0.48, -1.06, -4.87, 0 |
+| x_swing_fade | -10.98 | 14 | 0, -2.08, -2.01, -5.27, -1.63 |
+- x_livefix is WORSE than base (-27.42 vs -22.34): champion's advantage comes from skipping long-dated futures (MVP, season-win markets), not from skipping live games. Suggest a follow-up arm that skips futures explicitly.
+- Swing: round-trip cost on a 20c contract is ~5c (spread + 2 x 0.5c slip + 2 x taker fee ~1.1c) = ~25% of price, far more than typical 30-min moves. Both swing arms lost in 4 of 4 active runs; momentum whipsawed on the Lutnick market (-2.63) that market making profited from.
+- Tiny samples (11 and 14 trades). Forward test only.
+
+## 4. Alternatives
+- Swing with maker (limit) entries to avoid taker fees: needs queue modelling; later.
+- Fix skip_live in the champion: rejected, the fix makes results worse.
+
+## 5. Risks and rollback
+- Swing taker fills ignore depth (optimistic). Revert: delete the 3 arms from arms.json, or git revert the commit on main.
+
+## 6. SKEPTIC: pending
+## 7. MANAGER: pending (author suggests forward test only)
+## 8. Post-deployment review: pending. Prediction: x_livefix loses more than champion; swing arms lose.
