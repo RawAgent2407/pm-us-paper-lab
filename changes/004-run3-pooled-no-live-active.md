@@ -19,3 +19,11 @@ Pooled 3 fill runs (1797259046, 1797279170, 1797299290), paired no_live_active -
 
 ## 5. Risks and rollback
 n/a.
+
+## 6. Skeptic review (2026-12-15 ~12:40 UTC)
+1. NEEDED: Recomputed from results/*.json per_market. Run 3 champion -4.344; worst unit tec-nba-mvp -2.04 (~47%): matches. Problem real but small; no new parameter proposed, so need is moot.
+2. ENHANCES: Pooled paired nla-champion = +9.585 over 53 units (author +9.59 OK); my bootstrap 90% CI [+1.03,+19.36] (author 19.18; seed difference only). Per run: +0.03 / +6.85 / +2.71. Drop top1/2/3 units: +4.95/+2.92/+4.67 (positive). 42 pos, 9 neg, 2 zero. DECOMPOSITION (new): nla = champion restricted to active markets. Where both arms quote, diff is ~0 (-0.85, +0.11, -0.13). The whole gain is champion's P&L on markets nla skips: +0.82 (run1, nla LOSES there), -2.38 (run2), -4.27 (run3). So the effect is 'avoid inactive markets', sign unstable in run 1; 2 of 3 runs. Pooled bootstrap treats units as independent but the same markets recur across runs (howlut twice, opposite signs) and marks are fee-flatten estimates, so true CI wider; 90% CI lower bound 1.03 is not robust. Not run: LOMDO/day-out (3 runs, one weekend), +1 tick adverse, 5s delay (rec lacks sizes/side). Variants: 1 here, but >=3 prior pairings examined across 003/004 (multiple looks at same data). Absolute P&L still negative (-1.64 run 3).
+3. SAFE: no code change; main HEAD f0cdc79 has no commits since previous reviews; arms byte-identical trivially. No risk/accounting change. Halt replay discrepancy of active_only (raised in 002) still unresolved; active_only -13.97 HALTED run 3 with 98% from 3 live markets.
+4. REGIME: all 3 fill runs same weekend, NFL/NBA futures and politics; hour/sport not diversified.
+Rejection as evidence is sound; keep forward-testing.
+VERDICT: CLEAR (no promotion; any future promotion of no_live_active needs >=100 independent units, day-out split, and adverse-tick test)
