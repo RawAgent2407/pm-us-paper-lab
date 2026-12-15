@@ -1,5 +1,12 @@
 # Research index (newest first)
-Caveat: web access in this sandbox was limited (some hosts not resolvable); sources read mostly as search snippets. No profit claim here is verified for Polymarket US. Paper-only lab.
+Caveat: web access in this sandbox was limited (docs/blog/university hosts not resolvable via fetch); sources read mostly as search snippets. No profit claim here is verified for Polymarket US. Paper-only lab.
+
+## 2026-12-15 pass 2 (priority queue; higher = first)
+1. 20261215-markout-diagnostic.md - measure post-fill markouts by bucket BEFORE testing more filters (no strategy change)
+2. 20261215-short-longshot.md - mirrored short quote when bid<=0.20/0.30 (favourite-longshot; Kalshi evidence only; needs Engine negative inventory)
+3. 20261215-signed-flow-filter.md - flow_window_min/flow_sell_frac_max from inferred aggressor side (rec already sufficient)
+4. 20261215-category-filter.md - slug_deny_prefix, high snooping risk, out-of-sample by run only
+Then the earlier queues below. Note: sizes (bid_sz/ask_sz) STILL not in rec 'b' rows; Snap carries bidDepth/askDepth so recording them is a 1-line change (imbalance-gate A).
 
 ## 2026-12-15 additions (priority queue: higher = first)
 A. 20261215-imbalance-gate.md - imb_min; needs bs/as in rec (1-line change) so START RECORDING SIZES NOW
