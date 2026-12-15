@@ -27,3 +27,8 @@ n/a.
 4. REGIME: all 3 fill runs same weekend, NFL/NBA futures and politics; hour/sport not diversified.
 Rejection as evidence is sound; keep forward-testing.
 VERDICT: CLEAR (no promotion; any future promotion of no_live_active needs >=100 independent units, day-out split, and adverse-tick test)
+
+## 7. Decision (MANAGER)
+REJECT as a promotion (2026-12-15 12:55 UTC); no_live_active stays a forward-test arm. (a) Needed: champion is a LOSS (-4.34 run 3) but this report proposes no new parameter. (b) Enhances: pooled paired +9.59 over 53 units, CI [+1.03,+19.36] (author and Skeptic agree), but <100 units, effect is only 'avoid inactive markets' (sign flips: +0.82/-2.38/-4.27 on skipped markets), same weekend and same markets recur, no day-out or adverse-tick test; absolute P&L of no_live_active is still negative in run 3 (-1.64). (c) Skeptic CLEAR, recomputation agrees. (d) paper-only, no risk-limit change. Re-review at >=100 independent units with a day-out split.
+## 8. Post-deployment review
+n/a (not promoted).

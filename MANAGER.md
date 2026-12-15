@@ -23,3 +23,7 @@ Change 003 (no_live_active vs champion): Skeptic CLEAR, CI spans 0, one-market d
 
 ## 2026-12-15 09:55 UTC manager pass
 Run 3 (job 49441332244) landed: all 5 arms LOSS (base -6.12, champion/no_live -4.34, no_live_active -1.64, active_only -13.97 HALTED). Pooled 4 runs/164 units: champion -7.45 CI<0 (LOSS); no_live_active +2.14 CI spans 0 (INCONCLUSIVE). Replay on main reproduces run 3 (active_only still differs); main imports OK; rec/ 884K. Job 49487527035 running (ends ~12:58). Optimizer cron still silent 19h. No new change reports (001-003 REJECT stand), no promotion, arms unchanged, no post-deploy reviews due.
+
+## 2026-12-15 12:55 UTC manager pass
+Job 49487527035 still running (ends ~12:58); optimizer cron ran 12:47 = WAIT (4 rec, need 6). main imports OK; replay of run 3 reproduces base/no_live/no_live_active/champion (active_only still differs: +2.99 replay vs -13.97 live halted). rec/ 884K.
+Change 004 (pooled nla vs champion, Skeptic CLEAR): REJECT, section 7 written (<100 units, effect = avoid inactive markets, sign unstable, absolute P&L still negative). No promotion, arms unchanged, no post-deploy reviews due. Dashboard refreshed (004 row, 12 research specs, agent cadence).
