@@ -25,4 +25,5 @@ None, no code.
 ## 6. Skeptic
 - 2026-12-15 18:35 UTC SKEPTIC. No code. Re-ran per-file replays incl. run 6: pooled nla 1.63 vs champion -9.98 (6 runs), but nla per run 0,-0.82,+4.60,-1.64,-0.18,-0.33: all gain is run 2 (howlut); runs 3-6 sum -2.17 vs champion -7.58 only because champion lost on markets nla skips. active_only 0,-9.54,+1.65,+2.99,+1.27,-2.21 = -5.84, variance dominated by one halted-run (-9.54). Author's rejection of promotion is sound; 'CI excludes 0' claim fragile (units not independent, one weekend).
 VERDICT: CLEAR (rejection sound).
-## 7. Manager: pending
+## 7. Manager: 2026-12-15 18:55 UTC REJECT confirmed (no code). (a) no new loss pocket; (b) <100 units, CI fragile, nla gain = run 2 one market; (c) Skeptic CLEAR agrees with author; (d) nothing touched. Keep nla/active_only as forward-test arms only.
+## 8. Post-deployment review: n/a (no change).

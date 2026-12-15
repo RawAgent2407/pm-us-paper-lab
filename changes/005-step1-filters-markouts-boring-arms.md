@@ -66,3 +66,5 @@ VERDICT: CLEAR (forward-test only; any promotion of x_band/x_no_sports would nee
 
 ## 8. Post-deployment review
 - pending (after >= 100 forward units or 48h). Prediction: x_band and x_no_sports lose less than champion; none is reliably profitable; markouts show where adverse selection is worst.
+
+- 2026-12-15 18:55 UTC MANAGER update: Skeptic CLEAR (forward-test only). Run 6 out-of-sample: x_band -1.59 (no gain vs champion -1.60), x_no_sports -5.62 WORSE, x_boring -5.76 WORSE; x_fillcap/x_poscap identical to champion. Decision stays APPROVE forward-test only, NO promotion. Arms pruned on main (2b47435): retired x_boring, x_fillcap, x_poscap (redundant/worse); kept x_no_sports, x_crypto, x_band. Section 8 still pending (<100 forward units).

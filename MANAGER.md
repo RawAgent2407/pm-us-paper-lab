@@ -30,3 +30,7 @@ Change 004 (pooled nla vs champion, Skeptic CLEAR): REJECT, section 7 written (<
 
 ## 2026-12-15 15:55 UTC manager pass
 Run 4 (job 49487527035) landed: base -4.35, champion -0.94 (LOSS), active_only +1.27 PROFIT, nla -0.18. Replay on main reproduces. Job 49545513072 running (ends ~18:30). main imports OK; rec/ 948K. New on main: 005/006 (arms + filters, local session). Both APPROVE forward-test only, Skeptic pending, no promotion. arms.json = 14 arms (> cap 8): prune next pass once x_ arms have forward units. Finding: champion's edge is skipping long-dated futures, not live games.
+
+## 2026-12-15 18:55 UTC manager pass
+Run 6 (job 49545513072) landed: all 5 arms LOSS (base -7.97, champion -1.60, active_only -2.21, nla -0.33). Pooled 6 runs/235 units: champion -9.99 LOSS, nla +1.63 INCONCLUSIVE. Job 49616466181 running (ends ~00:10 UTC). main imports OK, replay reproduces run 6, rec/ 1000K.
+Skeptic CLEAR on 005/006/007: 007 REJECT, 005/006 stay forward-test only, no promotion. Pruned arms.json 14 -> 8 on main (2b47435): retired x_boring/x_fillcap/x_poscap/x_livefix/x_swing_*; champion unchanged. No post-deploy confirmations due (<100 forward units).

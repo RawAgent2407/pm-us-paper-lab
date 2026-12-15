@@ -1,50 +1,46 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-Updated: 2026-12-15 15:55 UTC (21:25 IST Dec 15). The Manager agent rewrites this every ~3h; check the date above.
+Updated: 2026-12-15 18:55 UTC (00:25 IST Dec 16). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
-Run 4 (job 49487527035, ID 1797319414, replay verified): base LOSS -4.35 | champion/no_live LOSS -0.94 | no_live_active LOSS -0.18 (1 fill) | active_only PROFIT +1.27 (343 fills, not halted). 5 runs pooled: base -22.34 LOSS, champion -8.39 LOSS, no_live_active +1.96 CI spans 0 INCONCLUSIVE, 192 units. Older lines below describe run 3 and 4-run pooled.
-Run 3 (335 min, job 49441332244, ID 1797299290): base LOSS -$6.12 (459 fills) | no_live LOSS -$4.34 (39) | champion (skip_live) LOSS -$4.34 (39, identical to no_live)
-active_only LOSS -$13.97 (1026 fills, HALTED) | no_live_active LOSS -$1.64 (35 fills, 12 markets). Run 2 had two PROFIT arms; run 3 has none.
-Cumulative 4 runs / 1015 min (REPORT.md): base LOSS -17.99 (CI [-25.0,-11.0]) | no_live LOSS -7.45 (CI [-13.2,-2.0]) | active_only LOSS -22.02 (CI spans 0, 2 halted runs) | no_live_active +2.14 (CI [-5.3,+11.7] spans 0, INCONCLUSIVE as profit).
->=100 units: yes (164 run-market units, pooled). Champion is a LOSS in all 3 real runs and pooled (-7.45, CI < 0). no_live/no_live_active are BETTER than base (paired CI>0) = base is bad, not proof of profit.
-Signs flip between runs (no_live_active -0.82, +4.60, -1.64): regime noise. No promotion without a change report + Skeptic CLEAR. Paper money only.
+Last real result: run 6 (job 49545513072, 335 min, ID 1797339540, replay on main reproduces): base LOSS -7.97 (170 fills) | no_live = champion LOSS -1.60 (128) | active_only LOSS -2.21 (55, not halted) | no_live_active LOSS -0.33 (7 fills).
+Every arm is a LOSS in run 6. No arm is PROFIT. Pooled 6 runs (REPORT.md, 235 units, >=100 units: yes): base LOSS -30.31 | no_live/champion LOSS -9.99 (CI [-16.2,-4.5]) | active_only LOSS -22.96 (CI spans 0) | no_live_active +1.63 INCONCLUSIVE (CI spans 0).
+no_live/no_live_active are BETTER than base (paired CI>0) = base is bad, not proof of profit. nla's pooled gain is one run/one market (howlut, run 2); runs 3-6 sum -2.17.
+Skeptic: no arm has validated evidence (one weekend, mostly NFL/NBA futures). No promotion.
 
 === IS IT RUNNING? ===
-Paper chain (GitHub Actions): YES. Job 49487527035 finished OK 12:58 UTC; job 49545513072 started 12:58 UTC (18:28 IST), ends ~18:30 UTC (00:00 IST Dec 16).
-Optimizer (GitHub, every 4h): last run 12:47 UTC Dec 15 = WAIT (then 4 recordings; 5 now, need 6); previous run 14:37 Dec 14, so the cron fires irregularly (22h gap).
-main: imports OK, replay works on newest rec (reproduces run 3 for base/no_live/no_live_active/champion; active_only differs: replay +2.99 unhalted vs live -13.97 halted). rec/ 948K (5 files), no pruning needed.
-Claude agents: Manager 3h (this pass 15:55 UTC) | Analyst last push 12:21 | Skeptic 12:35 | Researcher 12:06 | local user session pushed 005/006 at 18:37-18:41 IST | Explorer: no file (waiting for data) | Data engineer 00:55.
-Problems needing you: NONE. (Watch: optimizer cron is irregular; recordings accumulate anyway.)
+Paper chain (GitHub Actions): YES. Job 49545513072 finished OK 18:34 UTC; job 49616466181 started 18:34 UTC (00:04 IST Dec 16), ends ~00:10 UTC (05:40 IST).
+Optimizer (GitHub, every 4h): last run 12:47 UTC Dec 15 = WAIT (4 recordings counted then; 6 now, need 6, next run decides). Cron fires irregularly.
+main: imports OK; replay of newest rec reproduces run 6. rec/ 1000K (6 files), no pruning needed.
+Claude agents: Manager 3h (this pass 18:55 UTC) | Analyst last push 18:21 | Skeptic 18:36 | Researcher 12:06 (12 specs) | Explorer: no file (explore/INDEX.md only) | Data engineer 12:55 | local user session pushed 005/006 at 18:37-18:41 IST.
+Problems needing you: NONE.
 
 === ARMS (same feed; max 8) ===
-NOW 14 ARMS (over the 8 cap): 5 above + x_no_sports, x_boring, x_crypto, x_fillcap, x_poscap, x_band, x_livefix, x_swing_mom, x_swing_fade (added on main by a local session, forward test only; they start reporting with the next job). Prune at next pass.
-base, no_live, active_only, no_live_active, champion(skip_live=true; never promoted). Runs 1 and 3: all arms LOSS. Run 2: active_only and no_live_active PROFIT, others LOSS.
-Most loss comes from live-game markets (base vs no_live: -4.44 vs -0.85) and active_only trades heavily in few markets (23) and halted.
-Champion = skip_live is the least-bad arm but still LOSS; it is not a profit claim.
+Pruned from 14 to 8 on main (commit 2b47435): base, no_live, active_only, no_live_active, champion (skip_live=true, unchanged) + x_no_sports, x_crypto, x_band.
+Retired: x_boring, x_fillcap, x_poscap (identical to champion or worse), x_livefix, x_swing_mom, x_swing_fade (pooled replay worse than champion, tiny samples). Takes effect from the job after 49616466181.
+Run 6 live results had only the 5 original arms; x_ arms exist only in replay so far (pooled: x_band -6.69, x_no_sports -12.07, x_crypto small).
 
-=== CHANGES (each needs changes/NNN-*.md: needed? enhances? Skeptic CLEAR? Manager decision?) ===
-id | what | needed? | enhances? | Skeptic | decision | forward
-001 (changes/001-all-research-candidates-rejected.md) | 4 research candidates | no (0 fills at the time) | untestable | CLEAR | REJECT (wait for data) | n/a
-002 (changes/002-new-research-specs-rejected.md) | 4 new specs (imbalance gate, exit decay, quote depth, fee-aware spread) | not shown (1 fill file; loss 222% one market) | untestable | CLEAR | REJECT (wait for >=6 recordings) | n/a
-004 (changes/004-run3-pooled-no-live-active.md) | pooled no_live_active vs champion, 53 units | champion LOSS; no new param | +9.59 CI [+1.03,+19.36] but <100 units, 'avoid inactive markets', sign unstable | CLEAR | REJECT (keep forward test) | n/a
-Re-review 001/002 once >=6 recordings (4 now; job 49487527035 will make 5, est. ~13 UTC). no_live_active is the one arm to watch (3 runs: -0.82, +4.60, -1.64); needs a change report + Skeptic.
-003 (changes/003-no-live-active-vs-champion.md) | no_live_active vs champion (arm exists) | champion LOSS, gain is 1 market | CI [-0.12,+15.7] spans 0, 36 units | CLEAR | REJECT (keep forward test) | n/a
-005 (changes/005-step1-filters-markouts-boring-arms.md) | category filters, fill cap, markouts, 6 x_ arms; skip_live bug found | yes (sports ~85% of loss) | unproven, in-sample only | pending | APPROVE forward test only | n/a
-006 (changes/006-livefix-and-swing-arms.md) | x_livefix, swing arms | diagnostic | in-sample WORSE than champion | pending | APPROVE forward test only | n/a
+=== CHANGES (details: changes/NNN-*.md) ===
+id | what | needed? | enhances? | Skeptic | decision | forward result
+001 | 4 research candidates | no (0 fills) | untestable | CLEAR | REJECT | n/a
+002 | 4 new specs | not shown | untestable | CLEAR | REJECT | n/a
+003 | nla vs champion | gain = 1 market | CI spans 0, 36 units | CLEAR | REJECT | n/a
+004 | pooled nla vs champion | no new param | CI>0 but <100 units, sign unstable | CLEAR | REJECT | n/a
+005 | category filters, fill cap, markouts, x_ arms | yes (sports ~85% of loss) | unproven; run 6 x_band no gain, x_no_sports worse | CLEAR (forward only) | APPROVE forward test only | none yet (<100 units)
+006 | livefix + swing arms | diagnostic | WORSE than champion | CLEAR | APPROVE then RETIRED arms | replay worse
+007 | run 4 pooled recheck | no | no | CLEAR | REJECT | n/a
 Nothing promoted; champion unchanged. Finding (005/006): champion's edge over base comes from skipping long-dated futures, not live games.
 
-=== RESEARCH (12 specs by the Researcher, all UNVERIFIED web ideas; Explorer: waiting for data) ===
-Top priority: markout-diagnostic (measure post-fill markouts first), short-longshot, signed-flow-filter, category-filter (snooping risk).
-Also: imbalance-gate (needs bid/ask sizes recorded in rec/ - data gap), exit-decay, quote-depth, fee-aware-spread, toxicity-cooldown, favourite-band, inventory-skew, lead-time-window.
+=== RESEARCH / EXPLORE ===
+Research: 12 specs (research/INDEX.md), all UNVERIFIED web ideas. Top: markout-diagnostic, short-longshot, signed-flow-filter, category-filter (snooping risk). imbalance-gate needs book sizes in rec/ (data gap).
+Explore: explore/INDEX.md only, no ideas tested yet.
 
 === HONEST CAVEATS FROM THE TEAM ===
-- Recordings have no book depth (sizes), so exchange liquidity-reward programmes cannot be modelled yet.
-- The Polymarket US fee schedule is unconfirmed; the bot assumes 0.0695*q*p*(1-p) taker, 0 maker (conservative).
-- One run = one regime: tests need >=6 recordings for the optimizer and a held-out validate set.
-- Skeptic: champion loss is 222% one market (joebur -1.89; other 11 markets +1.04); active_only does not replay exactly (live halted/304 fills vs replay 498 unhalted).
-- 'fees' in analyst tables = flatten fee on open inventory (hypothetical), not realised fees.
-- Loss attribution (live markets, halted active_only) is from one run only; not yet evidence for a change.
+- rec/ lacks trade side and book sizes: adverse-tick, delay and leave-one-market-out tests are impossible; liquidity rewards cannot be modelled.
+- Polymarket US fee schedule unconfirmed; bot assumes 0.0695*q*p*(1-p) taker, 0 maker.
+- One weekend / one regime; units are not independent (same markets recur); 'CI excludes 0' claims are fragile.
+- active_only live (halted) and replay differ; 'fees' in tables = flatten fee on open inventory (hypothetical).
 
 === WHEN TO CHECK ===
-Dec 15 ~18:35 UTC (00:05 IST Dec 16): job 49545513072 lands (first run with the x_ arms; 6 recordings). Next Manager pass ~18:55 UTC (00:25 IST).   Dec 15 ~19-20 UTC (00:30-01:30 IST Dec 16): 6 recordings, first optimizer/validate split possible.
-In 4-7 days: is any champion CLEAR by the Skeptic and holding up on new data?   Stop all: add file STOP to the data branch.
+Dec 16 ~00:10 UTC (05:40 IST): job 49616466181 lands. Next Manager pass ~21:55 UTC Dec 15 (03:25 IST Dec 16).
+Next optimizer decision: any run after 18:35 UTC (it can now run with 6 recordings).
+In 4-7 days: does any arm hold up on new data with Skeptic CLEAR? Stop all: add file STOP to the data branch.
