@@ -14,3 +14,6 @@ First real run landed (job 49311095554, 335 min): all 5 arms LOSS (base -4.44/16
 
 ## 2026-12-15 00:55 UTC manager pass
 Job 49381942796 still running (ends ~01:45); optimizer not run since 14:37 (WAIT). main imports OK, rec/ 124K. Change 002 (Analyst reject, Skeptic CLEAR) -> REJECT confirmed, section 7 written. No promotion, arms unchanged, no post-deploy reviews due. Flagged: record bid/ask sizes (research A) and active_only replay mismatch.
+
+## 2026-12-15 03:50 UTC manager pass
+Run 2 (job 49381942796) landed: base -7.44, no_live/champion -2.25 (LOSS), active_only +1.65, no_live_active +4.60 (PROFIT). Pooled 3 runs/106 units: no_live_active +3.78 CI spans 0 -> INCONCLUSIVE; champion still LOSS. Replay on main reproduces run 2; main imports OK; rec/ 388K. Job 49441332244 running. Optimizer silent since 14:37 (13h) - watch. No change report pending (001/002 REJECT stand), no promotion, arms unchanged. Hint: Analyst may spec no_live_active vs champion once >=6 recordings; must survive leave-one-market-out.
