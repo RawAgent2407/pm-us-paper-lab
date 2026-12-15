@@ -53,7 +53,13 @@ New arms:
 - Revert: `git revert 73d6b6d` on main (or delete the x_* entries from arms.json).
 
 ## 6. Independent cross-check (SKEPTIC)
-- pending
+- 2026-12-15 18:35 UTC SKEPTIC. Recomputed by replaying rec/ per file at main f0cdc79 (old) vs a3fcaf6 (new).
+- SAFE: existing 5 arms (base/no_live/active_only/no_live_active/champion) IDENTICAL old vs new in all 6 rec files (all fields except the new `markout` key). Risk-limit/exposure code untouched; only new `taker()` (swing) adds its own fee and checks max_exposure. per_market P&L sums equal arm P&L to 3 dp. Full hand-derivation of 2 markets from rec NOT done (engine fill log not recorded); only the sum identity was checked.
+- NEEDED: author's per-run table reproduces exactly for runs 1-5 (base -22.34, champion -8.39, x_band -5.10, x_no_sports -6.45, x_crypto -2.27). Sports-dominated loss claim consistent; but 109 markets, same weekend/sports regime (NFL/NBA futures), so category split is thin.
+- ENHANCES (unproven): author's table is in-sample, 6 variants, no validation. Run 6 (new, out-of-sample for these arms): champion -1.60, x_band -1.59 (no gain), x_no_sports -5.62 (WORSE; one market nvda-board-departure -2.85), x_boring -5.76, x_crypto -0.09, x_fillcap -1.60, x_poscap -1.60. Pooled 6 runs: champion -9.98, x_band -6.69, x_no_sports -12.07, x_boring -13.62. x_band's edge is +2.0 from run 1 alone and ~0 elsewhere -> noise. x_no_sports is out-of-sample negative. Adverse-tick/5s-delay, LOMO/LODO not possible (no trade side/size/depth in rec). Markouts include earned half-spread; not edge.
+- REGIME: one weekend, mostly NFL/NBA futures; 14 arms on shared feed (> 8 cap).
+- Author's skip_live bug note (3b) is real in replay: x_livefix -35.39 vs base -30.32 pooled.
+VERDICT: CLEAR (forward-test only; any promotion of x_band/x_no_sports would need OBJECTION: no validation, run 6 contradicts x_no_sports).
 
 ## 7. Decision (MANAGER)
 - 2026-12-15 15:55 UTC: APPROVE (forward-test only, NO promotion). (a) Need: sports ~85% of the loss and skip_live bug are quantified. (b) Evidence is in-sample replay only, no validate split, <100 forward units: ENHANCES unproven. (c) Skeptic section 6 still pending: no PROMOTE possible. (d) Paper-only, new params default OFF, risk limits untouched; main imports and replay of run 5 reproduces live totals. Note arms.json now has 14 arms (>8 cap, added by a user-directed local session): retire x_ arms with CI<0 and >=100 forward units at the next pass; do not add more.

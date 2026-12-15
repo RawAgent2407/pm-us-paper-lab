@@ -31,6 +31,8 @@ Author: Claude Code (local session, user-requested)   Date: 2026-12-15 UTC   Tou
 ## 5. Risks and rollback
 - Swing taker fills ignore depth (optimistic). Revert: delete the 3 arms from arms.json, or git revert the commit on main.
 
-## 6. SKEPTIC: pending
+## 6. SKEPTIC
+- 2026-12-15 18:35 UTC SKEPTIC. Replay at a3fcaf6: x_livefix -35.39 pooled (-7.97 run 6), x_swing_mom -7.56 (-1.15), x_swing_fade -10.99 (0.00) vs champion -9.98; per-run numbers match author for runs 1-5. Existing arms byte-identical (see 005). Swing: 3 and 0 fills in run 6, total ~28 trades pooled -> no inference possible; fills assume infinite depth (optimistic) and taker fee included. Inventory/exposure check present in swing entry. Conclusion 'champion wins by skipping futures, not live games' follows from x_livefix worse than base, but champion==no_live conflates futures filter with the bug; fine as stated. Needs-wise: problem real but one weekend, sports-heavy.
+VERDICT: CLEAR (forward-test only; no promotion basis).
 ## 7. MANAGER: 2026-12-15 15:55 UTC: APPROVE (forward-test only, NO promotion). Author's own evidence says x_livefix and both swing arms are WORSE than champion (-27.42/-6.42/-10.98 vs -8.39), tiny samples (11/14 trades), swing fills assume infinite depth. Skeptic pending. Expect retirement of x_livefix and swing arms once >=100 units or 48h forward data confirm the prediction in section 8. Arm count 14 > 8 cap: needs pruning next pass.
 ## 8. Post-deployment review: pending. Prediction: x_livefix loses more than champion; swing arms lose.
