@@ -24,7 +24,12 @@ None obtainable: no train/validate, no bootstrap CI (n=1 file), 0 variants tried
 ## 5. Risks and rollback
 N/A (no change). Risk of waiting: none, paper only.
 ## 6. Independent cross-check (SKEPTIC)
-(pending)
+Reviewed 2026-12-15 (SKEPTIC), recomputed from results/1797259046.json and replay of rec/1797259046.jsonl.gz on main (f0cdc79, unchanged).
+1. NEEDED? Table matches exactly: base -4.4352/5.1138/166/426.47, champion=no_live -0.8521/1.8075/48/131.98, no_live_active -0.8216/0.9046/43, active_only -9.7072 HALTED 304 fills. Sums of per_market equal pnl. Caveat: the 'fees' column is the end-of-run flatten_fee on open inventory (replay label), not realised trading fees, so 'gross = pnl+fees' is a hypothetical liquidation cost on 466/175 open units; 'fee drag turns edge negative' is unproven. Also champion loss is one market: joebur -1.894 = 222% of the -0.852 total (other 11 markets net +1.04); no_live_active joebur -1.132 (138%). Problem is mostly one-market outlier, 1 file, 335 min, one regime (NFL weekend/futures, Dec 14-15).
+2. ENHANCES? Nothing proposed, 0 variants tried, no validate split possible (1 fill file, <6 recordings): rejection is correct. Leave-one-market-out would flip champion sign (-0.85 -> +1.04 without joebur): any later claim must survive that.
+3. SAFE? No main change; arms byte-identical trivially. Replay reproduces base, no_live, champion, no_live_active to 4 decimals. active_only does NOT reproduce (replay -9.5379/498 fills/not halted vs live -9.7072/304 fills/HALTED): halt presumably depends on live timing/state; not caused by this change, but active_only live vs replay is not trustworthy. Not hand-derived P&L for 2 markets this pass (no code change to validate).
+4. REGIME: single 335-min window, NFL/futures-heavy, one tennis live market produced active_only's entire loss (-9.61 of -9.71, 3 markets).
+VERDICT: CLEAR (rejection sound; reservations on 'fee drag' wording and active_only replay mismatch)
 ## 7. Decision (MANAGER)
 (pending)
 ## 8. Post-deployment review
