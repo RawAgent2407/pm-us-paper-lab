@@ -1,0 +1,62 @@
+# 005 - Step 1 filters, after-fill markouts, non-sports/crypto arms (+ skip_live bug found)
+
+Status: IMPLEMENTED (forward test only; champion unchanged)
+Author: Claude Code (local session, user-requested)   Date: 2026-12-15 ~13:15 UTC   Touches: bot.py, arms.json (main 73d6b6d)   Paper-only: yes
+
+## 1. Problem (is this change NEEDED?)
+- 5 runs (~22 h): base -22.34, no_live/champion -8.39, active_only -20.75 (live), no_live_active +1.96. Combined 4 arms -49.52.
+- By category (all arms, all runs): sports ~ -42 of -49.5 (NFL -18.7, NBA -14.8, tennis -4.7, college -2.5); crypto -1.4; politics -1.0; AI/tech -1.9; Oscars -1.7.
+- Only 16 of 109 markets were profitable; the largest win (+4.63, apdc-trumpadmin-2026-howlut) was a directional move 18c -> 31c while holding inventory, not spread capture.
+- No measurement existed of where fills get picked off (adverse selection). The user asked to test non-sports ("crypto and other boring business") markets.
+
+## 2. Change (exactly what)
+New params, all default OFF (existing arms unchanged):
+- `skip_cats` / `only_cats` (lists): category filter using `category(slug)` -> sports | crypto | culture | other (politics/business/economy/tech), from slug tokens.
+- `max_fills_per_hour` (0 = off): per market, stop buying after N fills in the last hour.
+- Markouts (all arms, reporting only): for every fill, (mid at +1m/+5m/+30m - fill price) * side * qty, per arm and per category, in results JSON key `markout`. Positive = price moved our way. Note it includes the half-spread we earn at fill; it must exceed exit cost + fee to be real edge.
+New arms:
+| arm | params | idea |
+|---|---|---|
+| x_no_sports | skip_cats=[sports] | all non-sports markets |
+| x_boring | skip_cats=[sports, culture] | crypto + politics/business/economy/tech |
+| x_crypto | only_cats=[crypto] | crypto only |
+| x_fillcap | skip_live, max_fills_per_hour=6 | champion + fill cap |
+| x_poscap | skip_live, max_pos_usd=5 | champion + smaller position cap |
+| x_band | skip_live, min_bid=0.15, max_bid=0.85 | champion + 15-85c band |
+- Proof existing arms unchanged: replay of all 5 recordings gives base -22.34 and champion/no_live -8.39, identical to the live totals.
+
+## 3. Evidence (in-sample replay of all 5 recordings; NO train/validate split yet, so nothing here is evidence of profit)
+| arm | P&L | fills | per run | 30m markout c/share |
+|---|---|---|---|---|
+| base | -22.34 | 983 | 0, -4.44, -7.44, -6.12, -4.35 | +0.16 |
+| champion | -8.39 | 144 | 0, -0.85, -2.25, -4.34, -0.94 | +0.25 |
+| x_no_sports | -6.45 | 124 | 0, -1.35, -1.17, -2.21, -1.72 | +0.50 |
+| x_boring | -7.87 | 121 | 0, -1.33, -0.95, -2.72, -2.86 | +0.36 |
+| x_crypto | -2.27 | 12 | 0, -0.02, 0, 0, -2.25 | -2.64 |
+| x_fillcap | -8.57 | 142 | | +0.23 |
+| x_poscap | -8.83 | 158 | | +0.20 |
+| x_band | -5.10 | 140 | 0, +1.17, -1.35, -3.98, -0.94 | +0.24 |
+- Base 30m markout by category: crypto -6.6c/share (badly picked off), culture +0.7, other +0.39, sports +0.12.
+- Crypto: only ONE tradeable crypto market (BTC hit $40k low by 12-31-2026); BTC price-range markets sit at 1-6c. Sample is tiny.
+- Variants tried: 6 arms + 1 rejected variant (non-sports arms WITH skip_live gave x_no_sports +5.14, but that came from the skip_live bug below; dropped). Multiple-testing risk: high; treat all as forward tests.
+
+## 3b. BUG FOUND in skip_live (pre-existing, NOT fixed here)
+`event_time()` = min(gameStartTime, endDate). Many long-dated futures have gameStartTime months in the past (e.g. the BTC market: 2026-07-10), so `skip_live` treats them as permanently live and never buys them. Champion therefore quotes far fewer markets than intended (144 fills vs base 983). "no_live beats base" partly means "skip most futures", not "skip live games". Proposed follow-up (needs its own report + Skeptic): live = gameStartTime within [now - 6h, now + lead] only, and record gameStartTime/endDate separately in rec meta.
+
+## 4. Alternatives considered
+- Do nothing: losses continue with no diagnosis. Rejected.
+- Promote x_band or x_no_sports now: in-sample only, < 100 units, would repeat the multiple-testing mistake. Rejected.
+- Remove sports from base: breaks the control arm. Rejected.
+
+## 5. Risks and rollback
+- 11 arms on one feed: CPU is trivial; result files bigger (markout dict). Optimizer and analyze import fine.
+- Revert: `git revert 73d6b6d` on main (or delete the x_* entries from arms.json).
+
+## 6. Independent cross-check (SKEPTIC)
+- pending
+
+## 7. Decision (MANAGER)
+- pending (author suggests APPROVE forward-test only; no promotion)
+
+## 8. Post-deployment review
+- pending (after >= 100 forward units or 48h). Prediction: x_band and x_no_sports lose less than champion; none is reliably profitable; markouts show where adverse selection is worst.
