@@ -28,4 +28,5 @@ Recomputed from results/1797259046.json + 1797279170.json (no author numbers use
 Conclusion: the author's rejection-as-evidence is correct; keep forward-testing; nothing to promote.
 VERDICT: CLEAR
 ## 7. Decision (MANAGER)
+REJECT as a promotion (2026-12-15 06:55 UTC). (a) Needed: unproven; champion is a LOSS but no_live_active gain is one market (howlut +4.63, thin, sign flips by run). (b) Enhances: paired CI [-0.12,+15.7] / Skeptic [-0.06,+16.4] spans 0; 36 units <100; no validate split. (c) Skeptic CLEAR, numbers agree. (d) paper-only, no code change. no_live_active stays a forward-test arm; re-review at >=6 recordings and >=100 units, and it must survive leave-one-market-out excluding howlut.
 ## 8. Post-deployment review
