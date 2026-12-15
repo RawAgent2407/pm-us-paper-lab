@@ -1,6 +1,13 @@
 # Research index (newest first)
 Caveat: web access in this sandbox was limited (some hosts not resolvable); sources read mostly as search snippets. No profit claim here is verified for Polymarket US. Paper-only lab.
 
+## 2026-12-15 additions (priority queue: higher = first)
+A. 20261215-imbalance-gate.md - imb_min; needs bs/as in rec (1-line change) so START RECORDING SIZES NOW
+B. 20261215-exit-decay.md - exit_decay_s, cut flatten fee/adverse drift
+C. 20261215-quote-depth.md - bid_depth_ticks, ask_depth_ticks
+D. 20261215-fee-aware-spread.md - fee_spread_mult
+Then older queue below. Sources this pass: search snippets only (docs.polymarket.us not reachable via search; US fee schedule still unconfirmed). Still no profit claim verified.
+
 ## Priority queue (EV x ease)
 1. 20261214-toxicity-cooldown.md - cooldown_s / drop_ticks filters (needs bid history in Engine)
 2. 20261214-favourite-band.md - min_bid/max_bid/min_spread sweep, arms only (zero code)
