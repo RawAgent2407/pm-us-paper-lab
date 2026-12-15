@@ -29,6 +29,15 @@ BASE = dict(                    # per-arm defaults; arms.json overrides any of t
     skip_cats=[],               # never buy in these market categories (see category()): sports, crypto, culture, other
     only_cats=[],               # if set, buy only in these categories
     max_fills_per_hour=0,       # per market: stop buying after this many fills in the last hour (0 = off)
+    live_max_age_hours=0,       # skip_live fix: event time older than this many hours = long-dated future, not live (0 = old rule)
+    mode="mm",                  # "mm" = market making (quotes); "swing" = taker entries on price moves, held for hours
+    sw_lookback_min=30,         # swing: compare mid now vs mid this many minutes ago
+    sw_move=0.03,               # swing: entry when mid moved >= this (momentum: up; fade: down)
+    sw_dir="mom",               # swing: "mom" buy after a rise, "fade" buy after a drop
+    sw_hold_min=240,            # swing: max holding time, minutes
+    sw_take=0.05, sw_stop=0.04, # swing: exit when mid is this far above / below entry
+    sw_cooldown_min=120,        # swing: no re-entry in the same market for this long after an exit
+    sw_slip=0.005,              # swing: extra adverse price on every taker fill (no book depth recorded)
 )
 MARKOUT_H = (60, 300, 1800)     # after-fill price check horizons, seconds (1m, 5m, 30m)
 
@@ -105,6 +114,9 @@ class Paper:
         s.vol += q * o.price; s.nfills += 1
         if s.log: s.log(event="fill", slug=o.slug, side=o.side, qty=q, price=o.price)
         if s.fill_cb: s.fill_cb(o, q)
+    def taker(s, slug, side, price, q):              # immediate fill + full taker fee (swing mode)
+        fee = CFG["taker_theta"] * q * price * (1 - price)
+        s._fill(Order(slug, side, price, q), q); s.cash -= fee; s.mcash[slug] = s.mcash.get(slug, 0) - fee
     def requote(s, slug, orders): s.rest = [o for o in s.rest if o.slug != slug] + orders
     def exposure(s): return sum(q * s.last_bid.get(k, 0) for k, q in s.pos.items() if q > 0)
     def equity(s): return s.cash + sum(q * s.last_bid.get(k, 0) for k, q in s.pos.items())
@@ -127,6 +139,8 @@ class Engine:
         s.ft = {n: collections.defaultdict(collections.deque) for n in s.cfg}      # fill times per arm/market
         s.pend = {h: collections.deque() for h in MARKOUT_H}                      # fills waiting for their markout
         s.mk = {n: {} for n in s.cfg}                                             # arm -> (h, cat) -> [value $, qty]
+        s.mids = collections.defaultdict(collections.deque)                       # slug -> (t, mid), last 3h
+        s.sw = {n: {} for n in s.cfg}; s.swcd = {n: {} for n in s.cfg}            # swing: open trade / cooldown per market
         for n, b in s.b.items():
             if log: b.log = (lambda _n=n, **k: log(arm=_n, **k))
             b.fill_cb = (lambda o, q, _n=n: s._on_fill(_n, o, q))
@@ -141,6 +155,26 @@ class Engine:
                 if not bk: continue
                 for c in ("all", category(slug)):
                     acc = s.mk[n].setdefault((h, c), [0.0, 0.0]); acc[0] += sign * ((bk[0] + bk[1]) / 2 - p) * q; acc[1] += q
+    def _swing(s, n, c, b, sn, now):
+        """Directional taker trade: enter on a price move, exit on target/stop/time. Fees on both legs + slippage."""
+        mid = (sn.bid + sn.ask) / 2; op = s.sw[n].get(sn.slug)
+        if op:
+            if mid >= op["entry"] + c["sw_take"] or mid <= op["entry"] - c["sw_stop"] or now - op["t"] >= c["sw_hold_min"] * 60 \
+               or n in s.halted or not s.allowed(c, sn.slug, now, n) and now - op["t"] > 60:
+                p = max(0.001, sn.bid - c["sw_slip"]); q = b.pos.get(sn.slug, 0)
+                if q > 0: b.taker(sn.slug, "SELL_LONG", p, q)
+                del s.sw[n][sn.slug]; s.swcd[n][sn.slug] = now
+            return
+        if n in s.halted or now - s.swcd[n].get(sn.slug, -1e18) < c["sw_cooldown_min"] * 60: return
+        if not s.allowed(c, sn.slug, now, n) or not (c["min_bid"] <= sn.bid and sn.ask <= c["max_bid"]): return
+        if sn.ask - sn.bid > c["sw_move"]: return                                 # wide book: the "move" may be noise
+        old = next((m for t, m in s.mids[sn.slug] if t >= now - c["sw_lookback_min"] * 60), None)
+        if old is None or s.mids[sn.slug][0][0] > now - c["sw_lookback_min"] * 60: return   # not enough history yet
+        mv = mid - old
+        if (c["sw_dir"] == "mom" and mv >= c["sw_move"]) or (c["sw_dir"] == "fade" and mv <= -c["sw_move"]):
+            if b.exposure() + c["order_usd"] > c["max_exposure_usd"]: return
+            p = min(0.999, sn.ask + c["sw_slip"]); q = max(1, int(c["order_usd"] / p))
+            b.taker(sn.slug, "BUY_LONG", p, q); s.sw[n][sn.slug] = dict(entry=mid, t=now); s.quoted[n].add(sn.slug)
     def markouts(s, n):
         out = {}
         for (h, c), (v, q) in sorted(s.mk[n].items()):
@@ -155,17 +189,21 @@ class Engine:
             if len(dq) >= cfg["max_fills_per_hour"]: return False
         if cfg["skip_live"]:
             ev = s.meta.get(slug)
-            if ev and now >= ev - cfg["live_lead_hours"] * 3600: return False
+            if ev and now >= ev - cfg["live_lead_hours"] * 3600 and \
+               not (cfg["live_max_age_hours"] > 0 and now > ev + cfg["live_max_age_hours"] * 3600): return False
         if cfg["min_recent_trades"] > 0:
             cut = now - cfg["window_min"] * 60
             if sum(1 for t in s.tr[slug] if t >= cut) < cfg["min_recent_trades"]: return False
         return True
     def snap(s, sn: Snap, now):
         s.now = now; s._mark(now); s.updates += 1; s.book[sn.slug] = (sn.bid, sn.ask)
+        dq = s.mids[sn.slug]; dq.append((now, (sn.bid + sn.ask) / 2))
+        while dq and dq[0][0] < now - 3 * 3600: dq.popleft()
         for n, b in s.b.items():
             b.on_snap(sn)
-            if n in s.halted: b.requote(sn.slug, []); continue
             c = s.cfg[n]
+            if c["mode"] == "swing": s._swing(n, c, b, sn, now); continue
+            if n in s.halted: b.requote(sn.slug, []); continue
             orders = strategy(c, sn, b.pos, b.exposure(), s.allowed(c, sn.slug, now, n))
             if any(o.side == "BUY_LONG" for o in orders): s.quoted[n].add(sn.slug)
             b.requote(sn.slug, orders)

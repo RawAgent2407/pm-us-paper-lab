@@ -74,5 +74,32 @@
    "min_bid": 0.15,
    "max_bid": 0.85
   }
+ },
+ {
+  "name": "x_livefix",
+  "params": {
+   "skip_live": true,
+   "live_max_age_hours": 6
+  }
+ },
+ {
+  "name": "x_swing_mom",
+  "params": {
+   "mode": "swing",
+   "sw_dir": "mom",
+   "skip_cats": [
+    "sports"
+   ]
+  }
+ },
+ {
+  "name": "x_swing_fade",
+  "params": {
+   "mode": "swing",
+   "sw_dir": "fade",
+   "skip_cats": [
+    "sports"
+   ]
+  }
  }
 ]
