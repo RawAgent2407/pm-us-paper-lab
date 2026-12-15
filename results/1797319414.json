@@ -1,0 +1,173 @@
+{
+ "run_id": 1797319414,
+ "tag": "ci-49487527035",
+ "minutes": 335.0,
+ "stop": "time",
+ "updates": 3078,
+ "trades": 3329,
+ "price_in_book": 3303,
+ "price_inverted": 6,
+ "arms": {
+  "base": {
+   "params": {},
+   "pnl": -4.3464,
+   "fees": 2.4394,
+   "fills": 241,
+   "volume": 728.23,
+   "verdict": "LOSS",
+   "halted": false,
+   "quoted_markets": 150,
+   "per_market": {
+    "cpc-btc-hitprice-low-yr-12-31-2026-40k": -0.5321,
+    "lawec-anyst-datactrmor-2026-12-31": 0.048,
+    "tec-nfl-afcchamp-2027-01-31-w-bufbil": -0.2495,
+    "tec-nfl-coty-2027-02-11-w-kylsha": -0.0005,
+    "tac-oscars-03-14-2027-bestactre-julmoo": -0.0517,
+    "tec-nfl-champ-2027-02-14-w-chibea": -0.3555,
+    "aachc-nfl-wins-2027-01-10-lar-9pt5wins": -1.1385,
+    "tec-nfl-nfcsouth-2027-01-10-w-car": -0.039,
+    "tec-nba-champ-2027-06-18-w-sas": -0.2666,
+    "ewc-usp-2028-11-07-marrub": -0.2731,
+    "tec-nfl-nfceast-2027-01-10-w-nyg": -0.1162,
+    "tac-oscars-03-14-2027-bestpic-youcan": -0.3291,
+    "aec-atp-hirmor-maxjon-2026-12-13": 0.4548,
+    "apdc-nvda-board-departure-2027-06-30": -0.0752,
+    "aachc-ucl-2027-06-05-topscorer-kylmba": -0.558,
+    "astatc-nfl-rectds-2027-01-10-amobro-9pt5tds": -0.0006,
+    "tec-ucl-final-2026-06-05-w-rma": 0.3154,
+    "tec-nfl-afcnorth-2027-01-10-w-cin": -0.0137,
+    "tec-nfl-mvp-2027-02-11-w-bropur": -0.0549,
+    "aqc-nhl-playoffs-2027-04-10-q-la": -0.0003,
+    "ewc-usp-2028-11-07-jonoss": -0.3134,
+    "aachc-nfl-wins-2027-01-10-was-6pt5wins": -0.0277,
+    "tec-nfl-champ-2027-02-14-w-saners": 0.0344,
+    "tec-nba-mvp-2027-05-17-w-vicwem": -0.1111,
+    "tec-nfl-nfceast-2027-01-10-w-was": -0.4252,
+    "tec-nba-roy-2027-06-18-w-daracu": -0.2671
+   },
+   "open_pos": {
+    "tac-oscars-03-14-2027-bestpic-youcan": 7.96,
+    "tec-nfl-afcchamp-2027-01-31-w-bufbil": 16.0,
+    "tec-nba-champ-2027-06-18-w-sas": 19,
+    "aachc-nfl-wins-2027-01-10-lar-9pt5wins": 9.13,
+    "tec-nfl-coty-2027-02-11-w-kylsha": 0.03,
+    "aqc-nhl-playoffs-2027-04-10-q-la": 0.01,
+    "tec-nfl-champ-2027-02-14-w-chibea": 49,
+    "tec-nba-roy-2027-06-18-w-daracu": 9.0,
+    "tec-nba-mvp-2027-05-17-w-vicwem": 7,
+    "cpc-btc-hitprice-low-yr-12-31-2026-40k": 3.0,
+    "astatc-nfl-rectds-2027-01-10-amobro-9pt5tds": 0.07,
+    "apdc-nvda-board-departure-2027-06-30": 6,
+    "tac-oscars-03-14-2027-bestactre-julmoo": 5,
+    "ewc-usp-2028-11-07-jonoss": 29.0,
+    "tec-nfl-afcnorth-2027-01-10-w-cin": 1.0,
+    "tec-nfl-nfcsouth-2027-01-10-w-car": 5,
+    "tec-nfl-nfceast-2027-01-10-w-was": 17.0,
+    "ewc-usp-2028-11-07-marrub": 35.0,
+    "tec-nfl-mvp-2027-02-11-w-bropur": 3.38,
+    "tec-nfl-nfceast-2027-01-10-w-nyg": 7.0
+   }
+  },
+  "no_live": {
+   "params": {
+    "skip_live": true
+   },
+   "pnl": -0.9448,
+   "fees": 0.7085,
+   "fills": 12,
+   "volume": 26.3,
+   "verdict": "LOSS",
+   "halted": false,
+   "quoted_markets": 43,
+   "per_market": {
+    "tec-nfl-coty-2027-02-11-w-kylsha": -0.0005,
+    "tec-nba-champ-2027-06-18-w-sas": -0.2666,
+    "tec-nfl-mvp-2027-02-11-w-bropur": -0.0549,
+    "tac-oscars-03-14-2027-bestpic-youcan": -0.5117,
+    "tec-nba-mvp-2027-05-17-w-vicwem": -0.1111
+   },
+   "open_pos": {
+    "tac-oscars-03-14-2027-bestpic-youcan": 17.96,
+    "tec-nba-champ-2027-06-18-w-sas": 19,
+    "tec-nfl-coty-2027-02-11-w-kylsha": 0.03,
+    "tec-nba-mvp-2027-05-17-w-vicwem": 7,
+    "tec-nfl-mvp-2027-02-11-w-bropur": 3.38
+   }
+  },
+  "active_only": {
+   "params": {
+    "min_recent_trades": 3
+   },
+   "pnl": 1.273,
+   "fees": 0.3755,
+   "fills": 343,
+   "volume": 1141.91,
+   "verdict": "PROFIT",
+   "halted": false,
+   "quoted_markets": 24,
+   "per_market": {
+    "cpc-btc-hitprice-low-yr-12-31-2026-40k": -0.7449,
+    "astatc-nfl-rectds-2027-01-10-chrola-9pt5tds": -0.1664,
+    "aqc-nhl-playoffs-2027-04-10-q-uta": -0.132,
+    "aachc-nfl-wins-2027-01-10-was-6pt5wins": 0.0005,
+    "aachc-ucl-2027-06-05-topscorer-kylmba": 0.0056,
+    "tac-oscars-03-14-2027-bestpic-youcan": -0.1826,
+    "aec-atp-hirmor-maxjon-2026-12-13": 2.4984,
+    "tec-nfl-champ-2027-02-14-w-saners": 0.128,
+    "aachc-nfl-wins-2027-01-10-lar-9pt5wins": -0.1336
+   },
+   "open_pos": {
+    "aachc-nfl-wins-2027-01-10-lar-9pt5wins": 1.3,
+    "tac-oscars-03-14-2027-bestpic-youcan": 10,
+    "aachc-nfl-wins-2027-01-10-was-6pt5wins": 0.09,
+    "cpc-btc-hitprice-low-yr-12-31-2026-40k": 11.1,
+    "astatc-nfl-rectds-2027-01-10-chrola-9pt5tds": 2.02
+   }
+  },
+  "no_live_active": {
+   "params": {
+    "skip_live": true,
+    "min_recent_trades": 3
+   },
+   "pnl": -0.1826,
+   "fees": 0.1726,
+   "fills": 1,
+   "volume": 4.61,
+   "verdict": "LOSS",
+   "halted": false,
+   "quoted_markets": 4,
+   "per_market": {
+    "tac-oscars-03-14-2027-bestpic-youcan": -0.1826
+   },
+   "open_pos": {
+    "tac-oscars-03-14-2027-bestpic-youcan": 10
+   }
+  },
+  "champion": {
+   "params": {
+    "skip_live": true
+   },
+   "pnl": -0.9448,
+   "fees": 0.7085,
+   "fills": 12,
+   "volume": 26.3,
+   "verdict": "LOSS",
+   "halted": false,
+   "quoted_markets": 43,
+   "per_market": {
+    "tec-nfl-coty-2027-02-11-w-kylsha": -0.0005,
+    "tec-nba-champ-2027-06-18-w-sas": -0.2666,
+    "tec-nfl-mvp-2027-02-11-w-bropur": -0.0549,
+    "tac-oscars-03-14-2027-bestpic-youcan": -0.5117,
+    "tec-nba-mvp-2027-05-17-w-vicwem": -0.1111
+   },
+   "open_pos": {
+    "tac-oscars-03-14-2027-bestpic-youcan": 17.96,
+    "tec-nba-champ-2027-06-18-w-sas": 19,
+    "tec-nfl-coty-2027-02-11-w-kylsha": 0.03,
+    "tec-nba-mvp-2027-05-17-w-vicwem": 7,
+    "tec-nfl-mvp-2027-02-11-w-bropur": 3.38
+   }
+  }
+ }
+}
