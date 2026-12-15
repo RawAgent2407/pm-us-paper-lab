@@ -12,3 +12,10 @@
 2. Record book depth (top 3-5 levels with sizes), not just best bid/ask; book events lack sizes.
 3. Record trade side (taker buy/sell); trades only have p,q.
 4. Run recorder across different weekdays/hours (all data is from one afternoon).
+
+## 2026-12-15 entry #2 (12:55 UTC)
+- Integrity: 4 rec files (884KB), all readable end to end, none <=200B, no gaps >5 min (max 47s), no trades-without-book. New: 1797279170 (book 10547/trade 19502, 335 min, 321 book mkts/225 traded) and 1797299290 (book 17363/trade 43590, 335 min, 320/263).
+- Coverage: now Mon 13:23 UTC -> Tue ~07:00 UTC (still ~1 day, no weekday split possible). Trades cluster 20-04 UTC (US evening/night, peaks 01-03 UTC). Concentration: 1797279170 top-3 markets = 90% of trades (likely a live game/event); 1797299290 = 57%. Recorder only covers ~320 markets, all tec-nfl-champ-style slugs seen so far (verify category mix).
+- Size 884KB rec, OK. Results: 4 json parse, per_market present, stop='time' in all; no crashes.
+- Speed: optimizer still needs MIN_FILES=6 (have 4); exits in 0.1s. Re-time at >=6 files.
+### Requests (for ANALYST) - unchanged: 1-4 from entry #1 (event start/category/resolution time in meta; book depth w/ sizes; trade side; record other weekdays/daytime hours). Add 5: per-market trade-share cap or stratified logging flag so single-event bursts (90% in 3 mkts) are identifiable; include event id in meta.
