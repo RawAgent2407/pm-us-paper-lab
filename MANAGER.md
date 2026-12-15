@@ -20,3 +20,6 @@ Run 2 (job 49381942796) landed: base -7.44, no_live/champion -2.25 (LOSS), activ
 
 ## 2026-12-15 06:55 UTC manager pass
 Change 003 (no_live_active vs champion): Skeptic CLEAR, CI spans 0, one-market driven -> REJECT, section 7 written; arm stays forward-test. Job 49441332244 still running (ends ~07:20). main imports OK; rec/ 388K, 3 files. Optimizer schedule has not fired since manual run 14:37 (16h): flagged on dashboard. No promotion, arms unchanged, no post-deploy reviews due.
+
+## 2026-12-15 09:55 UTC manager pass
+Run 3 (job 49441332244) landed: all 5 arms LOSS (base -6.12, champion/no_live -4.34, no_live_active -1.64, active_only -13.97 HALTED). Pooled 4 runs/164 units: champion -7.45 CI<0 (LOSS); no_live_active +2.14 CI spans 0 (INCONCLUSIVE). Replay on main reproduces run 3 (active_only still differs); main imports OK; rec/ 884K. Job 49487527035 running (ends ~12:58). Optimizer cron still silent 19h. No new change reports (001-003 REJECT stand), no promotion, arms unchanged, no post-deploy reviews due.
