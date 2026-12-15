@@ -15,3 +15,9 @@ Run 1797259046 (335 min) is the first with fills: base -4.44 (fees 5.11, gross +
 New run 1797279170: champion -2.25, base -7.44, active_only +1.65, no_live_active +4.60 (but +4.63 is one market, howlut; other 7 units -0.03).
 - [changes/003-no-live-active-vs-champion.md](changes/003-no-live-active-vs-champion.md): REJECTED as change (arm already exists); paired diff +6.88 over 36 units, 90% CI [-0.12,+15.74] INCONCLUSIVE. No main change.
 - SKEPTIC: recompute per-market diffs and howlut concentration. MANAGER: do not promote no_live_active until >=100 units and it survives leave-one-market-out excluding howlut.
+
+## 2026-12-15 analyst pass 3
+New run 1797299290: champion -4.34, base -6.12, no_live_active -1.64, active_only -13.97 HALTED (98% from 3 live-sport markets). All arms LOSS.
+- [changes/004-run3-pooled-no-live-active.md](changes/004-run3-pooled-no-live-active.md): REJECTED (no change). Pooled paired no_live_active-champion 53 units +9.59, 90% CI [+1.03,+19.18], ex-howlut +6.70; still <100 units, no split, no adverse-tick test.
+- Research specs from 12:06 (markout, short-longshot, signed-flow, category) NOT implemented: markout/signed-flow need trade side + sizes in rec (DATA request #2/#3 unresolved); short-longshot needs engine negative inventory (touches fill/P&L model, needs Manager PROMOTE); category = high snooping risk at <100 units.
+- SKEPTIC: recompute pooled paired diff and ex-howlut; check active_only halt replay discrepancy. MANAGER: keep no_live_active forward-test; revisit at >=100 units with LOMO.
