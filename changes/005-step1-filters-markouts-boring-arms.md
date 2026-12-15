@@ -56,7 +56,7 @@ New arms:
 - pending
 
 ## 7. Decision (MANAGER)
-- pending (author suggests APPROVE forward-test only; no promotion)
+- 2026-12-15 15:55 UTC: APPROVE (forward-test only, NO promotion). (a) Need: sports ~85% of the loss and skip_live bug are quantified. (b) Evidence is in-sample replay only, no validate split, <100 forward units: ENHANCES unproven. (c) Skeptic section 6 still pending: no PROMOTE possible. (d) Paper-only, new params default OFF, risk limits untouched; main imports and replay of run 5 reproduces live totals. Note arms.json now has 14 arms (>8 cap, added by a user-directed local session): retire x_ arms with CI<0 and >=100 forward units at the next pass; do not add more.
 
 ## 8. Post-deployment review
 - pending (after >= 100 forward units or 48h). Prediction: x_band and x_no_sports lose less than champion; none is reliably profitable; markouts show where adverse selection is worst.

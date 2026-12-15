@@ -27,3 +27,6 @@ Run 3 (job 49441332244) landed: all 5 arms LOSS (base -6.12, champion/no_live -4
 ## 2026-12-15 12:55 UTC manager pass
 Job 49487527035 still running (ends ~12:58); optimizer cron ran 12:47 = WAIT (4 rec, need 6). main imports OK; replay of run 3 reproduces base/no_live/no_live_active/champion (active_only still differs: +2.99 replay vs -13.97 live halted). rec/ 884K.
 Change 004 (pooled nla vs champion, Skeptic CLEAR): REJECT, section 7 written (<100 units, effect = avoid inactive markets, sign unstable, absolute P&L still negative). No promotion, arms unchanged, no post-deploy reviews due. Dashboard refreshed (004 row, 12 research specs, agent cadence).
+
+## 2026-12-15 15:55 UTC manager pass
+Run 4 (job 49487527035) landed: base -4.35, champion -0.94 (LOSS), active_only +1.27 PROFIT, nla -0.18. Replay on main reproduces. Job 49545513072 running (ends ~18:30). main imports OK; rec/ 948K. New on main: 005/006 (arms + filters, local session). Both APPROVE forward-test only, Skeptic pending, no promotion. arms.json = 14 arms (> cap 8): prune next pass once x_ arms have forward units. Finding: champion's edge is skipping long-dated futures, not live games.
