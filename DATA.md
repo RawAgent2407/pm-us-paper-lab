@@ -19,3 +19,10 @@
 - Size 884KB rec, OK. Results: 4 json parse, per_market present, stop='time' in all; no crashes.
 - Speed: optimizer still needs MIN_FILES=6 (have 4); exits in 0.1s. Re-time at >=6 files.
 ### Requests (for ANALYST) - unchanged: 1-4 from entry #1 (event start/category/resolution time in meta; book depth w/ sizes; trade side; record other weekdays/daytime hours). Add 5: per-market trade-share cap or stratified logging flag so single-event bursts (90% in 3 mkts) are identifiable; include event id in meta.
+
+## 2026-12-16 entry #3 (00:55 UTC)
+- Integrity: 7 rec files (1.1MB), all readable end to end, none <=200B, no trades-without-book; max gap 135s (no stalls >5 min). New: 1797319414 (book 3078/trade 3329), 1797339540 (1949/3800), 1797359662 (4391/4233).
+- Coverage: Mon 12-14 13:23 -> Wed 12-16 00:09 UTC, ~1.5 days; 319-323 book mkts/file, 126-263 traded/file. Top-3 markets = 44-90% of trades per file (1797279170 90%, 1797319414 80%). Still only 2 weekdays seen; no weekday split possible.
+- Size: rec 1.1MB, results 1.7MB, repo 220KB tracked; OK, no pruning. Results: 7 json parse, per_market in every arm, stop='time' in all (no crashes). 6 *.log.jsonl stubs (318B) remain, harmless.
+- Speed: optimizer.py replay of all 7 files on a copy: 3.8 s (well under 20 min). Output: KEEP skip_live+min_spread 0.012, val gain +8.3 but CI [-6.9,+24.9] over 42 units (needs >=100 units).
+### Requests (for ANALYST) - unchanged: items 1-5 from entries #1/#2 (event start/category/resolution time in meta; book depth w/ sizes; trade side; other weekdays/hours; event id / per-market trade-share cap).
