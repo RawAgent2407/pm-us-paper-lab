@@ -1,7 +1,8 @@
 # Explore index (newest first)
 Data used 2026-12-16: 8 rec files (2nd pass; min-spread replicated on new file) / earlier 7 rec files (~5.6h each, 320 mkts, 75.8k classified prints). Train = files 1-4, test = 5-7. All results offline; no strategy claim verified live. Prior line 'waiting for data' superseded.
 ## Ranked queue (higher = first)
-1. 20261216-min-spread-maker-markout.md - SURVIVES (upper bound): quote only if spread >= 0.02-0.03; spread<0.015 quoting has -0.9c markout. REPLICATED on 8 files (20261216-min-spread-replication-tte.md): test +2.6c @0.02, +4.7c @0.03, CI>0. Arms-only sweep of existing `min_spread` {0.015,0.02,0.03}; judge net of flatten fee, >=100 units.
+0. 20261216-min-spread-robustness.md - 9 files, alt fill model (per-print, quote-age filter): min_spread effect does NOT reproduce (test -1.1c, CI incl 0). DOWNGRADE item 1 to unproven.
+1. 20261216-min-spread-maker-markout.md - (downgraded, see 0) previously SURVIVES (upper bound): quote only if spread >= 0.02-0.03; spread<0.015 quoting has -0.9c markout. REPLICATED on 8 files (20261216-min-spread-replication-tte.md): test +2.6c @0.02, +4.7c @0.03, CI>0. Arms-only sweep of existing `min_spread` {0.015,0.02,0.03}; judge net of flatten fee, >=100 units.
 ## Rejected (negative results)
 - 20261216-jump-reversion.md - fading >=2-5c mid jumps: gross +1.7..+5c real but net -5..-8c after half-spread+fee.
 - (tte profile) not usable: meta ts mostly past; <=7 pregame units.
