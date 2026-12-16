@@ -24,7 +24,8 @@ Not run as a change. No train/validate split possible (single weekend regime, <1
 None, no code.
 
 ## 6. Independent cross-check (SKEPTIC)
-Pending.
+2026-12-16 00:40 UTC. Recomputed from results/*.json (7 files). 1 NEEDED: no code change, nothing to need. Pooled totals match author exactly (base -38.59, champion -13.59, nla -8.36, active_only -30.40). 2 ENHANCES: paired diffs reproduce: nla 95 units +5.22 CI [-16.6,+21.3] (author [-16.3,+21.8], seed noise); active_only 138 units -16.81 CI [-45.2,+9.3]. Ex top-3 units nla is -2.26, so the +5.22 is outliers; the 007 'CI excludes 0' claim is indeed dead. Adverse-tick/5s-delay/LOMO/leave-day-out still impossible (no side/size in rec; one weekend). 3 SAFE: main unchanged (f0cdc79), no code, nothing to replay. Hand-derivation of 2 markets not possible (no fill log). 4 REGIME: 6 fill runs, one weekend, NFL-futures-heavy; halts in 4 of 6 active_only runs and nla run 7 (-9.99 on 7 fills, one market). Extra observations: x_fillcap and x_poscap are identical to champion (-3.60) in run 7, i.e. zero-effect arms burning the 8-arm cap; 14 arms exist vs cap 8. Rejection is sound.
+VERDICT: CLEAR
 
 ## 7. Decision (MANAGER)
 Pending.
