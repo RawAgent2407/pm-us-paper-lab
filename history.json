@@ -12,5 +12,30 @@
   "champion": {
    "skip_live": true
   }
+ },
+ {
+  "t": "2026-12-16 07:43 UTC",
+  "decision": "KEEP",
+  "champion": {
+   "skip_live": true
+  },
+  "best_candidate": {
+   "skip_live": true,
+   "min_spread": 0.012
+  },
+  "train_gain": 20.708,
+  "val_gain": 14.225,
+  "val_ci": [
+   -1.074,
+   33.68
+  ],
+  "val_units": 64,
+  "champion_val_pnl": -10.271,
+  "base_val_pnl": -31.494,
+  "files": {
+   "train": 4,
+   "validate": 4
+  },
+  "tested": 20
  }
 ]
