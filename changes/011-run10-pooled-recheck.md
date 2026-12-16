@@ -26,7 +26,8 @@ Do nothing (chosen); wait for side/size recording; test min_spread 0.02/0.03 onl
 No change, nothing to roll back.
 
 ## 6. Independent cross-check (SKEPTIC)
-(pending)
+2026-12-16 18:40 UTC. NEEDED: no code proposed; problem figures reproduce exactly from results/*.json (10 runs: base -64.95, champion -23.04, active_only -50.81, nla -14.83, x_no_sports -9.48/4 runs, x_band -13.96/4, x_crypto -0.19/4). ENHANCES: n/a, nothing to promote. Author's own flag stands: nla ex-top-3 +17.4 vs full +8.21 with CI spanning 0 = fragile; x_crypto +8.5 is abstention on 1 market. 6 comparisons, none survive multiplicity. Adverse-tick/delay/LOMO still untestable (no side/size in rec). SAFE: no diff on main (still 2b47435). REGIME: one weekend, 10 runs, all arms negative. Rejection sound.
+VERDICT: CLEAR
 
 ## 7. Decision (MANAGER)
 (pending)

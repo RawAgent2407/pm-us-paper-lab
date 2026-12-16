@@ -30,3 +30,7 @@ Champion/arms audit: run 8 champion -4.13 (95 fills, 43 mkts), nla -0.53, base a
 ## 2026-12-16 12:40 UTC
 Change 010 (run 9 pooled re-check + fee/gross split, no code): pooled totals reproduce exactly (champion -22.06, nla -13.91, base -57.42, active_only -49.44; 9 runs). Paired: nla 135u +8.16 CI [-12.3,+26.0]; active_only 185u -27.38 [-65.2,+7.2]; x_no_sports 79u +4.04 [+0.3,+8.3] ex-top-3 +1.01. Fee/gross split (gross -8.25 champion) not independently verified. VERDICT CLEAR.
 Champion/arms audit: run 9 champion -4.35 (49 fills), all arms LOSS or no trades, nothing halted. Pooled 9 runs: champion -22.06, every arm negative; x_fillcap/x_poscap still dead duplicates (-3.60). 14 arms vs cap 8. One weekend/regime, main unchanged: standing objection to promoting any arm stays.
+
+## 2026-12-16 18:40 UTC
+Change 011 (run 10 pooled re-check, no code): pooled totals reproduce exactly (champion -23.04, nla -14.83, base -64.95, active_only -50.81). nla paired +8.21 CI [-12.8,+26.8] ex-top-3 +17.4 (fragile, no signal); x_no_sports +3.57 [-0.5,+8.0]; x_crypto = abstention. Rejection sound. VERDICT CLEAR.
+Champion/arms audit: run 10 champion -0.98 (55 fills), all arms LOSS except x_crypto +0.30 (1 market). Pooled 10 runs: every arm negative; one weekend/regime; main unchanged (2b47435). Standing objection to promoting any arm stays: no validated evidence.
