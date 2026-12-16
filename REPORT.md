@@ -1,23 +1,23 @@
 # Paper lab report
 
-runs=6  total_minutes=1685 (~28.1 h)  trades_seen=74074  price-convention in/inverted=73624/10
+runs=7  total_minutes=2020 (~33.7 h)  trades_seen=78307  price-convention in/inverted=77789/10
 
-stops: {'time': 6} 
+stops: {'time': 7} 
 
 | arm | fills | volume $ | P&L $ | P&L per $100 vol | 90% CI of P&L | vs base (paired) | verdict | halted runs |
 |---|---|---|---|---|---|---|---|---|
-| base | 1153 | 2440 | -30.309 | -1.24 | [-39.78, -21.26] | - | - | 0 |
-| no_live | 272 | 406 | -9.989 | -2.46 | [-16.20, -4.47] | +20.320 [+11.480, +29.727] | BETTER | 0 |
-| active_only | 1888 | 5587 | -22.957 | -0.41 | [-47.96, +0.02] | +7.352 [-21.639, +33.899] | INCONCLUSIVE | 2 |
-| no_live_active | 127 | 322 | +1.625 | +0.50 | [-5.94, +11.33] | +31.934 [+20.465, +44.701] | BETTER | 0 |
+| base | 1340 | 2709 | -38.587 | -1.42 | [-47.89, -29.44] | - | - | 0 |
+| no_live | 332 | 515 | -13.590 | -2.64 | [-20.13, -7.62] | +24.997 [+16.060, +34.191] | BETTER | 0 |
+| active_only | 1937 | 5635 | -30.404 | -0.54 | [-58.78, -5.90] | +8.183 [-23.194, +35.611] | INCONCLUSIVE | 3 |
+| no_live_active | 134 | 338 | -8.365 | -2.48 | [-29.05, +7.25] | +30.222 [+7.938, +48.891] | BETTER | 1 |
 
-units (run x market with activity) = 235. 
+units (run x market with activity) = 300. 
 
 Worst markets for the best-total arm:
+  aimrc-company1-2026-12-31-google: -9.931
   opdc-trump-resig-2027-12-31: -1.739
   tec-nfl-mvp-2027-02-11-w-joebur: -1.132
   tec-nfl-dpoy-2027-02-11-w-frewar: -0.537
   tac-oscars-03-14-2027-bestpic-youcan: -0.288
-  aimrc-code1-2026-12-31-openai: -0.147
 
 Notes: P&L = cash flow + open inventory at last bid - full taker fee on flatten. Fills use real trade prints (conservative, no queue credit, no rebates).
