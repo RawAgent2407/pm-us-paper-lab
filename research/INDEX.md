@@ -1,5 +1,12 @@
 # Research index (newest first)
 Caveat: web access in this sandbox was limited (docs/blog/university hosts not resolvable via fetch); sources read mostly as search snippets. No profit claim here is verified for Polymarket US. Paper-only lab.
+## 2026-12-16 pass 3 (priority queue; higher = first)
+1. 20261216-quote-latency-realism.md - quote_latency_s {5,15,60}: robustness check, bounds sim optimism (no alpha)
+2. 20261216-event-group-cap.md - max_event_usd per sibling group (tail control)
+3. 20261216-sibling-overround-gate.md - group_sum_max; skip buys when sibling bids sum >1 (data already in rec)
+4. 20261216-fill-cooldown.md - fill_cooldown_s; weak evidence, likely inert at max_pos 10
+Sources this pass: search snippets only (nber/docs hosts not fetchable; conference.nber.org needs allowing). Bartlett & O'Hara (Kalshi adverse selection) and Burgi/Deng/Whelan (maker vs taker) read as abstracts. Unverified for Polymarket US. Still the top-priority prior item: 20261215-markout-diagnostic.md.
+
 
 ## 2026-12-15 pass 2 (priority queue; higher = first)
 1. 20261215-markout-diagnostic.md - measure post-fill markouts by bucket BEFORE testing more filters (no strategy change)
