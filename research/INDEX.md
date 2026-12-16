@@ -1,5 +1,11 @@
 # Research index (newest first)
 Caveat: web access in this sandbox was limited (docs/blog/university hosts not resolvable via fetch); sources read mostly as search snippets. No profit claim here is verified for Polymarket US. Paper-only lab.
+## 2026-12-16 pass 4 (priority queue; higher = first)
+1. 20261216-flatten-mark-diagnostic.md - report pnl_gross / pnl_mid beside pnl; separates edge from lab's forced taker flatten (reporting only)
+2. 20261216-maker-rebate-sensitivity.md - maker_rebate_frac {0.1,0.2} break-even rebate (US terms unverified)
+3. 20261216-variance-scaled-sizing.md - var_size_k {0.5,1}; size-only A-S for binaries; judge per $100 vol
+Caveat: arxiv.org and docs.polymarket.com were NOT fetchable (DNS blocked); sources are search snippets only. Dubach v1 vs v2 conflict noted (59% trade-direction agreement; depth-near-close effect contested). Bartlett & O'Hara: resolution loss can exceed spread in single-name markets (supports category-filter caution).
+
 ## 2026-12-16 pass 3 (priority queue; higher = first)
 1. 20261216-quote-latency-realism.md - quote_latency_s {5,15,60}: robustness check, bounds sim optimism (no alpha)
 2. 20261216-event-group-cap.md - max_event_usd per sibling group (tail control)
