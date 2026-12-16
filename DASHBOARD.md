@@ -1,5 +1,5 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-Updated: 2026-12-16 18:55 UTC (00:25 IST Dec 17). The Manager agent rewrites this every ~3h; check the date above.
+Updated: 2026-12-16 21:50 UTC (03:20 IST Dec 17). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
 Last real result: run 10 (job 49784543346, ID 1797420028, replay on main reproduces): base LOSS -7.53 | champion LOSS -0.98 (55 fills) | active_only LOSS -1.38 | no_live_active LOSS -0.93 | x_no_sports LOSS -1.45 | x_band LOSS -1.78 | x_crypto PROFIT +0.30 (13 fills, 1 market only: abstention, not skill). Nothing halted.
@@ -10,9 +10,9 @@ Skeptic: no arm has validated evidence (one weekend). No promotion.
 
 === IS IT RUNNING? ===
 Paper chain (GitHub Actions): YES. Job 49784543346 finished OK 16:55 UTC; job 49852362587 started 16:55 UTC (22:25 IST), in progress, ends ~22:30 UTC (04:00 IST Dec 17).
-Optimizer (every 4h nominal, irregular): last run 07:43 UTC Dec 16 = KEEP (min_spread 0.012: val gain +14.2, CI [-1.07,+33.7], 64 units; needs CI>0 and >=100). 0 promotions. Silent ~11h.
+Optimizer (every 4h nominal, irregular): last run 07:43 UTC Dec 16 = KEEP (min_spread 0.012: val gain +14.2, CI [-1.07,+33.7], 64 units; needs CI>0 and >=100). 0 promotions. Silent ~14h.
 main (2b47435): imports OK; replay of run 10 rec reproduces. rec/ 10 files, 1.6M, no pruning needed.
-Claude agents: Manager 3h (this pass 18:55 UTC) | Analyst last push 18:21 (change 011) | Skeptic 18:35 | Explorer 16:41 | Researcher 12:06 | Data engineer 12:55 UTC (entry #4).
+Claude agents: Manager 3h (this pass 21:50 UTC) | Analyst last push 18:21 (change 011) | Skeptic 18:35 | Explorer 16:41 | Researcher 12:06 | Data engineer 12:55 UTC (entry #4).
 Problems needing you: NONE.
 
 === ARMS (same feed; max 8) ===
@@ -47,6 +47,6 @@ Update 16:41: Explorer says the min_spread pocket does NOT reproduce (robustness
 - x_crypto's apparent gain is abstention, not skill.
 
 === WHEN TO CHECK ===
-Dec 16 ~22:30 UTC (04:00 IST Dec 17): job 49852362587 lands (run 11). Next Manager pass ~21:55 UTC (03:25 IST Dec 17).
+Dec 16 ~22:30 UTC (04:00 IST Dec 17): job 49852362587 lands (run 11). Next Manager pass ~00:50 UTC Dec 17 (06:20 IST).
 Next optimizer run: ~4h cadence, irregular (last 07:43 UTC).
 In 4-7 days: does any arm hold up on new data with Skeptic CLEAR? Stop all: add file STOP to the data branch.

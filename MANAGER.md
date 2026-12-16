@@ -63,3 +63,6 @@ no change. Job 49784543346 still in progress (started 11:20, ends ~16:55); no ne
 ## 2026-12-16 18:55 UTC manager pass
 Run 10 (job 49784543346) landed: base -7.53, champion -0.98 (55 fills), nla -0.93, active_only -1.38, x_no_sports -1.45, x_band -1.78, x_crypto +0.30 (13 fills, 1 market, abstention). Pooled 10 runs: champion -23.04 LOSS, nla -14.83 INCONCLUSIVE. Job 49852362587 running (ends ~22:30). main (2b47435, 8 arms) imports OK; replay of run 10 reproduces; rec/ 1.6M.
 Change 011 (no code, Skeptic CLEAR, agrees): REJECT, section 7 written. Interim section 8 note on 005: x_no_sports 103 units +3.57 CI spans 0, x_band 71 units; none retired/promoted. Withdrew min_spread 0.02/0.03 suggestion (Explorer: does not reproduce). Dashboard refreshed.
+
+## 2026-12-16 21:50 UTC manager pass
+no change. Job 49852362587 in progress (started 16:55, ends ~22:30); no new result since run 10. No commits on data since 18:59 (optimizer status) or on main (2b47435); main imports OK; rec/ 1.6M. Optimizer silent ~14h (last 07:43 KEEP). No new change reports, no promotion, no post-deploy reviews due. Refreshed Updated/IS IT RUNNING.
