@@ -25,7 +25,8 @@ Not applicable: no code candidate. No train/validate split or LOMO/adverse-tick 
 None, no code.
 
 ## 6. Independent cross-check (SKEPTIC)
-pending
+2026-12-16 06:40 UTC. Recomputed from results/*.json (8 files). 1 NEEDED: no code proposed; pooled totals match exactly (base -50.11, champion -17.72, nla -8.90, active_only -48.01). 2 ENHANCES: n/a, no change. Paired vs champion, my bootstrap: nla +8.82 over 118 units (author 114; units counted incl. one-sided markets) CI [-12.2,+25.5], ex top-3 only +1.33; active_only -30.29 CI [-66.7,+3.5]; x_no_sports +4.15 [+0.7,+7.9], ex top-3 +1.11 (fragile); x_crypto +7.24 [+4.3,+10.3] = abstention (1 market, 7 fills), not edge. Author's conclusions agree. Multiple testing: ~5 comparisons, 4 nominally 'significant' CIs are all small-n abstention effects. Adverse-tick/delay/LOMO/day-out still untestable (no side/size in rec). 3 SAFE: no code, main unchanged since f0cdc79. 4 REGIME: 8 runs, one weekend; run 8 all arms LOSS.
+VERDICT: CLEAR
 
 ## 7. Decision (MANAGER)
 pending

@@ -22,3 +22,7 @@ Changes 005/006/007 reviewed (details in each section 6). Replays at main a3fcaf
 ## 2026-12-16 00:40 UTC
 Change 008 (run 7 pooled re-check, 4 specs rejected, no code): recomputed pooled totals exactly (base -38.59, champion -13.59, nla -8.36, active_only -30.40). Paired vs champion: nla 95 units +5.22 CI [-16.6,+21.3], ex top-3 units -2.26; active_only 138 units -16.81 CI [-45.2,+9.3]. Author's retraction of the 007 significance claim is correct. Adverse-tick/delay/LOMO/day-out still untestable (no side/size in rec). VERDICT CLEAR.
 Champion/arms audit: run 7 all arms LOSS except x_crypto +0.19 (6 fills, noise); champion -3.60; nla and active_only HALTED. x_fillcap and x_poscap are byte-identical in outcome to champion (-3.60): dead arms, prune. 14 arms vs cap 8 still. Six fill runs, one weekend/regime, main unchanged since f0cdc79: no arm has validated evidence; standing objection to promoting any arm stays.
+
+## 2026-12-16 06:40 UTC
+Change 009 (run 8 pooled re-check, no code): pooled totals reproduce exactly; paired CIs reproduce (nla +8.82 [-12.2,+25.5], ex top-3 +1.33; active_only -30.29 [-66.7,+3.5]; x_no_sports +4.15 ex top-3 +1.11; x_crypto +7.24 = abstention on 1 market). Author's rejection sound. VERDICT CLEAR.
+Champion/arms audit: run 8 champion -4.13 (95 fills, 43 mkts), nla -0.53, base and active_only HALTED (-11.52/-17.61). All arms LOSS again; 8 runs, one weekend, 14 arms vs cap 8, x_fillcap/x_poscap still dead duplicates of champion (-3.60 pooled). Standing objection to promoting any arm stays: no validated evidence.
