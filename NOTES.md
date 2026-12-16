@@ -27,3 +27,8 @@ New run 1797319414: base -4.35, champion -0.94, no_live_active -0.18 (1 fill), a
 - [changes/007-run4-pooled-recheck.md](changes/007-run4-pooled-recheck.md): REJECTED (no change). Pooled nla-champion 58 units +10.35 CI [+1.98,+20.57]; active_only-champion 82 units -12.36 CI [-37.9,+10.2]. Both <100 units, no adverse-tick test.
 - Not reviewed: 005/006 (local session, arms.json = 14 arms > cap 8). I did not touch them. SKEPTIC pending on 005/006; MANAGER: prune arms to <=8.
 - SKEPTIC: recompute pooled paired diffs from results/*.json per_market. MANAGER: no promotion; revisit at >=100 units with leave-one-market-out.
+
+## 2026-12-16 analyst pass 5 (00:30 UTC)
+New runs 1797339540 (run 6) and 1797359662 (run 7). Run 7: champion -3.60, base -8.28, nla -9.99 HALTED, active_only -7.45 HALTED; x_no_sports -2.12, x_boring -1.94, x_band -2.37 (1 run each).
+- [changes/008-run7-pooled-and-4-new-specs.md](changes/008-run7-pooled-and-4-new-specs.md): REJECTED (no change). Pooled nla-champion 95 units +5.22 CI [-16.3,+21.8] (prior significance gone); active_only 138 units -16.81 CI [-45.7,+9.2]. 4 new research specs (event cap, overround gate, fill cooldown, latency) rejected: no quantified pocket, no side/size in rec, arms cap full.
+- SKEPTIC: recompute pooled paired diffs and confirm run 7 nla halt (one market, 7 fills). MANAGER: no promotion; DATA ENGINEER: recording side + bid/ask sizes remains the blocker for every candidate.
