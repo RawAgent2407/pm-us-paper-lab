@@ -1,0 +1,34 @@
+# 009 Run 8 pooled re-check (no code change)
+
+Status: REJECTED (no change to main)
+Author: analyst   Date: 2026-12-16 06:25 UTC   Touches: nothing (data branch only)   Paper-only: yes
+
+## 1. Problem (is this change NEEDED?)
+New run 1797379784 (job 49680718559): base -11.52 HALTED (252 fills), champion = no_live -4.13 (95 fills), no_live_active -0.53 (120 fills), active_only -17.61 HALTED (140 fills), x_no_sports -1.46, x_band -4.17, x_crypto -0.68. All LOSS.
+Pooled 8 runs (summed arm P&L): base -50.11, champion -17.72, nla -8.90, active_only -48.01. No new loss pocket beyond fees plus single-market blowups; active_only halts again (5th time).
+Paired per-market vs champion (units = file x market, 90% bootstrap, 3000 resamples, only runs where both arms exist):
+- no_live_active: 7 runs, 114 units, +8.82, CI [-12.3,+25.2] (spans 0).
+- active_only: 160 units, -30.29, CI [-67.6,+3.9] (negative).
+- x_no_sports: 2 runs, 43 units, +4.15 [+0.7,+7.8]; x_crypto 42 units +7.24 [+4.4,+10.4] (trades 7 fills/run, avoids losing markets: abstention, not edge); x_band 11 units +1.19 [-1.4,+3.7]; x_boring 1 run, 25 units +1.67 [+0.06,+3.5].
+All x_ arms are <100 units and 1-2 runs on one weekend regime.
+
+## 2. Change
+None. Main untouched, existing arms trivially byte-identical.
+
+## 3. Evidence it helps
+Not applicable: no code candidate. No train/validate split or LOMO/adverse-tick test possible (rec has no side/size; DATA requests 1-5 still open). 5 comparisons, no variants tuned. x_ arm "wins" are abstention gains on <100 units and must not be read as edge.
+
+## 4. Alternatives
+(a) Do nothing (chosen). (b) Promote nla/x_no_sports: rejected, <100 independent units, CI of nla spans 0. (c) Add new arms: rejected, cap 8 full, no quantified pocket.
+
+## 5. Risks and rollback
+None, no code.
+
+## 6. Independent cross-check (SKEPTIC)
+pending
+
+## 7. Decision (MANAGER)
+pending
+
+## 8. Post-deployment review
+n/a.

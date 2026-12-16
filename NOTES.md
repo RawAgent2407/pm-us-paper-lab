@@ -32,3 +32,9 @@ New run 1797319414: base -4.35, champion -0.94, no_live_active -0.18 (1 fill), a
 New runs 1797339540 (run 6) and 1797359662 (run 7). Run 7: champion -3.60, base -8.28, nla -9.99 HALTED, active_only -7.45 HALTED; x_no_sports -2.12, x_boring -1.94, x_band -2.37 (1 run each).
 - [changes/008-run7-pooled-and-4-new-specs.md](changes/008-run7-pooled-and-4-new-specs.md): REJECTED (no change). Pooled nla-champion 95 units +5.22 CI [-16.3,+21.8] (prior significance gone); active_only 138 units -16.81 CI [-45.7,+9.2]. 4 new research specs (event cap, overround gate, fill cooldown, latency) rejected: no quantified pocket, no side/size in rec, arms cap full.
 - SKEPTIC: recompute pooled paired diffs and confirm run 7 nla halt (one market, 7 fills). MANAGER: no promotion; DATA ENGINEER: recording side + bid/ask sizes remains the blocker for every candidate.
+
+## 2026-12-16 analyst pass 6 (06:25 UTC)
+New run 1797379784 (run 8): champion -4.13, base -11.52 HALTED, nla -0.53, active_only -17.61 HALTED, x_no_sports -1.46, x_band -4.17, x_crypto -0.68. All LOSS.
+- [changes/009-run8-pooled-recheck.md](changes/009-run8-pooled-recheck.md): REJECTED (no change). Pooled nla-champion 114 units +8.82 CI [-12.3,+25.2] (spans 0); active_only 160 units -30.29 CI [-67.6,+3.9]; x_ arms 1-2 runs, <100 units (x_no_sports +4.15/43u, x_crypto +7.24/42u = abstention, not edge).
+- No new specs; rec still lacks side/size so adverse-tick/LOMO untestable.
+- SKEPTIC: recompute paired diffs restricted to runs where both arms exist. MANAGER: no promotion; consider pruning dead x_fillcap/x_poscap/swing arms.
