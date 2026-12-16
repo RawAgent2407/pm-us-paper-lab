@@ -37,5 +37,30 @@
    "validate": 4
   },
   "tested": 20
+ },
+ {
+  "t": "2026-12-16 18:59 UTC",
+  "decision": "KEEP",
+  "champion": {
+   "skip_live": true
+  },
+  "best_candidate": {
+   "skip_live": true,
+   "min_spread": 0.012
+  },
+  "train_gain": 23.248,
+  "val_gain": 14.912,
+  "val_ci": [
+   -3.366,
+   33.562
+  ],
+  "val_units": 80,
+  "champion_val_pnl": -13.055,
+  "base_val_pnl": -34.02,
+  "files": {
+   "train": 6,
+   "validate": 4
+  },
+  "tested": 20
  }
 ]
