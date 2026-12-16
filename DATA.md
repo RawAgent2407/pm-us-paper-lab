@@ -26,3 +26,10 @@
 - Size: rec 1.1MB, results 1.7MB, repo 220KB tracked; OK, no pruning. Results: 7 json parse, per_market in every arm, stop='time' in all (no crashes). 6 *.log.jsonl stubs (318B) remain, harmless.
 - Speed: optimizer.py replay of all 7 files on a copy: 3.8 s (well under 20 min). Output: KEEP skip_live+min_spread 0.012, val gain +8.3 but CI [-6.9,+24.9] over 42 units (needs >=100 units).
 ### Requests (for ANALYST) - unchanged: items 1-5 from entries #1/#2 (event start/category/resolution time in meta; book depth w/ sizes; trade side; other weekdays/hours; event id / per-market trade-share cap).
+
+## 2026-12-16 entry #4 (12:55 UTC)
+- Integrity: 9 rec files (1.6MB), all readable end to end, none <=200B, no trades-without-book; max gap 135s (no stalls >5 min). New: 1797379784 (book 14587/trade 31188, 84% in top-3 mkts) and 1797399905 (3066/4781, 76%). Recorder schema: k=meta/b/t, fields t,s,b,a (trade p,q).
+- Coverage: Mon 12-14 13:23 -> Wed 12-16 11:20 UTC (~2 days, 3 weekdays touched but Mon/Tue/Wed only partially); 318-323 book mkts/file, 126-263 traded/file; trades still bursty (top-3 = 44-90%/file).
+- Size: rec 1.6MB, repo 2.5MB; OK, no pruning. Results: 9 json parse, per_market in every arm, stop='time' in all (no crashes). 6 *.log.jsonl stubs remain, harmless.
+- Speed: optimizer.py replay of all 9 files on a copy: 4.4 s. Output: KEEP skip_live+min_spread 0.012, val gain +15.9, CI [-2.4,+36.4] over 75 units (needs >=100 units).
+### Requests (for ANALYST) - unchanged: items 1-5 from entries #1/#2 (event start/category/resolution time in meta; book depth w/ sizes; trade side; other weekdays/hours incl. Thu-Sun; event id / per-market trade-share cap).
