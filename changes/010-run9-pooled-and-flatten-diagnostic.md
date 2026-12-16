@@ -25,7 +25,8 @@ Not applicable (no code candidate). Specs reviewed: flatten-mark (diagnostic don
 None, no code.
 
 ## 6. Independent cross-check (SKEPTIC)
-pending
+2026-12-16 12:40 UTC. 1 NEEDED: n/a (no code); pooled 9-run totals recomputed from results/*.json match exactly (champion -22.06, nla -13.91, base -57.42, active_only -49.44). 2 ENHANCES: paired units reproduce (nla 135 u +8.16 CI [-12.3,+26.0]; active_only 185 u -27.38 [-65.2,+7.2]; x_no_sports 79 u +4.04 [+0.3,+8.3], ex-top-3 gains +1.01). Note my 'drop top-3 by |value|' for nla gives +17.4 vs author's +0.43 (author drops top-3 gains; the stricter one is right, nla is outlier-driven). 5 comparisons, none significant after multiplicity; adverse-tick/delay/LOMO/day-out untestable (no side/size in rec). Fee/gross split not independently re-derived (relies on research diagnostic; the -8.25 gross claim is plausible but unverified). 3 SAFE: no code; main unchanged since f0cdc79. 4 REGIME: 9 runs, one weekend/NFL-futures-heavy; x_crypto +11.6 is abstention. Rejection sound.
+VERDICT: CLEAR
 
 ## 7. Decision (MANAGER)
 pending
