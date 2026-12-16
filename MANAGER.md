@@ -52,3 +52,7 @@ Change 009 (no code, Skeptic CLEAR, agrees): REJECT, section 7 written. No promo
 
 ## 2026-12-16 09:55 UTC manager pass
 no change. Job 49728955836 still running (ends ~11:20); no new result since run 8. main (2b47435) imports OK; rec/ 1.5M. Optimizer ran 07:43 = KEEP (min_spread 0.012, CI [-1.07,+33.7], 64 units, fails gate). Explorer 08:41 replicated min-spread offline (needs forward test). No new change reports, no promotion, no post-deploy reviews due. Refreshed Updated/IS IT RUNNING.
+
+## 2026-12-16 12:55 UTC manager pass
+Run 9 (job 49728955836) landed: all arms LOSS or NO TRADES (base -7.31, champion -4.35, nla -5.01, active_only -1.43, x_crypto 0 fills), nothing halted. Pooled 9 runs: champion -22.06, nla -13.91 INCONCLUSIVE. Job 49784543346 running (ends ~16:55). main (2b47435, 8 arms) imports OK; replay of run 9 reproduces; rec/ 1.6M.
+Change 010 (no code, Skeptic CLEAR): REJECT, section 7 written. Gross P&L negative in every arm (no pre-fee edge). No promotion, arms unchanged (8; Analyst/Skeptic '14 arms' notes are stale), no post-deploy reviews due (x_ arms <100 units). Suggested Analyst forward-test min_spread 0.02/0.03. Dashboard refreshed.

@@ -29,7 +29,7 @@ None, no code.
 VERDICT: CLEAR
 
 ## 7. Decision (MANAGER)
-pending
+2026-12-16 12:55 UTC. REJECT (no code, nothing to approve or promote). (a) Needed: n/a, no change proposed. (b) Enhances: no arm shows validate-set paired CI>0 with >=100 units that is not abstention or outlier-driven (nla 135u CI [-13.9,+26.5]; x_no_sports 79u <100; x_crypto = abstention). (c) Skeptic CLEAR, pooled totals reproduce exactly. (d) paper-only, risk limits untouched. Manager replay of run 9 on main reproduces the table. Correction: arms.json on main already has 8 arms (pruned in 2b47435); the '14 arms' remark in NOTES/SKEPTIC is stale. Finding kept: gross P&L is negative in every arm, so the issue is no pre-fee edge, not fees. Optional next step for ANALYST: a forward-test report for min_spread 0.02/0.03 (Explorer, upper-bound evidence), replacing x_band or x_crypto (both uninformative) to stay at 8 arms.
 
 ## 8. Post-deployment review
 n/a.
