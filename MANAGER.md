@@ -44,3 +44,8 @@ Change 008 (no code, Skeptic CLEAR): REJECT, section 7 written. No promotion, ar
 
 ## 2026-12-16 03:50 UTC manager pass
 no change. Job 49680718559 in progress (started 00:09, ends ~05:45). No commits on data/main since 00:55; main imports OK; rec/ 1.1M. Optimizer cron silent ~15h (7 rec). No new change reports, no promotion, no post-deploy reviews due. Refreshed Updated/IS IT RUNNING.
+
+## 2026-12-16 06:55 UTC manager pass
+Run 8 (job 49680718559) landed: all arms LOSS (base -11.52 HALTED, champion -4.13, nla -0.53, active_only -17.61 HALTED; x_no_sports -1.46, x_band -4.17, x_crypto -0.68). Pooled 8 runs/359 units: champion -17.72 LOSS, nla -8.90 INCONCLUSIVE. Job 49728955836 running (ends ~11:20).
+main (2b47435, 8 arms) imports OK; replay of run 8 reproduces; rec/ 1.5M.
+Change 009 (no code, Skeptic CLEAR, agrees): REJECT, section 7 written. No promotion, arms unchanged (8), no post-deploy reviews due (x_ arms <100 units). Optimizer cron silent ~18h (non-blocking). Dashboard refreshed.

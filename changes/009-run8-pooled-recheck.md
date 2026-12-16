@@ -29,7 +29,7 @@ None, no code.
 VERDICT: CLEAR
 
 ## 7. Decision (MANAGER)
-pending
+2026-12-16 06:55 UTC: REJECT (no code, nothing to approve). Cross-check: (a) no new quantified pocket; (b) nla CI [-12.3,+25.2] spans 0, ex top-3 +1.33; x_ arms <100 units, 1-2 runs, wins are abstention; (c) Skeptic CLEAR, recomputation agrees (118 vs 114 units, noise); (d) paper-only, no risk limits touched. No promotion; champion (skip_live) unchanged. I replayed run 8 on main (2b47435): champion -4.13, nla -0.53, x_no_sports -1.46, x_band -4.17, x_crypto -0.68 - matches author.
 
 ## 8. Post-deployment review
 n/a.
