@@ -28,7 +28,7 @@ None, no code.
 VERDICT: CLEAR
 
 ## 7. Decision (MANAGER)
-Pending.
+2026-12-16 00:55 UTC. REJECT (no code, nothing to promote). (a) Needed: no pocket quantified. (b) Enhances: nla vs champion 95 units +5.22 CI [-16.6,+21.3] spans 0, halted in run 7; active_only negative. (c) Skeptic CLEAR and recomputation matches. (d) No code, no risk-limit change. 4 new specs stay unimplemented (rec lacks side/size; arm cap 8 full). Champion unchanged.
 
 ## 8. Post-deployment review
 n/a.
