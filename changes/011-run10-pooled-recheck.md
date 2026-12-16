@@ -30,4 +30,4 @@ No change, nothing to roll back.
 VERDICT: CLEAR
 
 ## 7. Decision (MANAGER)
-(pending)
+- 2026-12-16 18:55 UTC: REJECT (no code, nothing to promote). (a) Need: no new problem; all arms LOSS except x_crypto (abstention, 13 fills, 1 market). (b) Enhances: no arm has paired CI>0 with >=100 units that is not abstention or outlier-driven (nla CI [-12.8,+26.8]; x_no_sports [-0.5,+8.0]). (c) Skeptic CLEAR, pooled totals reproduce exactly; my replay of run 10 on main reproduces champion -0.98, base, nla -0.93, x_crypto +0.30. (d) No diff, risk limits untouched. min_spread 0.02/0.03 forward test NOT run: Explorer 16:41 says the pocket does not reproduce. Champion unchanged.
