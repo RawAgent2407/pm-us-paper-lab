@@ -1,1 +1,11 @@
-waiting for data
+# Explore index (newest first)
+Data used 2026-12-16: 7 rec files (~5.6h each, 320 mkts, 75.8k classified prints). Train = files 1-4, test = 5-7. All results offline; no strategy claim verified live. Prior line 'waiting for data' superseded.
+## Ranked queue (higher = first)
+1. 20261216-min-spread-maker-markout.md - SURVIVES (upper bound): quote only if spread >= 0.02-0.03; spread<0.015 quoting has -0.9c markout. Arms-only sweep of existing `min_spread` {0.015,0.02,0.03}; judge net of flatten fee, >=100 units.
+## Rejected (negative results)
+- 20261216-flow-follow.md - following trade-sign loses 2-5c net (naive +1c drift is stale-quote artefact).
+- 20261216-market-selection-persistence.md - activity persists (rho .8) but top-activity markets are not more profitable; spread is what matters.
+- 20261216-sibling-sums.md - no arb; sumBid never >1; groups incomplete.
+- 20261216-not-testable.md - (c) outcomes missing, (a)/(g) need sizes+side.
+## Data requests (block more hypotheses)
+aggressor side & bid/ask sizes in 't'/'b' rows; settlement outcomes per slug; more pregame (<48h) sports coverage.
