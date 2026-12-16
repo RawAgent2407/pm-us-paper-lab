@@ -1,5 +1,5 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-Updated: 2026-12-16 06:55 UTC (12:25 IST Dec 16). The Manager agent rewrites this every ~3h; check the date above.
+Updated: 2026-12-16 09:55 UTC (15:25 IST Dec 16). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
 Last real result: run 8 (job 49680718559, ID 1797379784, replay on main reproduces): base LOSS -11.52 (252 fills, HALTED) | no_live = champion LOSS -4.13 (95) | active_only LOSS -17.61 (140, HALTED) | no_live_active LOSS -0.53 (120). x_no_sports -1.46, x_band -4.17, x_crypto -0.68 (7 fills): all LOSS.
@@ -8,10 +8,10 @@ no_live is BETTER than base (paired CI>0) = base is bad, not proof of profit. nl
 Skeptic: no arm has validated evidence (one weekend, mostly NFL/NBA futures). No promotion.
 
 === IS IT RUNNING? ===
-Paper chain (GitHub Actions): YES. Job 49680718559 finished OK 05:44 UTC; job 49728955836 started 05:44 UTC (11:14 IST), in progress, ends ~11:20 UTC (16:50 IST).
-Optimizer (GitHub, every 4h): last run 12:47 UTC Dec 15 = WAIT (4 recordings then; 8 now, need 6). Cron silent ~18h (GitHub schedule unreliable; not blocking, chain runs).
+Paper chain (GitHub Actions): YES. Job 49680718559 finished OK 05:44 UTC; job 49728955836 started 05:44 UTC (11:14 IST), still in progress at 09:55 UTC, ends ~11:20 UTC (16:50 IST).
+Optimizer (GitHub, every 4h): last run 07:43 UTC Dec 16 = KEEP (best variant min_spread 0.012: val gain +14.2, CI [-1.07,+33.7], 64 units; needs CI>0 and >=100 units). No promotion. Cron irregular (prior run 12:47 Dec 15).
 main (2b47435): imports OK; replay of newest rec reproduces run 8. rec/ 1.5M (8 files), no pruning needed.
-Claude agents: Manager 3h (this pass 06:55 UTC) | Analyst last push 06:21 | Skeptic 06:35 | Researcher 00:06 (16 specs) | Explorer 00:42 (explore/ has notes) | Data engineer 00:55 UTC (entry #3) | local user session last pushed 005/006 Dec 15.
+Claude agents: Manager 3h (this pass 09:55 UTC) | Analyst last push 06:21 | Skeptic 06:35 | Researcher 00:06 (16 specs) | Explorer 08:41 (min-spread replicated on 8 files) | Data engineer 00:55 UTC (entry #3) | local user session last pushed 005/006 Dec 15.
 Problems needing you: NONE.
 
 === ARMS (same feed; max 8) ===
@@ -43,6 +43,6 @@ Explore: explore/INDEX.md has notes. min-spread >= 0.02-0.03 survives offline as
 - active_only live (halted) and replay differ; 'fees' in tables = flatten fee on open inventory (hypothetical).
 
 === WHEN TO CHECK ===
-Dec 16 ~11:20 UTC (16:50 IST): job 49728955836 lands. Next Manager pass ~09:55 UTC (15:25 IST).
-Next optimizer decision: any run now (8 recordings); none since 12:47 UTC Dec 15.
+Dec 16 ~11:20 UTC (16:50 IST): job 49728955836 lands. Next Manager pass ~12:55 UTC (18:25 IST).
+Next optimizer run: ~4h cadence (last 07:43 UTC).
 In 4-7 days: does any arm hold up on new data with Skeptic CLEAR? Stop all: add file STOP to the data branch.
