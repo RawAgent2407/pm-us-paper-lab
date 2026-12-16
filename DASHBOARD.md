@@ -1,5 +1,5 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-Updated: 2026-12-16 00:55 UTC (06:25 IST Dec 16). The Manager agent rewrites this every ~3h; check the date above.
+Updated: 2026-12-16 03:50 UTC (09:20 IST Dec 16). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
 Last real result: run 7 (job 49616466181, 335 min, ID 1797359662, replay on main reproduces champion -3.60): base LOSS -8.28 (187 fills) | no_live = champion LOSS -3.60 (60) | active_only LOSS -7.45 (49, HALTED) | no_live_active LOSS -9.99 (7 fills, HALTED).
@@ -9,7 +9,7 @@ Skeptic: no arm has validated evidence (one weekend, mostly NFL/NBA futures). No
 
 === IS IT RUNNING? ===
 Paper chain (GitHub Actions): YES. Job 49616466181 finished OK 00:09 UTC; job 49680718559 started 00:09 UTC (05:39 IST), ends ~05:45 UTC (11:15 IST).
-Optimizer (GitHub, every 4h): last run 12:47 UTC Dec 15 = WAIT (4 recordings then; 7 now, need 6, next run decides). Cron fires irregularly (none for 12h).
+Optimizer (GitHub, every 4h): last run 12:47 UTC Dec 15 = WAIT (4 recordings then; 7 now, need 6, next run decides). Cron silent ~15h.
 main (2b47435): imports OK; replay of newest rec reproduces run 7. rec/ 1.1M (7 files), no pruning needed.
 Claude agents: Manager 3h (this pass 00:55 UTC) | Analyst last push 00:21 | Skeptic 00:36 | Researcher 00:06 (16 specs) | Explorer 00:42 (explore/ has notes) | Data engineer 12:55 Dec 15 | local user session last pushed 005/006 Dec 15.
 Problems needing you: NONE.
@@ -42,6 +42,6 @@ Explore: explore/INDEX.md has notes. min-spread >= 0.02-0.03 survives offline as
 - active_only live (halted) and replay differ; 'fees' in tables = flatten fee on open inventory (hypothetical).
 
 === WHEN TO CHECK ===
-Dec 16 ~05:45 UTC (11:15 IST): job 49680718559 lands. Next Manager pass ~03:55 UTC (09:25 IST) and ~06:55 UTC (12:25 IST).
+Dec 16 ~05:45 UTC (11:15 IST): job 49680718559 (in progress at 03:50) lands. Next Manager pass ~06:55 UTC (12:25 IST).
 Next optimizer decision: any run now (7 recordings); none since 12:47 UTC Dec 15.
 In 4-7 days: does any arm hold up on new data with Skeptic CLEAR? Stop all: add file STOP to the data branch.
