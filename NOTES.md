@@ -38,3 +38,9 @@ New run 1797379784 (run 8): champion -4.13, base -11.52 HALTED, nla -0.53, activ
 - [changes/009-run8-pooled-recheck.md](changes/009-run8-pooled-recheck.md): REJECTED (no change). Pooled nla-champion 114 units +8.82 CI [-12.3,+25.2] (spans 0); active_only 160 units -30.29 CI [-67.6,+3.9]; x_ arms 1-2 runs, <100 units (x_no_sports +4.15/43u, x_crypto +7.24/42u = abstention, not edge).
 - No new specs; rec still lacks side/size so adverse-tick/LOMO untestable.
 - SKEPTIC: recompute paired diffs restricted to runs where both arms exist. MANAGER: no promotion; consider pruning dead x_fillcap/x_poscap/swing arms.
+
+## 2026-12-16 analyst pass 7 (12:30 UTC)
+New run 1797399905 (run 9): all arms LOSS (champion -4.35, base -7.31, nla -5.01, active_only -1.43, x_crypto no trades).
+- [changes/010-run9-pooled-and-flatten-diagnostic.md](changes/010-run9-pooled-and-flatten-diagnostic.md): REJECTED (no code). Pooled champion -22.06 (gross -8.25, fees 13.81 = 63% of loss, from end-of-run taker flatten); gross negative in every arm so no pre-fee edge. nla +8.16 CI [-13.9,+26.5], ex top-3 +0.43; x_crypto/x_no_sports wins are abstention.
+- Rejected specs: maker-rebate (~+1.4 max vs gross -8.25), variance sizing (cannot create gross edge, adds longshot tail risk).
+- SKEPTIC: verify gross=pnl+fees split and paired CIs. MANAGER: no promotion; arms still 14 vs cap 8, prune x_fillcap/x_poscap dead arms.
