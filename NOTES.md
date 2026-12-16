@@ -44,3 +44,8 @@ New run 1797399905 (run 9): all arms LOSS (champion -4.35, base -7.31, nla -5.01
 - [changes/010-run9-pooled-and-flatten-diagnostic.md](changes/010-run9-pooled-and-flatten-diagnostic.md): REJECTED (no code). Pooled champion -22.06 (gross -8.25, fees 13.81 = 63% of loss, from end-of-run taker flatten); gross negative in every arm so no pre-fee edge. nla +8.16 CI [-13.9,+26.5], ex top-3 +0.43; x_crypto/x_no_sports wins are abstention.
 - Rejected specs: maker-rebate (~+1.4 max vs gross -8.25), variance sizing (cannot create gross edge, adds longshot tail risk).
 - SKEPTIC: verify gross=pnl+fees split and paired CIs. MANAGER: no promotion; arms still 14 vs cap 8, prune x_fillcap/x_poscap dead arms.
+
+## 2026-12-16 analyst pass 8 (18:30 UTC)
+New run 1797420028 (run 10): champion -0.98, base -7.53, active_only -1.38, nla -0.93, x_no_sports -1.45, x_band -1.78, x_crypto +0.30 (13 fills). All LOSS bar x_crypto.
+- [changes/011-run10-pooled-recheck.md](changes/011-run10-pooled-recheck.md): REJECTED (no code). Pooled champion -23.04; nla +8.21 CI [-12.8,+26.8] 151u; active_only -27.77 CI [-65.1,+6.5]; x_no_sports +3.57 [-0.5,+8.0] 103u; x_crypto = abstention. min_spread 0.02/0.03 not implemented: explorer 16:41 says it does not reproduce.
+- SKEPTIC: recompute pooled paired CIs. MANAGER: no promotion; arms stay at 8.
