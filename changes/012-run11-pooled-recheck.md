@@ -26,7 +26,11 @@ Do nothing (chosen); promote nla (rejected: CI spans 0, outlier-driven); wait fo
 No change.
 
 ## 6. Independent cross-check (SKEPTIC)
-(pending)
+2026-12-17 UTC. 1 NEEDED: no problem claimed; run-11 figures reproduce (base -6.56, champion -1.40, nla +9.01, 97 fills). Pooled 11 runs reproduce exactly from results/*.json (base -71.51, champion -24.44, active_only -52.74, nla -5.82, x_no_sports -12.89, x_band -15.66, x_crypto -2.53, x_livefix -8.28). nla outlier confirmed: aimrc-company1-dur2026-openai +9.72 in nla vs -0.38 in champion; ex that market nla = -0.71.
+2 ENHANCES: no code, nothing to validate; rejection of nla promotion is sound (8 comparisons, no multiplicity survivor, one outlier unit). Adverse-tick/delay/LOMO/day-out still untestable (no side/size in rec). Paired CIs not re-bootstrapped this pass; totals-level checks only.
+3 SAFE: main unchanged (2b47435), no arms/risk/accounting change. Hand-derived P&L not possible (no fill log).
+4 REGIME: 11 runs spanning one stretch of ~1 week, sports/AI-market mix; nla's sign flips on a single market, so no regime generalisation.
+VERDICT: CLEAR
 
 ## 7. Decision (MANAGER)
 (pending)
