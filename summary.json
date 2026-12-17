@@ -1,0 +1,2403 @@
+{
+ "updated": "2026-12-17T10:56:53Z",
+ "paper_only": true,
+ "runs": [
+  {
+   "run_id": 1797254591,
+   "tag": "ci-49296275282",
+   "minutes": 10.0,
+   "stop": "time",
+   "trades": 25,
+   "arms": {
+    "base": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 144,
+     "top_markets": [],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 39,
+     "top_markets": [],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1797259046,
+   "tag": "ci-49311095554",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 3828,
+   "arms": {
+    "base": {
+     "pnl": -4.4352,
+     "fees": 5.1138,
+     "fills": 166,
+     "volume": 426.47,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 146,
+     "top_markets": [
+      [
+       "aec-atp-leoros-loamas-2026-12-14",
+       1.931
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-joebur",
+       -1.117
+      ],
+      [
+       "aqc-nfl-2027-01-10-playoffq-lar",
+       -0.633
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -0.8521,
+     "fees": 1.8075,
+     "fills": 48,
+     "volume": 131.98,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 41,
+     "top_markets": [
+      [
+       "tec-nfl-mvp-2027-02-11-w-joebur",
+       -1.894
+      ],
+      [
+       "apdc-trumpadmin-2026-howlut",
+       1.749
+      ],
+      [
+       "asc-nfl-pit-jax-2026-12-14-pos-6pt5",
+       0.576
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": -9.7072,
+     "fees": 0.204,
+     "fills": 304,
+     "volume": 877.84,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 6,
+     "top_markets": [
+      [
+       "aec-atp-leoros-loamas-2026-12-14",
+       -9.614
+      ],
+      [
+       "asc-nfl-pit-jax-2026-12-14-pos-6pt5",
+       -0.093
+      ],
+      [
+       "pnwpc-elonmusk-2026-12-31-gt900b",
+       -0.0
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": -0.8216,
+     "fees": 0.9046,
+     "fills": 43,
+     "volume": 146.74,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 6,
+     "top_markets": [
+      [
+       "tec-nfl-mvp-2027-02-11-w-joebur",
+       -1.132
+      ],
+      [
+       "asc-nfl-pit-jax-2026-12-14-pos-6pt5",
+       0.699
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-bropur",
+       -0.233
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": -0.8521,
+     "fees": 1.8075,
+     "fills": 48,
+     "volume": 131.98,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 41,
+     "top_markets": [
+      [
+       "tec-nfl-mvp-2027-02-11-w-joebur",
+       -1.894
+      ],
+      [
+       "apdc-trumpadmin-2026-howlut",
+       1.749
+      ],
+      [
+       "asc-nfl-pit-jax-2026-12-14-pos-6pt5",
+       0.576
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1797279170,
+   "tag": "ci-49381942796",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 19502,
+   "arms": {
+    "base": {
+     "pnl": -7.44,
+     "fees": 6.2513,
+     "fills": 117,
+     "volume": 234.24,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 145,
+     "top_markets": [
+      [
+       "aqc-nfl-2027-01-10-playoffq-lar",
+       -1.086
+      ],
+      [
+       "tec-nfl-champ-2027-02-14-w-chibea",
+       0.392
+      ],
+      [
+       "aachc-nfl-wins-2027-01-10-hou-7pt5wins",
+       -0.377
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -2.2497,
+     "fees": 2.3476,
+     "fills": 45,
+     "volume": 123.8,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 41,
+     "top_markets": [
+      [
+       "tec-nfl-mvp-2027-02-11-w-joebur",
+       -0.355
+      ],
+      [
+       "tec-nfl-opoy-2027-02-11-w-jahgib",
+       -0.348
+      ],
+      [
+       "opdc-zelenskyy-presuk-2027-06-30",
+       -0.337
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": 1.6515,
+     "fees": 0.4622,
+     "fills": 160,
+     "volume": 295.17,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 21,
+     "top_markets": [
+      [
+       "aec-nba-phi-orl-2026-12-14",
+       1.96
+      ],
+      [
+       "aec-nfl-pit-jax-2026-12-14",
+       -1.596
+      ],
+      [
+       "asc-nfl-pit-jax-2026-12-14-pos-6pt5",
+       0.913
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": 4.599,
+     "fees": 0.3083,
+     "fills": 41,
+     "volume": 86.01,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 10,
+     "top_markets": [
+      [
+       "apdc-trumpadmin-2026-howlut",
+       4.631
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-bropur",
+       0.196
+      ],
+      [
+       "aimrc-code1-2026-12-31-openai",
+       -0.147
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": -2.2497,
+     "fees": 2.3476,
+     "fills": 45,
+     "volume": 123.8,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 41,
+     "top_markets": [
+      [
+       "tec-nfl-mvp-2027-02-11-w-joebur",
+       -0.355
+      ],
+      [
+       "tec-nfl-opoy-2027-02-11-w-jahgib",
+       -0.348
+      ],
+      [
+       "opdc-zelenskyy-presuk-2027-06-30",
+       -0.337
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1797299290,
+   "tag": "ci-49441332244",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 43590,
+   "arms": {
+    "base": {
+     "pnl": -6.1162,
+     "fees": 4.9727,
+     "fills": 459,
+     "volume": 906.78,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 150,
+     "top_markets": [
+      [
+       "tec-nba-mvp-2027-05-17-w-lukdon",
+       -2.037
+      ],
+      [
+       "aec-nfl-pit-jax-2026-12-14",
+       1.379
+      ],
+      [
+       "tac-oscars-03-14-2027-bestacto-andsco",
+       0.816
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -4.3437,
+     "fees": 1.7812,
+     "fills": 39,
+     "volume": 80.74,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 41,
+     "top_markets": [
+      [
+       "tec-nba-mvp-2027-05-17-w-lukdon",
+       -2.037
+      ],
+      [
+       "tec-cbb-champ-2027-04-05-w-ill",
+       -0.439
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-joebur",
+       -0.355
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": -13.9682,
+     "fees": 0.319,
+     "fills": 1026,
+     "volume": 3229.25,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 23,
+     "top_markets": [
+      [
+       "aec-nba-tor-cha-2026-12-14",
+       -5.333
+      ],
+      [
+       "tsc-nfl-pit-jax-2026-12-14-total-37pt5",
+       4.852
+      ],
+      [
+       "asc-nfl-pit-jax-2026-12-14-pos-6pt5",
+       -4.708
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": -1.638,
+     "fees": 0.5009,
+     "fills": 35,
+     "volume": 79.85,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 12,
+     "top_markets": [
+      [
+       "opdc-trump-resig-2027-12-31",
+       -1.739
+      ],
+      [
+       "tec-cfb-champ-2027-01-25-w-uga",
+       0.088
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-bropur",
+       0.084
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": -4.3437,
+     "fees": 1.7812,
+     "fills": 39,
+     "volume": 80.74,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 41,
+     "top_markets": [
+      [
+       "tec-nba-mvp-2027-05-17-w-lukdon",
+       -2.037
+      ],
+      [
+       "tec-cbb-champ-2027-04-05-w-ill",
+       -0.439
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-joebur",
+       -0.355
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1797319414,
+   "tag": "ci-49487527035",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 3329,
+   "arms": {
+    "base": {
+     "pnl": -4.3464,
+     "fees": 2.4394,
+     "fills": 241,
+     "volume": 728.23,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 150,
+     "top_markets": [
+      [
+       "aachc-nfl-wins-2027-01-10-lar-9pt5wins",
+       -1.139
+      ],
+      [
+       "aachc-ucl-2027-06-05-topscorer-kylmba",
+       -0.558
+      ],
+      [
+       "cpc-btc-hitprice-low-yr-12-31-2026-40k",
+       -0.532
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -0.9448,
+     "fees": 0.7085,
+     "fills": 12,
+     "volume": 26.3,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 43,
+     "top_markets": [
+      [
+       "tac-oscars-03-14-2027-bestpic-youcan",
+       -0.512
+      ],
+      [
+       "tec-nba-champ-2027-06-18-w-sas",
+       -0.267
+      ],
+      [
+       "tec-nba-mvp-2027-05-17-w-vicwem",
+       -0.111
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": 1.273,
+     "fees": 0.3755,
+     "fills": 343,
+     "volume": 1141.91,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 24,
+     "top_markets": [
+      [
+       "aec-atp-hirmor-maxjon-2026-12-13",
+       2.498
+      ],
+      [
+       "cpc-btc-hitprice-low-yr-12-31-2026-40k",
+       -0.745
+      ],
+      [
+       "tac-oscars-03-14-2027-bestpic-youcan",
+       -0.183
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": -0.1826,
+     "fees": 0.1726,
+     "fills": 1,
+     "volume": 4.61,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 4,
+     "top_markets": [
+      [
+       "tac-oscars-03-14-2027-bestpic-youcan",
+       -0.183
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": -0.9448,
+     "fees": 0.7085,
+     "fills": 12,
+     "volume": 26.3,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 43,
+     "top_markets": [
+      [
+       "tac-oscars-03-14-2027-bestpic-youcan",
+       -0.512
+      ],
+      [
+       "tec-nba-champ-2027-06-18-w-sas",
+       -0.267
+      ],
+      [
+       "tec-nba-mvp-2027-05-17-w-vicwem",
+       -0.111
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1797339540,
+   "tag": "ci-49545513072",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 3800,
+   "arms": {
+    "base": {
+     "pnl": -7.9712,
+     "fees": 4.4906,
+     "fills": 170,
+     "volume": 144.29,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 147,
+     "top_markets": [
+      [
+       "apdc-nvda-board-departure-2026-12-31",
+       -2.847
+      ],
+      [
+       "tec-nfl-champ-2027-02-14-w-chibea",
+       -0.818
+      ],
+      [
+       "tec-nfl-nfcchamp-2027-01-31-w-min",
+       -0.355
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -1.5987,
+     "fees": 1.4623,
+     "fills": 128,
+     "volume": 43.18,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 42,
+     "top_markets": [
+      [
+       "tec-nfl-dpoy-2027-02-11-w-frewar",
+       -0.327
+      ],
+      [
+       "tec-nba-eastconf-2027-05-19-w-phi",
+       -0.304
+      ],
+      [
+       "ewc-pres-fra-2027-04-11-davlis",
+       -0.245
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": -2.2063,
+     "fees": 0.6582,
+     "fills": 55,
+     "volume": 42.38,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 28,
+     "top_markets": [
+      [
+       "pnwpc-elonmusk-2026-12-31-gt900b",
+       -1.154
+      ],
+      [
+       "aachc-nfl-worstrecord-2027-01-10-mia",
+       -0.569
+      ],
+      [
+       "tec-nfl-dpoy-2027-02-11-w-frewar",
+       -0.332
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": -0.3321,
+     "fees": 0.1999,
+     "fills": 7,
+     "volume": 4.78,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 7,
+     "top_markets": [
+      [
+       "tec-nfl-dpoy-2027-02-11-w-frewar",
+       -0.332
+      ],
+      [
+       "tec-nfl-oroy-2027-02-11-w-cartat",
+       -0.0
+      ],
+      [
+       "tec-atp-ao-2027-01-31-w-caralc",
+       -0.0
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": -1.5987,
+     "fees": 1.4623,
+     "fills": 128,
+     "volume": 43.18,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 42,
+     "top_markets": [
+      [
+       "tec-nfl-dpoy-2027-02-11-w-frewar",
+       -0.327
+      ],
+      [
+       "tec-nba-eastconf-2027-05-19-w-phi",
+       -0.304
+      ],
+      [
+       "ewc-pres-fra-2027-04-11-davlis",
+       -0.245
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1797359662,
+   "tag": "ci-49616466181",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 4233,
+   "arms": {
+    "base": {
+     "pnl": -8.2776,
+     "fees": 5.6889,
+     "fills": 187,
+     "volume": 269.03,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 145,
+     "top_markets": [
+      [
+       "aachc-epl-2027-05-30-relegation-ful",
+       -1.049
+      ],
+      [
+       "opdc-trump-resig-2027-12-31",
+       -0.819
+      ],
+      [
+       "tec-cfb-champ-2027-01-25-w-tex",
+       -0.818
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -3.6003,
+     "fees": 2.3714,
+     "fills": 60,
+     "volume": 108.91,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 43,
+     "top_markets": [
+      [
+       "opdc-trump-resig-2027-12-31",
+       -0.819
+      ],
+      [
+       "tec-cfb-champ-2027-01-25-w-tex",
+       -0.818
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-joebur",
+       -0.355
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": -7.4467,
+     "fees": 1.13,
+     "fills": 49,
+     "volume": 48.32,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 21,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-google",
+       -7.428
+      ],
+      [
+       "tec-ucl-final-2026-06-05-w-fcb",
+       0.616
+      ],
+      [
+       "aachc-lal-2027-05-30-topscorer-raphin",
+       0.421
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": -9.9895,
+     "fees": 0.2291,
+     "fills": 7,
+     "volume": 15.93,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 4,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-google",
+       -9.943
+      ],
+      [
+       "aimc-anthropic-claude-6-2027-06-30",
+       -0.031
+      ],
+      [
+       "tac-oscars-03-14-2027-bestpic-odysse",
+       -0.016
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": -3.6003,
+     "fees": 2.3714,
+     "fills": 60,
+     "volume": 108.91,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 43,
+     "top_markets": [
+      [
+       "opdc-trump-resig-2027-12-31",
+       -0.819
+      ],
+      [
+       "tec-cfb-champ-2027-01-25-w-tex",
+       -0.818
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-joebur",
+       -0.355
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "x_no_sports": {
+     "pnl": -2.1186,
+     "fees": 1.6117,
+     "fills": 43,
+     "volume": 91.29,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 40,
+     "top_markets": [
+      [
+       "opdc-trump-resig-2027-12-31",
+       -0.819
+      ],
+      [
+       "apdc-jenhua-nvda-ceo-again-2027-03-31",
+       -0.273
+      ],
+      [
+       "ewc-pres-fra-2027-04-11-marlep",
+       -0.198
+      ]
+     ],
+     "params": {
+      "skip_cats": [
+       "sports"
+      ]
+     }
+    },
+    "x_boring": {
+     "pnl": -1.9351,
+     "fees": 1.4383,
+     "fills": 41,
+     "volume": 86.62,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 33,
+     "top_markets": [
+      [
+       "opdc-trump-resig-2027-12-31",
+       -0.819
+      ],
+      [
+       "apdc-jenhua-nvda-ceo-again-2027-03-31",
+       -0.273
+      ],
+      [
+       "ewc-pres-fra-2027-04-11-marlep",
+       -0.198
+      ]
+     ],
+     "params": {
+      "skip_cats": [
+       "sports",
+       "culture"
+      ]
+     }
+    },
+    "x_crypto": {
+     "pnl": 0.192,
+     "fees": 0.0,
+     "fills": 6,
+     "volume": 19.2,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [
+      [
+       "cpc-btc-hitprice-low-yr-12-31-2026-40k",
+       0.192
+      ]
+     ],
+     "params": {
+      "only_cats": [
+       "crypto"
+      ]
+     }
+    },
+    "x_fillcap": {
+     "pnl": -3.6003,
+     "fees": 2.3714,
+     "fills": 60,
+     "volume": 108.91,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 43,
+     "top_markets": [
+      [
+       "opdc-trump-resig-2027-12-31",
+       -0.819
+      ],
+      [
+       "tec-cfb-champ-2027-01-25-w-tex",
+       -0.818
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-joebur",
+       -0.355
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "max_fills_per_hour": 6
+     }
+    },
+    "x_poscap": {
+     "pnl": -3.6003,
+     "fees": 2.3714,
+     "fills": 60,
+     "volume": 108.91,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 43,
+     "top_markets": [
+      [
+       "opdc-trump-resig-2027-12-31",
+       -0.819
+      ],
+      [
+       "tec-cfb-champ-2027-01-25-w-tex",
+       -0.818
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-joebur",
+       -0.355
+      ]
+     ],
+     "params": {
+      "max_pos_usd": 5.0,
+      "skip_live": true
+     }
+    },
+    "x_band": {
+     "pnl": -2.368,
+     "fees": 1.5984,
+     "fills": 53,
+     "volume": 86.94,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 31,
+     "top_markets": [
+      [
+       "opdc-trump-resig-2027-12-31",
+       -0.819
+      ],
+      [
+       "tec-nba-champ-2027-06-18-w-sas",
+       -0.267
+      ],
+      [
+       "tec-nba-eastconf-2027-05-19-w-phi",
+       -0.215
+      ]
+     ],
+     "params": {
+      "min_bid": 0.15,
+      "max_bid": 0.85,
+      "skip_live": true
+     }
+    },
+    "x_livefix": {
+     "pnl": -8.2776,
+     "fees": 5.6889,
+     "fills": 187,
+     "volume": 269.03,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 145,
+     "top_markets": [
+      [
+       "aachc-epl-2027-05-30-relegation-ful",
+       -1.049
+      ],
+      [
+       "opdc-trump-resig-2027-12-31",
+       -0.819
+      ],
+      [
+       "tec-cfb-champ-2027-01-25-w-tex",
+       -0.818
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "live_max_age_hours": 6
+     }
+    },
+    "x_swing_mom": {
+     "pnl": -5.2873,
+     "fees": 0.0,
+     "fills": 8,
+     "volume": 34.86,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 4,
+     "top_markets": [
+      [
+       "aimrc-company1-dur2026-openai",
+       -3.047
+      ],
+      [
+       "aimrc-code1-2026-12-31-openai",
+       -0.811
+      ],
+      [
+       "aimrc-company1-2026-12-31-openai",
+       -0.72
+      ]
+     ],
+     "params": {
+      "skip_cats": [
+       "sports"
+      ],
+      "mode": "swing"
+     }
+    },
+    "x_swing_fade": {
+     "pnl": -3.3592,
+     "fees": 0.3144,
+     "fills": 7,
+     "volume": 29.92,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 2,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-google",
+       -2.046
+      ],
+      [
+       "aimrc-company1-2026-12-31-openai",
+       -1.313
+      ]
+     ],
+     "params": {
+      "skip_cats": [
+       "sports"
+      ],
+      "mode": "swing",
+      "sw_dir": "fade"
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1797379784,
+   "tag": "ci-49680718559",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 31188,
+   "arms": {
+    "base": {
+     "pnl": -11.5213,
+     "fees": 5.9703,
+     "fills": 252,
+     "volume": 391.31,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 148,
+     "top_markets": [
+      [
+       "aec-nhl-cgy-buf-2026-12-15",
+       -2.573
+      ],
+      [
+       "aachc-ucl-2027-06-05-topscorer-kylmba",
+       -2.054
+      ],
+      [
+       "apdc-jenhua-nvda-ceo-again-2027-12-31",
+       1.48
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -4.1273,
+     "fees": 1.9833,
+     "fills": 95,
+     "volume": 85.43,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 43,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       -0.928
+      ],
+      [
+       "aimrc-company1-2026-12-31-openai",
+       -0.737
+      ],
+      [
+       "tec-nba-mvp-2027-05-17-w-lukdon",
+       -0.66
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": -17.6068,
+     "fees": 0.1139,
+     "fills": 140,
+     "volume": 345.22,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 12,
+     "top_markets": [
+      [
+       "asc-cfb-kenest-tulsa-2026-12-15-pos-4pt5",
+       -11.557
+      ],
+      [
+       "aec-cfb-kenest-tulsa-2026-12-15",
+       -4.97
+      ],
+      [
+       "aec-nhl-cgy-buf-2026-12-15",
+       -4.08
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": -0.5325,
+     "fees": 0.3685,
+     "fills": 120,
+     "volume": 178.3,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 17,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       -0.664
+      ],
+      [
+       "aimrc-company1-2026-12-31-google",
+       0.32
+      ],
+      [
+       "aimrc-company1-2026-12-31-openai",
+       -0.252
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": -4.1273,
+     "fees": 1.9833,
+     "fills": 95,
+     "volume": 85.43,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 43,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       -0.928
+      ],
+      [
+       "aimrc-company1-2026-12-31-openai",
+       -0.737
+      ],
+      [
+       "tec-nba-mvp-2027-05-17-w-lukdon",
+       -0.66
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "x_no_sports": {
+     "pnl": -1.46,
+     "fees": 1.6217,
+     "fills": 68,
+     "volume": 68.41,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 43,
+     "top_markets": [
+      [
+       "apdc-jenhua-nvda-ceo-again-2027-12-31",
+       1.48
+      ],
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       -0.928
+      ],
+      [
+       "ewc-usp-2028-11-07-marrub",
+       -0.351
+      ]
+     ],
+     "params": {
+      "skip_cats": [
+       "sports"
+      ]
+     }
+    },
+    "x_crypto": {
+     "pnl": -0.6793,
+     "fees": 0.1693,
+     "fills": 7,
+     "volume": 4.71,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [
+      [
+       "cpc-btc-hitprice-low-yr-12-31-2026-40k",
+       -0.679
+      ]
+     ],
+     "params": {
+      "only_cats": [
+       "crypto"
+      ]
+     }
+    },
+    "x_band": {
+     "pnl": -4.1668,
+     "fees": 1.8247,
+     "fills": 101,
+     "volume": 91.34,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 33,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       -1.966
+      ],
+      [
+       "aimrc-company1-2026-12-31-openai",
+       -0.753
+      ],
+      [
+       "opdc-trump-resig-2027-12-31",
+       -0.305
+      ]
+     ],
+     "params": {
+      "min_bid": 0.15,
+      "max_bid": 0.85,
+      "skip_live": true
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1797399905,
+   "tag": "ci-49728955836",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 4781,
+   "arms": {
+    "base": {
+     "pnl": -7.3107,
+     "fees": 3.6443,
+     "fills": 101,
+     "volume": 145.84,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 147,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-google",
+       -1.803
+      ],
+      [
+       "tec-nba-roy-2027-06-18-w-yaxlen",
+       -1.188
+      ],
+      [
+       "aqc-nfl-2027-01-10-playoffq-lar",
+       -0.707
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -4.3464,
+     "fees": 1.3486,
+     "fills": 49,
+     "volume": 64.04,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 44,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-google",
+       -1.803
+      ],
+      [
+       "aimrc-company1-2026-12-31-openai",
+       -0.943
+      ],
+      [
+       "tec-nba-eastconf-2027-05-19-w-mia",
+       -0.55
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": -1.4286,
+     "fees": 0.5589,
+     "fills": 73,
+     "volume": 107.37,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 24,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       -1.846
+      ],
+      [
+       "aimrc-company1-dur2026-openai",
+       1.056
+      ],
+      [
+       "aimrc-company1-2026-12-31-openai",
+       -0.569
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": -5.0081,
+     "fees": 1.0247,
+     "fills": 88,
+     "volume": 103.33,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 9,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       -3.907
+      ],
+      [
+       "aimrc-company1-2026-12-31-google",
+       -1.452
+      ],
+      [
+       "aimrc-company1-dur2026-openai",
+       1.056
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": -4.3464,
+     "fees": 1.3486,
+     "fills": 49,
+     "volume": 64.04,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 44,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-google",
+       -1.803
+      ],
+      [
+       "aimrc-company1-2026-12-31-openai",
+       -0.943
+      ],
+      [
+       "tec-nba-eastconf-2027-05-19-w-mia",
+       -0.55
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "x_no_sports": {
+     "pnl": -4.4531,
+     "fees": 1.5623,
+     "fills": 33,
+     "volume": 63.61,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 42,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-google",
+       -1.803
+      ],
+      [
+       "aimrc-company1-2026-12-31-openai",
+       -0.899
+      ],
+      [
+       "apdc-jenhua-nvda-ceo-again-2027-12-31",
+       -0.378
+      ]
+     ],
+     "params": {
+      "skip_cats": [
+       "sports"
+      ]
+     }
+    },
+    "x_crypto": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [],
+     "params": {
+      "only_cats": [
+       "crypto"
+      ]
+     }
+    },
+    "x_band": {
+     "pnl": -5.6485,
+     "fees": 1.1562,
+     "fills": 38,
+     "volume": 71.09,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 33,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-google",
+       -1.889
+      ],
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       -1.845
+      ],
+      [
+       "aimrc-company1-2026-12-31-openai",
+       -1.078
+      ]
+     ],
+     "params": {
+      "min_bid": 0.15,
+      "max_bid": 0.85,
+      "skip_live": true
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1797420028,
+   "tag": "ci-49784543346",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 1481,
+   "arms": {
+    "base": {
+     "pnl": -7.5333,
+     "fees": 5.2695,
+     "fills": 153,
+     "volume": 217.22,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 147,
+     "top_markets": [
+      [
+       "tec-nfl-champ-2027-02-14-w-chibea",
+       -0.818
+      ],
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       0.789
+      ],
+      [
+       "astatc-nfl-rectds-2027-01-10-brobow-9pt5tds",
+       -0.656
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -0.9806,
+     "fees": 1.2423,
+     "fills": 55,
+     "volume": 81.88,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 45,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       0.789
+      ],
+      [
+       "tec-nba-champ-2027-06-18-w-sas",
+       -0.45
+      ],
+      [
+       "tec-cbb-champ-2027-04-05-w-ill",
+       -0.42
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": -1.3755,
+     "fees": 1.0629,
+     "fills": 87,
+     "volume": 104.46,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 25,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-openai",
+       -0.316
+      ],
+      [
+       "apdc-jenhua-nvda-ceo-again-2027-12-31",
+       -0.311
+      ],
+      [
+       "tec-nfl-champ-2027-02-14-w-saners",
+       -0.255
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": -0.9257,
+     "fees": 0.6902,
+     "fills": 73,
+     "volume": 103.58,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 9,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-openai",
+       -0.719
+      ],
+      [
+       "ipcc-openai-2027-06-30",
+       -0.414
+      ],
+      [
+       "aimrc-company1-2026-12-31-google",
+       0.359
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": -0.9806,
+     "fees": 1.2423,
+     "fills": 55,
+     "volume": 81.88,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 45,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       0.789
+      ],
+      [
+       "tec-nba-champ-2027-06-18-w-sas",
+       -0.45
+      ],
+      [
+       "tec-cbb-champ-2027-04-05-w-ill",
+       -0.42
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "x_no_sports": {
+     "pnl": -1.4512,
+     "fees": 1.7128,
+     "fills": 50,
+     "volume": 97.18,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 43,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       0.789
+      ],
+      [
+       "ewc-usp-2028-11-07-marrub",
+       -0.351
+      ],
+      [
+       "enwc-uspres-nom-dem-2028-jonoss",
+       -0.284
+      ]
+     ],
+     "params": {
+      "skip_cats": [
+       "sports"
+      ]
+     }
+    },
+    "x_crypto": {
+     "pnl": 0.2971,
+     "fees": 0.1059,
+     "fills": 13,
+     "volume": 33.57,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [
+      [
+       "cpc-btc-hitprice-low-yr-12-31-2026-40k",
+       0.297
+      ]
+     ],
+     "params": {
+      "only_cats": [
+       "crypto"
+      ]
+     }
+    },
+    "x_band": {
+     "pnl": -1.7809,
+     "fees": 1.1217,
+     "fills": 41,
+     "volume": 85.91,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 31,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-openai",
+       -0.475
+      ],
+      [
+       "tec-nba-champ-2027-06-18-w-sas",
+       -0.45
+      ],
+      [
+       "tec-cbb-champ-2027-04-05-w-ill",
+       -0.42
+      ]
+     ],
+     "params": {
+      "min_bid": 0.15,
+      "max_bid": 0.85,
+      "skip_live": true
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1797440156,
+   "tag": "ci-49852362587",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 2388,
+   "arms": {
+    "base": {
+     "pnl": -6.5624,
+     "fees": 5.0164,
+     "fills": 152,
+     "volume": 226.05,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 146,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-google",
+       1.485
+      ],
+      [
+       "cpc-btc-hitprice-low-yr-12-31-2026-40k",
+       -0.967
+      ],
+      [
+       "tac-oscars-03-14-2027-bestpic-youcan",
+       -0.772
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -1.3963,
+     "fees": 2.0051,
+     "fills": 90,
+     "volume": 161.82,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 45,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-google",
+       1.485
+      ],
+      [
+       "tac-oscars-03-14-2027-bestpic-youcan",
+       -0.761
+      ],
+      [
+       "aimrc-company1-dur2026-openai",
+       -0.379
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": -1.9209,
+     "fees": 1.1867,
+     "fills": 97,
+     "volume": 191.3,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 29,
+     "top_markets": [
+      [
+       "cpc-btc-hitprice-low-yr-12-31-2026-40k",
+       -1.374
+      ],
+      [
+       "ipcc-openai-2027-06-30",
+       0.908
+      ],
+      [
+       "tac-oscars-03-14-2027-bestpic-youcan",
+       -0.396
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": 9.0146,
+     "fees": 0.7167,
+     "fills": 97,
+     "volume": 181.66,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 11,
+     "top_markets": [
+      [
+       "aimrc-company1-dur2026-openai",
+       9.724
+      ],
+      [
+       "tac-oscars-03-14-2027-bestpic-youcan",
+       -0.396
+      ],
+      [
+       "tec-nfl-opoy-2027-02-11-w-jahgib",
+       -0.372
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": -1.3963,
+     "fees": 2.0051,
+     "fills": 90,
+     "volume": 161.82,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 45,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-google",
+       1.485
+      ],
+      [
+       "tac-oscars-03-14-2027-bestpic-youcan",
+       -0.761
+      ],
+      [
+       "aimrc-company1-dur2026-openai",
+       -0.379
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "x_no_sports": {
+     "pnl": -3.4107,
+     "fees": 2.7383,
+     "fills": 103,
+     "volume": 164.66,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 43,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-google",
+       1.485
+      ],
+      [
+       "cpc-btc-hitprice-low-yr-12-31-2026-40k",
+       -0.967
+      ],
+      [
+       "tac-oscars-03-14-2027-bestpic-youcan",
+       -0.761
+      ]
+     ],
+     "params": {
+      "skip_cats": [
+       "sports"
+      ]
+     }
+    },
+    "x_crypto": {
+     "pnl": -2.3406,
+     "fees": 0.3596,
+     "fills": 5,
+     "volume": 13.74,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [
+      [
+       "cpc-btc-hitprice-low-yr-12-31-2026-40k",
+       -2.341
+      ]
+     ],
+     "params": {
+      "only_cats": [
+       "crypto"
+      ]
+     }
+    },
+    "x_band": {
+     "pnl": -1.6996,
+     "fees": 1.1951,
+     "fills": 65,
+     "volume": 153.63,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 31,
+     "top_markets": [
+      [
+       "tac-oscars-03-14-2027-bestpic-youcan",
+       -0.761
+      ],
+      [
+       "tac-oscars-03-14-2027-bestpic-odysse",
+       0.374
+      ],
+      [
+       "opdc-trump-resig-2027-12-31",
+       -0.321
+      ]
+     ],
+     "params": {
+      "min_bid": 0.15,
+      "max_bid": 0.85,
+      "skip_live": true
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1797460280,
+   "tag": "ci-49921526505",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 15198,
+   "arms": {
+    "base": {
+     "pnl": -0.798,
+     "fees": 3.4597,
+     "fills": 131,
+     "volume": 250.95,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 148,
+     "top_markets": [
+      [
+       "apdc-trumpadmin-2026-howlut",
+       2.204
+      ],
+      [
+       "aimrc-company1-dur2026-openai",
+       1.128
+      ],
+      [
+       "ewc-usp-2028-11-07-marrub",
+       -0.351
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": 1.0138,
+     "fees": 1.4264,
+     "fills": 89,
+     "volume": 175.51,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 47,
+     "top_markets": [
+      [
+       "apdc-trumpadmin-2026-howlut",
+       2.204
+      ],
+      [
+       "tec-nfl-dpoy-2027-02-11-w-wiland",
+       -1.674
+      ],
+      [
+       "aimrc-company1-dur2026-openai",
+       1.128
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": -1.6541,
+     "fees": 0.9752,
+     "fills": 734,
+     "volume": 2166.85,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 46,
+     "top_markets": [
+      [
+       "tec-nfl-dpoy-2027-02-11-w-wiland",
+       -1.674
+      ],
+      [
+       "aec-nba-sac-okc-2026-12-16",
+       -1.367
+      ],
+      [
+       "aimrc-company1-dur2026-openai",
+       0.49
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": -1.6018,
+     "fees": 1.1281,
+     "fills": 60,
+     "volume": 104.86,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 16,
+     "top_markets": [
+      [
+       "tec-nfl-dpoy-2027-02-11-w-wiland",
+       -1.674
+      ],
+      [
+       "aimrc-company1-dur2026-openai",
+       0.49
+      ],
+      [
+       "ipcc-openai-2027-06-30",
+       -0.449
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": 1.0138,
+     "fees": 1.4264,
+     "fills": 89,
+     "volume": 175.51,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 47,
+     "top_markets": [
+      [
+       "apdc-trumpadmin-2026-howlut",
+       2.204
+      ],
+      [
+       "tec-nfl-dpoy-2027-02-11-w-wiland",
+       -1.674
+      ],
+      [
+       "aimrc-company1-dur2026-openai",
+       1.128
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "x_no_sports": {
+     "pnl": 0.8493,
+     "fees": 1.1779,
+     "fills": 77,
+     "volume": 163.2,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 44,
+     "top_markets": [
+      [
+       "apdc-trumpadmin-2026-howlut",
+       2.204
+      ],
+      [
+       "aimrc-company1-dur2026-openai",
+       1.128
+      ],
+      [
+       "aimrc-code1-2026-12-31-openai",
+       -0.732
+      ]
+     ],
+     "params": {
+      "skip_cats": [
+       "sports"
+      ]
+     }
+    },
+    "x_crypto": {
+     "pnl": -0.3011,
+     "fees": 0.0822,
+     "fills": 9,
+     "volume": 9.5,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [
+      [
+       "cpc-btc-hitprice-low-yr-12-31-2026-40k",
+       -0.301
+      ]
+     ],
+     "params": {
+      "only_cats": [
+       "crypto"
+      ]
+     }
+    },
+    "x_band": {
+     "pnl": -1.8716,
+     "fees": 0.882,
+     "fills": 85,
+     "volume": 142.16,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 37,
+     "top_markets": [
+      [
+       "aimrc-company1-dur2026-openai",
+       1.128
+      ],
+      [
+       "aimrc-code1-2026-12-31-openai",
+       -0.732
+      ],
+      [
+       "aec-nba-sac-okc-2026-12-16",
+       -0.396
+      ]
+     ],
+     "params": {
+      "min_bid": 0.15,
+      "max_bid": 0.85,
+      "skip_live": true
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1797480401,
+   "tag": "ci-49972995525",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 18599,
+   "arms": {
+    "base": {
+     "pnl": 1.1023,
+     "fees": 2.7626,
+     "fills": 407,
+     "volume": 1018.89,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 150,
+     "top_markets": [
+      [
+       "aec-nba-lal-min-2026-12-16",
+       3.82
+      ],
+      [
+       "tec-nba-roy-2027-06-18-w-ajdyb",
+       -1.333
+      ],
+      [
+       "aec-nhl-nyi-col-2026-12-16",
+       0.963
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -0.8119,
+     "fees": 0.9669,
+     "fills": 75,
+     "volume": 87.48,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 46,
+     "top_markets": [
+      [
+       "aimrc-company1-dur2026-openai",
+       1.214
+      ],
+      [
+       "aimrc-company1-2026-12-31-google",
+       -1.056
+      ],
+      [
+       "tec-cfb-champ-2027-01-25-w-nd",
+       -0.291
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": 38.6566,
+     "fees": 0.6862,
+     "fills": 2118,
+     "volume": 7380.7,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 16,
+     "top_markets": [
+      [
+       "aec-nba-lal-min-2026-12-16",
+       39.413
+      ],
+      [
+       "aec-nhl-nyi-col-2026-12-16",
+       2.003
+      ],
+      [
+       "aachc-ucl-2027-06-05-topscorer-kylmba",
+       -1.827
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": -2.8848,
+     "fees": 0.7854,
+     "fills": 55,
+     "volume": 62.18,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 9,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-google",
+       -3.807
+      ],
+      [
+       "aimrc-company1-dur2026-openai",
+       0.626
+      ],
+      [
+       "apdc-trumpadmin-2026-howlut",
+       0.243
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": 1.359,
+     "fees": 0.1015,
+     "fills": 11,
+     "volume": 25.89,
+     "verdict": "PROFIT",
+     "halted": true,
+     "quoted_markets": 12,
+     "top_markets": [
+      [
+       "aimrc-company1-dur2026-openai",
+       1.127
+      ],
+      [
+       "apdc-trumpadmin-2026-howlut",
+       0.232
+      ]
+     ],
+     "params": {
+      "min_spread": 0.012,
+      "skip_live": true
+     }
+    },
+    "x_no_sports": {
+     "pnl": 0.3882,
+     "fees": 0.923,
+     "fills": 57,
+     "volume": 93.22,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 45,
+     "top_markets": [
+      [
+       "aimrc-company1-dur2026-openai",
+       1.214
+      ],
+      [
+       "apdc-jenhua-nvda-ceo-again-2027-03-31",
+       -0.242
+      ],
+      [
+       "ewc-usp-party-2028-11-07-rep",
+       -0.234
+      ]
+     ],
+     "params": {
+      "skip_cats": [
+       "sports"
+      ]
+     }
+    },
+    "x_crypto": {
+     "pnl": -0.0246,
+     "fees": 0.0148,
+     "fills": 2,
+     "volume": 0.37,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [
+      [
+       "cpc-btc-hitprice-low-yr-12-31-2026-40k",
+       -0.025
+      ]
+     ],
+     "params": {
+      "only_cats": [
+       "crypto"
+      ]
+     }
+    },
+    "x_band": {
+     "pnl": -0.8873,
+     "fees": 1.1981,
+     "fills": 48,
+     "volume": 50.13,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 37,
+     "top_markets": [
+      [
+       "aimrc-company1-dur2026-openai",
+       1.116
+      ],
+      [
+       "apdc-trumpadmin-2026-howlut",
+       -1.076
+      ],
+      [
+       "tec-cfb-champ-2027-01-25-w-nd",
+       -0.291
+      ]
+     ],
+     "params": {
+      "min_bid": 0.15,
+      "max_bid": 0.85,
+      "skip_live": true
+     }
+    }
+   }
+  }
+ ]
+}
