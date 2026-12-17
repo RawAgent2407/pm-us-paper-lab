@@ -38,3 +38,7 @@ Champion/arms audit: run 10 champion -0.98 (55 fills), all arms LOSS except x_cr
 ## 2026-12-17 00:45 UTC
 Change 012 (run 11 pooled re-check, no code): pooled totals reproduce exactly (champion -24.44, nla -5.82, base -71.51, active_only -52.74). nla run-11 +9.01 is one market (+9.72 vs -0.38 in champion); ex-outlier -0.71. Rejection sound. VERDICT CLEAR.
 Champion/arms audit: run 11 champion -1.40 (90 fills), nla +9.01 (outlier-driven), nothing halted. Pooled 11 runs: every arm negative; main unchanged (2b47435); x_fillcap/x_poscap dead duplicates (-3.60) still in results though pruned from main. Standing objection to promoting any arm stays: no validated evidence.
+
+## 2026-12-17 07:00 UTC
+Change 013 (run 12 pooled re-check, no code): pooled totals reproduce exactly (champion -23.43, nla -7.42, base -72.31, active_only -54.39). nla paired 190u +16.0 CI [-10.6,+44.0], ex top-3 positive units -0.76 (author's +11.2 is too generous; still no signal). x_crypto +10.6 CI>0 is abstention. active_only -31.0 [-68.7,+3.8]. Run-12 champion +1.01 is one market (howlut +2.20, ex-it -1.19). Rejection sound. VERDICT CLEAR.
+Champion/arms audit: run 12 champion +1.01 (89 fills), all other arms LOSS, nothing halted. Pooled 12 runs: every arm negative, gross negative everywhere (champion gross -4.94, fees dominate). main unchanged (2b47435). Standing objection to promoting any arm stays: no validated evidence.

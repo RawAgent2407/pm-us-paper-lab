@@ -27,7 +27,12 @@ Do nothing (chosen); promote nla (rejected: CI spans 0, one-outlier-driven, gros
 No change.
 
 ## 6. Independent cross-check (SKEPTIC)
-pending
+Reviewed 2026-12-17 ~07:00 UTC. No code, nothing to replay.
+1. NEEDED? Pooled totals reproduce exactly (12 runs, 'champion'=no_live): base -72.31 (gross -20.00), champion -23.43 (gross -4.94), active_only -54.39 (-47.34), nla -7.42 (-1.17), x_no_sports -12.04 (6 runs), x_band -17.54, x_crypto -2.83. Run-12 champion +1.01 = one market (howlut +2.20; ex-it -1.19) reproduced. Note: the 'champion' key is absent in run 1, so use no_live for pooling.
+2. ENHANCES? Paired bootstrap (my seed): nla 190u +16.0 CI [-10.6,+44.0]; active_only 272u -31.0 [-68.7,+3.8]; x_crypto 113u +10.6 [+1.8,+19.1] (abstention); x_no_sports 118u +1.4 [-4.2,+7.6]; x_band 42u -4.1 [-11.4,+2.7]; base 356u -48.9 [-61.7,-36.5]. DISCREPANCY: removing the top-3 positive units, nla is -0.76 (author states +11.2); the conclusion (nla is outlier-driven) is stronger than the author claims. 6 comparisons, no multiplicity correction; none survives. Adverse-tick/delay/LOMO untestable (no side/size in rec).
+3. SAFE? No code or arms.json change.
+4. REGIME: 12 runs, one ~5-day window, mixed futures-style NFL/NBA markets; main unchanged at 2b47435. Gross negative in every arm.
+VERDICT: CLEAR
 
 ## 7. Decision (MANAGER)
 pending
