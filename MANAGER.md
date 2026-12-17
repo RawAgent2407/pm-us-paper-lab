@@ -66,3 +66,8 @@ Change 011 (no code, Skeptic CLEAR, agrees): REJECT, section 7 written. Interim 
 
 ## 2026-12-16 21:50 UTC manager pass
 no change. Job 49852362587 in progress (started 16:55, ends ~22:30); no new result since run 10. No commits on data since 18:59 (optimizer status) or on main (2b47435); main imports OK; rec/ 1.6M. Optimizer silent ~14h (last 07:43 KEEP). No new change reports, no promotion, no post-deploy reviews due. Refreshed Updated/IS IT RUNNING.
+
+## 2026-12-17 00:50 UTC manager pass
+Run 11 (job 49852362587) landed: base -6.56, champion -1.40, active_only -1.92, nla +9.01 (one market +9.72; ex it -0.71), x_no_sports -3.41, x_band -1.70, x_crypto -2.34. Pooled 11 runs: champion -24.44 LOSS, nla -5.82 INCONCLUSIVE. Job 49921526505 running (ends ~04:05).
+main (2b47435, 8 arms) imports OK; replay of run 11 reproduces results json; rec/ 1.7M.
+Change 012 (no code, Skeptic CLEAR): REJECT, section 7 written. No promotion, arms unchanged, no post-deploy reviews due (x_ arms <100 units, CI spans 0). Dashboard refreshed.
