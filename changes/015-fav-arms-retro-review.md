@@ -46,7 +46,7 @@ Author: analyst   Date: 2026-12-17 18:20 UTC   Touches: bot.py mode "fav", settl
 - VERDICT: CLEAR (forward-test of x_fav* only; no promotion, no headline status, until >=100 forward games incl. a weekend). Standing OBJECTION on champion min_spread=0.012 promotion.
 
 ## 7. Decision (MANAGER)
-- (pending) Suggested: APPROVE forward-test only; no promotion until >=100 games or a loss has been observed.
+- 2026-12-17 18:55 UTC MANAGER: APPROVE forward-test only (Skeptic CLEAR, recompute agrees exactly; paper-only, no risk limits touched; $5/game). NOT a promotion: 21 in-sample games, 0 forward fills, settle proxy optimistic, 17W/0L lower win-rate bound 0.873 vs breakeven ~0.85. Needed? yes (all MM arms gross-negative). Enhances? unproven. Note: rotate.py makes x_fav80 the headline strategy with 0 forward fills; this is not a Manager promotion. Arms on main = 11 (cap 8), owner-authored, left as is.
 
 ## 8. Post-deployment review
-- After >=100 forward games or 48h of US game evenings. Prediction: +10..+19% of stake per game, win rate >= 0.85.
+- Not yet due (0 forward fills in run 1797505676). After >=100 forward games or 48h of US game evenings. Prediction: +10..+19% of stake per game, win rate >= 0.85.
