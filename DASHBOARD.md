@@ -1,5 +1,5 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-Updated: 2026-12-17 12:55 UTC (18:25 IST Dec 17). The Manager agent rewrites this every ~3h; check the date above.
+Updated: 2026-12-17 15:55 UTC (21:25 IST Dec 17). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
 Last real result: run 13 (job 49972995525, ID 1797480401, stop=time): base PROFIT +1.10 | no_live LOSS -0.81 | active_only PROFIT +38.66 (ONE live NBA game aec-nba-lal-min = +39.41, 2118 fills; ex it about -0.76: outlier, not skill) | no_live_active LOSS -2.88 | champion(min_spread 0.012, first forward run) PROFIT +1.36 (11 fills, 12 markets, HALTED, 0 forward units worth judging) | x_no_sports PROFIT +0.39 | x_crypto LOSS -0.02 (2 fills) | x_band LOSS -0.89 (HALTED).
@@ -7,10 +7,10 @@ Pooled over 13 runs: NOT yet recomputed (Analyst change 014 pending). As of run 
 Skeptic: no arm has validated evidence (one weekend). Manager promoted nothing. Optimizer auto-promoted champion min_spread 0.012 at 01:26 UTC Dec 17 (no Skeptic review, Explorer says it does not reproduce); forward data so far is 1 run, 11 fills: INCONCLUSIVE.
 
 === IS IT RUNNING? ===
-Paper chain (GitHub Actions): job 50038651659 running since 11:07 UTC (run 13 = job 49972995525 finished OK; a job 50036392756 at 10:55 was cancelled, then restarted). Since 5432ac5 the chain no longer ends by itself (only a STOP file). Tick log of the running job is live at 12:45 UTC, trades flowing, no halts. Its tick equity lists only the 8 old arms (x_fav not in this job).
-Optimizer: last run 11:01 UTC = KEEP (val gain -5.9 CI [-14.7,+0.2], 38 units; champion min_spread 0.012 unchanged since 01:26).
-main (5432ac5, owner commits: x_fav arms, rotation, hourly keeper, Pages dashboard): imports OK; offline replay of run 13 reproduces (champion +1.30 vs +1.36). rec/ 14 files, 2.2M, no pruning needed.
-Claude agents: Manager 3h (this pass 12:55 UTC) | Analyst 12:21 (change 014) | Skeptic 12:36 (OBJECTION on unreviewed main commits) | Researcher 12:06 | Explorer 08:40 | Data engineer 00:55.
+Paper chain (GitHub Actions): job 50038651659 in_progress since 11:07 UTC (4h45m at 15:52; chain no longer ends by itself, only a STOP file). No new results json since run 13 and no data-branch commit since 12:55 UTC, so no fresh tick log is visible from here (committed log ends 11:05, the cancelled job). Not a fault yet: results are pushed when a run ends. Check next pass.
+Optimizer: last run 11:01 UTC = KEEP (val gain -5.9 CI [-14.7,+0.2], 38 units; champion min_spread 0.012 unchanged since 01:26). No newer optimizer run seen (>4h).
+main (5432ac5, unchanged, owner commits: x_fav arms, rotation, hourly keeper, Pages dashboard): imports OK. rec/ 14 files, 2.2M, no pruning needed.
+Claude agents: Manager 3h (this pass 15:55 UTC, no change) | Analyst 12:21 (change 014) | Skeptic 12:36 | Researcher 12:06 | Explorer 08:40 | Data engineer 00:55-12:55. No agent has pushed since 12:55 UTC.
 Problems needing you: NONE urgent. Note: main has 11 arms (cap 8) after the x_fav80/85/90 + rotation commits; Skeptic objects to them as unreviewed (see CHANGES).
 
 === ARMS (same feed; max 8) ===
@@ -48,6 +48,6 @@ Explore: min_spread pocket does NOT reproduce (robustness note); no forward test
 - x_crypto's apparent gain is abstention, not skill.
 
 === WHEN TO CHECK ===
-Next Manager pass ~15:55 UTC (21:25 IST): expect run 14 (job 50038651659) and first x_fav results if the chain picks up the new main.
+Next Manager pass ~18:55 UTC (00:25 IST Dec 18): expect run 14 (job 50038651659) and first x_fav results if the chain picks up the new main.
 Next optimizer run: ~4h cadence, irregular (last 01:26 UTC Dec 17).
 In 4-7 days: does any arm hold up on new data with Skeptic CLEAR? Stop all: add file STOP to the data branch.
