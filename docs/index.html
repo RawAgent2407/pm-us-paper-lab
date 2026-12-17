@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paper trading labs — Polymarket US + Solana</title>
+<style>
+  :root { --bg:#0f1115; --card:#171a21; --line:#262b36; --text:#e6e8ee; --mut:#8b93a7; --win:#2fbf71; --loss:#ef5b5b; --warn:#e8b339; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
+  .wrap { max-width:1200px; margin:0 auto; padding:20px 16px 60px; }
+  h1 { font-size:20px; margin:0 0 4px; } h2 { font-size:17px; margin:34px 0 10px; } h3 { font-size:14px; margin:0 0 8px; color:var(--mut); font-weight:600; }
+  .sub { color:var(--mut); font-size:13px; }
+  .banner { background:#2a2113; border:1px solid #5a4516; color:#f3d48a; padding:8px 12px; border-radius:8px; margin:12px 0; font-size:13px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:10px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 14px; }
+  .kpi .v { font-size:22px; font-weight:650; margin-top:2px; font-variant-numeric:tabular-nums; }
+  .kpi .l { color:var(--mut); font-size:12px; }
+  .pos { color:var(--win); } .neg { color:var(--loss); } .mut { color:var(--mut); }
+  .badge { display:inline-block; padding:2px 8px; border-radius:99px; font-size:12px; font-weight:600; }
+  .b-ok { background:#163a26; color:#6fe3a2; } .b-bad { background:#3d1a1a; color:#ff8c8c; } .b-wait { background:#3a3015; color:#f0c75e; }
+  table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; font-size:13px; }
+  th, td { text-align:right; padding:6px 8px; border-bottom:1px solid var(--line); white-space:nowrap; }
+  th:first-child, td:first-child { text-align:left; } th { color:var(--mut); font-weight:600; }
+  .scroll { overflow-x:auto; } .mt { margin-top:10px; }
+  svg text { fill:var(--mut); font-size:11px; }
+  .legend { display:flex; flex-wrap:wrap; gap:4px 14px; font-size:12px; color:var(--mut); margin-top:6px; }
+  .legend i { display:inline-block; width:10px; height:10px; border-radius:2px; margin-right:5px; vertical-align:-1px; }
+  .tip { position:fixed; pointer-events:none; background:#000d; border:1px solid var(--line); padding:6px 8px; border-radius:6px; font-size:12px; display:none; z-index:9; }
+  .two { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:10px; }
+  .err { color:var(--loss); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Paper trading labs</h1>
+  <div class="sub">Polymarket US market-making + Solana memecoin desk · <b>PAPER ONLY — no real money</b> · data loads live from GitHub each time this page opens (auto-refresh every 5 min) · <span id="loaded"></span></div>
+
+  <h2>Polymarket US <span id="pm-status"></span></h2>
+  <div class="sub" id="pm-sub"></div>
+  <div class="card mt" id="pm-rot"></div>
+  <div class="grid mt" id="pm-kpis"></div>
+  <div class="card mt"><h3>Cumulative P&amp;L by strategy ($, after fees)</h3><div id="pm-chart"></div><div class="legend" id="pm-legend"></div></div>
+  <div class="card mt scroll"><h3>All strategies, pooled over every run</h3><table id="pm-table"></table></div>
+  <div class="card mt scroll"><h3>Per run (P&amp;L $)</h3><table id="pm-runs"></table></div>
+
+  <h2>Solana memecoin desk <span id="sol-status"></span></h2>
+  <div class="sub" id="sol-sub"></div>
+  <div class="grid mt" id="sol-kpis"></div>
+  <div class="two mt">
+    <div class="card"><h3>Equity after each closed trade ($)</h3><div id="sol-chart"></div></div>
+    <div class="card scroll"><h3>Filter check: what rejected tokens would have returned</h3><table id="sol-filter"></table></div>
+  </div>
+  <div class="card mt scroll"><h3>Trades (newest first)</h3><table id="sol-trades"></table></div>
+  <div class="card mt scroll"><h3>Per recording run</h3><table id="sol-runs"></table></div>
+</div>
+<div class="tip" id="tip"></div>
+
+<script>
+const PM = "RawAgent2407/pm-us-paper-lab", SOL = "RawAgent2407/solana-paper-desk";
+const raw = (repo, f) => `https://raw.githubusercontent.com/${repo}/data/${f}?t=${Date.now()}`;
+const COLORS = ["#5b9cff","#2fbf71","#e8b339","#c678dd","#ef5b5b","#56c7c7","#ff8f4d","#a0a8ff","#9ad15b","#f06fb0","#8b93a7","#d4c26a","#64d0ff","#b48ead"];
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const money = v => v == null ? "—" : (v < 0 ? "-$" : "$") + Math.abs(v).toFixed(2);
+const cls = v => v > 0 ? "pos" : v < 0 ? "neg" : "mut";
+const m = v => `<span class="${cls(v)}">${money(v)}</span>`;
+const kpi = (l, v, c = "") => `<div class="card kpi"><div class="l">${l}</div><div class="v ${c}">${v}</div></div>`;
+const ago = iso => { const h = (Date.now() - new Date(iso)) / 36e5; return h < 1 ? Math.round(h * 60) + " min ago" : h.toFixed(1) + " h ago"; };
+const tip = $("tip");
+function showTip(e, html) { tip.innerHTML = html; tip.style.display = "block";
+  const x = Math.min(e.clientX + 12, innerWidth - tip.offsetWidth - 8); tip.style.left = x + "px"; tip.style.top = (e.clientY + 12) + "px"; }
+function hideTip() { tip.style.display = "none"; }
+
+async function status(repo, wf) {
+  try {
+    const r = await fetch(`https://api.github.com/repos/${repo}/actions/workflows/${wf}/runs?per_page=1`);
+    const j = await r.json(); const run = j.workflow_runs && j.workflow_runs[0];
+    if (!run) return `<span class="badge b-wait">unknown</span>`;
+    if (run.status !== "completed") return `<span class="badge b-ok">RUNNING · started ${ago(run.run_started_at || run.created_at)}</span>`;
+    return `<span class="badge b-bad">STOPPED · last finished ${ago(run.updated_at)}</span>`;
+  } catch (e) { return `<span class="badge b-wait">status unavailable</span>`; }
+}
+
+// generic line chart: series = [{name,color,points:[[x,y],...]}], xLabel(x)
+function lineChart(el, series, xLabel, yFmt = money, zero = true) {
+  const W = Math.max(el.clientWidth, 280), H = 260, L = 52, R = 24, T = 10, B = 26;
+  const xs = series.flatMap(s => s.points.map(p => p[0])), ys = series.flatMap(s => s.points.map(p => p[1])).concat(zero ? [0] : []);
+  if (!xs.length) { el.innerHTML = '<div class="mut">no data yet</div>'; return; }
+  const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
+  const sx = x => L + (x1 === x0 ? 0.5 : (x - x0) / (x1 - x0)) * (W - L - R);
+  const sy = y => T + (y1 === y0 ? 0.5 : 1 - (y - y0) / (y1 - y0)) * (H - T - B);
+  let g = "";
+  for (let i = 0; i <= 4; i++) { const y = y0 + (y1 - y0) * i / 4;
+    g += `<line x1="${L}" x2="${W - R}" y1="${sy(y)}" y2="${sy(y)}" stroke="#262b36"/><text x="${L - 6}" y="${sy(y) + 4}" text-anchor="end">${yFmt(y)}</text>`; }
+  if (zero) g += `<line x1="${L}" x2="${W - R}" y1="${sy(0)}" y2="${sy(0)}" stroke="#596075" stroke-dasharray="4 3"/>`;
+  const ticks = [...new Set(xs)].sort((a, b) => a - b); const step = Math.ceil(ticks.length / 8);
+  ticks.forEach((t, i) => { if (i % step === 0 || i === ticks.length - 1) g += `<text x="${sx(t)}" y="${H - 8}" text-anchor="middle">${xLabel(t)}</text>`; });
+  series.forEach(s => {
+    g += `<path d="${s.points.map((p, i) => (i ? "L" : "M") + sx(p[0]) + "," + sy(p[1])).join("")}" fill="none" stroke="${s.color}" stroke-width="${s.width || 2}"/>`;
+    s.points.forEach(p => g += `<circle cx="${sx(p[0])}" cy="${sy(p[1])}" r="3" fill="${s.color}" data-t="${esc(s.name + " · " + xLabel(p[0]) + ": " + yFmt(p[1]) + (p[2] ? " · " + p[2] : ""))}"/>`);
+  });
+  el.innerHTML = `<svg width="${W}" height="${H}">${g}</svg>`;
+  el.querySelectorAll("circle").forEach(c => { c.onmousemove = e => showTip(e, esc(c.dataset.t)); c.onmouseleave = hideTip; });
+}
+
+async function loadRot() {
+  const r = await (await fetch(raw(PM, "ROTATION.json"))).json();
+  const h = r.history.slice().reverse();
+  $("pm-rot").innerHTML = `<h3>Active strategy (switches after a losing run if it is also down over its last 3 runs)</h3>
+    <div style="font-size:20px;font-weight:650">${esc(r.active)}</div>
+    <div class="scroll mt"><table><tr><th>when</th><th>active</th><th>run P&amp;L</th><th>fills</th><th>decision</th></tr>` +
+    h.map(x => `<tr><td>${esc(x.t)}</td><td>${esc(x.active)}</td><td>${x.pnl == null ? "—" : m(x.pnl)}</td><td>${x.fills ?? "—"}</td><td style="text-align:left;white-space:normal">${esc(x.action)}</td></tr>`).join("") + `</table></div>`;
+}
+async function loadPM() {
+  loadRot().catch(e => $("pm-rot").innerHTML = `<div class="err">Rotation: ${esc(e.message)}</div>`);
+  const d = await (await fetch(raw(PM, "summary.json"))).json();
+  $("pm-status").innerHTML = await status(PM, "paper.yml");
+  const runs = d.runs.filter(r => r.minutes >= 60);
+  const latest = runs[runs.length - 1];
+  const hours = runs.reduce((a, r) => a + r.minutes, 0) / 60;
+  $("pm-sub").textContent = `${runs.length} full runs · ${hours.toFixed(0)} h of live market data · summary updated ${ago(d.updated)}`;
+  // pooled per arm
+  const arms = {};
+  runs.forEach((r, i) => Object.entries(r.arms).forEach(([n, a]) => {
+    const x = arms[n] ||= { name: n, pnl: 0, fees: 0, fills: 0, vol: 0, runs: 0, wins: 0, live: false, pts: [] };
+    x.pnl += a.pnl || 0; x.fees += a.fees || 0; x.fills += a.fills || 0; x.vol += a.volume || 0; x.runs++;
+    if ((a.pnl || 0) > 0) x.wins++; x.pts.push([i + 1, x.pnl, (a.pnl >= 0 ? "+" : "") + money(a.pnl) + " this run"]);
+  }));
+  Object.keys(latest.arms).forEach(n => arms[n].live = true);
+  const list = Object.values(arms).sort((a, b) => (b.live - a.live) || (b.pnl - a.pnl));
+  const ranked = list.filter(x => x.live && x.runs >= 5);
+  const totalAll = list.reduce((a, x) => a + x.pnl, 0), anyProfit = list.filter(x => x.pnl > 0 && x.runs >= 5).length;
+  const champ = arms.champion, base = arms.base;
+  $("pm-kpis").innerHTML =
+    kpi("Verdict", anyProfit ? "SOME PROFIT" : "ALL LOSS", anyProfit ? "pos" : "neg") +
+    kpi("Best running strategy (pooled, 5+ runs)", esc(ranked[0].name) + " " + money(ranked[0].pnl), cls(ranked[0].pnl)) +
+    kpi("Champion (pooled)", champ ? money(champ.pnl) : "—", cls(champ?.pnl)) +
+    kpi("Base, trade everything", money(base.pnl), cls(base.pnl)) +
+    kpi("Latest run, champion", money(latest.arms.champion?.pnl), cls(latest.arms.champion?.pnl)) +
+    kpi("Fees paid, all strategies", money(list.reduce((a, x) => a + x.fees, 0)), "neg");
+  const live = list.filter(x => x.live);
+  const series = live.map((x, i) => ({ name: x.name, color: COLORS[i % COLORS.length], points: x.pts, width: x.name === "champion" ? 3 : 2 }));
+  lineChart($("pm-chart"), series, x => "run " + x);
+  $("pm-legend").innerHTML = series.map(s => `<span><i style="background:${s.color}"></i>${esc(s.name)}</span>`).join("");
+  $("pm-table").innerHTML = `<tr><th>strategy</th><th>status</th><th>runs</th><th>runs in profit</th><th>fills</th><th>volume</th><th>fees</th><th>P&amp;L after fees</th><th>per $100 traded</th></tr>` +
+    list.map(x => `<tr><td>${esc(x.name)}</td><td>${x.live ? '<span class="badge b-ok">running</span>' : '<span class="mut">retired</span>'}</td><td>${x.runs}</td><td>${x.wins}/${x.runs}</td><td>${x.fills}</td><td>${money(x.vol)}</td><td>${money(x.fees)}</td><td>${m(x.pnl)}</td><td>${x.vol ? m(x.pnl / x.vol * 100) : "—"}</td></tr>`).join("");
+  const names = live.map(x => x.name);
+  $("pm-runs").innerHTML = `<tr><th>run</th><th>ended</th><th>trades seen</th>${names.map(n => `<th>${esc(n)}</th>`).join("")}<th>biggest market (champion)</th></tr>` +
+    runs.map((r, i) => ({ r, i })).reverse().map(({ r, i }) => {
+      const tm = (r.arms.champion?.top_markets || [])[0];
+      return `<tr><td>${i + 1}</td><td>${new Date(r.run_id * 1000).toISOString().slice(5, 16).replace("T", " ")}</td><td>${r.trades ?? "—"}</td>${names.map(n => `<td>${r.arms[n] ? m(r.arms[n].pnl) : '<span class="mut">—</span>'}</td>`).join("")}<td class="mut">${tm ? esc(tm[0]) + " " + money(tm[1]) : ""}</td></tr>`;
+    }).join("");
+}
+
+async function loadSOL() {
+  const d = await (await fetch(raw(SOL, "summary.json"))).json();
+  $("sol-status").innerHTML = await status(SOL, "record.yml");
+  d.runs = d.runs.filter(r => r.start); const s = d.stats, last = d.runs[d.runs.length - 1], first = d.runs[0];
+  const days = last && first ? (last.start - first.start) / 86400 : 0;
+  $("sol-sub").textContent = `${d.recordings} recordings over ~${days.toFixed(1)} days · ${d.tokens} new tokens seen · desk replayed on all of it with costs · summary updated ${ago(d.updated)}`;
+  $("sol-kpis").innerHTML =
+    kpi("Net P&L", money(s.net_pnl), cls(s.net_pnl)) + kpi("Return", s.return_pct.toFixed(1) + "%", cls(s.return_pct)) +
+    kpi("Trades", s.trades + (s.trades < 100 ? ' <span class="mut" style="font-size:12px">(need 100+)</span>' : "")) +
+    kpi("Win rate", s.win_rate.toFixed(0) + "%") + kpi("Max drawdown", s.max_dd_pct.toFixed(1) + "%", "neg") +
+    kpi("Fees + costs", money(s.fees), "neg") + kpi("Pass rate", (s.trades / Math.max(d.tokens, 1) * 100).toFixed(1) + "%");
+  let eq = d.start_balance;
+  const pts = [[0, eq, "start"]].concat(d.trades.map((t, i) => (eq += t.net_pnl, [i + 1, eq, esc(t.symbol) + " " + money(t.net_pnl)])));
+  lineChart($("sol-chart"), [{ name: "equity", color: "#5b9cff", points: pts }], x => x ? "#" + x : "start", money, false);
+  $("sol-trades").innerHTML = `<tr><th>token</th><th>entered</th><th>held</th><th>exit</th><th>return</th><th>fees</th><th>P&amp;L</th><th>why</th></tr>` +
+    d.trades.slice().reverse().map(t => `<tr><td>${esc(t.symbol)}</td><td>${new Date(t.entry_t * 1000).toISOString().slice(5, 16).replace("T", " ")}</td><td>${Math.round((t.exit_t - t.entry_t) / 60)} min</td><td>${esc(t.exit_reason)}</td><td class="${cls(t.ret_pct)}">${t.ret_pct.toFixed(1)}%</td><td>${money(t.fees)}</td><td>${m(t.net_pnl)}</td><td class="mut">${esc(t.why)}</td></tr>`).join("");
+  $("sol-filter").innerHTML = `<tr><th>rejected for</th><th>tokens</th><th>avg return if bought</th><th>win %</th></tr>` +
+    d.filter_counterfactual.map(f => `<tr><td>${esc(f.reason)}</td><td>${f.n}</td><td class="${cls(f.avg_ret_pct)}">${f.avg_ret_pct.toFixed(1)}%</td><td>${f.win_pct.toFixed(0)}%</td></tr>`).join("");
+  $("sol-runs").innerHTML = `<tr><th>started</th><th>tokens</th><th>trades</th><th>P&amp;L</th></tr>` +
+    d.runs.slice().reverse().map(r => `<tr><td>${new Date(r.start * 1000).toISOString().slice(0, 16).replace("T", " ")}</td><td>${r.tokens}</td><td>${r.trades}</td><td>${m(r.net_pnl)}</td></tr>`).join("");
+}
+
+async function loadAll() {
+  $("loaded").textContent = "loaded " + new Date().toLocaleTimeString();
+  for (const [f, id] of [[loadPM, "pm-kpis"], [loadSOL, "sol-kpis"]])
+    f().catch(e => $(id).innerHTML = `<div class="err">Could not load: ${esc(e.message)}</div>`);
+}
+loadAll(); setInterval(loadAll, 5 * 60 * 1000);
+let rt; addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(loadAll, 300); });
+</script>
+</body>
+</html>
