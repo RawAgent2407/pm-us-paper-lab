@@ -1,5 +1,11 @@
 # Research index (newest first)
 Caveat: web access in this sandbox was limited (docs/blog/university hosts not resolvable via fetch); sources read mostly as search snippets. No profit claim here is verified for Polymarket US. Paper-only lab.
+## 2026-12-17 pass 5 (priority queue; higher = first)
+1. 20261217-trade-burst-cap.md - max_recent_trades {15,40}; inverse of min_recent_trades (active_only is worst arm; hot markets look toxic)
+2. 20261217-spread-persistence.md - spread_persist_s {120,600}; avoid fresh/transient gaps; judge by markout
+3. 20261217-quote-hours.md - quote_hours_utc; report per-hour buckets first; needs >=7 days, high snooping risk
+4. 20261217-sell-floor.md - sell_min_edge; likely negative, included to rule out
+Context found (snippets only, unverified): "How Efficient Are Prediction Markets? 766M Polymarket trades" https://arxiv.org/pdf/2612.15568 reports passive MM positive only at micro scale (<=$15/market) and deeply negative at scale after spreads/fees/adverse selection; lab sizes ($5/$10) are already micro, so a null gross edge here is consistent with it. Feil & Nendel optimal MM in prediction markets https://arxiv.org/pdf/2607.17991 has inventory/time-to-resolution quotes but illustrative parameters. arxiv.org still not fetchable. Priority reminder: the earlier flatten-mark-diagnostic and markout-diagnostic (no strategy change) remain the top items before any filter, since pooled gross is negative in every arm.
 ## 2026-12-16 pass 4 (priority queue; higher = first)
 1. 20261216-flatten-mark-diagnostic.md - report pnl_gross / pnl_mid beside pnl; separates edge from lab's forced taker flatten (reporting only)
 2. 20261216-maker-rebate-sensitivity.md - maker_rebate_frac {0.1,0.2} break-even rebate (US terms unverified)
