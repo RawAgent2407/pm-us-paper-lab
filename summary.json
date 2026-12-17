@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:56:53Z",
+ "updated": "2026-12-17T16:43:23Z",
  "paper_only": true,
  "runs": [
   {
@@ -2395,6 +2395,265 @@
       "min_bid": 0.15,
       "max_bid": 0.85,
       "skip_live": true
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1797505676,
+   "tag": "ci-50038651659",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 2405,
+   "arms": {
+    "base": {
+     "pnl": -7.4411,
+     "fees": 1.5554,
+     "fills": 8,
+     "volume": 35.37,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 130,
+     "top_markets": [
+      [
+       "astatc-nfl-rectds-2027-01-10-marhar-6pt5tds",
+       -3.12
+      ],
+      [
+       "atc-nfl-phi-nyg-series-2026-tie",
+       -3.023
+      ],
+      [
+       "tec-nfl-nfcchamp-2027-01-31-w-min",
+       -0.818
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -5.711,
+     "fees": 0.9255,
+     "fills": 45,
+     "volume": 42.37,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 51,
+     "top_markets": [
+      [
+       "aimc-openai-gpt-7-2027-06-30",
+       -2.123
+      ],
+      [
+       "aimc-anthropic-claude-6-2027-03-31",
+       -1.805
+      ],
+      [
+       "aimc-anthropic-claude-6-2027-06-30",
+       -1.09
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": -6.336,
+     "fees": 0.5923,
+     "fills": 36,
+     "volume": 34.97,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 9,
+     "top_markets": [
+      [
+       "pnwpc-elonmusk-2026-12-31-gt900b",
+       -2.068
+      ],
+      [
+       "aimc-anthropic-claude-6-2027-03-31",
+       -1.805
+      ],
+      [
+       "aimc-openai-gpt-7-2027-06-30",
+       -1.486
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": -4.362,
+     "fees": 0.6098,
+     "fills": 67,
+     "volume": 45.18,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 13,
+     "top_markets": [
+      [
+       "aimc-anthropic-claude-6-2027-03-31",
+       -1.805
+      ],
+      [
+       "aimc-openai-gpt-7-2027-06-30",
+       -1.486
+      ],
+      [
+       "aimrc-company1-2026-12-31-google",
+       -0.561
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": -0.9555,
+     "fees": 0.8139,
+     "fills": 34,
+     "volume": 41.25,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 49,
+     "top_markets": [
+      [
+       "apdc-trumpadmin-2026-howlut",
+       1.588
+      ],
+      [
+       "aimc-openai-gpt-7-2027-06-30",
+       -1.486
+      ],
+      [
+       "aimrc-code1-2026-12-31-openai",
+       -1.428
+      ]
+     ],
+     "params": {
+      "min_spread": 0.012,
+      "skip_live": true
+     }
+    },
+    "x_no_sports": {
+     "pnl": -0.4808,
+     "fees": 1.03,
+     "fills": 5,
+     "volume": 20.69,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 38,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       0.797
+      ],
+      [
+       "enwc-uspres-nom-rep-2028-marrub",
+       -0.749
+      ],
+      [
+       "ewc-usp-party-2028-11-07-rep",
+       -0.388
+      ]
+     ],
+     "params": {
+      "skip_cats": [
+       "sports"
+      ]
+     }
+    },
+    "x_crypto": {
+     "pnl": 0.5442,
+     "fees": 0.2248,
+     "fills": 6,
+     "volume": 7.89,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [
+      [
+       "cpc-btc-hitprice-low-yr-12-31-2026-40k",
+       0.544
+      ]
+     ],
+     "params": {
+      "only_cats": [
+       "crypto"
+      ]
+     }
+    },
+    "x_band": {
+     "pnl": -4.9569,
+     "fees": 0.8882,
+     "fills": 42,
+     "volume": 52.99,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 41,
+     "top_markets": [
+      [
+       "aimc-anthropic-claude-6-2027-03-31",
+       -1.805
+      ],
+      [
+       "aimc-openai-gpt-7-2027-06-30",
+       -1.459
+      ],
+      [
+       "aimc-anthropic-claude-6-2027-06-30",
+       -1.09
+      ]
+     ],
+     "params": {
+      "min_bid": 0.15,
+      "max_bid": 0.85,
+      "skip_live": true
+     }
+    },
+    "x_fav80": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav"
+     }
+    },
+    "x_fav85": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.85
+     }
+    },
+    "x_fav90": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.9
      }
     }
    }

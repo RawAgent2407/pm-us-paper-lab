@@ -2,9 +2,41 @@
  "active": "x_fav80",
  "since_run": 1797480401,
  "history": [
-  {"run_id": 1797480401, "t": "2026-12-17 11:05 UTC", "active": "x_fav80", "pnl": null, "fills": null,
-   "action": "START x_fav80: buy the in-game favorite at 80c+ and hold to the result (offline replay of 13 runs: +$17.98 on 20 games, $5 each)"}
+  {
+   "run_id": 1797480401,
+   "t": "2026-12-17 11:05 UTC",
+   "active": "x_fav80",
+   "pnl": null,
+   "fills": null,
+   "action": "START x_fav80: buy the in-game favorite at 80c+ and hold to the result (offline replay of 13 runs: +$17.98 on 20 games, $5 each)"
+  },
+  {
+   "run_id": 1797505676,
+   "t": "2026-12-17 16:43 UTC",
+   "active": "x_fav80",
+   "pnl": 0.0,
+   "fills": 0,
+   "action": "KEEP (no trades)"
+  }
  ],
- "pooled": {},
- "updated": "2026-12-17 11:05 UTC"
+ "pooled": {
+  "x_fav80": 0,
+  "x_fav85": 0,
+  "x_fav90": 0,
+  "x_boring": -1.935,
+  "x_crypto": -2.312,
+  "x_swing_fade": -3.359,
+  "x_fillcap": -3.6,
+  "x_poscap": -3.6,
+  "x_swing_mom": -5.287,
+  "x_livefix": -8.278,
+  "x_no_sports": -12.137,
+  "no_live_active": -14.665,
+  "active_only": -22.069,
+  "champion": -23.023,
+  "x_band": -23.38,
+  "no_live": -29.949,
+  "base": -78.651
+ },
+ "updated": "2026-12-17 16:43 UTC"
 }
