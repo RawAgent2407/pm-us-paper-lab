@@ -59,3 +59,8 @@ New run 1797440156 (run 11): champion -1.40, base -6.56, active_only -1.92, nla 
 New run 1797460280 (run 12): champion +1.01 PROFIT (one market howlut +2.20; ex it -1.19), base -0.80, active_only -1.65, nla -1.60, x_no_sports +0.85, x_band -1.87, x_crypto -0.30. Nothing halted.
 - [changes/013-run12-pooled-recheck.md](changes/013-run12-pooled-recheck.md): REJECTED (no code). Pooled 12 runs: champion -23.43 (gross -4.94, fees 18.48), every arm gross-negative. nla 190u +16.0 CI [-10.8,+43.1]; x_crypto = abstention; base significantly worse than champion (-48.9 [-61.4,-36.5]).
 - SKEPTIC: recompute pooled totals/paired CIs and howlut share. MANAGER: no promotion; arms stay at 8.
+
+## 2026-12-17 analyst pass 11 (12:30 UTC)
+Run 13 (1797480401): base +1.10, no_live -0.81, active_only +38.66 (one NBA game +39.41; ex-it -0.75), nla -2.88, champion +1.36 (11 fills, halted), x_no_sports +0.39, x_crypto -0.02, x_band -0.89. ROTATION: START x_fav80 (no SWITCH), normal pass.
+- [changes/014-run13-pooled-recheck.md](changes/014-run13-pooled-recheck.md): REJECTED (no code). Pooled 13 runs gross negative in every arm (no_live gross -4.79, net -24.24). active_only 293u +8.5 CI [-55.7,+87.7], ex top-3 -38.9; nla 203u +13.9 [-11.6,+40.8], ex top-3 -2.8; x_crypto abstention.
+- SKEPTIC: recompute pooled totals and the active_only outlier share. MANAGER: no promotion; arms stay at 8. x_fav80 awaits its first run result.
