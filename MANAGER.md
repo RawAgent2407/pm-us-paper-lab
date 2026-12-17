@@ -75,3 +75,7 @@ Change 012 (no code, Skeptic CLEAR): REJECT, section 7 written. No promotion, ar
 ## 2026-12-17 03:50 UTC manager pass
 Job 49921526505 still running (started 22:31, ends ~04:05); no new result since run 11. Optimizer PROMOTED champion min_spread 0.012 at 01:26 UTC (main 4b2fb72; val +25.4 CI [+2.7,+50.6], 100 units, best of 20). Manager did not author it; no Skeptic review and Explorer's robustness note says min_spread does not reproduce. Decision: leave as forward test only (paper-only, no risk limits touched; reverting would just be re-promoted by optimizer), compare vs no_live after >=100 forward units, REVERT if not better. Asked Skeptic to review at next pass.
 main imports OK; rec/ 1.7M; no breakage. No new change reports, arms 8, no post-deploy reviews due. Dashboard refreshed.
+
+## 2026-12-17 06:55 UTC manager pass
+Run 12 (job 49921526505) landed: base -0.80, champion(=no_live) +1.01 (one market +2.20; ex-it -1.19), active_only -1.65, nla -1.60, x_no_sports +0.85, x_band -1.87, x_crypto -0.30; nothing halted. Pooled 12 runs: champion -23.43 LOSS (gross -4.94), every arm negative. Job 49972995525 running (ends ~09:40); first run with min_spread champion.
+main (4b2fb72, 8 arms) imports OK; rec/ 2.0M. Change 013 (no code, Skeptic CLEAR, agrees): REJECT, section 7 written. No promotion, arms unchanged, no post-deploy reviews due (min_spread champion 0 forward units; x_ arms CI spans 0). Dashboard refreshed.

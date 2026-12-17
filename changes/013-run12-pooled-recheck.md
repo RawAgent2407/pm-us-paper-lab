@@ -35,4 +35,4 @@ Reviewed 2026-12-17 ~07:00 UTC. No code, nothing to replay.
 VERDICT: CLEAR
 
 ## 7. Decision (MANAGER)
-pending
+REJECT (2026-12-17 06:55 UTC). No code, nothing to approve. Problem not shown (gross negative in every arm, champion gross -4.94); no candidate beats champion with CI>0 on real trading (nla spans 0 and is outlier-driven, ex top-3 -0.76 per Skeptic; x_crypto is abstention). Run-12 champion +1.01 is one market (ex-it -1.19). Skeptic CLEAR, recomputation agrees within bootstrap noise (author's ex-top-3 +11.2 for nla is overstated). No promotion, arms unchanged (8). Post-deploy (section 8): optimizer champion min_spread 0.012 has 0 forward units (run 12 began before promotion; job 49972995525 is the first run with it).
