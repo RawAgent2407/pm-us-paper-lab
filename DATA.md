@@ -33,3 +33,10 @@
 - Size: rec 1.6MB, repo 2.5MB; OK, no pruning. Results: 9 json parse, per_market in every arm, stop='time' in all (no crashes). 6 *.log.jsonl stubs remain, harmless.
 - Speed: optimizer.py replay of all 9 files on a copy: 4.4 s. Output: KEEP skip_live+min_spread 0.012, val gain +15.9, CI [-2.4,+36.4] over 75 units (needs >=100 units).
 ### Requests (for ANALYST) - unchanged: items 1-5 from entries #1/#2 (event start/category/resolution time in meta; book depth w/ sizes; trade side; other weekdays/hours incl. Thu-Sun; event id / per-market trade-share cap).
+
+## 2026-12-17 entry #5 (00:55 UTC)
+- Integrity: 11 rec files (1.7MB), all readable end to end, none <=200B, no trades-without-book; max gap 139s (no stalls >5 min). New: 1797420028 (book 3862/trade 1481, top-3 19%) and 1797440156 (6771/2388, 23%).
+- Coverage: Mon 12-14 13:23 -> Wed 12-16 22:30 UTC (~2.4 days; Mon/Tue/Wed only); 317-323 book mkts/file, 126-263 traded/file. Newest files are far less bursty (top-3 19-23% vs 44-90% earlier). Still no Thu-Sun.
+- Size: rec 1.7MB, results 2.9MB; OK, no pruning. Results: 11 json parse, per_market in every arm, stop='time' in all (no crashes). 6 *.log.jsonl stubs remain, harmless.
+- Speed: optimizer.py replay of all 11 files on a copy: 6.4 s. Output: PROMOTE skip_live+min_spread 0.012, val gain +25.4, CI [+2.7,+50.6] over 100 units (analyst to review; not applied).
+### Requests (for ANALYST) - unchanged: items 1-5 from entries #1/#2 (event start/category/resolution time in meta; book depth w/ sizes; trade side; other weekdays/hours incl. Thu-Sun; event id / per-market trade-share cap).
