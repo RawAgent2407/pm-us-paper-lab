@@ -64,3 +64,9 @@ New run 1797460280 (run 12): champion +1.01 PROFIT (one market howlut +2.20; ex 
 Run 13 (1797480401): base +1.10, no_live -0.81, active_only +38.66 (one NBA game +39.41; ex-it -0.75), nla -2.88, champion +1.36 (11 fills, halted), x_no_sports +0.39, x_crypto -0.02, x_band -0.89. ROTATION: START x_fav80 (no SWITCH), normal pass.
 - [changes/014-run13-pooled-recheck.md](changes/014-run13-pooled-recheck.md): REJECTED (no code). Pooled 13 runs gross negative in every arm (no_live gross -4.79, net -24.24). active_only 293u +8.5 CI [-55.7,+87.7], ex top-3 -38.9; nla 203u +13.9 [-11.6,+40.8], ex top-3 -2.8; x_crypto abstention.
 - SKEPTIC: recompute pooled totals and the active_only outlier share. MANAGER: no promotion; arms stay at 8. x_fav80 awaits its first run result.
+
+## 2026-12-17 analyst pass 12 (18:20 UTC)
+Run 1797505676 (335 min, 11:05-16:43 UTC, morning, no games started): champion -0.96, base -7.44, nla -4.36, x_crypto +0.54, x_band -4.96, x_fav* 0 fills (correct: next game starts 14h later). ROTATION: KEEP (no trades), no SWITCH.
+- [changes/015-fav-arms-retro-review.md](changes/015-fav-arms-retro-review.md): Manager-requested fav review. Existing 8 arms identical before/after the fav commit (replay of 13 recs). fav80 replay +17.98 (20 games), research +18.22/21 games (17W/0L/4 open), test half +5.83, survives +2c slip and leave-best-out. INCONCLUSIVE-positive: 0 losses in 17, naive CI too narrow, one upset = -5 wins, 21 << 100 units. No code changed; arms stay at 11 (cap 14).
+- Tooling flags: rec/1797504921.jsonl.gz truncated, breaks replay.py/research_fav (EOFError); replay without --arms arms.json omits fav arms.
+- SKEPTIC: re-run replay and research_fav, check settle(resolve) proxy vs real results. MANAGER: forward-test only, no promotion.
