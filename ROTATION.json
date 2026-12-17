@@ -1,0 +1,10 @@
+{
+ "active": "x_fav80",
+ "since_run": 1797480401,
+ "history": [
+  {"run_id": 1797480401, "t": "2026-12-17 11:05 UTC", "active": "x_fav80", "pnl": null, "fills": null,
+   "action": "START x_fav80: buy the in-game favorite at 80c+ and hold to the result (offline replay of 13 runs: +$17.98 on 20 games, $5 each)"}
+ ],
+ "pooled": {},
+ "updated": "2026-12-17 11:05 UTC"
+}
