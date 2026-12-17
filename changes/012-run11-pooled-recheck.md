@@ -33,4 +33,4 @@ No change.
 VERDICT: CLEAR
 
 ## 7. Decision (MANAGER)
-(pending)
+2026-12-17 00:50 UTC. REJECT (no code, nothing to promote). Checked: (a) no problem claimed; (b) nla +9.01 is one market (aimrc-company1-dur2026-openai +9.72), paired CI [-7.7,+46.4] spans 0, ex-top-3 +1.85 -> not an enhancement; x_no_sports 98 units CI [-3.1,+6.6] spans 0, x_livefix retired and significantly worse; (c) Skeptic CLEAR and totals reproduce; I replayed run 11 on main: all arms match results/1797440156.json; (d) paper-only, no risk limits touched. Champion unchanged, 8 arms, no retirement (no x_ arm has CI<0 with >=100 units).
