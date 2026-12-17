@@ -30,7 +30,7 @@ BASE = dict(                    # per-arm defaults; arms.json overrides any of t
     only_cats=[],               # if set, buy only in these categories
     max_fills_per_hour=0,       # per market: stop buying after this many fills in the last hour (0 = off)
     live_max_age_hours=0,       # skip_live fix: event time older than this many hours = long-dated future, not live (0 = old rule)
-    mode="mm",                  # "mm" = market making (quotes); "swing" = taker entries on price moves, held for hours
+    mode="mm",                  # "mm" = market making; "swing" = taker entries on moves; "fav" = buy the in-game favorite, hold to the result
     sw_lookback_min=30,         # swing: compare mid now vs mid this many minutes ago
     sw_move=0.03,               # swing: entry when mid moved >= this (momentum: up; fade: down)
     sw_dir="mom",               # swing: "mom" buy after a rise, "fade" buy after a drop
@@ -38,6 +38,9 @@ BASE = dict(                    # per-arm defaults; arms.json overrides any of t
     sw_take=0.05, sw_stop=0.04, # swing: exit when mid is this far above / below entry
     sw_cooldown_min=120,        # swing: no re-entry in the same market for this long after an exit
     sw_slip=0.005,              # swing: extra adverse price on every taker fill (no book depth recorded)
+    fav_th=0.80,                # fav: buy a side once its price reaches this, after the game started
+    fav_max=0.985,              # fav: never pay more than this
+    fav_prefix="aec-",          # fav: only these markets (aec- = single games)
 )
 MARKOUT_H = (60, 300, 1800)     # after-fill price check horizons, seconds (1m, 5m, 30m)
 
@@ -88,9 +91,10 @@ def strategy(cfg, s: Snap, pos: dict, expo: float, allowed: bool) -> list:
 # ---------------- paper broker ----------------
 class Paper:
     def __init__(s):
-        s.cash = 0.0; s.pos = {}; s.rest = []; s.last_bid = {}; s.mcash = {}; s.vol = 0.0; s.nfills = 0; s.log = None; s.fill_cb = None
+        s.cash = 0.0; s.pos = {}; s.rest = []; s.last_bid = {}; s.last_ask = {}; s.mcash = {}; s.vol = 0.0; s.nfills = 0; s.log = None; s.fill_cb = None
     def on_snap(s, snap: Snap):                       # book crossed through our quote
-        s.last_bid[snap.slug] = snap.bid
+        s.last_bid[snap.slug] = snap.bid; s.last_ask[snap.slug] = snap.ask
+        s.last_bid[snap.slug + "#NO"] = round(1 - snap.ask, 4); s.last_ask[snap.slug + "#NO"] = round(1 - snap.bid, 4)
         for o in list(s.rest):
             if o.slug != snap.slug: continue
             if o.side == "BUY_LONG" and snap.ask <= o.price: s._fill(o, o.qty); s.rest.remove(o)
@@ -120,10 +124,12 @@ class Paper:
     def requote(s, slug, orders): s.rest = [o for o in s.rest if o.slug != slug] + orders
     def exposure(s): return sum(q * s.last_bid.get(k, 0) for k, q in s.pos.items() if q > 0)
     def equity(s): return s.cash + sum(q * s.last_bid.get(k, 0) for k, q in s.pos.items())
-    def settle(s):
+    def settle(s, resolve=False):
         fees, per = 0.0, {}
         for k in set(s.mcash) | set(s.pos):
             q, b = s.pos.get(k, 0), s.last_bid.get(k, 0)
+            if resolve and q > 0 and (b >= 0.98 or s.last_ask.get(k, 1) <= 0.02):     # game decided: redeem at 1 or 0
+                b = 1.0 if b >= 0.98 else 0.0; s.last_bid[k] = b
             f = CFG["taker_theta"] * q * b * (1 - b) if q > 0 else 0.0
             fees += f; per[k] = round(s.mcash.get(k, 0) + q * b - f, 4)
         return s.equity() - fees, fees, per
@@ -175,6 +181,23 @@ class Engine:
             if b.exposure() + c["order_usd"] > c["max_exposure_usd"]: return
             p = min(0.999, sn.ask + c["sw_slip"]); q = max(1, int(c["order_usd"] / p))
             b.taker(sn.slug, "BUY_LONG", p, q); s.sw[n][sn.slug] = dict(entry=mid, t=now); s.quoted[n].add(sn.slug)
+    def _fav(s, n, c, b, sn, now):
+        """In-game favorite: once a game has started, the first time either side trades at >= fav_th, buy that side as a
+        taker (ask + slip, full fee) and hold to the result. NO side = slug#NO priced 1 - bid. One entry per game."""
+        op = s.sw[n].get(sn.slug)
+        if op and not op.get("done") and (sn.bid >= 0.98 or sn.ask <= 0.02):     # game decided: redeem at 1 or 0, free the cash
+            yes = sn.bid >= 0.98; k = op["side"]; q = b.pos.get(k, 0)
+            pay = 1.0 if yes == (k == sn.slug) else 0.0
+            b.cash += q * pay; b.mcash[k] = b.mcash.get(k, 0) + q * pay; b.pos[k] = 0; op["done"] = True
+            if b.log: b.log(event="redeem", slug=k, qty=q, pay=pay)
+        if n in s.halted or op or not sn.slug.startswith(c["fav_prefix"]): return
+        ev = s.meta.get(sn.slug)
+        if not ev or now < ev or not s.allowed(c, sn.slug, now, n): return
+        if b.exposure() + c["order_usd"] > c["max_exposure_usd"]: return
+        for key, p in ((sn.slug, sn.ask + c["sw_slip"]), (sn.slug + "#NO", 1 - sn.bid + c["sw_slip"])):
+            if c["fav_th"] <= p <= c["fav_max"]:
+                b.taker(key, "BUY_LONG", round(p, 4), c["order_usd"] / p); s.sw[n][sn.slug] = dict(t=now, side=key)
+                s.quoted[n].add(sn.slug); return
     def markouts(s, n):
         out = {}
         for (h, c), (v, q) in sorted(s.mk[n].items()):
@@ -203,6 +226,7 @@ class Engine:
             b.on_snap(sn)
             c = s.cfg[n]
             if c["mode"] == "swing": s._swing(n, c, b, sn, now); continue
+            if c["mode"] == "fav": s._fav(n, c, b, sn, now); continue
             if n in s.halted: b.requote(sn.slug, []); continue
             orders = strategy(c, sn, b.pos, b.exposure(), s.allowed(c, sn.slug, now, n))
             if any(o.side == "BUY_LONG" for o in orders): s.quoted[n].add(sn.slug)
@@ -223,7 +247,7 @@ class Engine:
     def results(s):
         res = {}
         for n, b in s.b.items():
-            total, fees, per = b.settle()
+            total, fees, per = b.settle(resolve=s.cfg[n]["mode"] == "fav")
             v = "NO TRADES" if b.nfills == 0 else ("PROFIT" if total > 0 else "LOSS" if total < 0 else "BREAK-EVEN")
             res[n] = dict(params={k: s.cfg[n][k] for k in s.cfg[n] if s.cfg[n][k] != BASE[k]}, pnl=round(total, 4), fees=round(fees, 4),
                           fills=b.nfills, volume=round(b.vol, 2), verdict=v, halted=n in s.halted,
