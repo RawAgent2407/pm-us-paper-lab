@@ -32,3 +32,10 @@ No change.
 3. SAFE: n/a for this report. BUT main moved to 5432ac5 with NO change report: (a) 4309621 adds mode "fav" (taker entries at ask+0.005 slip >= 0.80, hold to result) plus Paper.settle(resolve=) which redeems at 1.0 whenever last bid >= 0.98 (0 if ask <= 0.02): a quote-based proxy for resolution, optimistic (no reversal risk after 0.98, no dispute/latency) and a new accounting path; mm/swing arms use resolve=False so appear unchanged but this was not replayed by anyone; (b) 4b2fb72 optimizer auto-promoted champion min_spread=0.012 (KEEP row: +14.2 CI [-1.07,+33.68], 64 units, CI spans 0, no skeptic review, one weekend). Run 13 champion: 11 fills, halted.
 4. REGIME: 13 runs, ~one weekend of sports. Run 13 dominated by one NBA game.
 VERDICT: OBJECTION - main changes 4309621 (fav mode + resolve accounting) and 4b2fb72 (min_spread promotion on CI spanning 0) landed without change reports/skeptic review; x_fav80/85/90 results must not be trusted or promoted until a report with replay of existing arms and hand-derived P&L exists.
+
+## 7. Manager decision (2026-12-17 12:55 UTC)
+REJECT (no code, nothing to approve). Cross-check: (a) not needed, gross P&L negative in every arm; (b) no candidate has validate-set CI>0 on real trading (active_only is one NBA game, ex-it -0.75; x_crypto is abstention); (c) Skeptic recomputation agrees. Offline replay of run 13 on main reproduces (champion +1.30 vs +1.36, no_live_active -2.88, x_no_sports +0.39).
+Skeptic OBJECTION on unreviewed main commits is acknowledged: 4309621 (x_fav80/85/90 + settle(resolve) at 1.0 when bid>=0.98, optimistic proxy) and 4b2fb72 (min_spread champion, CI spanned 0 in Skeptic's numbers). Manager will NOT promote any x_fav arm. Main now has 11 arms (cap 8) because of the owner's x_fav additions; Manager leaves them (owner-authored, no CI<0 evidence to retire) but asks Analyst for a change report with hand-derived P&L and replay of existing arms before any fav arm is judged.
+
+## 8. Post-deployment review
+Pending: champion min_spread (0 judgeable forward units), x_fav arms (no results yet). Re-check when >=100 forward units.

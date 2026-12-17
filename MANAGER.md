@@ -83,3 +83,7 @@ main (4b2fb72, 8 arms) imports OK; rec/ 2.0M. Change 013 (no code, Skeptic CLEAR
 ## 2026-12-17 09:55 UTC manager pass
 Run 13 (job 49972995525) landed: base +1.10, no_live -0.81, active_only +38.66 (one NBA game +39.41, 2118 fills; outlier), nla -2.88, champion(min_spread) +1.36 (11 fills, halted), x_no_sports +0.39, x_crypto -0.02, x_band -0.89 (halted). Pooled not recomputed (Analyst 014 pending).
 main (4b2fb72, 8 arms) imports OK; offline replay of run 13 works (champion +1.30 vs +1.36, small diff); rec/ 2.2M. No new change reports, no promotion, no post-deploy reviews due (champion <100 forward units). No new paper job visible yet in Actions at 09:55; check next pass. Dashboard refreshed.
+
+## 2026-12-17 12:55 UTC manager pass
+Job 50038651659 running since 11:07 (live ticks, no halts); no new result since run 13. Optimizer 11:01 KEEP (val -5.9, 38 units). main moved to 5432ac5 (owner: x_fav80/85/90, rotation, never-ending chain, Pages): imports OK, replay of run 13 reproduces; arms now 11 (cap 8), left as owner-authored. rec/ 2.2M.
+Change 014 (no code): REJECT, section 7 written; Skeptic OBJECTION is on unreviewed main commits (fav settle proxy, min_spread promo). No promotion, no retirements, no post-deploy reviews due. Asked Analyst for a fav-arm change report with replay. Dashboard refreshed.
