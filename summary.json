@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:43:23Z",
+ "updated": "2026-12-17T22:18:55Z",
  "paper_only": true,
  "runs": [
   {
@@ -2650,6 +2650,280 @@
      "halted": false,
      "quoted_markets": 0,
      "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.9
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1797525828,
+   "tag": "ci-50104536033",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 6555,
+   "arms": {
+    "base": {
+     "pnl": 12.2057,
+     "fees": 4.4256,
+     "fills": 460,
+     "volume": 1054.27,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 148,
+     "top_markets": [
+      [
+       "aec-atp-gonvil-sanfue-2026-12-17",
+       15.71
+      ],
+      [
+       "apdc-trumpadmin-2026-howlut",
+       2.378
+      ],
+      [
+       "cpc-btc-hitprice-low-yr-12-31-2026-40k",
+       -0.505
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -1.2205,
+     "fees": 2.0865,
+     "fills": 88,
+     "volume": 105.78,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 47,
+     "top_markets": [
+      [
+       "apdc-trumpadmin-2026-howlut",
+       3.708
+      ],
+      [
+       "opdc-zelenskyy-presuk-2027-06-30",
+       -2.932
+      ],
+      [
+       "tec-cfb-champ-2027-01-25-w-nd",
+       -0.291
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": 8.7879,
+     "fees": 1.1641,
+     "fills": 329,
+     "volume": 958.99,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 22,
+     "top_markets": [
+      [
+       "aec-atp-gonvil-sanfue-2026-12-17",
+       10.516
+      ],
+      [
+       "apdc-jenhua-nvda-ceo-again-2027-03-31",
+       -0.59
+      ],
+      [
+       "tec-nfl-nfcnorth-2027-01-10-w-min",
+       -0.476
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": -0.9643,
+     "fees": 1.0502,
+     "fills": 60,
+     "volume": 63.84,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 16,
+     "top_markets": [
+      [
+       "tec-nba-westconf-2027-05-29-w-okc",
+       -0.328
+      ],
+      [
+       "tec-nba-westconf-2027-05-29-w-sas",
+       -0.21
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-joebur",
+       -0.158
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": 0.8509,
+     "fees": 1.1586,
+     "fills": 22,
+     "volume": 66.04,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 26,
+     "top_markets": [
+      [
+       "apdc-trumpadmin-2026-howlut",
+       4.632
+      ],
+      [
+       "opdc-zelenskyy-presuk-2027-06-30",
+       -2.932
+      ],
+      [
+       "tec-nba-westconf-2027-05-29-w-okc",
+       -0.328
+      ]
+     ],
+     "params": {
+      "min_spread": 0.012,
+      "skip_live": true
+     }
+    },
+    "x_no_sports": {
+     "pnl": 0.9971,
+     "fees": 1.5049,
+     "fills": 62,
+     "volume": 110.22,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 41,
+     "top_markets": [
+      [
+       "apdc-trumpadmin-2026-howlut",
+       3.708
+      ],
+      [
+       "cpc-btc-hitprice-low-yr-12-31-2026-40k",
+       -0.505
+      ],
+      [
+       "tac-oscars-nom-bstdoc-2027-01-21-youcan",
+       -0.395
+      ]
+     ],
+     "params": {
+      "skip_cats": [
+       "sports"
+      ]
+     }
+    },
+    "x_crypto": {
+     "pnl": -0.4258,
+     "fees": 0.2426,
+     "fills": 19,
+     "volume": 23.36,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [
+      [
+       "cpc-btc-hitprice-low-yr-12-31-2026-40k",
+       -0.426
+      ]
+     ],
+     "params": {
+      "only_cats": [
+       "crypto"
+      ]
+     }
+    },
+    "x_band": {
+     "pnl": -4.7814,
+     "fees": 1.9576,
+     "fills": 63,
+     "volume": 76.54,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 34,
+     "top_markets": [
+      [
+       "opdc-zelenskyy-presuk-2027-06-30",
+       -2.932
+      ],
+      [
+       "tec-cfb-champ-2027-01-25-w-nd",
+       -0.291
+      ],
+      [
+       "ewc-pres-fra-2027-04-11-davlis",
+       -0.245
+      ]
+     ],
+     "params": {
+      "min_bid": 0.15,
+      "max_bid": 0.85,
+      "skip_live": true
+     }
+    },
+    "x_fav80": {
+     "pnl": -1.5869,
+     "fees": 0.1019,
+     "fills": 1,
+     "volume": 5.0,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [
+      [
+       "aec-atp-gonvil-sanfue-2026-12-17#NO",
+       -1.587
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav"
+     }
+    },
+    "x_fav85": {
+     "pnl": -1.9864,
+     "fees": 0.089,
+     "fills": 1,
+     "volume": 5.0,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [
+      [
+       "aec-atp-gonvil-sanfue-2026-12-17#NO",
+       -1.986
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.85
+     }
+    },
+    "x_fav90": {
+     "pnl": -1.9864,
+     "fees": 0.089,
+     "fills": 1,
+     "volume": 5.0,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [
+      [
+       "aec-atp-gonvil-sanfue-2026-12-17#NO",
+       -1.986
+      ]
+     ],
      "params": {
       "max_daily_loss_usd": 15.0,
       "mode": "fav",
