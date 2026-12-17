@@ -1,6 +1,7 @@
 # Explore index (newest first)
 Data used 2026-12-16: 8 rec files (2nd pass; min-spread replicated on new file) / earlier 7 rec files (~5.6h each, 320 mkts, 75.8k classified prints). Train = files 1-4, test = 5-7. All results offline; no strategy claim verified live. Prior line 'waiting for data' superseded.
 ## Ranked queue (higher = first)
+(2026-12-17 16:40 pass: 14 rec files (13 complete + 1 partial), same format (t rows: s,p,q; no side/outcome); no new testable family; no new test run; queue unchanged.)
 (2026-12-17 08:40 pass: 12 rec files, +1 since prior, no format change, no new hypothesis family untested-with-available-fields; no new test run. Earlier: 11 rec files; nothing new survives. See 20261217-sibling-leadlag-and-vol-profile.md)
 0. 20261216-min-spread-robustness.md - 9 files, alt fill model (per-print, quote-age filter): min_spread effect does NOT reproduce (test -1.1c, CI incl 0). DOWNGRADE item 1 to unproven.
 1. 20261216-min-spread-maker-markout.md - (downgraded, see 0) previously SURVIVES (upper bound): quote only if spread >= 0.02-0.03; spread<0.015 quoting has -0.9c markout. REPLICATED on 8 files (20261216-min-spread-replication-tte.md): test +2.6c @0.02, +4.7c @0.03, CI>0. Arms-only sweep of existing `min_spread` {0.015,0.02,0.03}; judge net of flatten fee, >=100 units.
