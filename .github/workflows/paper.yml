@@ -56,6 +56,7 @@ jobs:
           cp results/*.log.jsonl databranch/results/ 2>/dev/null || true
           cp rec/*.jsonl.gz databranch/rec/ 2>/dev/null || true
           python analyze.py databranch/results > databranch/REPORT.md || true
+          python summary.py databranch/results databranch/summary.json || true
           cd databranch
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
