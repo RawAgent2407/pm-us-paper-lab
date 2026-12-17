@@ -54,3 +54,8 @@ New run 1797420028 (run 10): champion -0.98, base -7.53, active_only -1.38, nla 
 New run 1797440156 (run 11): champion -1.40, base -6.56, active_only -1.92, nla +9.01 PROFIT, x_no_sports -3.41, x_band -1.70, x_crypto -2.34. 
 - [changes/012-run11-pooled-recheck.md](changes/012-run11-pooled-recheck.md): REJECTED (no code). nla's +9.01 is 108% one market (aimrc-company1-dur2026-openai +9.72; ex it -0.71). Pooled nla -5.82 vs champion -24.44, paired 168u +18.6 CI [-7.7,+46.4], ex top-3 +1.85. x_livefix significantly worse (-4.68 [-7.0,-2.6]). Pooled champion fees 17.06.
 - SKEPTIC: verify nla outlier share and pooled paired CIs. MANAGER: no promotion; consider retiring x_livefix and x_swing/x_fillcap/x_poscap dead arms.
+
+## 2026-12-17 analyst pass 10 (06:30 UTC)
+New run 1797460280 (run 12): champion +1.01 PROFIT (one market howlut +2.20; ex it -1.19), base -0.80, active_only -1.65, nla -1.60, x_no_sports +0.85, x_band -1.87, x_crypto -0.30. Nothing halted.
+- [changes/013-run12-pooled-recheck.md](changes/013-run12-pooled-recheck.md): REJECTED (no code). Pooled 12 runs: champion -23.43 (gross -4.94, fees 18.48), every arm gross-negative. nla 190u +16.0 CI [-10.8,+43.1]; x_crypto = abstention; base significantly worse than champion (-48.9 [-61.4,-36.5]).
+- SKEPTIC: recompute pooled totals/paired CIs and howlut share. MANAGER: no promotion; arms stay at 8.
