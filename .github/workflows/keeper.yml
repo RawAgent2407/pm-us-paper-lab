@@ -1,0 +1,25 @@
+name: keeper
+# PAPER ONLY. Hourly backup: if no paper job is running or queued (and no STOP file on the data branch), start one.
+on:
+  schedule:
+    - cron: "7 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write
+
+jobs:
+  keep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Restart paper chain if dead
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          if gh api "repos/$GH_REPO/contents/STOP?ref=data" >/dev/null 2>&1; then echo "STOP present"; exit 0; fi
+          n=$(gh run list --workflow paper.yml --limit 20 --json status --jq '[.[] | select(.status!="completed")] | length')
+          echo "active paper jobs: $n"
+          if [ "$n" = "0" ]; then gh workflow run paper.yml --ref main -f minutes=335 -f runs_left=999; echo restarted; fi

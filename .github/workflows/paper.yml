@@ -1,7 +1,7 @@
 name: paper
 # PAPER ONLY. Streams read-only Polymarket US market data (needs the repo secrets POLYMARKET_KEY_ID / POLYMARKET_SECRET_KEY),
 # runs every arm in arms.json on the same feed, saves results + raw feed to the `data` branch, rewrites REPORT.md,
-# then dispatches the next run until runs_left hits 0. Stop early: add a file named STOP to the `data` branch.
+# then dispatches the next run forever. Stop early: add a file named STOP to the `data` branch.
 on:
   workflow_dispatch:
     inputs:
@@ -62,13 +62,13 @@ jobs:
           git add -A
           git commit -m "run ${GITHUB_RUN_ID}" || exit 0
           for i in 1 2 3; do git pull --rebase origin data && git push origin data && break; sleep 5; done
-      - name: Chain next run
-        if: always() && steps.stop.outputs.stop != '1' && steps.run.outcome == 'success'
+      - name: Chain next run (endless until STOP file on data branch)
+        if: always() && steps.stop.outputs.stop != '1'
         env:
           GH_TOKEN: ${{ github.token }}
-          LEFT: ${{ inputs.runs_left }}
           MINUTES: ${{ inputs.minutes }}
+          OUTCOME: ${{ steps.run.outcome }}
         run: |
-          if [ "$LEFT" -gt 0 ]; then
-            gh workflow run paper.yml --ref main -f minutes="$MINUTES" -f runs_left="$((LEFT-1))"
-          fi
+          # runs_left is ignored now: the chain never ends by itself. A failed run waits 2 min before the next try.
+          if [ "$OUTCOME" != "success" ]; then sleep 120; fi
+          for i in 1 2 3 4 5; do gh workflow run paper.yml --ref main -f minutes="$MINUTES" -f runs_left=999 && break; sleep 30; done
