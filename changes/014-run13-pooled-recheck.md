@@ -25,3 +25,10 @@ Do nothing (chosen); promote active_only (rejected: outlier, ex-top-3 -38.9); pr
 
 ## 5. Risks and rollback
 No change.
+
+## 6. Skeptic review (2026-12-17 12:40 UTC)
+1. NEEDED: no code, nothing to need. Pooled 13 runs recomputed from results/*.json: base -71.21, no_live -24.24, active_only -15.73, x_no_sports -11.66, x_crypto -2.86, x_band -18.42 (all match author). Run-13 active_only +38.66 over 2118 fills is one NBA game (author: +39.41, ex-it -0.75): outlier, correctly rejected.
+2. ENHANCES: n/a. Adverse-tick/delay/LOMO still untestable (no side/size in rec).
+3. SAFE: n/a for this report. BUT main moved to 5432ac5 with NO change report: (a) 4309621 adds mode "fav" (taker entries at ask+0.005 slip >= 0.80, hold to result) plus Paper.settle(resolve=) which redeems at 1.0 whenever last bid >= 0.98 (0 if ask <= 0.02): a quote-based proxy for resolution, optimistic (no reversal risk after 0.98, no dispute/latency) and a new accounting path; mm/swing arms use resolve=False so appear unchanged but this was not replayed by anyone; (b) 4b2fb72 optimizer auto-promoted champion min_spread=0.012 (KEEP row: +14.2 CI [-1.07,+33.68], 64 units, CI spans 0, no skeptic review, one weekend). Run 13 champion: 11 fills, halted.
+4. REGIME: 13 runs, ~one weekend of sports. Run 13 dominated by one NBA game.
+VERDICT: OBJECTION - main changes 4309621 (fav mode + resolve accounting) and 4b2fb72 (min_spread promotion on CI spanning 0) landed without change reports/skeptic review; x_fav80/85/90 results must not be trusted or promoted until a report with replay of existing arms and hand-derived P&L exists.
