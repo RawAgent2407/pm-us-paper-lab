@@ -49,3 +49,8 @@ New run 1797399905 (run 9): all arms LOSS (champion -4.35, base -7.31, nla -5.01
 New run 1797420028 (run 10): champion -0.98, base -7.53, active_only -1.38, nla -0.93, x_no_sports -1.45, x_band -1.78, x_crypto +0.30 (13 fills). All LOSS bar x_crypto.
 - [changes/011-run10-pooled-recheck.md](changes/011-run10-pooled-recheck.md): REJECTED (no code). Pooled champion -23.04; nla +8.21 CI [-12.8,+26.8] 151u; active_only -27.77 CI [-65.1,+6.5]; x_no_sports +3.57 [-0.5,+8.0] 103u; x_crypto = abstention. min_spread 0.02/0.03 not implemented: explorer 16:41 says it does not reproduce.
 - SKEPTIC: recompute pooled paired CIs. MANAGER: no promotion; arms stay at 8.
+
+## 2026-12-17 analyst pass 9 (00:20 UTC)
+New run 1797440156 (run 11): champion -1.40, base -6.56, active_only -1.92, nla +9.01 PROFIT, x_no_sports -3.41, x_band -1.70, x_crypto -2.34. 
+- [changes/012-run11-pooled-recheck.md](changes/012-run11-pooled-recheck.md): REJECTED (no code). nla's +9.01 is 108% one market (aimrc-company1-dur2026-openai +9.72; ex it -0.71). Pooled nla -5.82 vs champion -24.44, paired 168u +18.6 CI [-7.7,+46.4], ex top-3 +1.85. x_livefix significantly worse (-4.68 [-7.0,-2.6]). Pooled champion fees 17.06.
+- SKEPTIC: verify nla outlier share and pooled paired CIs. MANAGER: no promotion; consider retiring x_livefix and x_swing/x_fillcap/x_poscap dead arms.
