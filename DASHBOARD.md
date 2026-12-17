@@ -1,5 +1,5 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-Updated: 2026-12-17 18:55 UTC (00:25 IST Dec 18). The Manager agent rewrites this every ~3h; check the date above.
+Updated: 2026-12-17 21:50 UTC (03:20 IST Dec 18). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
 Last real result: run 14 (job 50038651659, ID 1797505676, 335 min, stop=time, landed 16:43 UTC): base LOSS -7.44 (HALTED) | no_live LOSS -5.71 (HALTED) | active_only LOSS -6.34 (HALTED) | no_live_active LOSS -4.36 (HALTED) | champion(min_spread) LOSS -0.96 (34 fills) | x_no_sports LOSS -0.48 (5 fills, HALTED) | x_crypto PROFIT +0.54 (6 fills, 1 market: abstention) | x_band LOSS -4.96 (HALTED) | x_fav80/85/90 NO TRADES (their 4 game markets started after the window; fav only fires in games). Run 13 was the +38.66 one-NBA-game active_only outlier.
@@ -7,10 +7,10 @@ Pooled over 14 runs: not recomputed yet (Analyst change for run 14 pending). As 
 Skeptic: no arm has validated evidence. Champion min_spread 0.012: in-sample +26.4 but forward 2 runs = 45 fills, +1.36 then -0.96: INCONCLUSIVE leaning overfit; Skeptic OBJECTION stands; Manager will REVERT it if it does not beat no_live after >=100 forward units / 48h (since 01:26 UTC Dec 17; not due yet).
 
 === IS IT RUNNING? ===
-Paper chain (GitHub Actions): job 50104536033 in_progress since 16:43 UTC (2h at 18:50; never-ending chain, only a STOP file stops it; previous job 50038651659 ran 11:07-16:43 and pushed run 14). Hourly keeper last OK 17:11 UTC.
-Optimizer: last run 17:57 UTC = KEEP (val gain -2.9 CI [-11.6,+4.1], 34 units; champion min_spread 0.012 unchanged since 01:26 promotion; 1 promotion in 7 checks).
+Paper chain (GitHub Actions): job 50104536033 in_progress since 16:43 UTC (5h at 21:50, expected to end/push ~22:15-22:30; never-ending chain, only a STOP file stops it; previous job 50038651659 ran 11:07-16:43 and pushed run 14). Hourly keeper last seen OK 17:11 UTC (none listed since; watch).
+Optimizer: last run 17:57 UTC = KEEP (none since at 21:50, cadence slipping) (val gain -2.9 CI [-11.6,+4.1], 34 units; champion min_spread 0.012 unchanged since 01:26 promotion; 1 promotion in 7 checks).
 main (5432ac5, unchanged): imports OK; offline replay of run 13 works (x_fav80 +1.52 on 2 games). rec/ 2.4M, 15 files (newest 1797504921 is truncated gzip, DATA request 6); no pruning needed.
-Claude agents: Manager 3h (this pass 18:55 UTC) | Analyst 18:22 (change 015) | Skeptic 18:37 | Explorer 16:40 | Researcher 12:06 | Data engineer 12:55. Fresh pushes within the last 2h.
+Claude agents: Manager 3h (this pass 21:50 UTC) | Analyst 18:22 (change 015) | Skeptic 18:37 | Explorer 16:40 | Researcher 12:06 | Data engineer 12:55. Fresh pushes within the last 2h.
 Problems needing you: NONE urgent. Note: main has 11 arms (cap 8, owner x_fav arms) and rotate.py headlines x_fav80 with 0 forward fills; Skeptic flags both.
 
 === ARMS (same feed; max 8) ===
@@ -48,6 +48,6 @@ Explore: min_spread pocket does NOT reproduce (robustness note); no forward test
 - x_crypto's apparent gain is abstention, not skill.
 
 === WHEN TO CHECK ===
-Next Manager pass ~21:55 UTC (03:25 IST Dec 18): expect run 15 only when job 50104536033 ends/pushes; x_fav needs US game evenings (tonight UTC).
+Next Manager pass ~00:50 UTC Dec 18 (06:20 IST): expect run 15 only when job 50104536033 ends/pushes; x_fav needs US game evenings (tonight UTC).
 Next optimizer run: ~4h cadence, irregular (last 17:57 UTC).
 In 4-7 days: does any arm hold up on new data with Skeptic CLEAR? Stop all: add file STOP to the data branch.

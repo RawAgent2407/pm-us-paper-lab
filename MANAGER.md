@@ -94,3 +94,6 @@ no change. Job 50038651659 still in_progress (since 11:07); no new results json 
 ## 2026-12-17 18:55 UTC manager pass
 Run 14 (job 50038651659) landed 16:43: all MM arms LOSS (champion -0.96/34 fills, base -7.44, no_live -5.71, x_band -4.96; x_crypto +0.54 abstention), x_fav80/85/90 0 fills (no in-window game starts). New job 50104536033 running since 16:43; optimizer 17:57 KEEP (val -2.9, 34 units).
 main 5432ac5 imports OK, replay of run 13 works (x_fav80 +1.52/2 games); rec/ 2.4M. Change 015 (fav arms retro review, Skeptic CLEAR, recompute exact): APPROVE forward-test only, no promotion, section 7 written. Champion min_spread forward: 45 fills, +1.36 then -0.96 vs +25 val prediction; section 8 not yet due (<100 units, <48h), will REVERT if not better than no_live. Arms 11 (cap 8) owner-authored, left. Dashboard refreshed.
+
+## 2026-12-17 21:50 UTC manager pass
+no change. Job 50104536033 still in_progress (since 16:43, ~5h; chain job length ~5.5h); no new results json or data commits since 18:55. Optimizer last 17:57 and keeper last 17:11 (none listed since; watch next pass, if job ends without a push investigate stall). main 5432ac5 imports OK, rec/ 2.4M. No new reports, no promotion, no post-deploy reviews due. Refreshed Updated/IS IT RUNNING.
