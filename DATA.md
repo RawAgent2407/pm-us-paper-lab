@@ -40,3 +40,11 @@
 - Size: rec 1.7MB, results 2.9MB; OK, no pruning. Results: 11 json parse, per_market in every arm, stop='time' in all (no crashes). 6 *.log.jsonl stubs remain, harmless.
 - Speed: optimizer.py replay of all 11 files on a copy: 6.4 s. Output: PROMOTE skip_live+min_spread 0.012, val gain +25.4, CI [+2.7,+50.6] over 100 units (analyst to review; not applied).
 ### Requests (for ANALYST) - unchanged: items 1-5 from entries #1/#2 (event start/category/resolution time in meta; book depth w/ sizes; trade side; other weekdays/hours incl. Thu-Sun; event id / per-market trade-share cap).
+
+## 2026-12-17 entry #6 (12:55 UTC)
+- Integrity: 14 rec files (2.2MB); 13 readable end to end, none <=200B, no trades-without-book; max in-file gap 138s. New: 1797460280 (book 10575/trade 15198, top-3 71%), 1797480401 (6274/18599, 93%), 1797504921 (416/15). Last file is TRUNCATED (EOF, no gzip trailer; 8.7KB, ~100% of lines parse) - likely live recorder still writing; kept.
+- Gap: 74 min between files (12-17 09:41 -> 10:55 UTC) = recorder down/restarting; no data in that window.
+- Coverage: Mon 12-14 13:23 -> Thu 12-17 11:05 UTC (~3 days; Thu now partially seen). Bursty again: 5 of 14 files have top-3 >=80% of trades. Still no Fri-Sun.
+- Size: rec 2.2MB, results 3.8MB; OK, no pruning. Results: 13 json parse, per_market present, stop='time' in all (no crashes).
+- Speed: optimizer.py replay of all 14 files on a copy: 5.2 s. Output: KEEP skip_live+min_spread 0.012+max_bid 0.7; val gain -5.9, CI [-14.7,+0.2] over 28 units (previous entry's PROMOTE (+25.4, 100 units) no longer reproduced - signal unstable).
+### Requests (for ANALYST) - unchanged: items 1-5 from entries #1/#2 (event start/category/resolution time in meta; book depth w/ sizes; trade side; Fri-Sun/other hours; event id / per-market trade-share cap). New: 6) recorder should write gzip with periodic flush/close per file so the active file is never truncated, and log restarts (74-min outage 12-17).
