@@ -1,18 +1,16 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-Updated: 2026-12-17 06:55 UTC (12:25 IST Dec 17). The Manager agent rewrites this every ~3h; check the date above.
+Updated: 2026-12-17 09:55 UTC (15:25 IST Dec 17). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
-Last real result: run 12 (job 49921526505, ID 1797460280, 335 min, stop=time, nothing halted): base LOSS -0.80 | champion(=no_live) PROFIT +1.01 (89 fills; ONE market +2.20, ex it -1.19: outlier) | active_only LOSS -1.65 | no_live_active LOSS -1.60 | x_no_sports PROFIT +0.85 (77 fills) | x_band LOSS -1.87 | x_crypto LOSS -0.30 (9 fills, 1 market).
-Pooled 12 runs (changes/013, >=100 units: yes): base LOSS -72.31 | champion LOSS -23.43 (fees 18.48, gross -4.94) | active_only LOSS -54.39 | no_live_active LOSS -7.42 (paired vs champion +16.0, CI [-10.6,+44.0], ex-top-3 -0.76: INCONCLUSIVE/outlier) | x_no_sports LOSS -12.04 | x_band LOSS -17.54 | x_crypto LOSS -2.83.
-Every arm is still a LOSS pooled. Gross P&L (before fees) is negative in every arm pooled (champion -4.94): no pre-fee edge yet.
-no_live beats base (skipping long-dated futures): base is bad, nothing is shown profitable.
-Skeptic: no arm has validated evidence (one weekend). Manager promoted nothing. Optimizer auto-promoted champion min_spread 0.012 at 01:26 UTC (see ARMS); unconfirmed, zero forward data until run 13.
+Last real result: run 13 (job 49972995525, ID 1797480401, stop=time): base PROFIT +1.10 | no_live LOSS -0.81 | active_only PROFIT +38.66 (ONE live NBA game aec-nba-lal-min = +39.41, 2118 fills; ex it about -0.76: outlier, not skill) | no_live_active LOSS -2.88 | champion(min_spread 0.012, first forward run) PROFIT +1.36 (11 fills, 12 markets, HALTED, 0 forward units worth judging) | x_no_sports PROFIT +0.39 | x_crypto LOSS -0.02 (2 fills) | x_band LOSS -0.89 (HALTED).
+Pooled over 13 runs: NOT yet recomputed (Analyst change 014 pending). As of run 12 pooled (changes/013) every arm was a LOSS and gross P&L was negative (champion -23.43 incl. fees 18.48). Run 13's +38.66 is one market and will not change that conclusion by itself.
+Skeptic: no arm has validated evidence (one weekend). Manager promoted nothing. Optimizer auto-promoted champion min_spread 0.012 at 01:26 UTC Dec 17 (no Skeptic review, Explorer says it does not reproduce); forward data so far is 1 run, 11 fills: INCONCLUSIVE.
 
 === IS IT RUNNING? ===
-Paper chain (GitHub Actions): YES. Job 49921526505 finished OK 04:06 UTC (run 12 pushed); job 49972995525 started 04:06 UTC (09:36 IST Dec 17), in progress, ends ~09:40 UTC (15:10 IST). This is the first run whose champion arm has min_spread 0.012 (first forward data).
+Paper chain (GitHub Actions): job 49972995525 finished OK 09:41 UTC (run 13 pushed). A new paper job had not appeared in the Actions list at 09:55 UTC (previous gaps were short); Manager will check next pass. If none by ~11:00 UTC it is a stall.
 Optimizer (every 4h nominal, irregular): last run 01:26 UTC Dec 17 = PROMOTE min_spread 0.012 (val gain +25.4, CI [+2.7,+50.6], exactly 100 units; best of 20 variants; earlier 4 checks did not pass). No newer run as of 06:55.
-main (4b2fb72): imports OK; results json of run 12 present. rec/ 12 files, 2.0M, no pruning needed.
-Claude agents: Manager 3h (this pass 06:55 UTC) | Analyst last push 06:20 (change 013) | Skeptic 06:36 | Explorer 00:41 | Researcher 00:07 (pass 5, 4 specs) | Data engineer 00:55 (entry #5).
+main (4b2fb72): imports OK; offline replay of run 13 reproduces (champion +1.30 vs +1.36 in run, small diff, halting path). rec/ 13 files, 2.2M, no pruning needed.
+Claude agents: Manager 3h (this pass 09:55 UTC) | Analyst last push 06:20 (change 013) | Skeptic 06:36 | Explorer 08:40 (no new hypotheses) | Researcher 00:07 | Data engineer 00:55.
 Problems needing you: NONE.
 
 === ARMS (same feed; max 8) ===
@@ -48,6 +46,6 @@ Explore: min_spread pocket does NOT reproduce (robustness note); no forward test
 - x_crypto's apparent gain is abstention, not skill.
 
 === WHEN TO CHECK ===
-Dec 17 ~09:40 UTC (15:10 IST): job 49972995525 lands (run 13, first with min_spread champion). Next Manager pass ~09:55 UTC (15:25 IST).
+Dec 17 ~10:55 UTC (16:25 IST): confirm a new paper job is running. Next Manager pass ~12:55 UTC (18:25 IST); Analyst change 014 (run 13 pooled) expected before then.
 Next optimizer run: ~4h cadence, irregular (last 01:26 UTC Dec 17).
 In 4-7 days: does any arm hold up on new data with Skeptic CLEAR? Stop all: add file STOP to the data branch.
