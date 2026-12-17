@@ -1,5 +1,11 @@
 # Research index (newest first)
 Caveat: web access in this sandbox was limited (docs/blog/university hosts not resolvable via fetch); sources read mostly as search snippets. No profit claim here is verified for Polymarket US. Paper-only lab.
+## 2026-12-17 pass 6 (priority queue; higher = first)
+Caveat: docs.polymarket.com / oddsshopper / arxiv still not fetchable (DNS); snippets only. Nothing verified for Polymarket US.
+1. 20261217-fee-schedule-update.md - replay sensitivity theta {0.0695,0.06} x rebate {0,0.208}; secondary source says US taker 0.06, maker rebate 0.0125*p(1-p). Needs human check of US fee page.
+2. 20261217-last-trade-anchor.md - anchor_slack {0,0.01}; skip buys when last print is below our bid; judge by markout/per-$100
+3. 20261217-run-end-cutoff.md - end_cutoff_min {20,45}; isolates flatten-fee artifact; no edge claim
+Reminder: flatten-mark-diagnostic and markout-diagnostic remain ahead of all filters; rec still lacks side/sizes.
 ## 2026-12-17 pass 5 (priority queue; higher = first)
 1. 20261217-trade-burst-cap.md - max_recent_trades {15,40}; inverse of min_recent_trades (active_only is worst arm; hot markets look toxic)
 2. 20261217-spread-persistence.md - spread_persist_s {120,600}; avoid fresh/transient gaps; judge by markout
