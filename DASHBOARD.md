@@ -50,6 +50,6 @@ Explore: min_spread pocket does NOT reproduce (robustness note); no forward test
 - x_crypto's apparent gain is abstention, not skill.
 
 === WHEN TO CHECK ===
-Next Manager pass ~18:55 UTC Dec 18 (00:25 IST Dec 19); run 19 expected ~20:40 UTC (02:10 IST). Champion 48h forward mark 01:26 UTC Dec 19 (06:56 IST): section 8 decision then.
+Next Manager pass ~21:55 UTC Dec 18 (03:25 IST Dec 19); run 19 expected ~20:40 UTC (02:10 IST). Champion 48h forward mark 01:26 UTC Dec 19 (06:56 IST): section 8 decision then.
 Next optimizer run: ~4h cadence, irregular (last 15:05 UTC; next ~19:00-21:00 UTC).
 In 4-7 days: does any arm hold up on new data with Skeptic CLEAR? Stop all: add file STOP to the data branch.
