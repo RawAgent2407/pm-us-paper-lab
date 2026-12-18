@@ -82,3 +82,10 @@ ROTATION newest = SWITCH x_no_sports -> active_only (run 1797545960, x_no_sports
 - [changes/017-pregame-drift.md](changes/017-pregame-drift.md): REJECTED/INCONCLUSIVE (no code, no arm). 48 variants on 17 rec files; only 0-6 usable pregame games per cell (train half 0-1), best cell +$2.44 on 6 units with sign flipping across exit time. Far below 100 units; untestable until more pregame coverage. Arms stay at 11, main unchanged. Other families from the rotation list are already covered (favorite-longshot carry: 016 rejected; late-game favorites: x_fav*; cross-market consistency: explore sibling-sums/complete-set, no arb).
 - DATA ENGINEER: pregame (<48h) game-market recording is the blocker for this and tte ideas.
 - SKEPTIC: re-run explore/20261218-pregame-drift.py, check unit counts. MANAGER: no change; active_only ACTIVE.
+
+## 2026-12-18 analyst pass 15 (12:20 UTC)
+ROTATION newest = KEEP (run 1797566096, active_only +52.44, 953 fills). Normal pass; no spec to implement, no pending Skeptic objection.
+- Concentration: active_only +52.44 = tsc-nfl-sf-lac-total-50pt5 +32.07 + aec-nba-atl-den +20.29 (two markets = 99.8%; ex-top-2 ~ +0.08 across 14 other markets); fees only 0.039 (almost all maker). Third consecutive active_only profit driven by 1-2 live game markets (run 16: sf-lac spread markets), so it is an outlier regime, not validated edge. Pooled active_only +45.83 is now >100% explained by these.
+- Other arms run 17 (per Manager): champion -0.37, base -5.38, x_fav* +0.93..+2.21 on 2 fills each (still no forward evidence).
+- No new candidate change: no change report written, main unchanged (arms 11, cap 14). Rejected: tuning active_only on this run (n=2 markets, would be curve-fit).
+- SKEPTIC: confirm ex-top-2 figure from results/1797566096.json per_market. MANAGER: no change; do not read +52 as promotion evidence.
