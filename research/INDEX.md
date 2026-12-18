@@ -1,4 +1,11 @@
 # Research index (newest first)
+## 2026-12-18 pass 8 (priority queue; higher = first). Focus: validity and entry quality of fav mode
+Caveat: arxiv.org / docs.polymarket.* not fetchable (DNS); sources are search snippets. Nothing verified for Polymarket US. New in this pass: Moshrefi (arXiv 2607.14430) on step-like calibration in final 10 min of sports markets; Polymarket UMA dispute/reversal precedent (global venue, not US).
+1. 20261218-fav-redeem-proxy-audit.md - reporting only: does bid>=0.98 later reverse? stricter redeem rule; run BEFORE trusting fav +18
+2. 20261218-fav-entry-confirm.md - fav_confirm_s {15,45,120}, fav_max_spread {0.04,0.02}; entry-price quality, judge paired per game
+3. 20261218-fav-min-elapsed.md - calibration by minutes since start (diagnostic), then fav_min_elapsed_min {30,60,90}; sign unknown
+4. 20261218-fav-stop-loss.md - fav_stop {0.15,0.25,0.35}; likely null, needs >=3 losing games to say anything
+Earlier pass-7 queue below still applies (fav-calibration-diagnostic next after #1).
 ## 2026-12-18 pass 7 (priority queue; higher = first). Focus: fav mode (the only arm family not gross-negative)
 Caveat: docs.polymarket.com and arxiv.org still DNS-blocked (need allowing in session network settings); sources are search snippets. Nothing verified for Polymarket US. Note contrary evidence: reverse favourite bias in EPL markets (Angelini et al).
 1. 20261218-fav-calibration-diagnostic.md - win rate vs entry price by bucket, exact intervals, events needed (~380 to see +3c); reporting only; do BEFORE promoting any fav arm
