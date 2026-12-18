@@ -41,26 +41,34 @@
    "pnl": 52.4384,
    "fills": 953,
    "action": "KEEP (made $52.44)"
+  },
+  {
+   "run_id": 1797586228,
+   "t": "2026-12-18 15:05 UTC",
+   "active": "active_only",
+   "pnl": -5.0283,
+   "fills": 64,
+   "action": "KEEP (lost $-5.03 this run, but last 3 runs still $+54.08)"
   }
  ],
  "pooled": {
-  "active_only": 45.827,
+  "active_only": 40.798,
   "x_fav80": 3.119,
   "x_fav85": 1.337,
   "x_fav90": 0.213,
   "x_boring": -1.935,
-  "x_crypto": -2.576,
   "x_swing_fade": -3.359,
   "x_fillcap": -3.6,
   "x_poscap": -3.6,
+  "x_crypto": -4.291,
   "x_swing_mom": -5.287,
   "x_livefix": -8.278,
-  "no_live_active": -13.835,
-  "champion": -20.265,
-  "x_no_sports": -22.63,
-  "x_band": -33.535,
-  "no_live": -36.918,
-  "base": -86.801
+  "no_live_active": -15.391,
+  "champion": -20.46,
+  "x_no_sports": -33.752,
+  "x_band": -38.311,
+  "no_live": -41.983,
+  "base": -100.33
  },
- "updated": "2026-12-18 09:30 UTC"
+ "updated": "2026-12-18 15:05 UTC"
 }

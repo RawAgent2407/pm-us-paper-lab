@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:30:05Z",
+ "updated": "2026-12-18T15:05:35Z",
  "paper_only": true,
  "runs": [
   {
@@ -3503,6 +3503,265 @@
        0.435
       ]
      ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.9
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1797586228,
+   "tag": "ci-50266763637",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 1663,
+   "arms": {
+    "base": {
+     "pnl": -13.5287,
+     "fees": 5.5546,
+     "fills": 108,
+     "volume": 184.62,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 148,
+     "top_markets": [
+      [
+       "apdc-nvda-board-departure-2027-06-30",
+       -2.5
+      ],
+      [
+       "snapc-ussnap-40m-2027-12-31-gte40m",
+       -1.661
+      ],
+      [
+       "tec-nfl-dpoy-2027-02-11-w-frewar",
+       -1.024
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -5.0647,
+     "fees": 1.6782,
+     "fills": 27,
+     "volume": 59.85,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 46,
+     "top_markets": [
+      [
+       "tec-nfl-dpoy-2027-02-11-w-frewar",
+       -1.024
+      ],
+      [
+       "tec-cfb-champ-2027-01-25-w-tex",
+       -0.818
+      ],
+      [
+       "apdc-trumpadmin-2026-howlut",
+       -0.776
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": -5.0283,
+     "fees": 1.4516,
+     "fills": 64,
+     "volume": 90.26,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 15,
+     "top_markets": [
+      [
+       "snapc-ussnap-40m-2027-12-31-gte40m",
+       -3.72
+      ],
+      [
+       "tec-nba-mvp-2027-05-17-w-lukdon",
+       -0.543
+      ],
+      [
+       "opdc-trump-resig-2027-12-31",
+       -0.372
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": -1.556,
+     "fees": 0.8638,
+     "fills": 28,
+     "volume": 35.86,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 13,
+     "top_markets": [
+      [
+       "tec-nba-mvp-2027-05-17-w-lukdon",
+       -0.543
+      ],
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       -0.521
+      ],
+      [
+       "opdc-trump-resig-2027-12-31",
+       -0.372
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": -0.1951,
+     "fees": 0.2038,
+     "fills": 11,
+     "volume": 3.52,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 19,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-google",
+       -0.16
+      ],
+      [
+       "tec-nba-mvp-2027-05-17-w-lukdon",
+       -0.022
+      ],
+      [
+       "tec-nfl-dpoy-2027-02-11-w-frewar",
+       -0.012
+      ]
+     ],
+     "params": {
+      "min_spread": 0.012,
+      "skip_live": true
+     }
+    },
+    "x_no_sports": {
+     "pnl": -11.1211,
+     "fees": 3.2016,
+     "fills": 28,
+     "volume": 86.04,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 43,
+     "top_markets": [
+      [
+       "snapc-ussnap-40m-2027-12-31-gte40m",
+       -4.232
+      ],
+      [
+       "apdc-nvda-board-departure-2027-06-30",
+       -2.5
+      ],
+      [
+       "opdc-trump-resig-2027-12-31",
+       -1.142
+      ]
+     ],
+     "params": {
+      "skip_cats": [
+       "sports"
+      ]
+     }
+    },
+    "x_crypto": {
+     "pnl": -1.715,
+     "fees": 0.467,
+     "fills": 5,
+     "volume": 12.45,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [
+      [
+       "cpc-btc-hitprice-low-yr-12-31-2026-40k",
+       -1.715
+      ]
+     ],
+     "params": {
+      "only_cats": [
+       "crypto"
+      ]
+     }
+    },
+    "x_band": {
+     "pnl": -4.7759,
+     "fees": 1.6199,
+     "fills": 20,
+     "volume": 38.64,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 35,
+     "top_markets": [
+      [
+       "opdc-trump-resig-2027-12-31",
+       -2.052
+      ],
+      [
+       "tec-nfl-dpoy-2027-02-11-w-frewar",
+       -1.024
+      ],
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       -0.729
+      ]
+     ],
+     "params": {
+      "min_bid": 0.15,
+      "max_bid": 0.85,
+      "skip_live": true
+     }
+    },
+    "x_fav80": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav"
+     }
+    },
+    "x_fav85": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.85
+     }
+    },
+    "x_fav90": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
      "params": {
       "max_daily_loss_usd": 15.0,
       "mode": "fav",
