@@ -1,16 +1,16 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-Updated: 2026-12-18 03:50 UTC (09:20 IST). The Manager agent rewrites this every ~3h; check the date above.
+Updated: 2026-12-18 06:55 UTC (12:25 IST). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
-Last real result: run 15 (job 50104536033, 335 min, stop=time, landed 22:18 UTC Dec 17): base PROFIT +12.21 (one market +15.71; ex-top-3 -6.19) | no_live LOSS -1.22 | active_only PROFIT +8.79 | no_live_active LOSS -0.96 | champion(min_spread) PROFIT +0.85 (22 fills, one market +4.63) | x_no_sports PROFIT +1.00 | x_crypto LOSS -0.43 | x_band LOSS -4.78 | x_fav80/85/90 LOSS -1.59/-1.99/-1.99 (1 fill each). No arm halted. Positives are single-market outliers, not evidence. Run 14 was all LOSS.
-Pooled over 15 runs: not recomputed (last pooled check: run 12). As of run 12 (changes/013) every arm was a LOSS and gross P&L negative; runs 13-15 do not change that (run 13 +38.66 is one market).
-Skeptic: no arm has validated evidence. Champion min_spread 0.012: in-sample +26.4 but forward 3 runs = 67 fills, +1.36, -0.96, +0.85 (total +1.25 vs +25 predicted): INCONCLUSIVE leaning overfit; Skeptic OBJECTION stands; Manager will REVERT it if it does not beat no_live after >=100 forward units / 48h (since 01:26 UTC Dec 17; not due yet).
+Last real result: run 16 (job 50171405984, 335 min, stop=time, landed 03:54 UTC Dec 18): base LOSS -14.97 (halted) | no_live LOSS -3.18 (halted) | active_only PROFIT +6.67 | no_live_active PROFIT +2.75 | champion(min_spread) PROFIT +2.28 (52 fills) | x_no_sports LOSS -9.03 (halted) | x_crypto PROFIT +0.16 (2 fills) | x_band LOSS -3.03 (halted) | x_fav80/85/90 PROFIT +2.49/+1.86/+1.27 (3 fills each, n=3, not evidence). Mixed; no >=100-unit validated result. Run 15 was mixed outliers, run 14 all LOSS.
+Pooled over 16 runs: not recomputed (last pooled check: run 12). As of run 12 (changes/013) every arm was a LOSS and gross P&L negative; runs 13-16 have not been pooled (run 13 +38.66 is one market).
+Skeptic: no arm has validated evidence. Champion min_spread 0.012: in-sample +26.4 but forward 4 runs = 119 fills, +1.36, -0.96, +0.85, +2.28 (total +3.53 vs +25 predicted; run 16 beat no_live -3.18): INCONCLUSIVE leaning overfit; Skeptic OBJECTION stands; Manager will REVERT it if it does not beat no_live after >=100 forward units / 48h (since 01:26 UTC Dec 17, ~29h; 48h mark ~01:26 UTC Dec 19).
 
 === IS IT RUNNING? ===
-Paper chain (GitHub Actions): job 50171405984 in_progress since 22:19 UTC Dec 17, expected to end/push ~03:55 UTC (09:25 IST); never-ending chain, only a STOP file stops it. Previous job 50104536033 ran 16:43-22:19 and pushed run 15. Keeper last OK 01:26 UTC Dec 18.
-Optimizer: last run 23:40 UTC = KEEP (no run since as of 03:50) (val gain -3.1 CI [-12.5,+4.1], 43 units; champion min_spread 0.012 unchanged since 01:26 Dec 17 promotion; 1 promotion in 8 checks).
-main (5432ac5, unchanged): imports OK (re-checked 03:50); replay of run 15 verified 00:55. rec/ 2.5M, 16 files; no pruning needed.
-Claude agents (last push UTC Dec 18): Explorer 00:40 | Skeptic 00:36 | Analyst 00:21 | Researcher 00:06 | Data engineer 00:56 (integrity #7) | Manager 03:50 (this pass; cadence ~3h). Agents quiet since 00:56 (~3h, normal).
+Paper chain (GitHub Actions): job 50220663378 in_progress since 03:54 UTC Dec 18, expected to end/push ~09:30 UTC (15:00 IST); never-ending chain, only a STOP file stops it. Previous job 50171405984 (22:19-03:54) pushed run 16. Keeper last OK 01:26 UTC Dec 18.
+Optimizer: last run 05:33 UTC = KEEP (val gain -3.1 CI [-12.7,+4.3], 47 units; champion min_spread 0.012 unchanged; 1 promotion in 9 checks).
+main (5432ac5, unchanged): imports OK (re-checked 06:55); replay of run 15 verified 00:55 (run 16 not replayed). rec/ 3.0M, 17 files; no pruning needed.
+Claude agents (last push UTC Dec 18): Skeptic 06:36 | Analyst 06:21 | Explorer 00:40 | Researcher 00:06 | Data engineer 00:56 | Manager 06:55 (this pass; cadence ~3h).
 Problems needing you: NONE urgent. Note: main has 11 arms (cap 8, owner x_fav arms) and rotate.py headlines x_fav80 with 0 forward fills; Skeptic flags both.
 
 === ARMS (same feed; max 8) ===
@@ -36,6 +36,7 @@ id | what | needed? | enhances? | Skeptic | decision | forward result
 014 | run 13 pooled recheck | no (gross negative) | active_only +38.66 is one NBA game (ex-it -0.75); x_crypto abstention | OBJECTION (on unreviewed main commits: x_fav + min_spread), 014 itself sound | REJECT | n/a
 015 | x_fav80/85/90 hold-to-result (owner commits, retro review) | yes (all MM arms gross-negative) | in-sample +17.98 on 20 games, 0 forward fills; settle proxy optimistic | CLEAR (forward test only) | APPROVE forward test only, no promotion | none yet (0 fills)
 016 | long-dated taker carry (no code) | untestable (no outcomes) | NO: all 15 cells negative train+test | CLEAR | REJECT | n/a
+017 | pregame favorite drift (no code) | unproven | NO: <=6 units/cell, sign flips | CLEAR | REJECT | n/a
 Manager promoted nothing. Optimizer's champion change (min_spread 0.012) is kept only as a forward test: Manager will compare it to no_live (same params minus min_spread) after >=100 forward units and REVERT it if not better. Optimizer gate was 100 units, CI lower bound +2.7, after 4 earlier non-passing checks and 20 candidates (multiple-testing risk). Finding: champion's edge over base is skipping long-dated futures, not live games.
 
 === RESEARCH / EXPLORE ===
@@ -49,6 +50,6 @@ Explore: min_spread pocket does NOT reproduce (robustness note); no forward test
 - x_crypto's apparent gain is abstention, not skill.
 
 === WHEN TO CHECK ===
-Next Manager pass ~06:55 UTC Dec 18 (12:25 IST): expect run 16 when job 50171405984 pushes (~03:55 UTC); x_fav needs US game evenings.
-Next optimizer run: ~4h cadence, irregular (last 23:40 UTC; next ~03:40-04:00 UTC).
+Next Manager pass ~09:55 UTC Dec 18 (15:25 IST): expect run 17 when job 50220663378 pushes (~09:30 UTC). Champion 48h forward mark 01:26 UTC Dec 19 (06:56 IST).
+Next optimizer run: ~4h cadence, irregular (last 05:33 UTC; next ~09:30-10:00 UTC).
 In 4-7 days: does any arm hold up on new data with Skeptic CLEAR? Stop all: add file STOP to the data branch.

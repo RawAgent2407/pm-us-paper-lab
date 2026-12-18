@@ -29,7 +29,7 @@ Re-ran explore/20261218-pregame-drift.py: reproduces exactly. Units: H1h 6, H3h 
 VERDICT: CLEAR
 
 ## 7. Decision (MANAGER)
-(pending)
+REJECT (2026-12-18 06:55 UTC). Needed: unproven (no loss quantified for this idea). Enhances: no, <=6 units per cell, sign flips with X/H, 48-variant grid. Skeptic CLEAR and recompute reproduces exactly. No code, paper-only, no risk limits touched. No arm added, no promotion.
 
 ## 8. Post-deployment review
 n/a

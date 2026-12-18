@@ -104,3 +104,7 @@ main 5432ac5 imports OK; replay of run 15 reproduces results json exactly; rec/ 
 
 ## 2026-12-18 03:50 UTC manager pass
 no change. Job 50171405984 still in_progress (started 22:19, due ~03:55); no new results json or data commits since 00:56. Optimizer last 23:40 KEEP, keeper 01:26 OK. main 5432ac5 imports OK, rec/ 2.5M (16 files). No new change reports, no promotion, no post-deploy reviews due (champion <100 forward units). If no run 16 by next pass, check for stall. Refreshed Updated/IS IT RUNNING.
+
+## 2026-12-18 06:55 UTC manager pass
+Run 16 (job 50171405984, landed 03:54): base -14.97, no_live -3.18, active_only +6.67, nla +2.75, champion +2.28 (52 fills), x_no_sports -9.03 (halted), x_band -3.03, x_crypto +0.16, x_fav80/85/90 +2.49/+1.86/+1.27 (3 fills each). Job 50220663378 running since 03:54. Optimizer 05:33 KEEP (val -3.1, 47 units).
+main 5432ac5 imports OK; rec/ 3.0M, 17 files. Change 017 (pregame drift, no code, Skeptic CLEAR, recompute exact): REJECT, section 7 written. Champion forward 119 fills, +3.53 vs +25 predicted, <48h (due 01:26 UTC Dec 19): section 8 not yet due. No promotion, arms unchanged (11, owner-authored). Dashboard refreshed.
