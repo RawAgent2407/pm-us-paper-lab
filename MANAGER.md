@@ -97,3 +97,7 @@ main 5432ac5 imports OK, replay of run 13 works (x_fav80 +1.52/2 games); rec/ 2.
 
 ## 2026-12-17 21:50 UTC manager pass
 no change. Job 50104536033 still in_progress (since 16:43, ~5h; chain job length ~5.5h); no new results json or data commits since 18:55. Optimizer last 17:57 and keeper last 17:11 (none listed since; watch next pass, if job ends without a push investigate stall). main 5432ac5 imports OK, rec/ 2.4M. No new reports, no promotion, no post-deploy reviews due. Refreshed Updated/IS IT RUNNING.
+
+## 2026-12-18 00:55 UTC manager pass
+Run 15 (job 50104536033, 335 min, landed 22:18) : base +12.21 (one market +15.71, ex-top-3 -6.19), no_live -1.22, active_only +8.79, nla -0.96, champion +0.85 (22 fills, howlut +4.63), x_no_sports +1.00, x_crypto -0.43, x_band -4.78, x_fav80/85/90 1 fill each (-1.59/-1.99/-1.99). Outlier-driven positives, not evidence. Job 50171405984 running since 22:19 (ends ~03:55). Optimizer 23:40 KEEP (val -3.1, 43 units).
+main 5432ac5 imports OK; replay of run 15 reproduces results json exactly; rec/ 2.5M, 16 files. Change 016 (long-dated carry, no code, Skeptic CLEAR, recompute exact): REJECT, section 7 written. No promotion, no retirements; champion forward (3 runs, 67 fills, +1.25 total vs +25 predicted) still <100 and <48h, section 8 not due. Dashboard refreshed.

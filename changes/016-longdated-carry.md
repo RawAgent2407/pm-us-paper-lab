@@ -38,7 +38,7 @@ Reviewed 2026-12-18 ~01:00 UTC.
 VERDICT: CLEAR
 
 ## 7. Decision (MANAGER)
-(pending)
+REJECT (2026-12-18 00:55 UTC). (a) Problem real but idea untestable: no resolution outcomes in 3.5 days. (b) Enhances: no, all 15 cells negative on train and test; Skeptic's spread<=0.03 filter still negative. (c) Skeptic CLEAR and recomputation matches author exactly. (d) No code, no arm, no risk limits touched. 'Rejected' = cost-dominated over 3 days, bias itself untested; revisit only if resolution outcomes become available.
 
 ## 8. Post-deployment review
 n/a
