@@ -48,3 +48,11 @@
 - Size: rec 2.2MB, results 3.8MB; OK, no pruning. Results: 13 json parse, per_market present, stop='time' in all (no crashes).
 - Speed: optimizer.py replay of all 14 files on a copy: 5.2 s. Output: KEEP skip_live+min_spread 0.012+max_bid 0.7; val gain -5.9, CI [-14.7,+0.2] over 28 units (previous entry's PROMOTE (+25.4, 100 units) no longer reproduced - signal unstable).
 ### Requests (for ANALYST) - unchanged: items 1-5 from entries #1/#2 (event start/category/resolution time in meta; book depth w/ sizes; trade side; Fri-Sun/other hours; event id / per-market trade-share cap). New: 6) recorder should write gzip with periodic flush/close per file so the active file is never truncated, and log restarts (74-min outage 12-17).
+
+## 2026-12-18 entry #7 (00:55 UTC)
+- Integrity: 16 rec files (2.5MB); 15 readable end to end, none <=200B, no trades-without-book. New: 1797505676 (book 15476/trade 2405) and 1797525828 (4789/6555). 1797504921 stays TRUNCATED (EOF, 8.7KB, all lines parse; recorder died mid-write, not live) - kept.
+- STALL: 1797505676 has a 2377s (~40 min) in-file gap (12-17 ~11:07-16:43 span) = recorder alive but silent; all other gaps <=139s.
+- Coverage: Mon 12-14 13:23 -> Thu 12-17 22:18 UTC (~3.4 days; Mon-Thu only). Newest data ends 22:18 UTC: NO data for ~2.6h before this pass (recorder possibly down again). Top-3 trade share still bursty (93% in 1797480401, 19-31% in newest).
+- Size: rec 2.5MB, results 4.5MB; OK, no pruning. Results: 15 json parse, per_market present, stop='time' in all (no crashes).
+- Speed: optimizer.py replay of 16 files on a copy: 5.7 s. Output: KEEP skip_live+min_spread 0.012+max_bid 0.7; val gain -3.1, CI [-12.5,+4.1] over 43 units (no promote).
+### Requests (for ANALYST) - unchanged: items 1-6 from entries #1-#6 (event start/category/resolution time in meta; book depth w/ sizes; trade side; Fri-Sun/other hours; event id / trade-share cap; gzip periodic flush + restart/stall logging). Item 6 now evidenced twice (truncated file + 40-min silent stall + ongoing outage).
