@@ -115,3 +115,7 @@ main 5432ac5 imports OK; replay of run 17 reproduces results exactly; rec/ 3.2M,
 
 ## 2026-12-18 12:55 UTC manager pass
 no change. Job 50266763637 still in_progress (since 09:30, due ~15:05); no new results json since run 17, no new change reports, optimizer last 05:33 KEEP, keeper 08:04 OK. main 5432ac5 imports OK; rec/ 3.2M. No promotion; champion section 8 due at 48h mark (01:26 UTC Dec 19). Refreshed Updated/IS IT RUNNING.
+
+## 2026-12-18 15:55 UTC manager pass
+Run 18 (job 50266763637, landed 15:05): all LOSS: base -13.53 (halted), no_live -5.06, active_only -5.03, nla -1.56, champion -0.20 (11 fills), x_no_sports -11.12 (halted), x_crypto -1.72, x_band -4.78, x_fav80/85/90 no trades. New job 50322492139 since 15:05. Optimizer 15:05 KEEP (val -3.2, 57 units).
+main 5432ac5 imports OK; rec/ 3.2M, 19 files. No new change reports, no promotion, arms unchanged (11, owner-authored). Champion forward 167 fills, +2.97 vs +25 predicted but beats no_live (-18.6); section 8 decision at 48h mark 01:26 UTC Dec 19. Dashboard refreshed.
