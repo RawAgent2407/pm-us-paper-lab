@@ -33,26 +33,34 @@
    "pnl": -9.0308,
    "fills": 101,
    "action": "SWITCH -> active_only (lost $-9.03; last 3 runs $-8.51; active_only last 6 runs $+44.20, median run $+2.51)"
+  },
+  {
+   "run_id": 1797566096,
+   "t": "2026-12-18 09:30 UTC",
+   "active": "active_only",
+   "pnl": 52.4384,
+   "fills": 953,
+   "action": "KEEP (made $52.44)"
   }
  ],
  "pooled": {
-  "x_fav80": 0.905,
-  "x_fav85": -0.131,
-  "x_fav90": -0.714,
+  "active_only": 45.827,
+  "x_fav80": 3.119,
+  "x_fav85": 1.337,
+  "x_fav90": 0.213,
   "x_boring": -1.935,
   "x_crypto": -2.576,
   "x_swing_fade": -3.359,
   "x_fillcap": -3.6,
   "x_poscap": -3.6,
   "x_swing_mom": -5.287,
-  "active_only": -6.612,
   "x_livefix": -8.278,
-  "no_live_active": -12.878,
-  "champion": -19.896,
-  "x_no_sports": -20.171,
-  "x_band": -31.193,
-  "no_live": -34.351,
-  "base": -81.419
+  "no_live_active": -13.835,
+  "champion": -20.265,
+  "x_no_sports": -22.63,
+  "x_band": -33.535,
+  "no_live": -36.918,
+  "base": -86.801
  },
- "updated": "2026-12-18 03:54 UTC"
+ "updated": "2026-12-18 09:30 UTC"
 }

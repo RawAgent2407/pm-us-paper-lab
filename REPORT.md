@@ -1,17 +1,17 @@
 # Paper lab report
 
-runs=16  total_minutes=5035 (~83.9 h)  trades_seen=201014  price-convention in/inverted=199600/37
+runs=17  total_minutes=5370 (~89.5 h)  trades_seen=217393  price-convention in/inverted=215448/39
 
-stops: {'time': 16} 
+stops: {'time': 17} 
 
 | arm | fills | volume $ | P&L $ | P&L per $100 vol | 90% CI of P&L | vs base (paired) | verdict | halted runs |
 |---|---|---|---|---|---|---|---|---|
-| base | 3218 | 6434 | -81.420 | -1.27 | [-111.17, -46.95] | - | - | 3 |
-| no_live | 1015 | 1470 | -34.352 | -2.34 | [-48.23, -19.98] | +47.068 [+11.844, +77.463] | BETTER | 2 |
-| active_only | 5956 | 17860 | -6.612 | -0.04 | [-71.54, +78.72] | +74.808 [+10.966, +152.225] | BETTER | 5 |
-| no_live_active | 863 | 1386 | -12.878 | -0.93 | [-38.67, +13.32] | +68.542 [+25.464, +109.110] | BETTER | 2 |
+| base | 3379 | 6791 | -86.803 | -1.28 | [-116.67, -52.31] | - | - | 3 |
+| no_live | 1087 | 1585 | -36.919 | -2.33 | [-51.11, -22.20] | +49.883 [+15.396, +80.126] | BETTER | 2 |
+| active_only | 6909 | 21526 | +45.827 | +0.21 | [-42.95, +149.78] | +132.629 [+50.522, +230.923] | BETTER | 5 |
+| no_live_active | 919 | 1437 | -13.835 | -0.96 | [-40.28, +12.53] | +72.968 [+30.043, +113.648] | BETTER | 2 |
 
-units (run x market with activity) = 750. 
+units (run x market with activity) = 813. 
 
 Worst markets for the best-total arm:
   asc-cfb-kenest-tulsa-2026-12-15-pos-4pt5: -11.557
