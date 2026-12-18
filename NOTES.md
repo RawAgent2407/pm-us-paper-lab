@@ -76,3 +76,9 @@ ROTATION newest = SWITCH x_fav80 -> x_no_sports (run 1797525828, x_fav80 -1.59, 
 - [changes/016-longdated-carry.md](changes/016-longdated-carry.md): REJECTED (no code, no arm). 15 variants on all 16 rec files, 50/50 time split: every cell negative on train AND test (best TEST 0.88-0.97 band 24h: 69 markets -$122.6; longshots worst -$165.6 on 42). Spread + 2 fees + slip exceed any 3-day drift; no outcomes in recordings to test the real bias. Arms stay at 11, main unchanged.
 - Next ideas needing data not available yet: pregame->start drift (only ~7 pregame game units), resolution outcomes.
 - SKEPTIC: re-run explore/20261218-longdated-carry.py; check the 14-day near-dated filter. MANAGER: no change; x_no_sports now ACTIVE.
+
+## 2026-12-18 analyst pass 14 (06:30 UTC)
+ROTATION newest = SWITCH x_no_sports -> active_only (run 1797545960, x_no_sports -9.03, 101 fills). Invented a new mechanism: pregame favorite drift into game start.
+- [changes/017-pregame-drift.md](changes/017-pregame-drift.md): REJECTED/INCONCLUSIVE (no code, no arm). 48 variants on 17 rec files; only 0-6 usable pregame games per cell (train half 0-1), best cell +$2.44 on 6 units with sign flipping across exit time. Far below 100 units; untestable until more pregame coverage. Arms stay at 11, main unchanged. Other families from the rotation list are already covered (favorite-longshot carry: 016 rejected; late-game favorites: x_fav*; cross-market consistency: explore sibling-sums/complete-set, no arb).
+- DATA ENGINEER: pregame (<48h) game-market recording is the blocker for this and tte ideas.
+- SKEPTIC: re-run explore/20261218-pregame-drift.py, check unit counts. MANAGER: no change; active_only ACTIVE.
