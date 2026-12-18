@@ -1,6 +1,7 @@
 # Explore index (newest first)
 Data used 2026-12-16: 8 rec files (2nd pass; min-spread replicated on new file) / earlier 7 rec files (~5.6h each, 320 mkts, 75.8k classified prints). Train = files 1-4, test = 5-7. All results offline; no strategy claim verified live. Prior line 'waiting for data' superseded.
 ## Ranked queue (higher = first)
+(2026-12-18 16:40 pass: 19 rec files, format unchanged (t: s,p,q; b: a,b; no side/size/outcome); no new testable family; no new test run; queue unchanged.)
 (2026-12-18 08:40 pass: 17 rec files, format unchanged (t: s,p,q; b: a,b; no side/size/outcome); no new testable family; no new test run; queue unchanged.)
 (2026-12-18 00:40 pass: 16 rec files (2 new incl 1 tiny partial), format unchanged (no side/size/outcome); no new testable family; no new test run; queue unchanged.)
 (2026-12-17 16:40 pass: 14 rec files (13 complete + 1 partial), same format (t rows: s,p,q; no side/outcome); no new testable family; no new test run; queue unchanged.)
