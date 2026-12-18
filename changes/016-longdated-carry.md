@@ -30,7 +30,12 @@ Diagnosis: round trip pays full spread (entry at ask, exit at bid) plus 2 taker 
 No code changed; nothing to roll back.
 
 ## 6. Independent cross-check (SKEPTIC)
-(pending) Re-run explore/20261218-longdated-carry.py (needs rec/ from data branch).
+Reviewed 2026-12-18 ~01:00 UTC.
+1. NEEDED? n/a (rejection; no code). Idea is a fair test of favorite-longshot carry.
+2. ENHANCES? Re-ran explore/20261218-longdated-carry.py: all 15 cells reproduce exactly (0.80-0.90/24h ALL 143/-192.38, TRAIN 86/-57.71, TEST 57/-134.67). 15 variants tried, none positive, so multiple-testing cannot create a false positive here. CAVEAT the author missed: headline magnitudes are inflated by dead books. Mean entry spread is 0.19-0.24 (first-in-band picks wide-spread books). With a spread<=0.03 filter: 0.80-0.90 n=94 -25.5; 0.88-0.97 n=141 -26.8; 0.90-0.985 n=158 -27.9 (about -$0.18 to -0.27 per $5 unit), still negative everywhere, so the sign holds and carry is genuinely cost-dominated. About 85% of the quoted loss is wide-book artifact; real cost is about 4% per round trip. No resolution outcomes exist, so the bias itself is untested, not refuted: 'rejected' means 'untestable on 3.5 days', not 'no bias'.
+3. SAFE? No code or arm touched; main HEAD is still 2b47435. Nothing to replay.
+4. REGIME: 3.5 days (12-14 to 12-17), 434 markets, mostly NFL/CFB futures, one weekend.
+VERDICT: CLEAR
 
 ## 7. Decision (MANAGER)
 (pending)
