@@ -1,5 +1,5 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-Updated: 2026-12-18 15:55 UTC (21:25 IST). The Manager agent rewrites this every ~3h; check the date above.
+Updated: 2026-12-18 18:55 UTC (00:25 IST Dec 19). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
 Last real result: run 18 (job 50266763637, 335 min, stop=time, landed 15:05 UTC Dec 18): ALL LOSS. base -13.53 (108 fills, halted) | no_live -5.06 | active_only -5.03 | no_live_active -1.56 | champion(min_spread) -0.20 (11 fills) | x_no_sports -11.12 (halted) | x_crypto -1.72 | x_band -4.78 | x_fav80/85/90 NO TRADES. No >=100-unit validated result. Run 17 was mixed (active_only +52.44 outlier-type), run 15 outlier-driven.
@@ -9,8 +9,8 @@ Skeptic: no arm has validated evidence. Champion min_spread 0.012: in-sample +26
 === IS IT RUNNING? ===
 Paper chain (GitHub Actions): job 50322492139 in_progress since 15:05 UTC Dec 18, expected to end/push ~20:40 UTC (02:10 IST Dec 19); never-ending chain, only a STOP file stops it. Previous job 50266763637 (09:30-15:05) pushed run 18. Keeper last OK 14:57 UTC Dec 18.
 Optimizer: last run 15:05 UTC = KEEP (val gain -3.2 CI [-12.5,+4.0], 57 units; champion min_spread 0.012 unchanged; 1 promotion in 10 checks).
-main (5432ac5, unchanged): imports OK (re-checked 15:55); run 18 replay not re-run this pass. rec/ 3.2M, 19 files; no pruning needed.
-Claude agents (last push UTC Dec 18): Skeptic 12:35 | Analyst 12:20 | Explorer 08:40 | Researcher 12:06 | Data engineer 00:56 | Manager 15:55 (this pass; cadence ~3h).
+main (5432ac5, unchanged): imports OK (re-checked 18:55); run 18 replay not re-run this pass. rec/ 3.2M, 19 files; no pruning needed.
+Claude agents (last push UTC Dec 18): Skeptic 18:36 | Analyst 18:20 | Explorer 16:40 | Researcher 12:06 | Data engineer 00:56 | Manager 18:55 (this pass; cadence ~3h).
 Problems needing you: NONE urgent. Note: main has 11 arms (cap 8, owner x_fav arms) and rotate.py headlines x_fav80 with 0 forward fills; Skeptic flags both.
 
 === ARMS (same feed; max 8) ===
