@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:18:55Z",
+ "updated": "2026-12-18T03:54:30Z",
  "paper_only": true,
  "runs": [
   {
@@ -2922,6 +2922,304 @@
       [
        "aec-atp-gonvil-sanfue-2026-12-17#NO",
        -1.986
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.9
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1797545960,
+   "tag": "ci-50171405984",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 40112,
+   "arms": {
+    "base": {
+     "pnl": -14.9732,
+     "fees": 6.4101,
+     "fills": 214,
+     "volume": 384.92,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 148,
+     "top_markets": [
+      [
+       "apdc-nvda-board-departure-2027-03-31",
+       -4.323
+      ],
+      [
+       "tec-nfl-dpoy-2027-02-11-w-wiland",
+       -1.891
+      ],
+      [
+       "aimrc-code1-2026-12-31-openai",
+       -1.85
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -3.1813,
+     "fees": 2.1242,
+     "fills": 97,
+     "volume": 150.79,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 48,
+     "top_markets": [
+      [
+       "aimrc-code1-2026-12-31-openai",
+       -1.85
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-joebur",
+       0.392
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-bropur",
+       0.357
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": 6.6696,
+     "fees": 0.8694,
+     "fills": 405,
+     "volume": 935.06,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 33,
+     "top_markets": [
+      [
+       "asc-nfl-sf-lac-2026-12-17-neg-13pt5",
+       3.571
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-joebur",
+       1.556
+      ],
+      [
+       "asc-nfl-sf-lac-2026-12-17-neg-10pt5",
+       1.374
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": 2.7513,
+     "fees": 0.862,
+     "fills": 109,
+     "volume": 205.03,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 22,
+     "top_markets": [
+      [
+       "tec-nfl-mvp-2027-02-11-w-joebur",
+       1.606
+      ],
+      [
+       "apdc-trumpadmin-2026-howlut",
+       -0.625
+      ],
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       0.51
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": 2.2757,
+     "fees": 0.9646,
+     "fills": 52,
+     "volume": 72.11,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 26,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       0.969
+      ],
+      [
+       "ewc-pres-arg-2027-10-24-javmil",
+       0.709
+      ],
+      [
+       "aimrc-code1-2026-12-31-anthro",
+       0.305
+      ]
+     ],
+     "params": {
+      "min_spread": 0.012,
+      "skip_live": true
+     }
+    },
+    "x_no_sports": {
+     "pnl": -9.0308,
+     "fees": 2.6841,
+     "fills": 101,
+     "volume": 261.63,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 43,
+     "top_markets": [
+      [
+       "apdc-nvda-board-departure-2027-03-31",
+       -4.323
+      ],
+      [
+       "aimrc-code1-2026-12-31-openai",
+       -1.85
+      ],
+      [
+       "snapc-ussnap-40m-2027-12-31-gte40m",
+       -0.545
+      ]
+     ],
+     "params": {
+      "skip_cats": [
+       "sports"
+      ]
+     }
+    },
+    "x_crypto": {
+     "pnl": 0.1621,
+     "fees": 0.2149,
+     "fills": 2,
+     "volume": 4.69,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [
+      [
+       "cpc-btc-hitprice-low-yr-12-31-2026-40k",
+       0.162
+      ]
+     ],
+     "params": {
+      "only_cats": [
+       "crypto"
+      ]
+     }
+    },
+    "x_band": {
+     "pnl": -3.0316,
+     "fees": 1.8176,
+     "fills": 53,
+     "volume": 114.59,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 34,
+     "top_markets": [
+      [
+       "aimrc-code1-2026-12-31-openai",
+       -1.85
+      ],
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       0.414
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-bropur",
+       0.357
+      ]
+     ],
+     "params": {
+      "min_bid": 0.15,
+      "max_bid": 0.85,
+      "skip_live": true
+     }
+    },
+    "x_fav80": {
+     "pnl": 2.4921,
+     "fees": 0.0111,
+     "fills": 3,
+     "volume": 15.0,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 3,
+     "top_markets": [
+      [
+       "aec-nba-por-ind-2026-12-17",
+       1.143
+      ],
+      [
+       "aec-nfl-sf-lac-2026-12-17",
+       1.089
+      ],
+      [
+       "aec-itfwo-luncin-annxu-2026-12-17",
+       0.26
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav"
+     }
+    },
+    "x_fav85": {
+     "pnl": 1.8551,
+     "fees": 0.0111,
+     "fills": 3,
+     "volume": 15.0,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 3,
+     "top_markets": [
+      [
+       "aec-nfl-sf-lac-2026-12-17",
+       0.798
+      ],
+      [
+       "aec-nba-por-ind-2026-12-17",
+       0.798
+      ],
+      [
+       "aec-itfwo-luncin-annxu-2026-12-17",
+       0.26
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.85
+     }
+    },
+    "x_fav90": {
+     "pnl": 1.2726,
+     "fees": 0.0111,
+     "fills": 3,
+     "volume": 15.0,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 3,
+     "top_markets": [
+      [
+       "aec-nfl-sf-lac-2026-12-17",
+       0.521
+      ],
+      [
+       "aec-nba-por-ind-2026-12-17",
+       0.492
+      ],
+      [
+       "aec-itfwo-luncin-annxu-2026-12-17",
+       0.26
       ]
      ],
      "params": {
