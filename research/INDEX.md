@@ -1,4 +1,11 @@
 # Research index (newest first)
+## 2026-12-18 pass 7 (priority queue; higher = first). Focus: fav mode (the only arm family not gross-negative)
+Caveat: docs.polymarket.com and arxiv.org still DNS-blocked (need allowing in session network settings); sources are search snippets. Nothing verified for Polymarket US. Note contrary evidence: reverse favourite bias in EPL markets (Angelini et al).
+1. 20261218-fav-calibration-diagnostic.md - win rate vs entry price by bucket, exact intervals, events needed (~380 to see +3c); reporting only; do BEFORE promoting any fav arm
+2. 20261218-fav-horizon-window.md - fav_max_days_to_event {1,3,30}, fav_min_lead_min {0,30,120}; P&L per dollar-day
+3. 20261218-fav-bid-depth.md - fav_bid_depth_ticks {0,2,5}; entry price is the lever when holding to resolution
+4. 20261218-fav-event-cap.md - fav_max_event_usd {5,10}; correlated legs, risk control only
+5. 20261218-complete-set-group-sum.md - exhaustive-group sum(ask) diagnostic; likely empty, rules out arbitrage
 Caveat: web access in this sandbox was limited (docs/blog/university hosts not resolvable via fetch); sources read mostly as search snippets. No profit claim here is verified for Polymarket US. Paper-only lab.
 ## 2026-12-17 pass 6 (priority queue; higher = first)
 Caveat: docs.polymarket.com / oddsshopper / arxiv still not fetchable (DNS); snippets only. Nothing verified for Polymarket US.
