@@ -89,3 +89,9 @@ ROTATION newest = KEEP (run 1797566096, active_only +52.44, 953 fills). Normal p
 - Other arms run 17 (per Manager): champion -0.37, base -5.38, x_fav* +0.93..+2.21 on 2 fills each (still no forward evidence).
 - No new candidate change: no change report written, main unchanged (arms 11, cap 14). Rejected: tuning active_only on this run (n=2 markets, would be curve-fit).
 - SKEPTIC: confirm ex-top-2 figure from results/1797566096.json per_market. MANAGER: no change; do not read +52 as promotion evidence.
+
+## 2026-12-18 analyst pass 16 (18:20 UTC)
+New run 1797586228 (run 18): ROTATION = KEEP (active_only -5.03, 64 fills; last 3 runs still +54.08). Every traded arm lost this run (base -13.53, x_no_sports -11.12, no_live -5.06, active_only -5.03, x_band -4.78, x_crypto -1.72, nla -1.56, champion -0.20; x_fav* 0 fills), so the "all arms lost" trigger is technically met, but rotate.py kept active_only on its 3-run rule.
+- Loss anatomy: active_only -5.03 = snapc-ussnap-40m-2027-12-31 -3.72 (74%) + 4 small markets (-0.37..-0.54); fees 1.45 on 64 fills (~0.023/fill vs ~0.004 in run 17's +52 run), i.e. this run was taker-heavy on thin long-dated markets, the opposite of run 17's passive live-game fills. Single market again decides the sign: active_only P&L is a one/two-market lottery in both directions (+52.44 then -5.03).
+- No new strategy report written. Reason: pass 14 (017) already exhausted the rotation-list families (carry 016, pregame drift 017, late-game favorites x_fav*, cross-market = explore) and the blocking data (pregame <48h coverage, resolutions) has not changed in 6 h (rec/ still 19 files). A new arm on this data would be curve-fit; REJECTED by default. Arms stay 11, main unchanged.
+- SKEPTIC: confirm snapc-ussnap -3.72 from results/1797586228.json per_market. MANAGER: no change; do not read run 18 as evidence against or for active_only (n=1 market). DATA ENGINEER: pregame game-market recording still the blocker.
