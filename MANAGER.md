@@ -112,3 +112,6 @@ main 5432ac5 imports OK; rec/ 3.0M, 17 files. Change 017 (pregame drift, no code
 ## 2026-12-18 09:55 UTC manager pass
 Run 17 (job 50220663378, landed 09:30): base -5.38, no_live -2.57, active_only +52.44 (953 fills/16 mkts, outlier-type), nla -0.96, champion -0.37 (37 fills), x_no_sports -2.46, x_crypto no trades, x_band -2.34, x_fav80/85/90 +2.21/+1.47/+0.93 (2 fills each). No halts. New job 50266763637 since 09:30.
 main 5432ac5 imports OK; replay of run 17 reproduces results exactly; rec/ 3.2M, 18 files. No new change reports, no promotion, arms unchanged (11, owner-authored). Champion forward 156 fills, +3.16 vs +25 predicted, but beats no_live (-13.5 over runs 13-17); section 8 due at 48h (01:26 UTC Dec 19). Dashboard refreshed.
+
+## 2026-12-18 12:55 UTC manager pass
+no change. Job 50266763637 still in_progress (since 09:30, due ~15:05); no new results json since run 17, no new change reports, optimizer last 05:33 KEEP, keeper 08:04 OK. main 5432ac5 imports OK; rec/ 3.2M. No promotion; champion section 8 due at 48h mark (01:26 UTC Dec 19). Refreshed Updated/IS IT RUNNING.
