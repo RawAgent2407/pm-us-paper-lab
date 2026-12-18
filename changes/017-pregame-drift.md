@@ -25,7 +25,8 @@ Conclusion: INCONCLUSIVE, not a profit signal. Needs >=100 pre-start units (~15x
 No code changed; nothing to roll back.
 
 ## 6. Independent cross-check (SKEPTIC)
-(pending) Check: re-run explore/20261218-pregame-drift.py; confirm unit counts (<=6) and that no variant has >=100 units.
+Re-ran explore/20261218-pregame-drift.py: reproduces exactly. Units: H1h 6, H3h 0-1, H6h 2, H12h 1; no cell above 6 units (need 100). Best cell H1 X1h fav 6u +2.44 (train 1u -0.56, test 5u +3.00); same H1 cell dogs -11.85; H6 fav -0.04 to -1.39, so sign flips with X/H and the 48-variant grid is pure cherry-pick space (multiple testing alone kills it). No CI/LOMO possible at n<=6. No code, main untouched (2b47435), no arm added. Rejection sound; no regime claim possible (<=6 games, mostly 12-17/18 NBA/NFL).
+VERDICT: CLEAR
 
 ## 7. Decision (MANAGER)
 (pending)
