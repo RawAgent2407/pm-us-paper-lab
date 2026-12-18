@@ -1,13 +1,14 @@
-# Optimizer status (2026-12-18 15:05 UTC)
+# Optimizer status (2026-12-18 20:35 UTC)
 
 PAPER ONLY. Champion params: `{'skip_live': True, 'min_spread': 0.012}`
 
-Latest decision: KEEP: best of 20 one-step variants = {'skip_live': True, 'min_spread': 0.012, 'max_bid': 0.7}; train gain +6.857, validation gain -3.212 90% CI [-12.521, +3.998] over 57 units (need CI>0 and >=100 units).
+Latest decision: KEEP: best of 20 one-step variants = {'skip_live': True, 'min_spread': 0.012, 'max_bid': 0.7}; train gain +2.189, validation gain +1.455 90% CI [-2.250, +5.884] over 56 units (need CI>0 and >=100 units).
 
-Promotions so far: 1 of 10 checks.
+Promotions so far: 1 of 11 checks.
 
 | time | decision | champion | val gain | val CI | units |
 |---|---|---|---|---|---|
+| 2026-12-18 20:35 UTC | KEEP | `{'skip_live': True, 'min_spread': 0.012}` | 1.455 | [-2.25, 5.884] | 56 |
 | 2026-12-18 15:05 UTC | KEEP | `{'skip_live': True, 'min_spread': 0.012}` | -3.212 | [-12.521, 3.998] | 57 |
 | 2026-12-18 05:33 UTC | KEEP | `{'skip_live': True, 'min_spread': 0.012}` | -3.124 | [-12.717, 4.264] | 47 |
 | 2026-12-17 23:40 UTC | KEEP | `{'skip_live': True, 'min_spread': 0.012}` | -3.1 | [-12.455, 4.071] | 43 |
