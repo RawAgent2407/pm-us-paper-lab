@@ -129,3 +129,7 @@ main 5432ac5 imports OK; rec/ 3.4M, 20 files. No new change reports, no promotio
 
 ## 2026-12-19 00:55 UTC manager pass
 no change. Job 50384124805 in_progress (since 20:41, due ~02:15); no new results json, no new change reports (latest 017), optimizer last 20:35 KEEP, keeper 23:36 OK. main 5432ac5 imports OK, rec/ 3.4M. Champion 48h forward mark is 01:26 UTC, not yet reached at this pass: section 8 decision next pass (03:55 UTC). Refreshed Updated/IS IT RUNNING.
+
+## 2026-12-19 03:55 UTC manager pass
+Run 20 (job 50384124805, landed 02:16): base -5.43, no_live -0.60, active_only -0.52, nla +2.28 (31 fills), champion -0.22 (21 fills), x_no_sports -3.20, x_crypto -1.73, x_band -0.99, x_fav80/85/90 +1.47/+1.47/+1.23 (4 fills). No halts. New job 50430581396 since 02:16.
+SECTION 8: champion min_spread 0.012 past 48h and >100 units: 210 forward fills, +0.74 vs +25.4 predicted (val CI [+2.7,+50.6]); fails own prediction -> REVERTED to {skip_live: true} on main (3982560); it only beat no_live (-24.4) via the skip_live part. main imports OK, rec/ 3.7M. No new change reports, no other promotion; arms unchanged (11, owner-authored). Dashboard refreshed.
