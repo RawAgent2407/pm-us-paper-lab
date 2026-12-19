@@ -28,7 +28,8 @@ Author: analyst   Date: 2026-12-19 12:30 UTC   Touches: nothing on main (tested 
 - None: nothing shipped. Do not retest k<=5 mark-to-bid latches on active_only/base without new data; recorded as rejected.
 
 ## 6. Independent cross-check (SKEPTIC fills in, not the author)
-(pending; script: /tmp-local, recipe above; re-run needs the 5-line patch)
+- 2026-12-19 SKEPTIC. NEEDED: not shown (and moot, rejected). ENHANCES: baseline reproduces exactly (active_only per-file replay, 20 runs: TRAIN -19.56, TEST +126.39). The +126 is three one-game runs (797566096 +52.4, 797480401 +38.7, 797646615 +36.0); ex those three runs TEST is -0.74. So the stop was judged on an outlier-driven baseline and any verdict on it is weak either way; the author's rejection (k only costs on TEST) is the conservative outcome. 6 variants vs one TEST split: multiple testing moot as all lose. SAFE: nothing merged, main unchanged (5432ac5), arms identical trivially. REGIME: NFL/NBA single-game days dominate active_only results. Not re-run: the stop patch itself (not committed; no code to run).
+VERDICT: CLEAR (rejection sound; note active_only's +76 pooled is ~3 games, not evidence for active_only either)
 
 ## 7. Decision (MANAGER)
 (pending)
