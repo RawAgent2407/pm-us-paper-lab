@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T07:52:01Z",
+ "updated": "2026-12-19T13:27:35Z",
  "paper_only": true,
  "runs": [
   {
@@ -4632,6 +4632,261 @@
        0.492
       ]
      ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.9
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1797666747,
+   "tag": "ci-50462036003",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 1662,
+   "arms": {
+    "base": {
+     "pnl": -2.4844,
+     "fees": 2.7316,
+     "fills": 46,
+     "volume": 78.95,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 144,
+     "top_markets": [
+      [
+       "tec-nfl-dpoy-2027-02-11-w-frewar",
+       0.504
+      ],
+      [
+       "tec-cfb-champ-2027-01-25-w-tex",
+       -0.338
+      ],
+      [
+       "tec-nfl-champ-2027-02-14-w-bufbil",
+       -0.291
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -0.6168,
+     "fees": 0.9418,
+     "fills": 35,
+     "volume": 41.55,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 46,
+     "top_markets": [
+      [
+       "tec-cfb-champ-2027-01-25-w-tex",
+       -0.338
+      ],
+      [
+       "tec-nfl-dpoy-2027-02-11-w-frewar",
+       0.239
+      ],
+      [
+       "tec-nfl-dpoy-2027-02-11-w-wiland",
+       -0.231
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": -2.2513,
+     "fees": 1.0482,
+     "fills": 18,
+     "volume": 20.5,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 13,
+     "top_markets": [
+      [
+       "tec-nfl-dpoy-2027-02-11-w-wiland",
+       -1.829
+      ],
+      [
+       "tec-nfl-dpoy-2027-02-11-w-frewar",
+       -0.265
+      ],
+      [
+       "aec-cfb-iowa-tenn-2026-12-19",
+       -0.157
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": -2.2513,
+     "fees": 1.0482,
+     "fills": 18,
+     "volume": 20.5,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 10,
+     "top_markets": [
+      [
+       "tec-nfl-dpoy-2027-02-11-w-wiland",
+       -1.829
+      ],
+      [
+       "tec-nfl-dpoy-2027-02-11-w-frewar",
+       -0.265
+      ],
+      [
+       "aec-cfb-iowa-tenn-2026-12-19",
+       -0.157
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": -0.0004,
+     "fees": 0.0004,
+     "fills": 3,
+     "volume": 0.01,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 13,
+     "top_markets": [
+      [
+       "tec-nfl-cbpoty-2027-02-11-w-patmah",
+       -0.0
+      ],
+      [
+       "tec-nfl-dpoy-2027-02-11-w-wiland",
+       -0.0
+      ]
+     ],
+     "params": {
+      "min_spread": 0.02,
+      "skip_live": true
+     }
+    },
+    "x_no_sports": {
+     "pnl": -1.8505,
+     "fees": 1.5683,
+     "fills": 15,
+     "volume": 37.3,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 42,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       -0.313
+      ],
+      [
+       "aimrc-company1-2026-12-31-openai",
+       -0.305
+      ],
+      [
+       "enwc-uspres-nom-rep-2028-marrub",
+       -0.288
+      ]
+     ],
+     "params": {
+      "skip_cats": [
+       "sports"
+      ]
+     }
+    },
+    "x_crypto": {
+     "pnl": -0.2844,
+     "fees": 0.2624,
+     "fills": 1,
+     "volume": 4.86,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [
+      [
+       "cpc-btc-hitprice-low-yr-12-31-2026-40k",
+       -0.284
+      ]
+     ],
+     "params": {
+      "only_cats": [
+       "crypto"
+      ]
+     }
+    },
+    "x_band": {
+     "pnl": -0.3903,
+     "fees": 0.8491,
+     "fills": 30,
+     "volume": 45.79,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 37,
+     "top_markets": [
+      [
+       "tec-nfl-opoy-2027-02-11-w-jahgib",
+       -0.246
+      ],
+      [
+       "tec-nfl-dpoy-2027-02-11-w-frewar",
+       0.239
+      ],
+      [
+       "aec-cfb-iowa-tenn-2026-12-19",
+       -0.157
+      ]
+     ],
+     "params": {
+      "min_bid": 0.15,
+      "max_bid": 0.85,
+      "skip_live": true
+     }
+    },
+    "x_fav80": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav"
+     }
+    },
+    "x_fav85": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.85
+     }
+    },
+    "x_fav90": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
      "params": {
       "max_daily_loss_usd": 15.0,
       "mode": "fav",
