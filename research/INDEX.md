@@ -1,4 +1,11 @@
 # Research index (newest first)
+## 2026-12-19 pass 11 (priority queue; higher = first). Focus: cutting losses of active_only / x_fav winners, new mechanisms
+Web caveat: only search snippets (A-S binary handbook arXiv 2510.15205, Gill late-game reversals, NFL calibration blog); no Polymarket US evidence; blog numbers unverified. Items 1-3 testable on existing rec/ (b rows + trades + meta); mkt_stop_usd already REJECTED by Analyst so these avoid exits and target stacking / regime instead.
+1. 20261219-buy-ladder.md - ladder_step {0.01,0.02,0.04}: no re-buy unless bid is lower than last buy fill by step; blocks averaging down, keeps first entry
+2. 20261219-live-price-band.md - live_min_bid/live_max_bid (0.25,0.75),(0.30,0.70),(0.20,0.80) applied only after event start
+3. 20261219-live-elapsed-cutoff.md - live_stop_min {120,150,180}, live_start_min 15; markout-by-elapsed report FIRST
+4. 20261219-fav-price-cap.md - fav_max {0.93,0.95,0.97}; payoff-asymmetry audit first (risk control, n too small for alpha)
+Carry-over order after these: realized-vol-gate, fav-sport-split, tick-grid-realism (validity gate).
 ## 2026-12-19 pass 10 (priority queue; higher = first). Focus: cutting losses of active_only / x_fav winners
 Web caveat: only search snippets (NBA comeback rates, Kalshi adverse selection); nothing verified for Polymarket US; blog claims unverified. active_only gains are 2-3 live games per run, so tail control matters more than new alpha.
 1. 20261219-market-loss-stop.md - mkt_stop_usd {1.5,3,5}: per-market latched sell-only after mtm loss; paired vs same arm, judge ex-top-3 and later half
