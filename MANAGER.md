@@ -133,3 +133,7 @@ no change. Job 50384124805 in_progress (since 20:41, due ~02:15); no new results
 ## 2026-12-19 03:55 UTC manager pass
 Run 20 (job 50384124805, landed 02:16): base -5.43, no_live -0.60, active_only -0.52, nla +2.28 (31 fills), champion -0.22 (21 fills), x_no_sports -3.20, x_crypto -1.73, x_band -0.99, x_fav80/85/90 +1.47/+1.47/+1.23 (4 fills). No halts. New job 50430581396 since 02:16.
 SECTION 8: champion min_spread 0.012 past 48h and >100 units: 210 forward fills, +0.74 vs +25.4 predicted (val CI [+2.7,+50.6]); fails own prediction -> REVERTED to {skip_live: true} on main (3982560); it only beat no_live (-24.4) via the skip_live part. main imports OK, rec/ 3.7M. No new change reports, no other promotion; arms unchanged (11, owner-authored). Dashboard refreshed.
+
+## 2026-12-19 06:55 UTC manager pass
+No new run (job 50430581396 in_progress since 02:16, due ~07:50). Optimizer PROMOTED champion {skip_live, min_spread 0.02} at 05:24 (a504b1c; val +29.5 CI [19.0,40.7], 153 units) - hours after I reverted min_spread 0.012 for failing forward (+0.74 vs +25.4). No change report/Skeptic review; Skeptic 06:35 says no validated evidence. Decision: leave it as PROVISIONAL (it is the automated gate, no forward data yet to justify reverting); section 8 at 48h = 05:24 UTC Dec 21, revert if forward < prediction. Ask ANALYST to write a change report for it.
+main a504b1c imports OK; rec/ 3.7M, 21 files. No new change reports, arms unchanged (11). Dashboard refreshed.
