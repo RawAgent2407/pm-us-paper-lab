@@ -1,5 +1,5 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-Updated: 2026-12-18 21:55 UTC (03:25 IST Dec 19). The Manager agent rewrites this every ~3h; check the date above.
+Updated: 2026-12-19 00:55 UTC (06:25 IST Dec 19). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
 Last real result: run 19 (335 min, stop=time, landed 20:41 UTC Dec 18): LOSS for 8 of 11 arms. base -10.20 (94 fills, halted) | no_live -5.18 | active_only -0.11 | no_live_active -4.35 | champion(min_spread) -2.01 (22 fills) | x_no_sports -6.08 | x_crypto -1.25 (4 fills) | x_band -1.90 | x_fav80/85/90 +1.18/+0.80/+0.49 (1 fill each, INCONCLUSIVE). No >=100-unit validated result. Run 18 was all loss; run 17 mixed (active_only +52.44 outlier-type).
@@ -7,10 +7,10 @@ Pooled over 17 runs: not recomputed (last pooled check: run 12). As of run 12 (c
 Skeptic: no arm has validated evidence. Champion min_spread 0.012: in-sample +26.4 but forward 7 runs = 189 fills, +1.36, -0.96, +0.85, +2.28, -0.37, -0.20, -2.01 (total +0.96 vs +25 predicted; runs 13-19 sum: champion +0.96 vs no_live -23.8, so it still beats its ablation): INCONCLUSIVE leaning overfit; Skeptic OBJECTION stands; Manager will REVERT it if it does not beat no_live after >=100 forward units / 48h (since 01:26 UTC Dec 17, ~44h; 48h mark ~01:26 UTC Dec 19).
 
 === IS IT RUNNING? ===
-Paper chain (GitHub Actions): run 19 pushed 20:41 UTC Dec 18 (job 50322492139 ended); next job started ~20:41 (id not checked), expected to push ~02:15 UTC Dec 19 (07:45 IST); never-ending chain, only a STOP file stops it. Keeper last OK 14:57 UTC.
+Paper chain (GitHub Actions): run 19 pushed 20:41 UTC Dec 18; job 50384124805 in_progress since 20:41, expected to push ~02:15 UTC Dec 19 (07:45 IST); never-ending chain, only a STOP file stops it. Keeper last OK 23:36 UTC Dec 18.
 Optimizer: last run 20:35 UTC = KEEP (val gain +1.455 CI [-2.25,+5.88], 56 units, need CI>0 and >=100; champion unchanged; 1 promotion in 11 checks).
-main (5432ac5, unchanged): imports OK (re-checked 21:55); replay not re-run this pass. rec/ 3.4M, 20 files; no pruning needed.
-Claude agents (last push UTC Dec 18): Skeptic 18:36 | Analyst 18:20 | Explorer 16:40 | Researcher 12:06 | Data engineer 00:56 | Manager 21:55 (this pass; cadence ~3h).
+main (5432ac5, unchanged): imports OK (re-checked 00:55 UTC). rec/ 3.4M, 20 files; no pruning needed.
+Claude agents (last push UTC): Explorer 00:40 Dec 19 | Skeptic 00:35 | Analyst 00:20 | Researcher 00:07 | Data engineer 00:56 Dec 18 | Manager 00:55 (this pass; cadence ~3h).
 Problems needing you: NONE urgent. Note: main has 11 arms (cap 8, owner x_fav arms) and rotate.py headlines x_fav80 with 0 forward fills; Skeptic flags both.
 
 === ARMS (same feed; max 8) ===
