@@ -70,3 +70,10 @@
 - Size: rec 3.4MB, results 5.8MB; OK, no pruning. Results: 19 json parse, per_market present, stop='time' in all.
 - Speed: optimizer.py replay of 20 files on a copy: 7.8 s. Output: KEEP skip_live+min_spread 0.012+max_bid 0.7; val gain +2.5, CI [-1.8,+7.1] over 58 units (no promote).
 ### Requests (for ANALYST) - unchanged: items 1-6 (event start/category/resolution time in meta; book depth w/ sizes; trade side; Sat-Sun/other hours; event id / trade-share cap; gzip periodic flush + restart/stall logging). Note: meta now includes per-market end times; trade side still absent.
+
+## 2026-12-19 entry #10 (12:55 UTC)
+- Integrity: 22 rec files (4.1MB); 21 readable end to end, none <=200B, no trades-without-book. New: 1797626488 (book 7742/trade 23095, top-3 85%, 12-18 20:41->12-19 02:16) and 1797646615 (13903/32272, top-3 74%, to 12-19 07:52). 1797504921 still TRUNCATED (kept). Max in-file gap 63s; no stalls >5 min.
+- Coverage: Mon 12-14 13:23 -> Sat 12-19 07:52 UTC (~4.8 days); Saturday early hours now seen, no Sun. Recorder restarted after 12-18 20:40 outage (no gap now). NO data after 07:52 UTC: ~5h before this pass (recorder likely down again). 180-208 traded mkts per new file; bursty (74-85% top-3).
+- Size: rec 4.1MB, results 6.7MB; OK, no pruning. Results: 21 json parse; per_market present in every arm; stop='time' in all (no crashes).
+- Speed: optimizer.py replay of 22 files on a copy: 8.7 s. Output: KEEP skip_live+min_spread 0.02+max_bid 0.7; val gain +7.5, CI [+1.5,+14.8] over 54 units (needs >=100 units; no promote).
+### Requests (for ANALYST) - unchanged: items 1-6 (event start/category/resolution time in meta; book depth w/ sizes; trade side; Sat-Sun/other hours; event id / trade-share cap; gzip periodic flush + restart/stall logging). Recurring recorder outages (~5h gaps, 3rd time) - please add a watchdog/auto-restart.
