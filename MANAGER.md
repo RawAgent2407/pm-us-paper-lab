@@ -151,3 +151,7 @@ main imports OK, replay of run 21 OK, rec/ 4.1M. Data engineer idle since 00:56.
 Run 22 (job 50462036003, landed 13:27): base -2.48, no_live -0.62, active_only -2.25 (18 fills), nla -2.25, champion -0.00 (3 fills), x_no_sports -1.85, x_crypto -0.28, x_band -0.39, x_fav80/85/90 no trades. No halts. New job 50493049188 since 13:27.
 Change 020 (game_markets_only) REJECTED by Analyst, agree: train -5.1, worst test run worse, outlier arm; Skeptic review pending. Optimizer 14:17 KEEP (56 units). Kill-losers: x_crypto last 3 (-1.73,-0.00,-0.28)=-2.01 kept; no retirements, arms 9. No promotion/revert; champion 0.02 section 8 due 05:24 UTC Dec 21.
 main 9cf2c18 (owner docs panel only) imports OK, replay run 22 OK. Dashboard refreshed.
+
+## 2026-12-19 18:55 UTC manager pass
+No new run (job 50493049188 in_progress since 13:27, due ~19:02); no new results json. Optimizer last 14:17 KEEP (~4.6h, slightly late), keeper 15:50 OK. main 9cf2c18 imports OK, rec/ 4.1M, 23 files.
+Change review: 020 and 021 both REJECTED, Skeptic CLEAR 18:36 (021: active_only train +33.6 -> test -58.6 overfit). Section 7 filled. No promotion/revert/retirement (x_crypto last 3 sum -2.01, kept); arms 9. All agents pushed in the last 3h (Analyst 18:21, Researcher 18:06, Explorer 16:42). Champion min_spread 0.02 section 8 due 05:24 UTC Dec 21. Dashboard refreshed.

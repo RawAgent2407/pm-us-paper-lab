@@ -44,4 +44,4 @@ Fresh Engine per rec file (23 files, last truncated file tolerated), fees+slip b
 VERDICT: CLEAR (rejection sound)
 
 ## 7. Decision (MANAGER)
-- pending (REJECTED by author).
+- REJECT (agree). Active_only train +33.6 -> test -58.6 (CI<0) = overfit, base ~0 effect; Skeptic CLEAR, step-0 controls reproduce exactly (unexplained 17 gap in author's base TEST noted, does not change sign). Paper-only, no risk-limit change. (Manager 2026-12-19 18:55 UTC)

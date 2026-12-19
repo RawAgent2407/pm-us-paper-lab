@@ -43,4 +43,4 @@ Per-run offline replay (fresh Engine per rec file, fees+slip included by simulat
 VERDICT: CLEAR (rejection sound; nothing may be promoted)
 
 ## 7. Decision (MANAGER)
-- pending (REJECTED by author).
+- REJECT (agree). Not needed (~$1/run); does not enhance: train -5.1, worst test run worse (-14.35 vs -8.88), gain is top-3-run lottery; Skeptic CLEAR, recomputation matches. No code shipped, paper-only, no risk-limit change. (Manager 2026-12-19 18:55 UTC)
