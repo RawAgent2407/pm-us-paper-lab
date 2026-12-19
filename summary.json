@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T13:27:35Z",
+ "updated": "2026-12-19T19:03:05Z",
  "paper_only": true,
  "runs": [
   {
@@ -4858,6 +4858,214 @@
      "halted": false,
      "quoted_markets": 0,
      "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav"
+     }
+    },
+    "x_fav85": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.85
+     }
+    },
+    "x_fav90": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.9
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1797686874,
+   "tag": "ci-50493049188",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 23886,
+   "arms": {
+    "base": {
+     "pnl": -7.7208,
+     "fees": 6.0238,
+     "fills": 113,
+     "volume": 232.78,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 141,
+     "top_markets": [
+      [
+       "cpc-btc-hitprice-low-yr-12-31-2026-40k",
+       -1.128
+      ],
+      [
+       "enwc-uspres-nom-rep-2028-rondes",
+       0.684
+      ],
+      [
+       "aimc-anthropic-claude-6-2027-06-30",
+       -0.583
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -3.6897,
+     "fees": 2.393,
+     "fills": 54,
+     "volume": 112.87,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 44,
+     "top_markets": [
+      [
+       "aimc-anthropic-claude-6-2027-06-30",
+       -0.583
+      ],
+      [
+       "tec-nba-mvp-2027-05-17-w-lukdon",
+       -0.45
+      ],
+      [
+       "tec-nba-champ-2027-06-18-w-bos",
+       -0.355
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": -1.7089,
+     "fees": 1.2159,
+     "fills": 32,
+     "volume": 73.43,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 21,
+     "top_markets": [
+      [
+       "cpc-btc-hitprice-low-yr-12-31-2026-40k",
+       -1.105
+      ],
+      [
+       "enwc-uspres-nom-dem-2028-jonoss",
+       -0.284
+      ],
+      [
+       "tec-cfb-champ-2027-01-25-w-uga",
+       0.26
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": 7.7327,
+     "fees": 0.3599,
+     "fills": 31,
+     "volume": 74.2,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 14,
+     "top_markets": [
+      [
+       "aimrc-company1-dur2026-openai",
+       7.986
+      ],
+      [
+       "ipcc-openai-2027-06-30",
+       -0.251
+      ],
+      [
+       "tec-nfl-dpoy-2027-02-11-w-frewar",
+       0.101
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": 7.5594,
+     "fees": 0.2031,
+     "fills": 16,
+     "volume": 35.26,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 21,
+     "top_markets": [
+      [
+       "aimrc-company1-dur2026-openai",
+       7.986
+      ],
+      [
+       "aimrc-code1-2026-12-31-openai",
+       -0.434
+      ],
+      [
+       "aimrc-company1-2026-12-31-openai",
+       0.228
+      ]
+     ],
+     "params": {
+      "min_spread": 0.02,
+      "skip_live": true
+     }
+    },
+    "x_crypto": {
+     "pnl": -2.2331,
+     "fees": 0.7591,
+     "fills": 9,
+     "volume": 14.79,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [
+      [
+       "cpc-btc-hitprice-low-yr-12-31-2026-40k",
+       -2.233
+      ]
+     ],
+     "params": {
+      "only_cats": [
+       "crypto"
+      ]
+     }
+    },
+    "x_fav80": {
+     "pnl": -0.9062,
+     "fees": 0.0931,
+     "fills": 1,
+     "volume": 5.0,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [
+      [
+       "aec-cfb-iowa-tenn-2026-12-19",
+       -0.906
+      ]
+     ],
      "params": {
       "max_daily_loss_usd": 15.0,
       "mode": "fav"

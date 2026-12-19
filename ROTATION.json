@@ -81,11 +81,19 @@
    "pnl": 0.0,
    "fills": 0,
    "action": "KEEP (no trades)"
+  },
+  {
+   "run_id": 1797686874,
+   "t": "2026-12-19 19:03 UTC",
+   "active": "x_fav80",
+   "pnl": -0.9062,
+   "fills": 1,
+   "action": "KEEP (lost $-0.91 this run, but last 3 runs still $+5.12)"
   }
  ],
  "pooled": {
-  "active_only": 73.949,
-  "x_fav80": 11.8,
+  "active_only": 72.24,
+  "x_fav80": 10.894,
   "x_fav85": 8.119,
   "x_fav90": 4.802,
   "x_boring": -1.935,
@@ -93,14 +101,14 @@
   "x_fillcap": -3.6,
   "x_poscap": -3.6,
   "x_swing_mom": -5.287,
-  "x_crypto": -7.559,
   "x_livefix": -8.278,
-  "no_live_active": -19.935,
-  "champion": -22.352,
+  "x_crypto": -9.792,
+  "no_live_active": -12.202,
+  "champion": -14.793,
   "x_band": -45.807,
   "x_no_sports": -48.938,
-  "no_live": -52.587,
-  "base": -153.548
+  "no_live": -56.277,
+  "base": -161.269
  },
- "updated": "2026-12-19 13:27 UTC"
+ "updated": "2026-12-19 19:03 UTC"
 }
