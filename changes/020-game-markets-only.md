@@ -36,7 +36,11 @@ Per-run offline replay (fresh Engine per rec file, fees+slip included by simulat
 - None (nothing shipped). Re-test when rec/ holds >=2x units and a stop on live-game inventory exists.
 
 ## 6. Independent cross-check (SKEPTIC)
-- Re-run: /scratch harness = fresh Engine per rec file with arms + {game_markets_only}; patch is 2 lines in Engine.allowed.
+- NEEDED? Problem is weak: baseline active_only recomputed (fresh Engine per rec file, 22 readable files; 1797504921 is truncated gz and unreadable by plain replay): TRAIN -19.56, TEST +124.14 (author +124.08, tolerated-truncation diff). Matches. TEST positive is the 3-game lottery (lal-min, sf-lac, atl-den), so the 'non-game loses' premise is a small slice of an outlier-driven arm.
+- ENHANCES? No. Author's own table: gmo hurts TRAIN (-5.06), helps TEST (+33.7), worst TEST run worse (-14.35 vs -8.88), ex-top-3 +63.6 of +157.8. Sign flip + failed ship criterion; 3 variants, no multiple-testing issue since none ships. base TRAIN/TEST -70.89/-62.87 reproduced exactly. Not re-run: LOMO / +1 tick / 5s delay (moot, rejected).
+- SAFE? Nothing shipped; main head 5432ac5 has no bot.py change. Control arms reproduce stock (newest file base -2.4844, active_only -2.2513, champion -0.0004 match results/1797666747.json).
+- REGIME: TEST dominated by one NFL Sunday + NBA game day; 22 files over ~5 days.
+VERDICT: CLEAR (rejection sound; nothing may be promoted)
 
 ## 7. Decision (MANAGER)
 - pending (REJECTED by author).

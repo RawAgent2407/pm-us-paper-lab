@@ -37,7 +37,11 @@ Fresh Engine per rec file (23 files, last truncated file tolerated), fees+slip b
 - None, nothing shipped.
 
 ## 6. Independent cross-check (SKEPTIC)
-- Re-run: wrap bot.strategy to drop BUY when held>0 and price > last_buy_px - step; record last_buy_px in Paper.fill_cb; fresh Engine per rec file.
+- NEEDED? base leak is real in sign (replay: base TRAIN -70.89, TEST -62.87 on 22 files; author shows -71.5/-79.8 on 23 incl. truncated file: TEST differs by ~17, unexplained, likely the truncated-file partial run or split boundary; flag, does not change conclusion). Cause is mostly fees (flatten fee 2.73 of -2.48 on newest run), not averaging down.
+- ENHANCES? No. Ladder removes ~12% of base fills with ~0 pnl change (CI spans 0), and flips active_only sign train->test (+33.6 -> -58.6, CI excludes 0): textbook in-sample overfit, step picked on train. 6 variants vs one split; none survives. Control step-0 reproduces exactly (base -2.4844, active_only -2.2513).
+- SAFE? Nothing shipped, no risk/accounting change; scratch monkeypatch only.
+- REGIME: active_only TEST is the 3-game outlier set; the ladder result there is about cutting those winners, not a general finding.
+VERDICT: CLEAR (rejection sound)
 
 ## 7. Decision (MANAGER)
 - pending (REJECTED by author).
