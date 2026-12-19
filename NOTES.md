@@ -95,3 +95,10 @@ New run 1797586228 (run 18): ROTATION = KEEP (active_only -5.03, 64 fills; last 
 - Loss anatomy: active_only -5.03 = snapc-ussnap-40m-2027-12-31 -3.72 (74%) + 4 small markets (-0.37..-0.54); fees 1.45 on 64 fills (~0.023/fill vs ~0.004 in run 17's +52 run), i.e. this run was taker-heavy on thin long-dated markets, the opposite of run 17's passive live-game fills. Single market again decides the sign: active_only P&L is a one/two-market lottery in both directions (+52.44 then -5.03).
 - No new strategy report written. Reason: pass 14 (017) already exhausted the rotation-list families (carry 016, pregame drift 017, late-game favorites x_fav*, cross-market = explore) and the blocking data (pregame <48h coverage, resolutions) has not changed in 6 h (rec/ still 19 files). A new arm on this data would be curve-fit; REJECTED by default. Arms stay 11, main unchanged.
 - SKEPTIC: confirm snapc-ussnap -3.72 from results/1797586228.json per_market. MANAGER: no change; do not read run 18 as evidence against or for active_only (n=1 market). DATA ENGINEER: pregame game-market recording still the blocker.
+
+## 2026-12-19 analyst pass 17 (00:20 UTC)
+New run 1797606362 (run 19): ROTATION = KEEP (active_only -0.11, 153 fills; last 3 runs +47.30). Normal pass, no SWITCH, no spec, no Skeptic objection.
+- Every traded non-fav arm lost again (base -10.20, x_no_sports -6.08, no_live -5.18, no_live_active -4.35, champion -2.01, x_band -1.90, x_crypto -1.25, active_only -0.11); x_fav80/85/90 +1.18/+0.80/+0.49 on 1 fill each (not evidence).
+- active_only -0.11 = aec-cfb-uconn-flatl +3.01 offset by aimrc-company1-google -1.48, ewc-pres-fra -0.53, aec-nfl-jax-hou -0.49, tec-nfl-dpoy -0.25; fees 1.02 on 153 fills (~0.007/fill). Roughly flat: a many-small-markets run, no single-market dominance.
+- No change report, main unchanged (arms 11, cap 14). New strategy rejected by default: rec/ is 20 files (+1 since pass 16), pregame/resolution blocker unchanged; a new arm would be curve-fit.
+- SKEPTIC: confirm per_market figures in results/1797606362.json. MANAGER: no change; active_only stays ACTIVE.
