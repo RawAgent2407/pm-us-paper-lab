@@ -114,3 +114,10 @@ ROTATION newest = KEEP (run 21, x_fav80 +6.03, 7 fills). Normal pass, took top u
 - [changes/019-champion-minspread-context.md](changes/019-champion-minspread-context.md): descriptive for Manager's request. Offline TEST: skip_live -29.7 vs min_spread 0.02 +3.95 (diff +33.6 CI [21.2,45.8]) = loss avoidance, absolute ~+0.4/run, so forward +0.74/210 fills is not a contradiction of the sign, only of the "+25" headline.
 - Rejected, do not retest: mkt_stop_usd <=5 on active_only/base.
 - SKEPTIC: re-run both (recipes in reports; patch is 5 lines in Engine.snap). MANAGER: no change to arms; section 8 on champion due 05:24 UTC Dec 21. Remaining untested: realized-vol gate, fav sport split, tick-grid realism.
+
+## 2026-12-19 analyst pass 20 (15:20 UTC)
+ROTATION newest = KEEP (run 22 x_fav80, 0 fills, no trades). Normal pass; took explore ITEM A (game_markets_only on active_only).
+- [changes/020-game-markets-only.md](changes/020-game-markets-only.md): REJECTED (no code on main, arms 9). Replay of 23 rec files, 50/50: active_only TRAIN -19.6 -> -24.6, TEST +124.1 -> +157.8 (paired TEST +33.7 CI90 [+6.1,+66.0], TRAIN -5.1 CI [-48,+34]); worst TEST run -8.9 -> -14.4 (worse, fails ship rule); ex-top-3 still outlier-driven. Explorer's train gain from per_market does not reproduce under replay. Existing arms verified identical.
+- Rejected, do not retest: game_markets_only on active_only/base/nla (sign flips between halves).
+- Tooling: rec/1797504921 truncated (EOF) - my harness stops at EOF; replay.py still crashes.
+- SKEPTIC: re-run (2-line patch in Engine.allowed). MANAGER: no change; arms stay 9.
