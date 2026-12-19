@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:41:09Z",
+ "updated": "2026-12-19T02:16:38Z",
  "paper_only": true,
  "runs": [
   {
@@ -4034,6 +4034,304 @@
       [
        "aec-cfb-uconn-flatl-2026-12-18",
        0.492
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.9
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1797626488,
+   "tag": "ci-50384124805",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 23095,
+   "arms": {
+    "base": {
+     "pnl": -5.4308,
+     "fees": 4.2777,
+     "fills": 138,
+     "volume": 344.48,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 143,
+     "top_markets": [
+      [
+       "tec-nfl-nfcchamp-2027-01-31-w-min",
+       -0.818
+      ],
+      [
+       "enwc-uspres-nom-rep-2028-marrub",
+       -0.683
+      ],
+      [
+       "aqc-nfl-2027-01-10-playoffq-lar",
+       -0.521
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -0.5955,
+     "fees": 1.0325,
+     "fills": 38,
+     "volume": 92.02,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 42,
+     "top_markets": [
+      [
+       "aimrc-code1-2026-12-31-openai",
+       -0.501
+      ],
+      [
+       "tec-cfb-champ-2027-01-25-w-tex",
+       0.392
+      ],
+      [
+       "tec-cfb-champ-2027-01-25-w-nd",
+       -0.291
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": -0.523,
+     "fees": 0.4626,
+     "fills": 186,
+     "volume": 507.39,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 10,
+     "top_markets": [
+      [
+       "cpc-btc-hitprice-low-yr-12-31-2026-40k",
+       -1.7
+      ],
+      [
+       "asc-cfb-cin-ala-2026-12-18-pos-13pt5",
+       1.035
+      ],
+      [
+       "aec-atp-juafic-luialv-2026-12-18",
+       0.965
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": 2.2759,
+     "fees": 0.6647,
+     "fills": 31,
+     "volume": 88.92,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 15,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       1.972
+      ],
+      [
+       "ewc-pres-fra-2027-04-11-davlis",
+       0.912
+      ],
+      [
+       "aimrc-code1-2026-12-31-openai",
+       -0.36
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": -0.218,
+     "fees": 0.7849,
+     "fills": 21,
+     "volume": 46.57,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 14,
+     "top_markets": [
+      [
+       "aimrc-code1-2026-12-31-openai",
+       -0.501
+      ],
+      [
+       "ewc-pres-fra-2027-04-11-davlis",
+       0.456
+      ],
+      [
+       "tec-nfl-opoy-2027-02-11-w-jahgib",
+       -0.098
+      ]
+     ],
+     "params": {
+      "min_spread": 0.012,
+      "skip_live": true
+     }
+    },
+    "x_no_sports": {
+     "pnl": -3.2021,
+     "fees": 1.6155,
+     "fills": 40,
+     "volume": 88.65,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 40,
+     "top_markets": [
+      [
+       "cpc-btc-hitprice-low-yr-12-31-2026-40k",
+       -1.7
+      ],
+      [
+       "enwc-uspres-nom-rep-2028-marrub",
+       -0.683
+      ],
+      [
+       "enwc-uspres-nom-dem-2028-gavnew",
+       -0.328
+      ]
+     ],
+     "params": {
+      "skip_cats": [
+       "sports"
+      ]
+     }
+    },
+    "x_crypto": {
+     "pnl": -1.7296,
+     "fees": 0.1891,
+     "fills": 4,
+     "volume": 5.07,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [
+      [
+       "cpc-btc-hitprice-low-yr-12-31-2026-40k",
+       -1.73
+      ]
+     ],
+     "params": {
+      "only_cats": [
+       "crypto"
+      ]
+     }
+    },
+    "x_band": {
+     "pnl": -0.9875,
+     "fees": 1.0325,
+     "fills": 35,
+     "volume": 81.73,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 32,
+     "top_markets": [
+      [
+       "aimrc-code1-2026-12-31-openai",
+       -0.501
+      ],
+      [
+       "tec-cfb-champ-2027-01-25-w-nd",
+       -0.291
+      ],
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       0.264
+      ]
+     ],
+     "params": {
+      "min_bid": 0.15,
+      "max_bid": 0.85,
+      "skip_live": true
+     }
+    },
+    "x_fav80": {
+     "pnl": 1.4723,
+     "fees": 0.0171,
+     "fills": 4,
+     "volume": 20.0,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 4,
+     "top_markets": [
+      [
+       "aec-atp-juafic-luialv-2026-12-18",
+       0.733
+      ],
+      [
+       "aec-cfb-cin-ala-2026-12-18#NO",
+       0.521
+      ],
+      [
+       "aec-cbb-loych-flatl-2026-12-18",
+       0.325
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav"
+     }
+    },
+    "x_fav85": {
+     "pnl": 1.4723,
+     "fees": 0.0171,
+     "fills": 4,
+     "volume": 20.0,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 4,
+     "top_markets": [
+      [
+       "aec-atp-juafic-luialv-2026-12-18",
+       0.733
+      ],
+      [
+       "aec-cfb-cin-ala-2026-12-18#NO",
+       0.521
+      ],
+      [
+       "aec-cbb-loych-flatl-2026-12-18",
+       0.325
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.85
+     }
+    },
+    "x_fav90": {
+     "pnl": 1.2307,
+     "fees": 0.0171,
+     "fills": 4,
+     "volume": 20.0,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 4,
+     "top_markets": [
+      [
+       "aec-cfb-cin-ala-2026-12-18#NO",
+       0.521
+      ],
+      [
+       "aec-atp-juafic-luialv-2026-12-18",
+       0.492
+      ],
+      [
+       "aec-cbb-loych-flatl-2026-12-18",
+       0.325
       ]
      ],
      "params": {
