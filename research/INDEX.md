@@ -1,4 +1,10 @@
 # Research index (newest first)
+## 2026-12-19 pass 10 (priority queue; higher = first). Focus: cutting losses of active_only / x_fav winners
+Web caveat: only search snippets (NBA comeback rates, Kalshi adverse selection); nothing verified for Polymarket US; blog claims unverified. active_only gains are 2-3 live games per run, so tail control matters more than new alpha.
+1. 20261219-market-loss-stop.md - mkt_stop_usd {1.5,3,5}: per-market latched sell-only after mtm loss; paired vs same arm, judge ex-top-3 and later half
+2. 20261219-realized-vol-gate.md - rv_win_s 300, rv_max {0.03,0.06,0.10}; run markout-by-rv-bucket diagnostic FIRST (winners may live in volatile games)
+3. 20261219-fav-sport-split.md - per-sport report for x_fav*, thresholds only if >=15 games/sport
+Earlier still-top items: tick-grid-realism (validity gate), fav-redeem-proxy-audit.
 ## 2026-12-19 pass 9 (priority queue; higher = first). Focus: simulator validity + cross-market adverse selection
 Caveat: docs.polymarket.com, polymarketexchange.com, arxiv.org still DNS-blocked here (need allow-listing); all sources are search snippets. Nothing verified for Polymarket US.
 1. 20261219-tick-grid-realism.md - tick_mode "grid": rec shows 67% of quotes on a 0.01 grid yet sim quotes bid+0.001; removes phantom fills. Validity gate before any promotion
