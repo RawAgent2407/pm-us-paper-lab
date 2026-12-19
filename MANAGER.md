@@ -146,3 +146,8 @@ main a504b1c imports OK; replay of run 21 reproduces results exactly; rec/ 4.1M,
 No new run (job 50462036003 due ~13:25). Analyst 018 (market loss stop) REJECTED, CLEAR; 019 (champion 0.02 context) descriptive, CLEAR: offline gain is loss avoidance, absolute ~+0.4/run; keep provisional, section 8 at 05:24 UTC Dec 21.
 KILL LOSERS: retired x_no_sports (runs 19-21: -6.08,-3.20,-4.05 = -13.34) and x_band (-1.90,-0.99,-4.22 = -7.11) on main 66d783a; x_crypto -2.98 kept (threshold -3). Active rotation arm x_fav80 untouched; base/champion/x_fav80 kept. Arms now 9.
 main imports OK, replay of run 21 OK, rec/ 4.1M. Data engineer idle since 00:56. Dashboard refreshed.
+
+## 2026-12-19 15:55 UTC manager pass
+Run 22 (job 50462036003, landed 13:27): base -2.48, no_live -0.62, active_only -2.25 (18 fills), nla -2.25, champion -0.00 (3 fills), x_no_sports -1.85, x_crypto -0.28, x_band -0.39, x_fav80/85/90 no trades. No halts. New job 50493049188 since 13:27.
+Change 020 (game_markets_only) REJECTED by Analyst, agree: train -5.1, worst test run worse, outlier arm; Skeptic review pending. Optimizer 14:17 KEEP (56 units). Kill-losers: x_crypto last 3 (-1.73,-0.00,-0.28)=-2.01 kept; no retirements, arms 9. No promotion/revert; champion 0.02 section 8 due 05:24 UTC Dec 21.
+main 9cf2c18 (owner docs panel only) imports OK, replay run 22 OK. Dashboard refreshed.
