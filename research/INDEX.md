@@ -1,4 +1,11 @@
 # Research index (newest first)
+## 2026-12-19 pass 9 (priority queue; higher = first). Focus: simulator validity + cross-market adverse selection
+Caveat: docs.polymarket.com, polymarketexchange.com, arxiv.org still DNS-blocked here (need allow-listing); all sources are search snippets. Nothing verified for Polymarket US.
+1. 20261219-tick-grid-realism.md - tick_mode "grid": rec shows 67% of quotes on a 0.01 grid yet sim quotes bid+0.001; removes phantom fills. Validity gate before any promotion
+2. 20261219-sibling-leadlag-pull.md - diagnostic first (moneyline vs spread/total lead-lag, fill markout), then sib_move_th {0.02,0.04} / sib_pull_s {30,120}
+3. 20261219-nearclose-midband-widen.md - nc_widen_k {0.5,1}; literature conflicts, likely null, compare against skip_live
+FEE FLAG (needs human check, not a spec): one search snippet describes https://www.polymarketexchange.com/fees-hours.html as US taker fee AND maker rebate of 0.10% of contract premium, min $0.001, rounded to $0.001. That contradicts bot theta 0.0695*p(1-p) (and the 0.06/0.0125 secondary claim in 20261217-fee-schedule-update). If true, fee drag (63% of loss) is far smaller. Page not fetchable here; please open it and confirm. Stale until then.
+Not done (covered/low value): VPIN-style one-sided flow (Bartlett & O'Hara, https://conference.nber.org/conf_papers/f243677.pdf) is already signed-flow-filter; behavioural YES-overbet maker edge needs short side (short-longshot).
 ## 2026-12-18 pass 8 (priority queue; higher = first). Focus: validity and entry quality of fav mode
 Caveat: arxiv.org / docs.polymarket.* not fetchable (DNS); sources are search snippets. Nothing verified for Polymarket US. New in this pass: Moshrefi (arXiv 2607.14430) on step-like calibration in final 10 min of sports markets; Polymarket UMA dispute/reversal precedent (global venue, not US).
 1. 20261218-fav-redeem-proxy-audit.md - reporting only: does bid>=0.98 later reverse? stricter redeem rule; run BEFORE trusting fav +18
