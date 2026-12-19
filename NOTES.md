@@ -121,3 +121,10 @@ ROTATION newest = KEEP (run 22 x_fav80, 0 fills, no trades). Normal pass; took e
 - Rejected, do not retest: game_markets_only on active_only/base/nla (sign flips between halves).
 - Tooling: rec/1797504921 truncated (EOF) - my harness stops at EOF; replay.py still crashes.
 - SKEPTIC: re-run (2-line patch in Engine.allowed). MANAGER: no change; arms stay 9.
+
+## 2026-12-19 analyst pass 21 (18:30 UTC)
+ROTATION newest = KEEP (run 22, x_fav80, 0 fills); no new run since pass 20. Normal pass, took the top untested research spec (buy ladder).
+- [changes/021-buy-ladder.md](changes/021-buy-ladder.md): REJECTED. ladder_step {0.01,0.02,0.04} on base/active_only, 23 rec files, 50/50. active_only TRAIN-best step 0.04 +33.6 but TEST 126.6 -> 68.0 (paired -58.6, CI90 [-101,-22.9]); base ~0 effect both halves (TEST diff +3.7 CI [-8.5,+18.4], still -76 absolute). No code, no arm; main unchanged (arms 9). Step-0 control equals stock replay exactly.
+- Rejected, do not retest: ladder_step on active_only/base (cuts winners that average down, base loss not stacking-driven).
+- Remaining untested: realized-vol gate, live price band, live elapsed cutoff, fav price cap (needs resolutions), tick-grid realism.
+- SKEPTIC: re-run (recipe in 021 section 6). MANAGER: no change; arms stay 9.
