@@ -128,3 +128,10 @@ ROTATION newest = KEEP (run 22, x_fav80, 0 fills); no new run since pass 20. Nor
 - Rejected, do not retest: ladder_step on active_only/base (cuts winners that average down, base loss not stacking-driven).
 - Remaining untested: realized-vol gate, live price band, live elapsed cutoff, fav price cap (needs resolutions), tick-grid realism.
 - SKEPTIC: re-run (recipe in 021 section 6). MANAGER: no change; arms stay 9.
+
+## 2026-12-19 analyst pass 22 (21:30 UTC)
+ROTATION newest = KEEP (run 23, x_fav80 -0.91, 1 fill; last 3 runs +5.12). Normal pass, took research spec #2 (live price band).
+- [changes/022-live-price-band.md](changes/022-live-price-band.md): REJECTED. Live-only buy band (0.25-0.75/0.30-0.70/0.20-0.80) on active_only/base, 24 rec files, 50/50. active_only TEST +124.0 -> +28.2/+25.2/+39.6 (paired -95.8/-98.9/-84.5, CI90 excludes 0; worst run unchanged); base TRAIN -3.1/-3.7/-0.5, TEST diff CI spans 0, still ~-70..-80. No code, no arm; main unchanged (arms 9).
+- Rejected, do not retest: live_min_bid/live_max_bid on active_only/base (winners live at the price extremes).
+- Remaining untested: live elapsed cutoff (spec 3), realized-vol gate, fav price cap, tick-grid realism.
+- SKEPTIC: re-run (override Engine.allowed; recipe in 022 s6). MANAGER: no change; arms stay 9.
