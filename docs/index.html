@@ -44,6 +44,14 @@
   <div class="card mt scroll"><h3>All strategies, pooled over every run</h3><table id="pm-table"></table></div>
   <div class="card mt scroll"><h3>Per run (P&amp;L $)</h3><table id="pm-runs"></table></div>
 
+  <h2>Solana live-scan desk (automated) <span id="lv-status"></span></h2>
+  <div class="sub" id="lv-sub"></div>
+  <div class="grid mt" id="lv-kpis"></div>
+  <div class="grid2 mt">
+    <div class="card"><h3>Cumulative P&amp;L after each closed trade ($)</h3><div id="lv-chart"></div></div>
+    <div class="card scroll"><h3>Open positions</h3><table id="lv-open"></table></div>
+  </div>
+  <div class="card mt scroll"><h3>Closed trades (newest first)</h3><table id="lv-trades"></table></div>
   <h2>Solana memecoin desk <span id="sol-status"></span></h2>
   <div class="sub" id="sol-sub"></div>
   <div class="grid mt" id="sol-kpis"></div>
@@ -175,9 +183,27 @@ async function loadSOL() {
     d.runs.slice().reverse().map(r => `<tr><td>${new Date(r.start * 1000).toISOString().slice(0, 16).replace("T", " ")}</td><td>${r.tokens}</td><td>${r.trades}</td><td>${m(r.net_pnl)}</td></tr>`).join("");
 }
 
+const LV = "RawAgent2407/solana-live-paper-desk";
+async function loadLV() {
+  const S = await (await fetch(raw(LV, "state.json"))).json();
+  $("lv-status").innerHTML = await status(LV, "desk.yml");
+  const c = S.closed, w = c.filter(x => x.pnl > 0), tot = c.reduce((a, x) => a + x.pnl, 0);
+  const t0 = c.length ? c[0].ts : (S.open[0] || {}).ts;
+  $("lv-sub").textContent = `paper only · $20 per trade · scans every ~2.5 min · ${Object.keys(S.killed).length} tokens rejected by risk gate` + (t0 ? ` · since ${t0.slice(0, 16).replace("T", " ")} UTC` : "");
+  $("lv-kpis").innerHTML = kpi("Net P&L", money(tot), cls(tot)) + kpi("Today", money(S.day_pnl), cls(S.day_pnl)) +
+    kpi("Closed trades", c.length + (c.length < 30 ? ' <span class="mut" style="font-size:12px">(need 30+)</span>' : "")) +
+    kpi("Win rate", c.length ? (w.length / c.length * 100).toFixed(0) + "%" : "—") + kpi("Open", S.open.length) +
+    kpi("Rejected", Object.keys(S.killed).length);
+  let eq = 0; const pts = [[0, 0, "start"]].concat(c.map((x, i) => (eq += x.pnl, [i + 1, eq, esc(x.sym) + " " + money(x.pnl)])));
+  lineChart($("lv-chart"), [{ name: "pnl", color: "#2fbf71", points: pts }], x => x ? "#" + x : "start", money, true);
+  $("lv-open").innerHTML = `<tr><th>token</th><th>entry</th><th>now</th><th>move</th></tr>` + (S.open.map(x => { const r = (x.last / x.entry - 1) * 100; return `<tr><td>${esc(x.sym)}</td><td>${x.entry.toPrecision(3)}</td><td>${x.last.toPrecision(3)}</td><td class="${cls(r)}">${r.toFixed(0)}%</td></tr>`; }).join("") || `<tr><td class="mut" colspan="4">none</td></tr>`);
+  $("lv-trades").innerHTML = `<tr><th>token</th><th>entered (UTC)</th><th>exit</th><th>return</th><th>P&amp;L</th></tr>` +
+    c.slice().reverse().map(x => `<tr><td>${esc(x.sym)}</td><td>${esc((x.ts || "").slice(5, 16).replace("T", " "))}</td><td>${esc(x.why)}</td><td class="${cls(x.ret)}">${x.ret}%</td><td>${m(x.pnl)}</td></tr>`).join("");
+}
+
 async function loadAll() {
   $("loaded").textContent = "loaded " + new Date().toLocaleTimeString();
-  for (const [f, id] of [[loadPM, "pm-kpis"], [loadSOL, "sol-kpis"]])
+  for (const [f, id] of [[loadPM, "pm-kpis"], [loadLV, "lv-kpis"], [loadSOL, "sol-kpis"]])
     f().catch(e => $(id).innerHTML = `<div class="err">Could not load: ${esc(e.message)}</div>`);
 }
 loadAll(); setInterval(loadAll, 5 * 60 * 1000);
