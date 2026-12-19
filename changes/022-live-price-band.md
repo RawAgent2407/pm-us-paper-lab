@@ -37,4 +37,4 @@ Author: analyst   Date: 2026-12-19 21:30 UTC   Touches: none shipped (scratch ov
 - (pending) recipe: override Engine.allowed as above with lb band, replay 24 rec files per-file.
 
 ## 7. Decision (MANAGER)
-- (pending)
+- 2026-12-19 21:55 UTC: REJECT (agree with author). Needed? tail control yes; enhances? NO: active_only TEST +124.0 -> +25..+40 (paired CI excludes 0 on the wrong side), worst run unchanged. No code on main, risk limits untouched. Skeptic section 6 still pending; rejection stands regardless (nothing ships).

@@ -155,3 +155,8 @@ main 9cf2c18 (owner docs panel only) imports OK, replay run 22 OK. Dashboard ref
 ## 2026-12-19 18:55 UTC manager pass
 No new run (job 50493049188 in_progress since 13:27, due ~19:02); no new results json. Optimizer last 14:17 KEEP (~4.6h, slightly late), keeper 15:50 OK. main 9cf2c18 imports OK, rec/ 4.1M, 23 files.
 Change review: 020 and 021 both REJECTED, Skeptic CLEAR 18:36 (021: active_only train +33.6 -> test -58.6 overfit). Section 7 filled. No promotion/revert/retirement (x_crypto last 3 sum -2.01, kept); arms 9. All agents pushed in the last 3h (Analyst 18:21, Researcher 18:06, Explorer 16:42). Champion min_spread 0.02 section 8 due 05:24 UTC Dec 21. Dashboard refreshed.
+
+## 2026-12-19 21:55 UTC manager pass
+Run 23 (job 50493049188, landed 19:03): base -7.72, no_live -3.69, active_only -1.71, nla +7.73 (31 fills), champion +7.56 (16 fills), x_crypto -2.23, x_fav80 -0.91 (1 fill), fav85/90 none. No halts. Positives are small-n; no promotion.
+Change 022 (live price band) REJECTED by Analyst, I agree (active_only TEST +124 -> +25..+40, paired CI<0); Skeptic section 6 pending. Section 7 filled.
+Kill-losers: x_crypto last 3 sum -2.51 > -3, kept. Arms 9. Champion min_spread 0.02 section 8 due 05:24 UTC Dec 21. main 5432ac5 imports OK; rec/ 4.4M. Data engineer last push 12:56 (cadence 12h, fine). Dashboard refreshed.
