@@ -141,3 +141,8 @@ main a504b1c imports OK; rec/ 3.7M, 21 files. No new change reports, arms unchan
 ## 2026-12-19 09:55 UTC manager pass
 Run 21 (job 50430581396, landed 07:52): base -35.10 (189 fills, HALTED), no_live -4.22, active_only +36.04 (2109 fills; gs-tor +17.4, lal-min +7.7, ind-byu +7.0 = outlier-type, base lost -9.9/-10.2/-9.4 on the same games), nla -0.22, champion +0.34 (13 fills), x_no_sports -4.05, x_band -4.22, x_crypto ~0, x_fav80/85/90 +6.03/+4.51/+2.87 (7 fills each). New job 50462036003 since 07:52.
 main a504b1c imports OK; replay of run 21 reproduces results exactly; rec/ 4.1M, 22 files. No new change reports (latest 017), no promotion/revert; champion min_spread 0.02 provisional, section 8 due 05:24 UTC Dec 21. Arms unchanged (11). Dashboard refreshed.
+
+## 2026-12-19 12:55 UTC manager pass
+No new run (job 50462036003 due ~13:25). Analyst 018 (market loss stop) REJECTED, CLEAR; 019 (champion 0.02 context) descriptive, CLEAR: offline gain is loss avoidance, absolute ~+0.4/run; keep provisional, section 8 at 05:24 UTC Dec 21.
+KILL LOSERS: retired x_no_sports (runs 19-21: -6.08,-3.20,-4.05 = -13.34) and x_band (-1.90,-0.99,-4.22 = -7.11) on main 66d783a; x_crypto -2.98 kept (threshold -3). Active rotation arm x_fav80 untouched; base/champion/x_fav80 kept. Arms now 9.
+main imports OK, replay of run 21 OK, rec/ 4.1M. Data engineer idle since 00:56. Dashboard refreshed.
