@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T02:16:38Z",
+ "updated": "2026-12-19T07:52:01Z",
  "paper_only": true,
  "runs": [
   {
@@ -4332,6 +4332,304 @@
       [
        "aec-cbb-loych-flatl-2026-12-18",
        0.325
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.9
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1797646615,
+   "tag": "ci-50430581396",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 32272,
+   "arms": {
+    "base": {
+     "pnl": -35.1,
+     "fees": 4.0432,
+     "fills": 189,
+     "volume": 627.92,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 144,
+     "top_markets": [
+      [
+       "aec-nba-cle-det-2026-12-18",
+       -10.158
+      ],
+      [
+       "aec-nba-gs-tor-2026-12-18",
+       -9.867
+      ],
+      [
+       "aec-cfb-ind-byu-2026-12-18",
+       -9.395
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -4.2163,
+     "fees": 2.0824,
+     "fills": 54,
+     "volume": 92.72,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 46,
+     "top_markets": [
+      [
+       "aimc-openai-gpt-7-2027-06-30",
+       -0.897
+      ],
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       -0.75
+      ],
+      [
+       "opdc-trump-resig-2027-12-31",
+       -0.677
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": 36.036,
+     "fees": 0.7475,
+     "fills": 2109,
+     "volume": 7302.34,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 38,
+     "top_markets": [
+      [
+       "aec-nba-gs-tor-2026-12-18",
+       17.351
+      ],
+      [
+       "aec-nba-lal-min-2026-12-18",
+       7.73
+      ],
+      [
+       "aec-cfb-ind-byu-2026-12-18",
+       7.015
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": -0.2204,
+     "fees": 0.5192,
+     "fills": 29,
+     "volume": 44.61,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 17,
+     "top_markets": [
+      [
+       "tec-nfl-dpoy-2027-02-11-w-frewar",
+       -0.684
+      ],
+      [
+       "tec-nba-mvp-2027-05-17-w-lukdon",
+       0.377
+      ],
+      [
+       "tec-cfb-champ-2027-01-25-w-uga",
+       0.18
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": 0.3393,
+     "fees": 0.2745,
+     "fills": 13,
+     "volume": 19.74,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 20,
+     "top_markets": [
+      [
+       "tec-nba-mvp-2027-05-17-w-lukdon",
+       0.304
+      ],
+      [
+       "aimrc-company1-2026-12-31-openai",
+       0.053
+      ],
+      [
+       "aimrc-code1-2026-12-31-anthro",
+       -0.018
+      ]
+     ],
+     "params": {
+      "min_spread": 0.012,
+      "skip_live": true
+     }
+    },
+    "x_no_sports": {
+     "pnl": -4.0542,
+     "fees": 1.8534,
+     "fills": 36,
+     "volume": 55.56,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 41,
+     "top_markets": [
+      [
+       "aimc-openai-gpt-7-2027-06-30",
+       -0.897
+      ],
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       -0.75
+      ],
+      [
+       "opdc-trump-resig-2027-12-31",
+       -0.677
+      ]
+     ],
+     "params": {
+      "skip_cats": [
+       "sports"
+      ]
+     }
+    },
+    "x_crypto": {
+     "pnl": -0.0041,
+     "fees": 0.0038,
+     "fills": 1,
+     "volume": 0.07,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [
+      [
+       "cpc-btc-hitprice-low-yr-12-31-2026-40k",
+       -0.004
+      ]
+     ],
+     "params": {
+      "only_cats": [
+       "crypto"
+      ]
+     }
+    },
+    "x_band": {
+     "pnl": -4.2163,
+     "fees": 2.0824,
+     "fills": 54,
+     "volume": 92.72,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 37,
+     "top_markets": [
+      [
+       "aimc-openai-gpt-7-2027-06-30",
+       -0.897
+      ],
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       -0.75
+      ],
+      [
+       "opdc-trump-resig-2027-12-31",
+       -0.677
+      ]
+     ],
+     "params": {
+      "min_bid": 0.15,
+      "max_bid": 0.85,
+      "skip_live": true
+     }
+    },
+    "x_fav80": {
+     "pnl": 6.0278,
+     "fees": 0.0,
+     "fills": 7,
+     "volume": 35.0,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 7,
+     "top_markets": [
+      [
+       "aec-nba-lal-min-2026-12-18",
+       1.143
+      ],
+      [
+       "aec-nba-cle-det-2026-12-18#NO",
+       1.143
+      ],
+      [
+       "aec-nba-gs-tor-2026-12-18#NO",
+       1.143
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav"
+     }
+    },
+    "x_fav85": {
+     "pnl": 4.5123,
+     "fees": 0.0,
+     "fills": 7,
+     "volume": 35.0,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 7,
+     "top_markets": [
+      [
+       "aec-cfb-ind-byu-2026-12-18#NO",
+       0.83
+      ],
+      [
+       "aec-nba-lal-min-2026-12-18",
+       0.798
+      ],
+      [
+       "aec-nba-orl-bkn-2026-12-18",
+       0.798
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.85
+     }
+    },
+    "x_fav90": {
+     "pnl": 2.8662,
+     "fees": 0.0,
+     "fills": 7,
+     "volume": 35.0,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 7,
+     "top_markets": [
+      [
+       "aec-cfb-ind-byu-2026-12-18#NO",
+       0.521
+      ],
+      [
+       "aec-nba-orl-bkn-2026-12-18",
+       0.492
+      ],
+      [
+       "aec-nba-gs-tor-2026-12-18#NO",
+       0.492
       ]
      ],
      "params": {
