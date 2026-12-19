@@ -102,3 +102,8 @@ New run 1797606362 (run 19): ROTATION = KEEP (active_only -0.11, 153 fills; last
 - active_only -0.11 = aec-cfb-uconn-flatl +3.01 offset by aimrc-company1-google -1.48, ewc-pres-fra -0.53, aec-nfl-jax-hou -0.49, tec-nfl-dpoy -0.25; fees 1.02 on 153 fills (~0.007/fill). Roughly flat: a many-small-markets run, no single-market dominance.
 - No change report, main unchanged (arms 11, cap 14). New strategy rejected by default: rec/ is 20 files (+1 since pass 16), pregame/resolution blocker unchanged; a new arm would be curve-fit.
 - SKEPTIC: confirm per_market figures in results/1797606362.json. MANAGER: no change; active_only stays ACTIVE.
+
+## 2026-12-19 analyst pass 18 (06:20 UTC)
+New run 1797626488 (run 20): ROTATION = SWITCH -> x_fav80 (active_only -0.52, 186 fills; last 3 runs -5.66). Per arm: base -5.43, x_no_sports -3.20, x_crypto -1.73, x_band -0.99, no_live -0.60, champion -0.22, active_only -0.52 (fees 0.46/186 fills = 0.002/fill, passive); no_live_active +2.28 (31 fills), x_fav80/85/90 +1.47/+1.47/+1.23 on 4 fills each (not evidence).
+- SWITCH target is an existing arm (x_fav80), so the switch is not a new-strategy trigger by itself. New-strategy mandate considered: rec/ is 21 files (+1 since pass 17, ~6 h), pregame/resolution blocker (see 017, DATA.md) unchanged; families on the rotation list are already covered by 016, 017, x_fav*, explore. A 50/50 split on 21 files with n~4 fills per fav arm cannot support a positive-TEST claim; a new arm would be curve-fit. REJECTED by default, no change report, main unchanged (arms 11, cap 14).
+- SKEPTIC: confirm figures in results/1797626488.json. MANAGER: no change; x_fav80 becoming ACTIVE rests on 4 fills. DATA ENGINEER: pregame game-market recording still the blocker.
