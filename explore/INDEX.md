@@ -1,6 +1,7 @@
 # Explore index (newest first)
 Data used 2026-12-16: 8 rec files (2nd pass; min-spread replicated on new file) / earlier 7 rec files (~5.6h each, 320 mkts, 75.8k classified prints). Train = files 1-4, test = 5-7. All results offline; no strategy claim verified live. Prior line 'waiting for data' superseded.
 ## Ranked queue (higher = first)
+(2026-12-19 12:40 pass: 22 rec files; no new family testable. DRILL: 20261219-winner-drill.md - ITEM A: active_only `game_markets_only` filter (aec/asc/tsc only) SURVIVES: non-game markets lose in train -19.9 and test -17.6 (CI<0 both). Rank it first for the ANALYST.)
 (2026-12-19 08:40 pass: 22 rec files, format unchanged (t: s,p,q; b: a,b; no side/size/outcome); no new testable family; no new test run; queue unchanged.)
 (2026-12-19 00:40 pass: 20 rec files, format unchanged (t: s,p,q; b: a,b; no side/size/outcome); no new testable family; no new test run; queue unchanged.)
 (2026-12-18 16:40 pass: 19 rec files, format unchanged (t: s,p,q; b: a,b; no side/size/outcome); no new testable family; no new test run; queue unchanged.)
