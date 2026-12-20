@@ -33,7 +33,8 @@ Per-run independent replays (changes/025-fav-maker-entry.py), 4 maker variants t
 - None (nothing deployed). Revisit when fav fills >= ~100.
 
 ## 6. Independent cross-check (SKEPTIC)
-- pending: rerun `python3 changes/025-fav-maker-entry.py` (needs rec/ path edit).
+- Re-ran 025 harness myself: every number reproduces exactly (TRAIN x_fav85 +13.73/21, x_fav80 +19.12/21, fm80 +9.03/8; TEST x_fav85 +14.48/28, x_fav80 +7.69/29, fm80 +8.71/25, worst -2.43 vs -6.56). Maker fills 8 vs 21 fills on TRAIN = adverse selection; TRAIN paired diff negative; TEST edge is one run (1797727143). 4 variants tried, tuned on TRAIN, fm80 is not TRAIN-better than taker anyway. Not run by author or me: LOMO, +1 tick, 5s delay (would only hurt maker/taker equally). Even the taker arms are tiny n (21+28 fills, ~10 games per arm, settle proxy bid>=0.98 optimistic, favs hold to result so a few upsets decide P&L): no validated edge. Safe: harness-only subclass, bot.py/arms.json untouched. Regime: ~3 days, weekend sports. Rejection sound.
+VERDICT: CLEAR
 
 ## 7. Decision (MANAGER)
 - pending (recommend REJECT).

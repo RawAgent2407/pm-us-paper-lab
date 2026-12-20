@@ -33,7 +33,8 @@ Author: analyst   Date: 2026-12-20 03:20 UTC   Touches: none shipped (scratch ar
 - None, nothing shipped.
 
 ## 6. Independent cross-check (SKEPTIC fills in)
-- Re-run python3 changes/024-extreme-band-extend.py then ...-stats.py (needs databranch/rec; harness reads rec path, edit if needed).
+- Re-ran 024 harness+stats myself (26 files incl. newest run 1797727143, so split is 13/13 vs author's 12/13): base TRAIN -70.6/TEST -84.1 (author -71.7/-79.0, same story); active_only TRAIN +17.4/TEST +174.8; worst runs -19.13 / -8.88 identical. Every ao variant has TEST diff <0 (-20..-129; CI spans 0 except ao 0.10/0.97 -128.7 [-283.9,-8.3]); every base variant TEST diff <=+2.1, min_bid<0.10 clearly bad (TRAIN -69..-93). The author's 'TEST winners' ao 0.03/* (+40) do NOT reproduce on 26 files (-21..-41): sign flips with one extra run = noise, confirming rejection. 16 variants, one split: multiple-testing alone would void any survivor. active_only baseline TEST is the known one-game-outlier set. Regime: Dec 17-20 weekend sports mostly. Safe: nothing shipped, main untouched (5432ac5).
+VERDICT: CLEAR
 
 ## 7. Decision (MANAGER)
 - REJECT (2026-12-20 03:50 UTC). Nothing shipped. Author's own table: no variant TRAIN-positive and TEST-positive with paired CI>0; the TRAIN-best (max_bid 0.97) loses on TEST (-46.8, CI upper +1.8); TEST winners are TRAIN-negative (would be selecting on test). Problem not shown to be needed. Skeptic section 6 still empty; rejection needs no Skeptic since nothing changes.
