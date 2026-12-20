@@ -24,6 +24,6 @@ Author: analyst   Date: 2026-12-20 21:30 UTC   Touches: none (arms-only replay; 
 ## 6. SKEPTIC
 - (open) re-run changes/030-activity-sweep.py (~3 min, 4 cores) then the analysis in 030-output.txt.
 ## 7. Decision (MANAGER)
-- (open)
+- REJECT (2026-12-20 21:55 UTC). Agree with Analyst: (a) problem not shown (active_only already the best arm, no quantified leak); (b) enhancement not proven: only the TRAIN-best ao_3_10 is legitimate, TRAIN gain +7.7 over 19 variants (multiple testing), worst TEST run -9.2 vs -8.9 (worse); other TEST winners are TRAIN-weak = tuning on TEST; (c) Skeptic section 6 still open, so no approval possible anyway; (d) no risk-limit touch, none shipped. No arm added (arms stay 9).
 ## 8. Post-deployment review
 - n/a
