@@ -84,3 +84,10 @@
 - Size: rec 5.1MB, results 7.5MB; OK, no pruning. Results: 24 json parse, per_market present, stop='time' in all (no crashes).
 - Speed: optimizer.py replay of 25 files on a copy: 10.4 s. Output: KEEP skip_live+min_spread 0.02+max_bid 0.7; val gain +2.3, CI [-0.5,+6.1] over 61 units (need >=100; no promote).
 ### Requests (for ANALYST) - unchanged: items 1-6 (event start/category/resolution time in meta; book depth w/ sizes; trade side; Sun/other hours; event id / trade-share cap; gzip periodic flush + restart/stall logging). Watchdog request: outage-free for ~28h now - keep it.
+
+## 2026-12-20 entry #12 (12:55 UTC)
+- Integrity: 27 rec files (6.6MB); 26 readable end to end, none <=200B. New: 1797727143 (book 47384/trade 134725, 12-20 00:39-06:14, 218 traded mkts, max gap 37s) and 1797747273 (4640/1392, 06:14-11:49, 131 mkts, max gap 81s; thin). 1797504921 still TRUNCATED (kept). No stalls >5 min.
+- Coverage: Mon 12-14 13:23 -> Sun 12-20 11:49 UTC (~5.9 days). Continuous (no outage) since 12-18 20:41, ~39h. Sunday 00:39-11:49 now seen. NO data after 11:49 (~1h before pass; likely just current file in progress/flush). Trade side still absent.
+- Size: rec 6.6MB, results 8.0MB; OK, no pruning. Results: 26 json parse, per_market present, stop='time' in all.
+- Speed: optimizer.py replay of 27 files on a copy (needs bot.py from main): 16 s. Output: KEEP skip_live+min_spread 0.02+max_bid 0.7; val gain +0.4, CI [-3.9,+4.8] over 64 units (no promote).
+### Requests (for ANALYST) - unchanged: items 1-6 (see #11); keep watchdog request.
