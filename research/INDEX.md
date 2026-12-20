@@ -1,4 +1,10 @@
 # Research index (newest first)
+## 2026-12-20 pass 14 (priority queue; higher = first). Focus: loss tails of active_only / x_fav winners; no repeats of rejected ideas
+Web caveat: two searches, snippets only (Meister Kelly arXiv 2412.14144; Feil & Nendel arXiv 2607.17991; MM without regret 2411.13993); nothing found on late reversals of 90c+ sports favourites or Polymarket US inventory rules; all unverified. Analyst has rejected max_spread (026); rt_loss_lock, fav_take, recency gate still untested.
+1. 20261220-market-buy-turnover-cap.md - mkt_buy_cap_usd {20,40,80}; diagnostic (P&L by turnover decile) first; aimed at active_only/base worst markets; likely null on active_only
+2. 20261220-fav-loss-equalized-size.md - fav_loss_usd {1.5,2.5,3.5} for x_fav80/85; risk knob, judge worst game and std not total
+3. 20261220-win-cycle-size-boost.md - cyc_size_win/loss; shares the autocorrelation diagnostic with roundtrip-loss-lock (run that first; reject both if corr<=0)
+Carry-over order: roundtrip-loss-lock (pass 13 #1), fav-take-profit, last-trade-recency-gate, activity-threshold-sweep, realized-vol-gate, tick-grid-realism (validity gate).
 ## 2026-12-20 pass 13 (priority queue; higher = first). Focus: cutting losses of active_only / x_fav winners, new levers
 Web caveat: search snippets only (Glosten-Harris, Lester et al., CEPR Kalshi column, Moshrefi arXiv 2607.14430); no direct evidence for Polymarket US; no reversal-rate data for 95c+ sports favourites found. All four specs testable on existing rec/. Analyst already REJECTED mkt_stop, ladder, live band, live elapsed cutoff, extreme band.
 1. 20261220-roundtrip-loss-lock.md - rt_loss_lock_usd {0.1,0.25,0.5} x rt_lock_min {30,120,run}: block re-buys after a REALIZED losing cycle; diagnostic (next-cycle P&L after loss) first. Aimed at active_only loss markets
