@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T11:49:44Z",
+ "updated": "2026-12-20T17:25:11Z",
  "paper_only": true,
  "runs": [
   {
@@ -5704,6 +5704,204 @@
       [
        "tec-nfl-dpoy-2027-02-11-w-wiland",
        0.0
+      ]
+     ],
+     "params": {
+      "min_spread": 0.02,
+      "skip_live": true
+     }
+    },
+    "x_crypto": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [],
+     "params": {
+      "only_cats": [
+       "crypto"
+      ]
+     }
+    },
+    "x_fav80": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav"
+     }
+    },
+    "x_fav85": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.85
+     }
+    },
+    "x_fav90": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.9
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1797767403,
+   "tag": "ci-50621262099",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 5197,
+   "arms": {
+    "base": {
+     "pnl": -8.6748,
+     "fees": 3.9722,
+     "fills": 121,
+     "volume": 171.76,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 145,
+     "top_markets": [
+      [
+       "apdc-nvda-board-departure-2027-06-30",
+       -1.196
+      ],
+      [
+       "tec-nba-roy-2027-06-18-w-yaxlen",
+       -1.169
+      ],
+      [
+       "aqc-nfl-2027-01-10-playoffq-gb",
+       -1.008
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -1.9926,
+     "fees": 1.2464,
+     "fills": 57,
+     "volume": 100.13,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 45,
+     "top_markets": [
+      [
+       "tec-nfl-dpoy-2027-02-11-w-frewar",
+       -1.042
+      ],
+      [
+       "opdc-trump-resig-2027-12-31",
+       -0.328
+      ],
+      [
+       "ewc-pres-fra-2027-04-11-davlis",
+       -0.26
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": -2.1091,
+     "fees": 1.4311,
+     "fills": 45,
+     "volume": 76.05,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 26,
+     "top_markets": [
+      [
+       "tec-nfl-nfcnorth-2027-01-10-w-min",
+       -0.5
+      ],
+      [
+       "tec-nfl-dpoy-2027-02-11-w-frewar",
+       -0.47
+      ],
+      [
+       "tec-nfl-afcnorth-2027-01-10-w-pit",
+       -0.351
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": -0.6944,
+     "fees": 0.5225,
+     "fills": 25,
+     "volume": 33.43,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 14,
+     "top_markets": [
+      [
+       "tec-nfl-dpoy-2027-02-11-w-frewar",
+       -0.47
+      ],
+      [
+       "tec-cfb-champ-2027-01-25-w-uga",
+       -0.183
+      ],
+      [
+       "tec-nfl-coty-2027-02-11-w-kylsha",
+       -0.14
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": -0.8366,
+     "fees": 0.7356,
+     "fills": 19,
+     "volume": 21.24,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 17,
+     "top_markets": [
+      [
+       "tec-nfl-dpoy-2027-02-11-w-frewar",
+       -0.433
+      ],
+      [
+       "tec-nba-champ-2027-06-18-w-sas",
+       -0.173
+      ],
+      [
+       "tec-nfl-opoy-2027-02-11-w-jaxsmi",
+       -0.118
       ]
      ],
      "params": {
