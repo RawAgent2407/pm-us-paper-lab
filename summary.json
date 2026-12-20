@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:03:05Z",
+ "updated": "2026-12-20T00:38:43Z",
  "paper_only": true,
  "runs": [
   {
@@ -5095,6 +5095,243 @@
      "halted": false,
      "quoted_markets": 0,
      "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.9
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1797707016,
+   "tag": "ci-50527281007",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 77318,
+   "arms": {
+    "base": {
+     "pnl": -11.2525,
+     "fees": 6.503,
+     "fills": 209,
+     "volume": 392.2,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 143,
+     "top_markets": [
+      [
+       "apdc-nvda-board-departure-2027-03-31",
+       -1.988
+      ],
+      [
+       "tec-nfl-opoy-2027-02-11-w-jahgib",
+       -1.456
+      ],
+      [
+       "tec-nba-eastconf-2027-05-19-w-nyk",
+       -0.866
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -2.257,
+     "fees": 1.9166,
+     "fills": 54,
+     "volume": 129.38,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 43,
+     "top_markets": [
+      [
+       "tec-nba-eastconf-2027-05-19-w-nyk",
+       -0.866
+      ],
+      [
+       "aimrc-code1-2026-12-31-openai",
+       0.798
+      ],
+      [
+       "tec-nfl-opoy-2027-02-11-w-jahgib",
+       -0.588
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": 11.3848,
+     "fees": 0.2752,
+     "fills": 373,
+     "volume": 1094.17,
+     "verdict": "PROFIT",
+     "halted": true,
+     "quoted_markets": 14,
+     "top_markets": [
+      [
+       "asc-cfb-iowa-tenn-2026-12-19-pos-3pt5",
+       13.467
+      ],
+      [
+       "aec-cfb-iowa-tenn-2026-12-19",
+       -2.119
+      ],
+      [
+       "tec-nfl-opoy-2027-02-11-w-jahgib",
+       -1.456
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": -0.5657,
+     "fees": 0.9021,
+     "fills": 66,
+     "volume": 97.81,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 15,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       1.072
+      ],
+      [
+       "tec-nfl-opoy-2027-02-11-w-jahgib",
+       -0.918
+      ],
+      [
+       "opdc-trump-resig-2027-12-31",
+       -0.328
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": -0.13,
+     "fees": 1.0106,
+     "fills": 40,
+     "volume": 44.9,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 20,
+     "top_markets": [
+      [
+       "aimrc-company1-dur2026-openai",
+       -0.888
+      ],
+      [
+       "aimrc-code1-2026-12-31-openai",
+       0.646
+      ],
+      [
+       "aimrc-company1-2026-12-31-openai",
+       0.431
+      ]
+     ],
+     "params": {
+      "min_spread": 0.02,
+      "skip_live": true
+     }
+    },
+    "x_crypto": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [],
+     "params": {
+      "only_cats": [
+       "crypto"
+      ]
+     }
+    },
+    "x_fav80": {
+     "pnl": 3.357,
+     "fees": 0.0243,
+     "fills": 4,
+     "volume": 20.0,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 4,
+     "top_markets": [
+      [
+       "aec-cfb-iowa-tenn-2026-12-19",
+       1.181
+      ],
+      [
+       "aec-nfl-sea-phi-2026-12-19",
+       0.88
+      ],
+      [
+       "aec-atp-oribat-alvmez-2026-12-19",
+       0.746
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav"
+     }
+    },
+    "x_fav85": {
+     "pnl": 2.5049,
+     "fees": 0.0229,
+     "fills": 4,
+     "volume": 20.0,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 4,
+     "top_markets": [
+      [
+       "aec-nfl-sea-phi-2026-12-19",
+       0.798
+      ],
+      [
+       "aec-cfb-iowa-tenn-2026-12-19",
+       0.733
+      ],
+      [
+       "aec-cfb-boise-tx-2026-12-19#NO",
+       0.55
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.85
+     }
+    },
+    "x_fav90": {
+     "pnl": 1.6722,
+     "fees": 0.0217,
+     "fills": 4,
+     "volume": 20.0,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 4,
+     "top_markets": [
+      [
+       "aec-nfl-sea-phi-2026-12-19",
+       0.521
+      ],
+      [
+       "aec-cfb-boise-tx-2026-12-19#NO",
+       0.521
+      ],
+      [
+       "aec-cfb-iowa-tenn-2026-12-19",
+       0.492
+      ]
+     ],
      "params": {
       "max_daily_loss_usd": 15.0,
       "mode": "fav",
