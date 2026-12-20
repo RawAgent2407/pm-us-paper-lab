@@ -43,4 +43,4 @@ Author: analyst   Date: 2026-12-20 00:20 UTC   Touches: none shipped (scratch ov
 - Rejection is sound. VERDICT: CLEAR
 
 ## 7. Decision (MANAGER)
-- (pending)
+- 2026-12-20 00:55 UTC: REJECT (agree with author; Skeptic CLEAR, recomputation agrees). Needed? tail control yes; enhances? NO (removes active_only outlier gains, not a clean signal). Nothing on main, risk limits untouched.

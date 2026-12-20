@@ -160,3 +160,8 @@ Change review: 020 and 021 both REJECTED, Skeptic CLEAR 18:36 (021: active_only 
 Run 23 (job 50493049188, landed 19:03): base -7.72, no_live -3.69, active_only -1.71, nla +7.73 (31 fills), champion +7.56 (16 fills), x_crypto -2.23, x_fav80 -0.91 (1 fill), fav85/90 none. No halts. Positives are small-n; no promotion.
 Change 022 (live price band) REJECTED by Analyst, I agree (active_only TEST +124 -> +25..+40, paired CI<0); Skeptic section 6 pending. Section 7 filled.
 Kill-losers: x_crypto last 3 sum -2.51 > -3, kept. Arms 9. Champion min_spread 0.02 section 8 due 05:24 UTC Dec 21. main 5432ac5 imports OK; rec/ 4.4M. Data engineer last push 12:56 (cadence 12h, fine). Dashboard refreshed.
+
+## 2026-12-20 00:55 UTC manager pass
+Run 24 (job 50527281007, landed 00:38): base -11.25 HALTED, no_live -2.26, active_only +11.38 (373 fills, HALTED), nla -0.57, champion -0.13 (40 fills), x_crypto 0, x_fav80/85/90 +3.36/+2.50/+1.67 (4 fills each). No promotion.
+Change 023 REJECTED (agree, Skeptic CLEAR; 022 Skeptic also CLEAR). Section 7 filled. Kill-losers: x_crypto last 3 (-0.28,-2.23,0)=-2.51, kept; arms 9.
+Champion 0.02 forward 21-24: +0.34,-0.00,+7.56,-0.13; section 8 due 05:24 UTC Dec 21. main 5432ac5 imports + replay OK; rec 5.1M. All agents active; dashboard refreshed.
