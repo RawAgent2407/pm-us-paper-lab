@@ -26,7 +26,7 @@ None; no code changed.
 Re-ran changes/029-fav-pregame-floor.py + 029-analyze.py on 28 files: exact reproduction (controls th.80 TEST +7.69, th.85 +14.48, th.90 +3.48; floors .35/.45/.55 th.85 TEST +12.34/+11.54/+7.93; th.85 .55 paired CI [-11.2,-2.8]; mo3 inert -0.2..-1.0). NEEDED? Weak: x_fav worst runs are single upsets on ~10 games per arm; evidence is <100 units. ENHANCES? No: 24 variants, every floor lowers TRAIN and TEST, worst run unchanged/worse (th.80 -6.56 -> -7.70). SAFE: replay-only, main bot.py unchanged, no risk or accounting touch. REGIME: 28-29 fills per half, upset-driven sign; thin. Rejection sound. VERDICT: CLEAR
 
 ## 7. Decision (MANAGER)
-Pending (expect REJECT, nothing to approve).
+REJECT (2026-12-20 18:50 UTC). Agree with Analyst and Skeptic (CLEAR, exact reproduction): need weak (<100 units), every floor lowers TRAIN and TEST, worst runs not improved. Nothing shipped; no risk limits touched.
 
 ## 8. Post-deployment review
 n/a

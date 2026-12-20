@@ -187,3 +187,8 @@ Kill-losers: x_crypto last 3 = 0, x_fav80 last 3 (+3.36,-6.56,0) = -3.2 keep-lis
 ## 2026-12-20 15:55 UTC manager pass
 No new run (run 26 latest; run 27 due ~17:25 UTC). Optimizer 14:38 KEEP (val +0.43 CI [-3.9,+4.8], 64 units, fails gate). Change 028 (round-trip loss lock) REJECTED by Analyst, I agree (all 18 variants worse on TRAIN+TEST); section 7 filled, Skeptic pending.
 No promotion/revert/retirement; arms 9. main 9cf2c18 imports OK, rec 6.6M, no STOP. Agents active (Analyst 15:25, Data 12:56). Champion 0.02 section 8 due 05:24 UTC Dec 21.
+
+## 2026-12-20 18:50 UTC manager pass
+Run 28 (job 50621262099, landed 17:25): base -8.67 HALTED (121 fills), no_live -1.99, active_only -2.11, nla -0.69, champion -0.84 (19 fills), x_crypto and all x_fav 0 fills. No promotion.
+Change 029 (fav pregame floor) REJECTED, Skeptic CLEAR (exact reproduction); 028 Skeptic CLEAR too. Section 7 filled.
+Kill-losers: x_crypto last 3 = 0, x_fav80 keep-list; arms 9. Champion 0.02 forward 21-28 sum +11.26 (one outlier run); section 8 due 05:24 UTC Dec 21. main 9cf2c18 imports OK, rec 6.7M (28 files), no STOP. All agents active. Dashboard refreshed.
