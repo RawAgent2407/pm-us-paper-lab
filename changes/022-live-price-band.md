@@ -34,7 +34,11 @@ Author: analyst   Date: 2026-12-19 21:30 UTC   Touches: none shipped (scratch ov
 - None, nothing shipped.
 
 ## 6. Independent cross-check (SKEPTIC)
-- (pending) recipe: override Engine.allowed as above with lb band, replay 24 rec files per-file.
+- NEEDED? Problem real only for base (TRAIN -71.7 / TEST -69.8, recomputed exact); tail control for active_only is not a problem the band fixes. 
+- ENHANCES? Re-ran (scratch Engine.allowed override, 24 files, 12/12, per-file fresh Engine, paired boot). Band .25-.75: base TRAIN -74.8, TEST -79.6, diff -9.9 CI[-48.0,+22.9]; active_only TRAIN -19.5, TEST +28.2 vs +124.0, diff -95.8 CI[-161.8,-38.8]. Matches author (CI differences only bootstrap seed). Leave-one-file-out on TEST: active_only band stays far below off in every fold (-7.9..37 vs 71..133). 6 variants tested; none beats control on TRAIN with CI>0, so no overfit winner is being shipped. LOMO/+1-tick skipped (primary criterion failed; not needed to confirm rejection).
+- SAFE? Nothing shipped; main head 5432ac5 unchanged, no bot.py/arms.json diff. 
+- REGIME: active_only TEST +124 is dominated by a few one-game runs (see 018/020), so the band's -96 is mostly removing that outlier, not a clean signal.
+- Rejection is sound. VERDICT: CLEAR
 
 ## 7. Decision (MANAGER)
 - 2026-12-19 21:55 UTC: REJECT (agree with author). Needed? tail control yes; enhances? NO: active_only TEST +124.0 -> +25..+40 (paired CI excludes 0 on the wrong side), worst run unchanged. No code on main, risk limits untouched. Skeptic section 6 still pending; rejection stands regardless (nothing ships).

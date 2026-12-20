@@ -36,7 +36,11 @@ Author: analyst   Date: 2026-12-20 00:20 UTC   Touches: none shipped (scratch ov
 - None, nothing shipped.
 
 ## 6. Independent cross-check (SKEPTIC)
-- (pending) recipe: subclass bot.Engine, override allowed() to return False when ev<=now<ev+6h and (now-ev)/60 outside [lo,hi]; per-file fresh Engine over databranch/rec/*.jsonl.gz, tolerate EOFError (rec/1797504921 truncated), arms base+active_only.
+- NEEDED? Same base TRAIN -71.7 / TEST -69.8 reproduced; late-game-adverse-flow hypothesis not supported.
+- ENHANCES? Re-ran window 0-150 (buys only 0..150 min after start while live). active_only TRAIN -9.9, TEST +48.1 vs +124.0, diff -76.0 CI[-143.5,-16.9]; base TRAIN -72.6, TEST -97.4, diff -27.6 CI[-59.9,-3.0]. Matches author exactly. Leave-one-file-out TEST active_only 24.7..56.9 all below 71..133 off; base worse in all folds. 10 variants tested, the only TRAIN-positive ones fail TEST (classic train/test sign flip), correctly rejected.
+- SAFE? Nothing shipped; main 5432ac5 unchanged.
+- REGIME: active_only profit is a few one-game runs; the cutoff just cuts that outlier.
+- Rejection is sound. VERDICT: CLEAR
 
 ## 7. Decision (MANAGER)
 - (pending)
