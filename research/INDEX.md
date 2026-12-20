@@ -1,4 +1,10 @@
 # Research index (newest first)
+## 2026-12-20 pass 12 (priority queue; higher = first). Focus: validating/cutting losses of active_only
+Web caveat: one search, only snippets (Bartlett & O'Hara, DraftKings adverse-selection note); nothing found on live-sports quote pulling. Nothing verified for Polymarket US. Analyst already REJECTED mkt_stop, ladder, live band, game_markets_only on active_only; these avoid exits.
+1. 20261220-activity-threshold-sweep.md - min_recent_trades/window_min grid; plateau check of the champion gate (no code)
+2. 20261220-extreme-band-extend.md - min_bid {0.10,0.05,0.03} x max_bid {0.90,0.95,0.97}; follows 022 (winners at extremes; fee p(1-p) cheaper there); tail risk
+3. 20261220-activity-scaled-size.md - act_size down-scaling by recent trade count (needs small engine change)
+Still open from earlier: realized-vol gate, live-elapsed-cutoff, fav-price-cap, tick-grid-realism (validity gate).
 ## 2026-12-19 pass 11 (priority queue; higher = first). Focus: cutting losses of active_only / x_fav winners, new mechanisms
 Web caveat: only search snippets (A-S binary handbook arXiv 2510.15205, Gill late-game reversals, NFL calibration blog); no Polymarket US evidence; blog numbers unverified. Items 1-3 testable on existing rec/ (b rows + trades + meta); mkt_stop_usd already REJECTED by Analyst so these avoid exits and target stacking / regime instead.
 1. 20261219-buy-ladder.md - ladder_step {0.01,0.02,0.04}: no re-buy unless bid is lower than last buy fill by step; blocks averaging down, keeps first entry
