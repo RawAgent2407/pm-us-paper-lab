@@ -142,3 +142,10 @@ ROTATION newest = KEEP (run 23, x_fav80 -0.91, 1 fill; last 3 runs +5.12); no ne
 - Rejected, do not retest: live_start_min/live_stop_min on active_only/base (late-game buys carry the winners).
 - Remaining untested: realized-vol gate, fav price cap (needs resolutions), tick-grid realism, extreme-band-extend, activity-threshold sweep.
 - SKEPTIC: re-run (recipe 023 s6). MANAGER: no change; arms stay 9.
+
+## 2026-12-20 analyst pass 24 (03:20 UTC)
+ROTATION newest = KEEP (run 24, x_fav80 +3.36, 4 fills). Normal pass, took research spec #2 (extreme-band-extend).
+- [changes/024-extreme-band-extend.md](changes/024-extreme-band-extend.md): REJECTED. min_bid {0.10,0.05,0.03} x max_bid {0.90,0.95,0.97} on active_only/base, 25 rec files, 50/50, 16 variants. TRAIN-best active_only (0.10/0.97, +12.4) TEST +140.9 -> +94.1 (paired -46.8, CI90 [-121,+1.8]); TEST-winners (min_bid 0.03) are TRAIN-negative, so no honest pick; base worse with lower min_bid (TRAIN -63..-85). No code, no arm; main unchanged (arms 9).
+- Rejected, do not retest: min_bid/max_bid widening on active_only/base.
+- Remaining untested: realized-vol gate, activity-threshold sweep, activity-scaled size, fav price cap, tick-grid realism.
+- SKEPTIC: re-run the two scripts in changes/024-*. MANAGER: no change; arms stay 9.
