@@ -156,3 +156,10 @@ ROTATION newest = SWITCH x_fav80 -> x_fav85 (run 1797727143, x_fav80 -6.56 on 6 
 - Rejected, do not retest: fav_maker entry at fav_th .75-.90.
 - Not done this pass: loss-cutting specs 1-3 of research pass 13 (rt_loss_lock, max_spread, fav_take) remain untested.
 - SKEPTIC: re-run changes/025 scripts (paths need editing). MANAGER: no change; x_fav85 ACTIVE rests on ~28 fills.
+
+## 2026-12-20 analyst pass 26 (09:30 UTC)
+ROTATION newest = SWITCH x_fav80 -> x_fav85 (already handled in pass 25; no new run since). Normal pass, took research pass-13 spec #2 (max_spread cap).
+- [changes/026-max-spread-cap.md](changes/026-max-spread-cap.md): REJECTED. max_spread {0.03,0.05,0.10,0.20} on base/active_only, 26 rec files, 50/50, 8 variants. Every cap lowers P&L in BOTH halves: active_only TEST +174.8 -> +157.6..+170.6 (paired -4..-17, CI mostly spans 0), TRAIN +17.4 -> +1.5..+13.5; base TEST -84.1 -> -85..-93 (worst run 19.1 -> 19.2..24.7). Wide-spread buying explains <3% of base loss. No code, no arm; main unchanged (arms 9).
+- Rejected, do not retest: max_spread on base/active_only.
+- Remaining untested: rt_loss_lock (research #1), fav_take, last_trade_recency, realized-vol gate, activity sweep, tick-grid realism.
+- SKEPTIC: re-run changes/026 script (paths hardcoded). MANAGER: no change; arms stay 9.
