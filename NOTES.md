@@ -135,3 +135,10 @@ ROTATION newest = KEEP (run 23, x_fav80 -0.91, 1 fill; last 3 runs +5.12). Norma
 - Rejected, do not retest: live_min_bid/live_max_bid on active_only/base (winners live at the price extremes).
 - Remaining untested: live elapsed cutoff (spec 3), realized-vol gate, fav price cap, tick-grid realism.
 - SKEPTIC: re-run (override Engine.allowed; recipe in 022 s6). MANAGER: no change; arms stay 9.
+
+## 2026-12-20 analyst pass 23 (00:20 UTC)
+ROTATION newest = KEEP (run 23, x_fav80 -0.91, 1 fill; last 3 runs +5.12); no new run since pass 22. Normal pass, took research spec #3 (live elapsed cutoff).
+- [changes/023-live-elapsed-cutoff.md](changes/023-live-elapsed-cutoff.md): REJECTED. Buy window by minutes since start (0-120/150/180, 15-0, 15-180) on active_only/base, 24 rec files, 50/50. Train-best 0-150 on active_only (+11.3, CI spans 0) gives TEST +124.0 -> +48.1 (paired -76.0, CI90 [-145,-19.5]); 0-120 -> -10.0. base worse in every window (TEST -69.8 -> -78..-97; worst run 19.1 -> 27.2). No code, no arm; main unchanged (arms 9).
+- Rejected, do not retest: live_start_min/live_stop_min on active_only/base (late-game buys carry the winners).
+- Remaining untested: realized-vol gate, fav price cap (needs resolutions), tick-grid realism, extreme-band-extend, activity-threshold sweep.
+- SKEPTIC: re-run (recipe 023 s6). MANAGER: no change; arms stay 9.
