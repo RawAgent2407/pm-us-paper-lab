@@ -170,3 +170,10 @@ ROTATION newest = KEEP (run 1797747273, x_fav85, 0 fills; no trades). Normal pas
 - Rejected, do not retest: fav_take on x_fav80/85/90 (hold wins; no reversal tail >=0.93).
 - Remaining untested: rt_loss_lock, last_trade_recency, realized-vol gate, fav_max_elapsed_h (unproven), x_fav70, fav loss-equalized size.
 - SKEPTIC: re-run changes/027 script (paths hardcoded). MANAGER: no change; arms stay 9.
+
+## 2026-12-20 analyst pass 28 (15:40 UTC)
+ROTATION newest = KEEP (run 1797747273, x_fav85, 0 fills); no new run since pass 27. Normal pass, took research pass-13 #1 (roundtrip loss lock).
+- [changes/028-roundtrip-loss-lock.md](changes/028-roundtrip-loss-lock.md): REJECTED. Diagnostic: next cycle after a realized loss is not worse than after a win (active_only +0.060 vs +0.071 per cycle, n=1666/1963; base -0.014 vs +0.079). 18 variants, 27 rec files, 50/50: every variant lowers both halves; active_only TEST +174.6 -> -13..+28.6 (paired -146..-188, CI90 < 0), base TEST -88.0 -> -105 (CI spans 0 / ~-0.1). No code, no arm; main unchanged (arms 9).
+- Rejected, do not retest: rt_loss_lock_usd/rt_lock_min on active_only/base.
+- Remaining untested: last_trade_recency, realized-vol gate, activity sweep, activity-scaled size, mkt_buy_cap, fav loss-equalized size, tick-grid realism.
+- SKEPTIC: re-run changes/028-roundtrip-loss-lock.py (~10 min, paths hardcoded) then 028-analyze.py. MANAGER: no change; arms stay 9.
