@@ -1,6 +1,7 @@
 # Explore index (newest first)
 Data used 2026-12-16: 8 rec files (2nd pass; min-spread replicated on new file) / earlier 7 rec files (~5.6h each, 320 mkts, 75.8k classified prints). Train = files 1-4, test = 5-7. All results offline; no strategy claim verified live. Prior line 'waiting for data' superseded.
 ## Ranked queue (higher = first)
+(2026-12-20 00:40 pass: 25 rec files. NEW 20261220-calibration.md: favourite price-bucket calibration (outcomes inferred from final book) - in-game favourites 0.70-0.90 net +0.14..0.19/share after fee+2c slip, positive train and test, 30-36 games, PROMISING/UNPROVEN; ranked #1: paper arm x_fav70 (fav_th 0.70) beside x_fav80, no promotion before 60 fresh games.)
 (2026-12-19 20:40 pass: 24 rec files. 20261219-fav-drill-and-redeem-audit.md: x_fav80/85/90 +10.9/+8.1/+4.8 on 18-19 games, no OOS split possible; sport/threshold filters REJECTED (n tiny); redeem proxy 17/17 matched final bid (not contradicted). Need >=60 fav games before promoting.)
 (2026-12-19 16:40 pass: 24 rec files. Fill-level 5m markout drill of active_only (8.7k fills): 20261219-fill-markout-drill.md - nothing survives; min-spread/price/sport/hour slices flip sign or CI incl 0. Analyst already REJECTED game_markets_only (020): treat ITEM A as unproven, do not rank.)
 (2026-12-19 12:40 pass: 22 rec files; no new family testable. DRILL: 20261219-winner-drill.md - ITEM A: active_only `game_markets_only` filter (aec/asc/tsc only) SURVIVES: non-game markets lose in train -19.9 and test -17.6 (CI<0 both). Rank it first for the ANALYST.)
