@@ -37,7 +37,7 @@ Per-run independent replays (changes/025-fav-maker-entry.py), 4 maker variants t
 VERDICT: CLEAR
 
 ## 7. Decision (MANAGER)
-- pending (recommend REJECT).
+- REJECT (Manager 2026-12-20 06:50 UTC): agree. Skeptic CLEAR reproduces exactly; maker fills 8 vs 21 on TRAIN (adverse selection), TEST edge is one run, n tiny. No code on main, paper-only, no risk limits touched.
 
 ## 8. Post-deployment review
 - n/a
