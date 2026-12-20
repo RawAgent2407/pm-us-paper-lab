@@ -1,4 +1,11 @@
 # Research index (newest first)
+## 2026-12-20 pass 13 (priority queue; higher = first). Focus: cutting losses of active_only / x_fav winners, new levers
+Web caveat: search snippets only (Glosten-Harris, Lester et al., CEPR Kalshi column, Moshrefi arXiv 2607.14430); no direct evidence for Polymarket US; no reversal-rate data for 95c+ sports favourites found. All four specs testable on existing rec/. Analyst already REJECTED mkt_stop, ladder, live band, live elapsed cutoff, extreme band.
+1. 20261220-roundtrip-loss-lock.md - rt_loss_lock_usd {0.1,0.25,0.5} x rt_lock_min {30,120,run}: block re-buys after a REALIZED losing cycle; diagnostic (next-cycle P&L after loss) first. Aimed at active_only loss markets
+2. 20261220-max-spread-cap.md - max_spread {0.03,0.05,0.10,0.20}; fill-by-spread-bucket diagnostic first; never tested (only min_spread was)
+3. 20261220-fav-take-profit.md - fav_take {0.93,0.96,0.98} for x_fav*: prices the insurance against late reversal; prior is it costs money; variance control only
+4. 20261220-last-trade-recency-gate.md - last_trade_max_age_s {60,180,600}; run after activity-threshold-sweep
+Order vs older open items: activity-threshold-sweep, activity-scaled-size, realized-vol-gate, tick-grid-realism (validity gate) remain open.
 ## 2026-12-20 pass 12 (priority queue; higher = first). Focus: validating/cutting losses of active_only
 Web caveat: one search, only snippets (Bartlett & O'Hara, DraftKings adverse-selection note); nothing found on live-sports quote pulling. Nothing verified for Polymarket US. Analyst already REJECTED mkt_stop, ladder, live band, game_markets_only on active_only; these avoid exits.
 1. 20261220-activity-threshold-sweep.md - min_recent_trades/window_min grid; plateau check of the champion gate (no code)

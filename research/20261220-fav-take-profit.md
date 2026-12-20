@@ -1,0 +1,10 @@
+# Fav take-profit (exit before resolution) - tail control for x_fav*
+Idea: x_fav80/85/90 buy the in-game favourite and hold to the result (redeem proxy: last bid>=0.98 -> 1.0). One late reversal costs ~0.85*size while each win earns ~0.10-0.15*size, so a single loss erases 6-8 wins. Selling once price reaches fav_take (e.g. 0.96) gives up <=4c on winners but removes the reversal tail from the last minutes. Break-even: sell iff P(reversal | price>=0.96) > ~(1-0.96)... i.e. hold only if true win prob exceeds fav_take + exit cost.
+Sources: calibration of 95c+ contracts looks fine on Kalshi (CEPR column https://cepr.org/index.php/voxeu/columns/economics-kalshi-prediction-market, 95c wins ~98%: illustrative, favourites slightly UNDERpriced) and Moshrefi on non-monotonic late-sports calibration https://arxiv.org/pdf/2607.14430 ; snippets only, no reversal-rate evidence found. So the prior is that holding is +EV and this idea probably COSTS money; run it as a measured insurance price, not as alpha.
+Why test: it quantifies the premium paid to cut the tail; Manager may want lower variance.
+Risks: exit is a taker sell (fee theta*p(1-p) ~0.0695*0.96*0.04=0.0027/sh) or a resting ask that only fills on prints; a maker ask at fav_take usually fills as price rises through it.
+SPEC (Analyst):
+- param fav_take, default 0 (off). In fav mode when held>0 and bid >= fav_take: place SELL_LONG at max(bid, fav_take) as resting maker order (Paper fill model, no rebate) - or taker with fee as variant fav_take_mode in {"maker","taker"}.
+- grid fav_take in {0.93, 0.96, 0.98}, on x_fav80/85/90, full rec set (replay of all runs, decision per game).
+- report per game: sold price, would-be resolution value, count of games where selling avoided a loss vs forfeited gain. Accept only as a variance-control option if mean P&L is within ~1 SE of hold and the max single-game loss shrinks; otherwise REJECT with the insurance-cost number.
+Needs from rec/: bid path after entry and eventual resolution proxy (present). Expected effect: lower tail, slightly lower mean (-$0.5 to -$3 over ~25 games).
