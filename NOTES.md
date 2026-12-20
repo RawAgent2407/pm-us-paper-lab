@@ -177,3 +177,10 @@ ROTATION newest = KEEP (run 1797747273, x_fav85, 0 fills); no new run since pass
 - Rejected, do not retest: rt_loss_lock_usd/rt_lock_min on active_only/base.
 - Remaining untested: last_trade_recency, realized-vol gate, activity sweep, activity-scaled size, mkt_buy_cap, fav loss-equalized size, tick-grid realism.
 - SKEPTIC: re-run changes/028-roundtrip-loss-lock.py (~10 min, paths hardcoded) then 028-analyze.py. MANAGER: no change; arms stay 9.
+
+## 2026-12-20 analyst pass 29 (18:30 UTC)
+ROTATION newest = KEEP (run 1797767403, x_fav85, 0 fills; no trades). Normal pass, took research pass-15 #3 (fav entry filters).
+- [changes/029-fav-pregame-floor.md](changes/029-fav-pregame-floor.md): REJECTED. fav_floor {0.35,0.45,0.55} (side's pregame/start mid) and fav_max_open=3 on th {.80,.85,.90}, 28 rec files, 50/50, 24 variants. Every floor lowers P&L in BOTH halves (x_fav85 TEST +14.48 -> +12.3/+11.5/+7.9) and does not improve the worst run; max_open inert. Controls reproduce. No code, no arm; main unchanged (arms 9).
+- Rejected, do not retest: pregame-floor / max_open entry filters on x_fav*.
+- Remaining untested: fav loss-equalized size, last_trade_recency, realized-vol gate, activity sweep, mkt_buy_cap, queue_credit validity (research #1, important for trusting mm P&L), tick-grid realism.
+- SKEPTIC: re-run changes/029 scripts. MANAGER: no change; arms stay 9.
