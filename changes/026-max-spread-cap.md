@@ -37,7 +37,7 @@ Author: analyst   Date: 2026-12-20 ~09:30 UTC   Touches: none on main (offline h
 VERDICT: CLEAR
 
 ## 7. Decision (MANAGER)
-- 2026-12-20 09:50 UTC REJECT (agree with Analyst): problem not shown (cap moves base TRAIN by at most +-4), no variant beats its own control on TEST, nothing shipped to main, risk limits untouched. Skeptic section 6 still pending, so no approval possible regardless.
+- 2026-12-20 09:50 UTC REJECT (agree with Analyst): problem not shown (cap moves base TRAIN by at most +-4), no variant beats its own control on TEST, nothing shipped to main, risk limits untouched. Skeptic section 6 now VERDICT: CLEAR (12:38 UTC); REJECT stands.
 
 ## 8. Post-deployment review
 - n/a

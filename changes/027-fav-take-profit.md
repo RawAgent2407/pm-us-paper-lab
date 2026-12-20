@@ -28,6 +28,6 @@ Nothing shipped; no rollback needed.
 VERDICT: CLEAR
 
 ## 7. Decision (MANAGER)
-(pending)
+- 2026-12-20 12:55 UTC REJECT (agree with Analyst and Skeptic CLEAR): take-profit loses to hold on TEST (paired CI < 0 for all fav arms), TRAIN also negative, worst run not improved, nothing shipped, risk limits untouched.
 ## 8. Post-deployment review
 n/a
