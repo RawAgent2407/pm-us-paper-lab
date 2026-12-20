@@ -1,4 +1,11 @@
 # Research index (newest first)
+## 2026-12-20 pass 15 (priority queue; higher = first). Focus: validity of mm winners + loss tails
+Web caveat: one search, snippets only (Williams College NBA comeback paper, Harvard Sports Analysis); nothing for Polymarket US; unverified. NEW measured finding (own rec scan, 529k prints): 45% of prints are <= bid+0.001 but only 3.6% strictly below the bid, so most sim buy fills are prints AT the bid with no queue credit; inverted-price prints only 0.03% (convention OK).
+1. 20261220-fill-queue-credit.md - queue_credit {0.5,0.25,0} in Paper.on_trade; validity gate for base/active_only/champion (run before trusting any mm P&L)
+2. 20261220-market-memory-blacklist.md - mem_loss_usd {0.5,1,2} walk-forward; diagnostic (per-slug sign agreement across runs) first; likely null
+3. 20261220-fav-max-open.md - fav_max_open {2,4,6}, fav_pregame_floor {0.35,0.45}; x_fav tail control, judge worst run not total
+4. 20261220-halt-path-diagnostic.md - reporting only: active_only P&L with vs without halt in replay (no limit change)
+Carry-over: market-buy-turnover-cap, fav-loss-equalized-size, win-cycle-size-boost (REJECT if rt-lock diagnostic said so: it did, corr<=0), last-trade-recency-gate, activity-threshold-sweep, realized-vol-gate, tick-grid-realism.
 ## 2026-12-20 pass 14 (priority queue; higher = first). Focus: loss tails of active_only / x_fav winners; no repeats of rejected ideas
 Web caveat: two searches, snippets only (Meister Kelly arXiv 2412.14144; Feil & Nendel arXiv 2607.17991; MM without regret 2411.13993); nothing found on late reversals of 90c+ sports favourites or Polymarket US inventory rules; all unverified. Analyst has rejected max_spread (026); rt_loss_lock, fav_take, recency gate still untested.
 1. 20261220-market-buy-turnover-cap.md - mkt_buy_cap_usd {20,40,80}; diagnostic (P&L by turnover decile) first; aimed at active_only/base worst markets; likely null on active_only
