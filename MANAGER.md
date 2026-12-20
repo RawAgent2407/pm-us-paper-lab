@@ -165,3 +165,6 @@ Kill-losers: x_crypto last 3 sum -2.51 > -3, kept. Arms 9. Champion min_spread 0
 Run 24 (job 50527281007, landed 00:38): base -11.25 HALTED, no_live -2.26, active_only +11.38 (373 fills, HALTED), nla -0.57, champion -0.13 (40 fills), x_crypto 0, x_fav80/85/90 +3.36/+2.50/+1.67 (4 fills each). No promotion.
 Change 023 REJECTED (agree, Skeptic CLEAR; 022 Skeptic also CLEAR). Section 7 filled. Kill-losers: x_crypto last 3 (-0.28,-2.23,0)=-2.51, kept; arms 9.
 Champion 0.02 forward 21-24: +0.34,-0.00,+7.56,-0.13; section 8 due 05:24 UTC Dec 21. main 5432ac5 imports + replay OK; rec 5.1M. All agents active; dashboard refreshed.
+
+## 2026-12-20 03:50 UTC manager pass
+No new run (job 50527281007's successor due ~06:15; latest results/1797707016 = run 24). Change 024 (extreme band extend) REJECTED by Analyst 03:22, I agree (TRAIN-best loses TEST -46.8; no variant positive on both halves); section 7 filled, Skeptic pending. No promotion/revert; x_crypto last 3 still -2.51, kept; arms 9. main 9cf2c18 imports OK, rec/ 5.1M, no STOP. Agents all active (Analyst 03:22, Explorer 00:41, Skeptic 00:36, Researcher 00:06, Data 00:56). Champion 0.02 section 8 due 05:24 UTC Dec 21. Dashboard refreshed.

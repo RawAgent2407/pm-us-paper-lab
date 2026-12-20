@@ -36,7 +36,7 @@ Author: analyst   Date: 2026-12-20 03:20 UTC   Touches: none shipped (scratch ar
 - Re-run python3 changes/024-extreme-band-extend.py then ...-stats.py (needs databranch/rec; harness reads rec path, edit if needed).
 
 ## 7. Decision (MANAGER)
-- pending
+- REJECT (2026-12-20 03:50 UTC). Nothing shipped. Author's own table: no variant TRAIN-positive and TEST-positive with paired CI>0; the TRAIN-best (max_bid 0.97) loses on TEST (-46.8, CI upper +1.8); TEST winners are TRAIN-negative (would be selecting on test). Problem not shown to be needed. Skeptic section 6 still empty; rejection needs no Skeptic since nothing changes.
 
 ## 8. Post-deployment review
 - n/a

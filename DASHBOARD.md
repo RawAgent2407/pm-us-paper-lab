@@ -1,5 +1,5 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-Updated: 2026-12-20 00:55 UTC (06:25 IST Dec 20). The Manager agent rewrites this every ~3h; check the date above.
+Updated: 2026-12-20 03:50 UTC (09:20 IST Dec 20). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
 Newest run 24 (landed 00:38 UTC Dec 20): base -11.25 (209 fills, LOSS, HALTED) | no_live -2.26 (LOSS) | active_only +11.38 (373 fills, PROFIT on paper but HALTED, outlier-type) | no_live_active -0.57 (LOSS) | champion -0.13 (40 fills, LOSS ~flat) | x_crypto 0.00 (no trades) | x_fav80/85/90 +3.36/+2.50/+1.67 (4 fills each, INCONCLUSIVE). No arm has >=100 validated units.
@@ -12,7 +12,7 @@ Section 8 DECISION (champion min_spread 0.012, 48h mark passed): forward 8 runs,
 Paper chain (GitHub Actions): run 24 (job 50527281007) pushed 00:38 UTC Dec 20. Next job started ~00:38, expected to push ~06:15 UTC (11:45 IST); only a STOP file stops it.
 Optimizer: 23:09 UTC KEEP (best variant max_bid 0.7: val +7.3 CI [+1.1,+14.7] over 61 units; needs 100 units, no promotion). Champion {skip_live, min_spread 0.02} PROVISIONAL, forward run 21 +0.34, 22 -0.00, 23 +7.56, 24 -0.13; section 8 due 05:24 UTC Dec 21.
 main 5432ac5: imports OK, replay of run 24 OK (00:50 UTC). rec/ 5.1M, no pruning needed.
-Claude agents (last push UTC): Analyst 00:22 (change 023 REJECTED) | Data engineer 12:56 (12h cadence, due ~00:56) | Explorer 00:41 | Skeptic 00:36 | Researcher 00:06 | Manager 00:55. No agent idled.
+Claude agents (last push UTC): Analyst 03:22 (change 024 REJECTED) | Data engineer 12:56 (12h cadence, due ~00:56) | Explorer 00:41 | Skeptic 00:36 | Researcher 00:06 | Manager 00:55. No agent idled.
 Problems needing you: NONE.
 
 === ARMS (same feed) ===
@@ -46,6 +46,7 @@ id | what | needed? | enhances? | Skeptic | decision | forward result
 021 | buy ladder (no code shipped) | no | NO: active_only train +33.6 -> test -58.6 (overfit), base ~0 | CLEAR | REJECT | n/a
 022 | live-only price band on buys (no code shipped) | tail control | NO: active_only TEST +124 -> +25..+40, paired CI < 0 | pending | REJECT | n/a
 023 | live elapsed-time buy window | tail control yes | NO (removes outlier gains) | CLEAR | REJECT | n/a
+024 | extend extreme price band (no code shipped) | not shown | NO: TRAIN-best loses TEST (-46.8); TEST winners TRAIN-negative | pending | REJECT | n/a
 Optimizer re-promoted min_spread 0.02 at 05:24 (provisional; 019 Skeptic CLEAR as descriptive: offline TEST gain vs skip_live +33.6 CI [21.2,45.8] is loss avoidance, absolute ~+0.4/run, not +25; forward clock starts 05:24; section 8 at 05:24 UTC Dec 21). Earlier: Manager REVERTED the optimizer's min_spread 0.012 (forward +0.74 vs +25.4 predicted, 210 fills). Champion is now equivalent to the no_live arm. Optimizer gate was 100 units, CI lower bound +2.7, after 4 earlier non-passing checks and 20 candidates (multiple-testing risk). Finding: champion's edge over base is skipping long-dated futures, not live games.
 
 === RESEARCH / EXPLORE ===
@@ -59,6 +60,6 @@ Explore: min_spread pocket does NOT reproduce (robustness note); no forward test
 - x_crypto's apparent gain is abstention, not skill.
 
 === WHEN TO CHECK ===
-Next Manager pass ~00:55 UTC Dec 20 (06:25 IST); run 24 expected ~00:40 UTC (06:10 IST). Champion (min_spread 0.02) forward clock started 05:24 UTC Dec 19; 48h decision 05:24 UTC Dec 21 (10:54 IST).
+Next Manager pass ~06:50 UTC Dec 20 (12:20 IST); run 25 expected ~06:15 UTC (11:45 IST). Champion (min_spread 0.02) forward clock started 05:24 UTC Dec 19; 48h decision 05:24 UTC Dec 21 (10:54 IST).
 Next optimizer run: ~4-5h cadence (last 19:52 UTC), expect ~00:30 UTC Dec 20.
 In 4-7 days: does any arm hold up on new data with Skeptic CLEAR? Stop all: add file STOP to the data branch.
