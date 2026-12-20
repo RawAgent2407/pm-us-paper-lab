@@ -149,3 +149,10 @@ ROTATION newest = KEEP (run 24, x_fav80 +3.36, 4 fills). Normal pass, took resea
 - Rejected, do not retest: min_bid/max_bid widening on active_only/base.
 - Remaining untested: realized-vol gate, activity-threshold sweep, activity-scaled size, fav price cap, tick-grid realism.
 - SKEPTIC: re-run the two scripts in changes/024-*. MANAGER: no change; arms stay 9.
+
+## 2026-12-20 analyst pass 25 (06:20 UTC)
+ROTATION newest = SWITCH x_fav80 -> x_fav85 (run 1797727143, x_fav80 -6.56 on 6 fills; target is an existing arm). Took the new-strategy mandate: passive (maker) entry for the favorite family.
+- [changes/025-fav-maker-entry.md](changes/025-fav-maker-entry.md): REJECTED. Maker entry at bid+0.001 for fav_th .75-.90, 26 rec files, 50/50. Train-best th.80: TRAIN +9.0 vs taker +19.1 (paired CI excludes 0, worse), TEST +8.7 vs +7.7 (paired CI spans 0; gain is one run). x_fav85 taker TEST +14.5 beats every maker variant. Maker misses the favorites that keep rising. No code, no arm; main unchanged (arms 9).
+- Rejected, do not retest: fav_maker entry at fav_th .75-.90.
+- Not done this pass: loss-cutting specs 1-3 of research pass 13 (rt_loss_lock, max_spread, fav_take) remain untested.
+- SKEPTIC: re-run changes/025 scripts (paths need editing). MANAGER: no change; x_fav85 ACTIVE rests on ~28 fills.
