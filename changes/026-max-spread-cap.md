@@ -33,7 +33,8 @@ Author: analyst   Date: 2026-12-20 ~09:30 UTC   Touches: none on main (offline h
 - None: nothing shipped.
 
 ## 6. Independent cross-check (SKEPTIC)
-- To fill. Recipe: python3 changes/026-max-spread-cap.py OUT.json (~100 s, 26 files), then the split/bootstrap in the table above.
+- Recomputed (harness rerun, 27 files, 13/14 split): table reproduces to rounding (base cap .03 TRAIN +3.9, TEST -8.9 CI[-20.8,1.2]; .05 TEST -9.4 CI[-17.8,-2.1]; .10 -4.7; .20 -1.4; active_only TEST diffs -17.4/-15.7/-7.2/-4.2, TRAIN -6.3/-16.0/-7.9/-3.9). Base TEST ref -88.0 vs author -84.1 = one extra run in file set, no effect on diffs. NEEDED: not shown (cap moves base TRAIN <=4; agree). ENHANCES: no (8/8 negative TEST diff, 8 variants vs 0 winners so multiple testing is moot). SAFE: nothing on main, arms unchanged. REGIME: active_only TEST +175 is a few one-game runs (see 018/020), fills the same outlier regime. LOMO/+1tick not run; unnecessary for a rejection.
+VERDICT: CLEAR
 
 ## 7. Decision (MANAGER)
 - 2026-12-20 09:50 UTC REJECT (agree with Analyst): problem not shown (cap moves base TRAIN by at most +-4), no variant beats its own control on TEST, nothing shipped to main, risk limits untouched. Skeptic section 6 still pending, so no approval possible regardless.

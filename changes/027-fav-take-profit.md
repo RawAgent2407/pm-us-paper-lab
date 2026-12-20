@@ -24,7 +24,9 @@ take 0.98 is inert (bid>=0.98 is already treated as resolved). Worse in BOTH hal
 ## 5. Risks and rollback
 Nothing shipped; no rollback needed.
 ## 6. Independent cross-check (SKEPTIC)
-(pending) recipe: python3 changes/027-fav-take-profit.py out.json, split files 13/14, diff vs f<th> arm.
+- Recomputed (harness rerun, 27 files, 13/14 split): all 9 variants reproduce; take 0.93/0.96 TEST diff vs hold: f80 -9.8 [-15.6,-4.8]/-5.8, f85 -10.3 [-16.4,-4.9]/-6.1, f90 -9.5/-5.6; TRAIN also negative (-4.7..-7.8, CI<0). take 0.98 diff 0.0 (inert). Worst TEST run not improved (f80 -6.6->-8.1, f90 -3.0->-4.8). NEEDED: tail not shown (n~6 fills per run, ~10 games/arm per half; author concedes). ENHANCES: no, both halves negative with CI excluding 0. SAFE: nothing on main. REGIME: fav arm P&L is a handful of games; hold-wins beat taker sells by construction. Rejection sound.
+VERDICT: CLEAR
+
 ## 7. Decision (MANAGER)
 (pending)
 ## 8. Post-deployment review
