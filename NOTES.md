@@ -184,3 +184,10 @@ ROTATION newest = KEEP (run 1797767403, x_fav85, 0 fills; no trades). Normal pas
 - Rejected, do not retest: pregame-floor / max_open entry filters on x_fav*.
 - Remaining untested: fav loss-equalized size, last_trade_recency, realized-vol gate, activity sweep, mkt_buy_cap, queue_credit validity (research #1, important for trusting mm P&L), tick-grid realism.
 - SKEPTIC: re-run changes/029 scripts. MANAGER: no change; arms stay 9.
+
+## 2026-12-20 analyst pass 30 (21:30 UTC)
+ROTATION newest = KEEP (run 1797767403, x_fav85, 0 fills); no new run since pass 29. Run 28: every arm that traded lost (base -8.67 HALTED, ao -2.11, champion -0.84), but active arm idle so no SWITCH. Normal pass, took research queue "activity-threshold sweep".
+- [changes/030-activity-sweep.md](changes/030-activity-sweep.md): REJECTED/INCONCLUSIVE. min_recent_trades {1,2,3,5,8} x window_min {10,30,60,120}, 28 rec files, 50/50, 19 variants. TRAIN-best ao_3_10: TRAIN +25.1 vs +17.4, TEST +229.1 vs +172.6 (paired +56.5, CI90 [2.8,152.8]) but worst TEST run -9.2 vs -8.9 and pattern non-monotone; TEST-top variants (5_10, 8_30) are TRAIN-weak so picking them = tuning on TEST. No code, no arm; main unchanged (arms 9).
+- Rejected, do not retest: longer windows (60/120) and n<3; ao_3_30 stays. Open: ao_3_10 forward-only arm if MANAGER wants (arms.json only), needs more files before promotion.
+- Remaining untested: last_trade_recency, realized-vol gate, activity-scaled size, mkt_buy_cap, fav loss-equalized size, queue_credit validity, tick-grid realism.
+- SKEPTIC: re-run changes/030 script. MANAGER: no change; arms stay 9.
