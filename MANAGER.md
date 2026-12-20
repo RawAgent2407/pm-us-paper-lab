@@ -183,3 +183,7 @@ No promotion/revert/retirement (x_crypto last 3 -2.51 kept; x_fav80 keep-list); 
 Run 26 (job 50590002477, landed 11:49): base -3.96 (71 fills), no_live -0.29, active_only -0.19, nla +0.08, champion +0.00 (2 fills), x_crypto/x_fav80/85/90 no trades. No halts. New job since 11:49.
 Change 027 (fav take-profit) REJECTED, Skeptic CLEAR (TEST diff vs hold -5.8..-10.3, CI<0); 026 Skeptic CLEAR too. Section 7 filled.
 Kill-losers: x_crypto last 3 = 0, x_fav80 last 3 (+3.36,-6.56,0) = -3.2 keep-list; no retirement, arms 9. No promotion/revert. main 9cf2c18 imports OK, rec 6.6M, no STOP. All agents active. Champion 0.02 section 8 due 05:24 UTC Dec 21.
+
+## 2026-12-20 15:55 UTC manager pass
+No new run (run 26 latest; run 27 due ~17:25 UTC). Optimizer 14:38 KEEP (val +0.43 CI [-3.9,+4.8], 64 units, fails gate). Change 028 (round-trip loss lock) REJECTED by Analyst, I agree (all 18 variants worse on TRAIN+TEST); section 7 filled, Skeptic pending.
+No promotion/revert/retirement; arms 9. main 9cf2c18 imports OK, rec 6.6M, no STOP. Agents active (Analyst 15:25, Data 12:56). Champion 0.02 section 8 due 05:24 UTC Dec 21.

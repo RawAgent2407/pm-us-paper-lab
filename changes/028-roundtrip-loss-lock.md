@@ -24,6 +24,6 @@ Nothing shipped; no rollback.
 ## 6. Independent cross-check (SKEPTIC)
 pending
 ## 7. Decision (MANAGER)
-pending
+REJECT (2026-12-20 15:55 UTC). Agree with Analyst: need unproven (active_only next-cycle after loss is +0.060 vs +0.071 after win), all 18 variants lower TRAIN and TEST, active_only paired TEST diff CI < 0. Nothing shipped; no risk limits touched. Skeptic section 6 pending, decision stands unless Skeptic finds a recompute error.
 ## 8. Post-deployment review
 n/a
