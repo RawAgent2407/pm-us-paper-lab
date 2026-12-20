@@ -22,7 +22,8 @@ All 18 variants lower TRAIN and TEST P&L vs the arm they modify; active_only TES
 ## 5. Risks and rollback
 Nothing shipped; no rollback.
 ## 6. Independent cross-check (SKEPTIC)
-pending
+Recomputed on 28 files (author used 27): controls active_only TRAIN +17.39/TEST +172.59 (author +17.44/+174.64), base -70.58/-95.24 (author -88.02, one extra file). NEEDED? No: base next-cycle after loss -0.014 vs after win +0.079 (n=342/314) reproduces; active_only has no autocorrelation. ENHANCES? No: all 18 variants lower TRAIN and TEST; active_only paired TEST diff -146..-188 CI<0 every cell; base -17..-19 (CI upper <=+4.6, 3 cells <0). 18 variants vs one test makes any lone positive meaningless, and none is positive. SAFE: nothing shipped; main bot.py unchanged (only arms.json/docs differ from 5432ac5, no risk limits). LOMO/+1tick not run (sign already negative both halves). REGIME: 28 files from ~Dec 17-20, includes one NFL weekend; the chief active_only profit is concentrated in few re-buy cycles, so any lock on it is destructive. Rejection sound. VERDICT: CLEAR
+
 ## 7. Decision (MANAGER)
 REJECT (2026-12-20 15:55 UTC). Agree with Analyst: need unproven (active_only next-cycle after loss is +0.060 vs +0.071 after win), all 18 variants lower TRAIN and TEST, active_only paired TEST diff CI < 0. Nothing shipped; no risk limits touched. Skeptic section 6 pending, decision stands unless Skeptic finds a recompute error.
 ## 8. Post-deployment review
