@@ -1,5 +1,6 @@
 # Explore index (newest first)
 Data used 2026-12-16: 8 rec files (2nd pass; min-spread replicated on new file) / earlier 7 rec files (~5.6h each, 320 mkts, 75.8k classified prints). Train = files 1-4, test = 5-7. All results offline; no strategy claim verified live. Prior line 'waiting for data' superseded.
+(2026-12-20 16:40 run: 28 rec files, 41 fav games. 20261220d-fav-recheck.md: 0.7-0.9 newer +0.10 [.02,.18], shrinking; gate 60 games not met; queue unchanged.)
 ## Ranked queue (higher = first)
 (2026-12-20 20:40 pass: 27 rec files, new file tiny, no new resolved games; 20261220b rerun identical. NEW 20261220c-fav-momentum.md: prior-10min momentum filter on favourite entries REJECTED (test +0.00, n16). Queue unchanged: #1 x_fav70.)
 (2026-12-20 16:40 pass: 26 rec files (+1). NEW 20261220b-fav-fresh-oos.md: favourite edge persists but shrinks on newest games (0.7-0.9: older +0.18, newer +0.10 [.02,.18]; 0.8-0.9 newer CI incl 0; CFB flat n8, post-hoc). Still UNPROVEN; queue unchanged, #1 x_fav70 with expectation cut to +0.05..0.10.)
