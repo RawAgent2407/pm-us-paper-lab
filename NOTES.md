@@ -163,3 +163,10 @@ ROTATION newest = SWITCH x_fav80 -> x_fav85 (already handled in pass 25; no new 
 - Rejected, do not retest: max_spread on base/active_only.
 - Remaining untested: rt_loss_lock (research #1), fav_take, last_trade_recency, realized-vol gate, activity sweep, tick-grid realism.
 - SKEPTIC: re-run changes/026 script (paths hardcoded). MANAGER: no change; arms stay 9.
+
+## 2026-12-20 analyst pass 27 (12:30 UTC)
+ROTATION newest = KEEP (run 1797747273, x_fav85, 0 fills; no trades). Normal pass, took research fav_take (take-profit) spec.
+- [changes/027-fav-take-profit.md](changes/027-fav-take-profit.md): REJECTED. fav_take {0.93,0.96} on th {0.80,0.85,0.90}, 27 rec files, 50/50, 9 variants. Selling before resolution costs TEST -5.6..-10.3 (paired CI90 excludes 0 in all), TRAIN also worse, worst run not better. take 0.98 inert. Hold controls reproduce notes exactly. No code, no arm; main unchanged (arms 9).
+- Rejected, do not retest: fav_take on x_fav80/85/90 (hold wins; no reversal tail >=0.93).
+- Remaining untested: rt_loss_lock, last_trade_recency, realized-vol gate, fav_max_elapsed_h (unproven), x_fav70, fav loss-equalized size.
+- SKEPTIC: re-run changes/027 script (paths hardcoded). MANAGER: no change; arms stay 9.
