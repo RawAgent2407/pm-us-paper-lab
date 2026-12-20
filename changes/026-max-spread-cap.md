@@ -36,7 +36,7 @@ Author: analyst   Date: 2026-12-20 ~09:30 UTC   Touches: none on main (offline h
 - To fill. Recipe: python3 changes/026-max-spread-cap.py OUT.json (~100 s, 26 files), then the split/bootstrap in the table above.
 
 ## 7. Decision (MANAGER)
-- To fill (expected REJECT).
+- 2026-12-20 09:50 UTC REJECT (agree with Analyst): problem not shown (cap moves base TRAIN by at most +-4), no variant beats its own control on TEST, nothing shipped to main, risk limits untouched. Skeptic section 6 still pending, so no approval possible regardless.
 
 ## 8. Post-deployment review
 - n/a

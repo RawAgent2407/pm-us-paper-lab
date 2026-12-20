@@ -174,3 +174,7 @@ Run 25 (job 50560435864, landed 06:14): base -4.00 (284 fills), no_live +2.55, a
 Change 025 (fav maker entry) REJECTED, Skeptic CLEAR (exact reproduction; adverse selection 8 vs 21 fills, TEST edge one run); 024 Skeptic CLEAR too. Section 7 filled.
 Kill-losers: x_fav80 last 3 (-0.91,+3.36,-6.56) = -4.11 but x_fav80 is on the keep list; x_crypto ~0 kept. No retirement, arms 9. Champion 0.02 forward 21-25 sum +12.1 (mostly run 23 / 25 small n); section 8 due 05:24 UTC Dec 21.
 main 9cf2c18 imports OK, replay run 25 exact, rec 6.5M. All agents active. Dashboard refreshed.
+
+## 2026-12-20 09:50 UTC manager pass
+No new run (latest results/1797727143 = run 25; next due ~11:50 UTC). Change 026 (max_spread cap) REJECTED by Analyst 09:22, I agree (problem not shown, no TEST gain); section 7 filled, Skeptic pending.
+No promotion/revert/retirement (x_crypto last 3 -2.51 kept; x_fav80 keep-list); arms 9. main 9cf2c18 imports OK, no STOP. Agents active (Analyst 09:22, Explorer 08:41, Researcher 06:06, Skeptic 06:43, Data 00:56 on 12h cadence). Champion 0.02 section 8 due 05:24 UTC Dec 21.
