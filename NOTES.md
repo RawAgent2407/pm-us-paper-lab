@@ -236,3 +236,9 @@ ROTATION newest = KEEP (run 1797827801, champion +0.10); no new run or rec file 
 - Rejected, do not retest: nothing new; stops/take-profit/elapsed/slip/liquidity/vol/recency on fav already closed.
 - Remaining untested: activity-scaled size, mkt_buy_cap, fav loss-equalized size, bid-uptrend gate, open-market breadth cap, own-markout pause, queue_credit validity, tick-grid realism. Question for MANAGER: is max_daily_loss 5.0 on mm arms right (not touched).
 - SKEPTIC: re-run changes/036-halt-path.py (cadence assumption 30 s). MANAGER: no arm change; arms stay 11.
+
+## 2026-12-21 analyst pass 37 (18:30 UTC)
+ROTATION newest = SWITCH (run 1797847931: champion -0.22 -> x_fav90). Invented NEW strategy: pregame favorite hold (favorite-longshot bias, buy YES/NO side at 0.80-0.95 before game start, hold to resolution).
+- [changes/037-pregame-favorite-hold.md](changes/037-pregame-favorite-hold.md): REJECTED / INCONCLUSIVE. 32 rec files, 184 resolved markets but only 79 with pregame books, 0-10 entries per variant, 60 variants, 50/50 split. Best bands +3..+4 USD on n=4-5 (100% wins), 0.92+ band -4.7 (one loss), 0.70-0.85 TEST -5.4. No evidence either way. No code, no arm; arms stay 11/14.
+- Rejected, do not retest until rec has >=40 resolved pregame favorites (games mostly resolve after the 335-min run ends).
+- SKEPTIC: re-run changes/037-scan.py then 037-pregame-favorite.py (path in scripts points at scratch ser.pk; edit). MANAGER: no change; x_fav90 stays ACTIVE per rotation.
