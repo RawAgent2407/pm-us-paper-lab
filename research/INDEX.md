@@ -1,4 +1,10 @@
 # Research index (newest first)
+## 2026-12-21 pass 18 (priority queue; higher = first). Focus: loss cuts of active_only / x_fav with NEW conditioning signals (post-fill path, entry liquidity, entry path shape)
+Web caveat: two searches, snippets only (arXiv 2610.21510 maker spread/selection, 2612.15568 766M Polymarket trades, 2607.14430, CFTC comment, practitioner blogs); nothing verified for Polymarket US; no source gives an in-game 90%+ favourite reversal rate. All three specs testable on existing rec/, each with a no-code diagnostic first; reject if diagnostic shows no sign split.
+1. 20261221-own-markout-pause.md - mo_pause_s {300,900,3600} x mo_th {0.01,0.02}: pause buys after our fill's 60s markout is adverse; aimed at active_only/base worst markets; judge worst run with <40% fills removed
+2. 20261221-fav-entry-liquidity.md - fav_min_trades {3,8,15} x fav_trade_win_min {5,10}: validity + loss cut for x_fav*; likely inert, a P&L collapse would mean sim-fragile winners
+3. 20261221-fav-jump-vs-drift.md - fav_jump_max {0.03,0.06,0.10}: skip entries reached by a one-step jump; sign unknown, n small, need both halves agreeing
+Order vs pass 17: queue_credit validity (pass 15 #1) and fav-slip-breakeven stay first; then this pass's #1.
 ## 2026-12-21 pass 17 (priority queue; higher = first). Focus: validity + loss cuts of x_fav / active_only
 Web caveat: one search (complement/merge hedging, binary MM inventory): only Dalen arXiv 2510.15205 and Bartlett & O'Hara surfaced, snippets only; no Polymarket US evidence; unverified. NEW own measurement (30 rec files, n=51 aec- first in-game entries, descriptive): x_fav-style entries at spread<=1c win 86.7% for only +0.022/$ before fee+slip, so thin; wide spread did NOT lose more (a spread cap is not supported).
 1. 20261221-fav-slip-breakeven.md - sw_slip {0.005,0.01,0.015,0.02} on x_fav*; flag sim-fragile arms (validity, run with queue_credit)
