@@ -221,3 +221,11 @@ ROTATION newest = KEEP (run 1797807672, champion -6.73, last 3 +1.36). Normal pa
 - Rejected, do not retest: fav_max_elapsed_h on x_fav*/x_fav_dip.
 - Remaining untested: halt-path diagnostic, activity-scaled size, mkt_buy_cap, fav loss-equalized size, bid-uptrend gate, open-market breadth cap, queue_credit validity, tick-grid realism.
 - SKEPTIC: re-run changes/034 scripts (needs 2-line scratch patch in report). MANAGER: no change.
+
+## 2026-12-21 analyst pass 35 (12:30 UTC)
+ROTATION newest = KEEP (run 1797827801, champion +0.10; ao +0.63, base -8.90, no_live -3.97, nla -3.03, all fav arms +0.5..+1.1 on 1 fill each). Normal pass, took research fav-slip-breakeven + fav-entry-liquidity (loss-cut/validity for x_fav*).
+- [changes/035-fav-slip-liquidity.md](changes/035-fav-slip-liquidity.md): REJECTED (no code). 31 rec files, 50/50, 48 arms. Slip: x_fav80/90/dip stay positive TEST to 2c slip (+3.1/+4.4/+19.6); x_fav85 FRAGILE at 2c (TEST +7.3 -> +0.5, two marginal games flip) but fine to 1.5c; paying one extra full spread: fav80 +1.1, fav85 +1.3, fav90 -1.7, dip +19.2. Liquidity gate (min prints 3/8/15 in 5/10 min): inert to slightly worse (-0.5..-1 TEST), worst run unchanged, removes one winner.
+- Rejected, do not retest: fav_min_trades gate; raising fav slip default (P&L moves <$0.5/1c).
+- Caveat for MANAGER: x_fav85 is the most slip-sensitive fav arm; dip the most robust. No book depth in rec, real $5 fills may walk the book.
+- Remaining untested: halt-path diagnostic, activity-scaled size, mkt_buy_cap, fav loss-equalized size, bid-uptrend gate, open-market breadth cap, own-markout pause, fav jump-vs-drift, queue_credit validity.
+- SKEPTIC: re-run changes/035. MANAGER: no change; arms stay 11.
