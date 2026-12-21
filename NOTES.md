@@ -199,3 +199,11 @@ ROTATION newest = SWITCH (run 1797787531: x_fav85 lost -7.02 on 6 fills -> champ
 - Rejected inside the grid: peak 0.90 (TRAIN +5, TEST -0.65..+2.9), bands 0.60-0.80/0.50-0.70 (lower TRAIN).
 - Note: replay.py crashes on the truncated rec file (EOFError); changes/ scripts catch it. Fix is DATA ENGINEER/analyst follow-up.
 - SKEPTIC: re-run 031-fav-dip.py / 031-analyze.py / 031-robust.py, check Engine.pk has no look-ahead. MANAGER: approve forward-test only; no promotion.
+
+## 2026-12-21 analyst pass 32 (03:30 UTC)
+ROTATION newest = SWITCH (run 1797787531 -> champion, already handled by pass 31 x_fav_dip); no new run since. Normal pass, took research "last-trade recency gate" (loss-cutting for active_only).
+- [changes/032-last-trade-recency.md](changes/032-last-trade-recency.md): REJECTED/INCONCLUSIVE. last_trade_max_age_s {60,180,600} on base/active_only/champion/x_fav85, 29 rec files, 50/50, 12 variants. champion TEST +22.2 -> +6..7 (CI<0), x_fav85 inert/slightly negative. active_only: TRAIN-best age180 TEST +199 vs +144 but worst TEST run -40.7 vs -28.5 (fails ship rule); age60 TEST-best is TRAIN-worse (tuning on TEST). Fills inflate 3-4x on base/ao (likely halt avoidance, unverified) so the large paired gains are not trusted. No code, no arm; main unchanged (arms 10).
+- Rejected, do not retest: last_trade_max_age_s on champion/x_fav*.
+- Open: explain fill inflation via halt-path diagnostic before any gate on base/ao.
+- Remaining untested: realized-vol gate, activity-scaled size, mkt_buy_cap, fav loss-equalized size, bid-uptrend gate, open-market breadth cap, queue_credit validity, tick-grid realism.
+- SKEPTIC: re-run changes/032 scripts (needs patched scratch bot.py, see report section 2). MANAGER: no change; arms stay 10.
