@@ -1,0 +1,8 @@
+files 29 train 14
+ctl_fav85          TRAIN  +13.51 f  20 w +0.00 d[+0.0,+0.0] | TEST   +7.09 f  34 w -7.09 d[+0.0,+0.0] |
+pk0.85_0.7_0.85    TRAIN  +11.28 f  13 w +0.00 d[-4.1,-0.6] | TEST  +14.75 f  24 w -1.71 d[+0.0,+18.0] |
+TEST units 24 pnl 14.75 wins 23 losses 1
+worst market [-5.0521, 0.7464, 0.8302] best [0.9307, 0.9307, 1.1434]
+LOMO min (drop best market) 13.61 drop best 3 11.75
+LOFO min 9.26 files 8
+files positive/neg/zero 14 1 14

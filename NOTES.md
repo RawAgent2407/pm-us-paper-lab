@@ -191,3 +191,11 @@ ROTATION newest = KEEP (run 1797767403, x_fav85, 0 fills); no new run since pass
 - Rejected, do not retest: longer windows (60/120) and n<3; ao_3_30 stays. Open: ao_3_10 forward-only arm if MANAGER wants (arms.json only), needs more files before promotion.
 - Remaining untested: last_trade_recency, realized-vol gate, activity-scaled size, mkt_buy_cap, fav loss-equalized size, queue_credit validity, tick-grid realism.
 - SKEPTIC: re-run changes/030 script. MANAGER: no change; arms stay 9.
+
+## 2026-12-21 analyst pass 31 (00:30 UTC)
+ROTATION newest = SWITCH (run 1797787531: x_fav85 lost -7.02 on 6 fills -> champion). Invented new mechanism: fav_dip (buy an in-game side that peaked >=0.85 and has dipped to 0.70-0.85).
+- [changes/031-fav-dip.md](changes/031-fav-dip.md): IMPLEMENTED as forward arm x_fav_dip (main 87496cb, default-off params dip_pk/dip_lo/dip_hi; arms 10/14). 29 rec files, 50/50, 12 variants chosen on TRAIN only. TEST +15.83 (25 games, 24 win) vs x_fav85 +7.47, worst TEST run -1.70 vs -7.02, paired CI90 [+0.9,+18.3]; +1 tick slip TEST +14.75; LOMO/LOFO positive. CAVEAT: TRAIN not better than x_fav85 (+13.1 vs +13.7, paired CI [-3.0,+1.7]); n=25, 96% hit rate. UNPROVEN, needs >=60 fresh games.
+- Existing arms byte-identical (before/after table in report section 2).
+- Rejected inside the grid: peak 0.90 (TRAIN +5, TEST -0.65..+2.9), bands 0.60-0.80/0.50-0.70 (lower TRAIN).
+- Note: replay.py crashes on the truncated rec file (EOFError); changes/ scripts catch it. Fix is DATA ENGINEER/analyst follow-up.
+- SKEPTIC: re-run 031-fav-dip.py / 031-analyze.py / 031-robust.py, check Engine.pk has no look-ahead. MANAGER: approve forward-test only; no promotion.
