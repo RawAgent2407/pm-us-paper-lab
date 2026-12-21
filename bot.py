@@ -41,6 +41,8 @@ BASE = dict(                    # per-arm defaults; arms.json overrides any of t
     fav_th=0.80,                # fav: buy a side once its price reaches this, after the game started
     fav_max=0.985,              # fav: never pay more than this
     fav_prefix="aec-",          # fav: only these markets (aec- = single games)
+    dip_pk=0.0,                 # fav "dip" entry (0 = off): buy a side whose in-game peak mid >= dip_pk and whose price is now in [dip_lo, dip_hi]
+    dip_lo=0.70, dip_hi=0.85,   # (changes/031) replaces the fav_th entry rule when dip_pk > 0
 )
 MARKOUT_H = (60, 300, 1800)     # after-fill price check horizons, seconds (1m, 5m, 30m)
 
@@ -146,6 +148,7 @@ class Engine:
         s.pend = {h: collections.deque() for h in MARKOUT_H}                      # fills waiting for their markout
         s.mk = {n: {} for n in s.cfg}                                             # arm -> (h, cat) -> [value $, qty]
         s.mids = collections.defaultdict(collections.deque)                       # slug -> (t, mid), last 3h
+        s.pk = {}                                                                 # fav dip: in-game peak mid per side key
         s.sw = {n: {} for n in s.cfg}; s.swcd = {n: {} for n in s.cfg}            # swing: open trade / cooldown per market
         for n, b in s.b.items():
             if log: b.log = (lambda _n=n, **k: log(arm=_n, **k))
@@ -195,7 +198,7 @@ class Engine:
         if not ev or now < ev or not s.allowed(c, sn.slug, now, n): return
         if b.exposure() + c["order_usd"] > c["max_exposure_usd"]: return
         for key, p in ((sn.slug, sn.ask + c["sw_slip"]), (sn.slug + "#NO", 1 - sn.bid + c["sw_slip"])):
-            if c["fav_th"] <= p <= c["fav_max"]:
+            if (c["dip_lo"] <= p <= c["dip_hi"] and s.pk.get(key, 0) >= c["dip_pk"]) if c["dip_pk"] > 0 else (c["fav_th"] <= p <= c["fav_max"]):
                 b.taker(key, "BUY_LONG", round(p, 4), c["order_usd"] / p); s.sw[n][sn.slug] = dict(t=now, side=key)
                 s.quoted[n].add(sn.slug); return
     def markouts(s, n):
@@ -220,6 +223,11 @@ class Engine:
         return True
     def snap(s, sn: Snap, now):
         s.now = now; s._mark(now); s.updates += 1; s.book[sn.slug] = (sn.bid, sn.ask)
+        ev = s.meta.get(sn.slug)
+        if ev and now >= ev:                                                      # fav dip: track in-game peak mid of both sides
+            m = (sn.bid + sn.ask) / 2
+            if m > s.pk.get(sn.slug, 0): s.pk[sn.slug] = m
+            if 1 - m > s.pk.get(sn.slug + "#NO", 0): s.pk[sn.slug + "#NO"] = 1 - m
         dq = s.mids[sn.slug]; dq.append((now, (sn.bid + sn.ask) / 2))
         while dq and dq[0][0] < now - 3 * 3600: dq.popleft()
         for n, b in s.b.items():
