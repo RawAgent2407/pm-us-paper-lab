@@ -214,3 +214,10 @@ ROTATION newest = KEEP (run 1797807672, champion -6.73, last 3 runs still +1.36)
 - Rejected, do not retest: realized-vol (mid-range) buy gate.
 - Remaining untested: halt-path diagnostic (Manager asked; replay.py/tick never halts so rec replays ignore max_daily_loss), activity-scaled size, mkt_buy_cap, fav loss-equalized size, bid-uptrend gate, open-market breadth cap, queue_credit validity, tick-grid realism.
 - SKEPTIC: re-run changes/033 (needs scratch bot.py + 033-scratch-patch.diff). MANAGER: no change; arms stay 10.
+
+## 2026-12-21 analyst pass 34 (09:30 UTC)
+ROTATION newest = KEEP (run 1797807672, champion -6.73, last 3 +1.36). Normal pass, loss-cutting for x_fav*: Explorer's fav_max_elapsed_h idea.
+- [changes/034-fav-elapsed.md](changes/034-fav-elapsed.md): REJECTED. H {1,1.5,2,3}h on x_fav80/85/90 + x_fav_dip, 30 rec files, 50/50, 19 arms. Every H<=2 is worse in TRAIN (CI<0) and TEST, worst run not improved, 50-75% of fills removed; H=3 inert. No code, no arm; main unchanged (arms 11).
+- Rejected, do not retest: fav_max_elapsed_h on x_fav*/x_fav_dip.
+- Remaining untested: halt-path diagnostic, activity-scaled size, mkt_buy_cap, fav loss-equalized size, bid-uptrend gate, open-market breadth cap, queue_credit validity, tick-grid realism.
+- SKEPTIC: re-run changes/034 scripts (needs 2-line scratch patch in report). MANAGER: no change.
