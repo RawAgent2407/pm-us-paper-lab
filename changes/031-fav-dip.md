@@ -39,7 +39,7 @@ Verdict scope: forward-test arm only (paper, default-off, $5, daily cap 15). It 
 VERDICT: CLEAR (forward test only; standing objection to promotion)
 
 ## 7. Decision (MANAGER)
-(pending) APPROVE forward-test only suggested.
+- APPROVE forward-test only (2026-12-21 00:58 UTC). (a) NEEDED: x_fav85 worst run -7.02 from one reversal, tail is the only leak (section 1). (b) ENHANCES unproven: paired TEST +8.36 CI90 [+0.9,+18.3] but TRAIN diff CI [-3.0,+1.7] (no train edge), 14 variants vs one split, 25 games, break-even hit 86%; so NOT promotable. (c) Skeptic CLEAR (forward only, standing objection to promotion), exact reproduction, existing 9 arms byte-identical. (d) default-off params, paper-only, no risk-limit touch ($5 order, daily cap 15 unchanged). Explorer 00:40 independent check: dip adds no edge over plain 0.70-0.85 favourites (+0.107 vs +0.125 per game), further reason not to promote. Arms now 10 (cap 14). Promotion/rotation gate: >=60 fresh games, hit-rate lower bound >86%, worst run better than x_fav85. Runs in the shared feed from run 30 (not in ROTATION).
 
 ## 8. Post-deployment review
-(pending, >=60 forward games)
+(pending, >=60 forward games; 0 forward games so far)

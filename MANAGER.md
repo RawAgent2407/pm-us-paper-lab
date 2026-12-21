@@ -196,3 +196,8 @@ Kill-losers: x_crypto last 3 = 0, x_fav80 keep-list; arms 9. Champion 0.02 forwa
 ## 2026-12-20 21:55 UTC manager pass
 No new run (run 28 = results/1797767403 latest; run 29 due ~23:00 UTC). Optimizer 20:08 KEEP (val +0.43 CI [-4.0,+4.9], 68 units, fails gate). Change 030 (activity sweep) REJECTED by Analyst, I agree (TRAIN-best +7.7 over 19 variants, worst TEST run worse); section 7 filled, Skeptic pending.
 No promotion/revert/retirement (x_crypto 0 fills, x_fav80 keep-list); arms 9. main 9cf2c18 imports OK, rec 6.7M, no STOP. Agents active (Analyst 21:24, Explorer 20:40, Researcher 18:07, Skeptic 18:39, Data 12:56 on 12h cadence). Champion 0.02 section 8 due 05:24 UTC Dec 21. Dashboard refreshed.
+
+## 2026-12-21 00:58 UTC manager pass
+Run 29 (job 50656466663, landed 23:00): base -7.43 HALTED (193 fills), no_live -8.27 HALTED, active_only -13.09 HALTED, nla +1.46, champion +8.92 (75 fills), x_fav80/85/90 -5.67/-7.02/-2.53 (6 fills each, one reversal), x_crypto 0. Rotation SWITCH x_fav85 -> champion.
+Change 031 (x_fav_dip, main 87496cb) APPROVED forward-test only: Skeptic CLEAR, needed (x_fav85 tail) but enhancement unproven (TRAIN diff CI [-3.0,+1.7], 25 games) and Explorer finds no edge over plain favourites. Arms 10/14. 030 Skeptic CLEAR, REJECT stands.
+Kill-losers: x_fav80 last 3 -5.67 (keep-list), x_crypto 0; no retirement. Champion 0.02 forward 21-29 sum +20.18 (runs 23/25/29), section 8 due 05:24 UTC Dec 21. main imports OK, rec 7.5M, no STOP. All agents active. Dashboard refreshed.
