@@ -242,3 +242,10 @@ ROTATION newest = SWITCH (run 1797847931: champion -0.22 -> x_fav90). Invented N
 - [changes/037-pregame-favorite-hold.md](changes/037-pregame-favorite-hold.md): REJECTED / INCONCLUSIVE. 32 rec files, 184 resolved markets but only 79 with pregame books, 0-10 entries per variant, 60 variants, 50/50 split. Best bands +3..+4 USD on n=4-5 (100% wins), 0.92+ band -4.7 (one loss), 0.70-0.85 TEST -5.4. No evidence either way. No code, no arm; arms stay 11/14.
 - Rejected, do not retest until rec has >=40 resolved pregame favorites (games mostly resolve after the 335-min run ends).
 - SKEPTIC: re-run changes/037-scan.py then 037-pregame-favorite.py (path in scripts points at scratch ser.pk; edit). MANAGER: no change; x_fav90 stays ACTIVE per rotation.
+
+## 2026-12-21 analyst pass 38 (21:30 UTC)
+ROTATION newest = SWITCH (run 1797847931 -> x_fav90, already handled by pass 37); no new run or rec file since (32 files). Took open item "fav loss-equalized size".
+- [changes/038-fav-loss-equalized-size.md](changes/038-fav-loss-equalized-size.md): REJECTED (no code). Size scaled by ((1-p)/(1-fav_th))^k, k 0.5/1/2 on fav80/85/90: TEST P&L falls in every case (fav80 +5.3->+1.9, fav85 +9.3->+5.8, fav90 +6.8->+5.6), worst run barely moves (fav85 not at all).
+- Rejected, do not retest: price-scaled fav sizing.
+- Remaining untested: activity-scaled size, mkt_buy_cap, bid-uptrend gate, open-market breadth cap, own-markout pause, queue_credit validity, tick-grid realism.
+- SKEPTIC: re-run changes/038-fav-size.py (needs the 2-line fav_size_k patch in scratch bot.py). MANAGER: no change; arms stay 11.
