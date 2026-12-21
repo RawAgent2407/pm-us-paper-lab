@@ -1,17 +1,17 @@
 # Paper lab report
 
-runs=31  total_minutes=10060 (~167.7 h)  trades_seen=689561  price-convention in/inverted=685632/190
+runs=32  total_minutes=10395 (~173.2 h)  trades_seen=691761  price-convention in/inverted=687765/190
 
-stops: {'time': 31} 
+stops: {'time': 32} 
 
 | arm | fills | volume $ | P&L $ | P&L per $100 vol | 90% CI of P&L | vs base (paired) | verdict | halted runs |
 |---|---|---|---|---|---|---|---|---|
-| base | 5604 | 11570 | -219.487 | -1.90 | [-266.89, -167.31] | - | - | 10 |
-| no_live | 1766 | 2833 | -88.292 | -3.12 | [-114.53, -64.56] | +131.195 [+79.493, +179.052] | BETTER | 4 |
-| active_only | 11251 | 35250 | +48.219 | +0.14 | [-57.07, +176.24] | +267.706 [+153.925, +398.459] | BETTER | 9 |
-| no_live_active | 1402 | 2266 | -13.121 | -0.58 | [-48.18, +23.91] | +206.366 [+144.160, +264.804] | BETTER | 4 |
+| base | 5747 | 11762 | -226.422 | -1.93 | [-274.56, -174.40] | - | - | 10 |
+| no_live | 1838 | 2927 | -89.776 | -3.07 | [-114.67, -65.70] | +136.647 [+85.672, +185.092] | BETTER | 4 |
+| active_only | 11298 | 35310 | +47.408 | +0.13 | [-62.73, +171.15] | +273.830 [+155.186, +395.279] | BETTER | 9 |
+| no_live_active | 1443 | 2331 | -14.331 | -0.61 | [-50.22, +22.10] | +212.091 [+149.038, +271.431] | BETTER | 4 |
 
-units (run x market with activity) = 1488. 
+units (run x market with activity) = 1539. 
 
 Worst markets for the best-total arm:
   aimrc-company1-2026-12-31-google: -13.742

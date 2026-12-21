@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:47:23Z",
+ "updated": "2026-12-21T21:22:57Z",
  "paper_only": true,
  "runs": [
   {
@@ -6923,6 +6923,250 @@
       [
        "tec-nfl-oroy-2027-02-11-w-cartat",
        -0.037
+      ]
+     ],
+     "params": {
+      "min_spread": 0.02
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1797868066,
+   "tag": "ci-50838054117",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 2200,
+   "arms": {
+    "base": {
+     "pnl": -6.9352,
+     "fees": 4.5183,
+     "fills": 143,
+     "volume": 192.3,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 143,
+     "top_markets": [
+      [
+       "aachc-nfl-wins-2027-01-10-hou-7pt5wins",
+       -0.59
+      ],
+      [
+       "tac-oscars-03-14-2027-bestpic-youcan",
+       -0.57
+      ],
+      [
+       "tec-nba-mvp-2027-05-17-w-lukdon",
+       -0.509
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -1.4833,
+     "fees": 1.4013,
+     "fills": 72,
+     "volume": 93.73,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 48,
+     "top_markets": [
+      [
+       "tac-oscars-03-14-2027-bestpic-youcan",
+       -0.57
+      ],
+      [
+       "tec-nba-mvp-2027-05-17-w-lukdon",
+       -0.509
+      ],
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       0.486
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": -0.8106,
+     "fees": 0.706,
+     "fills": 47,
+     "volume": 60.9,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 17,
+     "top_markets": [
+      [
+       "tac-oscars-03-14-2027-bestpic-youcan",
+       -0.496
+      ],
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       0.486
+      ],
+      [
+       "tec-nfl-opoy-2027-02-11-w-jahgib",
+       -0.387
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": -1.2106,
+     "fees": 0.8801,
+     "fills": 41,
+     "volume": 65.82,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 12,
+     "top_markets": [
+      [
+       "tac-oscars-03-14-2027-bestpic-youcan",
+       -1.138
+      ],
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       0.486
+      ],
+      [
+       "tec-nfl-opoy-2027-02-11-w-jahgib",
+       -0.387
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": 1.1072,
+     "fees": 0.7997,
+     "fills": 42,
+     "volume": 87.7,
+     "verdict": "PROFIT",
+     "halted": true,
+     "quoted_markets": 19,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       1.218
+      ],
+      [
+       "aimrc-code1-2026-12-31-openai",
+       -0.118
+      ],
+      [
+       "aimc-anthropic-claude-6-2027-06-30",
+       -0.117
+      ]
+     ],
+     "params": {
+      "min_spread": 0.02,
+      "skip_live": true
+     }
+    },
+    "x_crypto": {
+     "pnl": -0.3312,
+     "fees": 0.0,
+     "fills": 4,
+     "volume": 9.36,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [
+      [
+       "cpc-btc-hitprice-low-yr-12-31-2026-40k",
+       -0.331
+      ]
+     ],
+     "params": {
+      "only_cats": [
+       "crypto"
+      ]
+     }
+    },
+    "x_fav80": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav"
+     }
+    },
+    "x_fav85": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.85
+     }
+    },
+    "x_fav90": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.9
+     }
+    },
+    "x_fav_dip": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "dip_pk": 0.85
+     }
+    },
+    "x_live_ms02": {
+     "pnl": 1.395,
+     "fees": 0.6419,
+     "fills": 43,
+     "volume": 74.68,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 50,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       1.223
+      ],
+      [
+       "enwc-uspres-nom-rep-2028-jdvan",
+       -0.26
+      ],
+      [
+       "aimc-anthr-opus-gte5pt6-2026-12-31",
+       0.247
       ]
      ],
      "params": {
