@@ -1,4 +1,9 @@
 # Research index (newest first)
+## 2026-12-21 pass 16 (priority queue; higher = first). Focus: loss cuts + size/breadth, not repeating rejected exits/bands/floors
+Web caveat: one search, snippets only; no Polymarket US evidence; the favourite/maker snippet's paper is unidentified (arXiv 2604.10005 / 2605.00864 / Angelini et al. candidates). Nothing verified. Analyst has rejected: ladder, live band, elapsed cutoff, extreme band, max_spread, fav_take, rt_loss_lock, fav floor/max_open, fav maker entry. Still open from before: queue_credit validity (pass 15 #1, run first), last-trade recency, realized-vol, activity-scaled size, mkt_buy_cap, fav loss-equalized size, tick-grid realism.
+1. 20261221-bid-uptrend-gate.md - trend_win_s {120,300,900} x trend_up_max {0.02,0.04,0.08}; diagnostic (markout by prior-bid-change bucket) first, sign unknown; targets active_only/base entries after spikes
+2. 20261221-extreme-size-tilt.md - size_tilt_ext/mid with ext_lo/hi; size-only, keeps band; judge ex-top-3 and per $100 volume; mid-down variant cuts base losses
+3. 20261221-open-market-breadth-cap.md - max_open_mkts {3,5,8}; aimed at halted runs/worst run of active_only/base; judge worst run + halts, not total
 ## 2026-12-20 pass 15 (priority queue; higher = first). Focus: validity of mm winners + loss tails
 Web caveat: one search, snippets only (Williams College NBA comeback paper, Harvard Sports Analysis); nothing for Polymarket US; unverified. NEW measured finding (own rec scan, 529k prints): 45% of prints are <= bid+0.001 but only 3.6% strictly below the bid, so most sim buy fills are prints AT the bid with no queue credit; inverted-price prints only 0.03% (convention OK).
 1. 20261220-fill-queue-credit.md - queue_credit {0.5,0.25,0} in Paper.on_trade; validity gate for base/active_only/champion (run before trusting any mm P&L)
