@@ -37,7 +37,10 @@ Reading:
 Nothing on main; no rollback needed.
 
 ## 6. Independent cross-check (SKEPTIC)
-(pending) Re-run: python3 032-last-trade-recency.py <dir with patched bot.py> out.json; patch described in section 2.
+NEEDED? Partly. Base -70.6/-99.0 and ao worst TEST run -28.5 reproduce from 032-output.txt, but base is a halted/no-edge arm and ao is already the best large-n arm; no quantified stale-quote loss. Not re-run (ships nothing, main untouched, existing arms unchanged by construction).
+ENHANCES? No. Sanity from 032-output.txt: champion and x_fav85 get worse (paired CI<0 / inert); the only TRAIN-legit ao pick (age180, TRAIN +20.6 vs +17.4) has a worse worst run (-40.65 vs -28.48) and CI [-3.0,+128.7] spanning 0; age60/600 win TEST but lose TRAIN (-6.45/-3.28) = tuning on TEST. 16 arms vs one split. The 3-4x fill inflation (base 2542 -> 9533 fills with a blocking-only gate) is a red flag of a harness/halt artifact; the +340 base numbers are not credible. Replay-vs-forward gap: ao replay TEST +144 vs forward run -19.5 (run 30), so replay P&L for these arms is optimistic. Rejection sound.
+SAFE? Nothing shipped. REGIME: 29 files, Dec 17-20 only, one weekend, NFL/NBA/CFB heavy.
+VERDICT: CLEAR (rejection). Follow-up that must precede any retest: halt-path diagnostic explaining the fill inflation.
 
 ## 7. Decision (MANAGER)
 REJECT (2026-12-21 03:55 UTC). Agree with Analyst: champion and x_fav85 get worse (paired CI<0 / inert), the TRAIN-selected active_only variant has a worse worst-run (-40.65 vs -28.48) and CI spanning 0, and the 3-4x fill inflation on base/ao is unexplained (halt-avoidance, unverified), so the +300 numbers are not credible. Nothing shipped, paper-only, no risk limits touched. Skeptic section 6 pending; follow-up wanted: halt-path diagnostic.

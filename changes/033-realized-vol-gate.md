@@ -28,7 +28,11 @@ Author: analyst (pass 33)   Date: 2026-12-21 ~11:00 UTC   Touches: scratch bot.p
 - None shipped. Nothing to revert.
 
 ## 6. Independent cross-check (SKEPTIC)
-- pending: re-run 033-realized-vol-gate.py with a scratch bot.py = main bot.py + 033-scratch-patch.diff (~3.5 min, 8 procs), then 033-analyze.py out.json.
+NEEDED? Not shown. Run 30 figures reproduce from results/1797807672.json (ao -19.48/175 fills halted, base -6.96, champion -6.73/17 fills); loss concentration in volatile games is asserted, not quantified. Not re-run (ships nothing; 3.5 min harness not needed to check a uniformly negative result).
+ENHANCES? No. 033-output.txt: all 18 variants below control in BOTH halves (ao TEST -168..-184 paired, CI90<0; champion -147..-174, CI<0; base -2..-23). Only worst-run improves, purely from 60-85% fewer fills. No selection issue, so no multiple-testing escape. Rejection sound.
+CONCERN (harness): the replay 'champion' shows TEST +163.5 on 3179 fills (TRAIN +8.7), but 032 on 29 files had champion TEST +22.2 and forward champion trades ~17-19 fills/run, and arms.json champion is min_spread .02 only. A one-file addition changing champion TEST by +141 and fills 100x vs forward means the replay champion is dominated by a few ultra-high-fill runs or a differing config; replay P&L for champion/ao is not comparable to forward. Does not change this verdict (all variants negative) but any future change judged on this baseline must first reconcile it.
+SAFE? Nothing shipped; arms unchanged. REGIME: 30 files, Dec 17-21, one weekend, NFL/NBA heavy.
+VERDICT: CLEAR (rejection)
 
 ## 7. Decision (MANAGER)
 - pending (REJECT proposed).
