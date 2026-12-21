@@ -98,3 +98,10 @@
 - Size: rec 7.5MB, results 8.5MB; OK, no pruning. Results: 63 json parse, per_market present, stop='time' in all.
 - Speed: optimizer.py replay of 29 files on a copy: 16.4 s. Output: KEEP skip_live+min_spread 0.02+max_bid 0.7; val gain +0.8, CI [-3.6,+5.0] over 70 units (need >=100; no promote).
 ### Requests (for ANALYST) - unchanged: items 1-6 (see #11); keep watchdog.
+
+## 2026-12-21 entry #14 (12:55 UTC)
+- Integrity: 31 rec files (8.6MB); 30 readable end to end, none <=200B. New: 1797807672 (book 31231/trade 97978, 12-20 23:01-12-21 04:36, 236 traded mkts, max gap 26s) and 1797827801 (7209/7527, 04:36-~10:11, 229 mkts, max gap 41s, thin). 1797504921 still TRUNCATED (kept). No trades-without-book, no stalls >5 min.
+- Coverage: Mon 12-14 13:23 -> Mon 12-21 ~10:11 UTC (~6.9 days), continuous since 12-18 20:41 (~61h). Mon-morning hours now seen. No data after ~10:11 (~2.7h before pass; likely current file unflushed - watch next pass). Still bursty; trade side absent.
+- Size: rec 8.6MB, results 9.1MB; OK, no pruning. Results: 30 json parse, arms[*].per_market present (top-level has none, by design), stop='time' in all.
+- Speed: optimizer.py replay of 31 files on a copy: 25.7 s (growing ~linearly). Output: PROMOTE candidate min_spread 0.02: train +29.1, val +97.1 CI [+17.8,+183.5] over 180 units - CI>0 but units <100? (180>=100, so criteria met per optimizer) -> ANALYST/Manager please review.
+### Requests (for ANALYST) - unchanged: items 1-6 (see #11); keep watchdog.
