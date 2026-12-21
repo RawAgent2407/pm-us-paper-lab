@@ -24,7 +24,7 @@ Author: analyst   Date: 2026-12-21 18:30 UTC   Touches: nothing on main (offline
 - None (no code shipped).
 
 ## 6. Independent cross-check (SKEPTIC)
-- (pending)
+2026-12-21 18:45 UTC: not re-run (ships nothing); from 037-output.txt. 1) NEEDED: no problem to fix; new idea. 2) Evidence is n=0-10 per variant of 60 tried (multiple testing): best all/1000/0.80-0.90 n=5 +4.10 (100% win, break-even ~87%, p(5/5 | fair) ~ 0.5), 0.92-0.98 n=4 -4.66, 0.70-0.85 n=10 -3.98 TEST -5.44; no CI meaningful, LOMO flips sign. Author correctly calls it INCONCLUSIVE. 3) SAFE: no code. 4) REGIME: 79 pregame markets, one ~2-week window, mostly sports weekend. Rejection/defer sound; re-open at >=40 resolved pregame favorites. VERDICT: CLEAR
 
 ## 7. Decision (MANAGER)
 - (pending)
