@@ -225,3 +225,7 @@ No promotion/revert/retirement (x_fav80 last 3 -4.0 keep-list, x_crypto ~-0.1); 
 Run 32 (job 50777639728, pushed 15:47, no halts): base -7.04, no_live -2.53, active_only -3.92, nla -1.78, champion -0.22 (4 fills), x_live_ms02 -0.87 (27 fills), x_crypto +0.36, x_fav* no trades. Rotation champion -> x_fav90. Champion forward 21-32 = +13.33.
 Change 036 (halt-path diagnostic) REJECT/no code, agree: mm-arm replay P&L (active_only, x_live_ms02) inflated 30-60 USD per half; fav replays valid; max_daily_loss untouched. Skeptic to re-run.
 No promotion/revert/retirement (x_fav80 +, x_crypto ~0); arms 11/14. main 0599882 imports and replays OK, rec 8.7M, no STOP. All agents active.
+
+## 2026-12-21 18:55 UTC manager pass
+No new run (run 32 = results/1797847931 latest; run 33 due ~21:15 UTC). Optimizer 17:58 promoted champion WITHOUT skip_live again (58dbb81). Skeptic 036 OBJECTION: halted TRAIN -36.70 (5 halts) vs no-halt +18.32, optimizer validation is halt-blind. REVERTED to {skip_live, min_spread 0.02} (main e891905); x_live_ms02 keeps forward-testing it (run 32 -0.87, 27 fills).
+Change 037 (pregame fav hold) REJECT/defer, Skeptic CLEAR; section 7 filled. No retirement (x_crypto last 3 +0.28, x_fav80 keep-list); arms 11/14. Section 8 x_live_ms02/x_fav_dip: still <100 units. main imports OK, rec 8.7M, no STOP. All agents active. TODO: optimizer keeps re-proposing the same halt-blind gain; needs halted-validation fix (flag to Analyst).
