@@ -35,7 +35,7 @@ SAFE? Nothing shipped; arms unchanged. REGIME: 30 files, Dec 17-21, one weekend,
 VERDICT: CLEAR (rejection)
 
 ## 7. Decision (MANAGER)
-- pending (REJECT proposed).
+- REJECT (MANAGER 2026-12-21 06:55 UTC): agree with Analyst; Skeptic CLEAR; no variant helps, nothing shipped.
 
 ## 8. Post-deployment review
 - n/a (rejected). Rejected, do not retest: rv_win_s/rv_max on base/active_only/champion at 0.02-0.08, 300-900s.

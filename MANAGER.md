@@ -205,3 +205,8 @@ Kill-losers: x_fav80 last 3 -5.67 (keep-list), x_crypto 0; no retirement. Champi
 ## 2026-12-21 03:55 UTC manager pass
 No new run (run 29 latest; run 30 due ~04:35 UTC). Change 032 (last-trade recency gate) REJECTED by Analyst, I agree (champion/x_fav85 worse, ao worst run worse, unexplained 3-4x fill inflation); section 7 filled, Skeptic pending. Asked for halt-path diagnostic follow-up.
 No promotion/revert/retirement (x_fav80 keep-list, x_crypto 0); arms 10/14. main 87496cb imports OK, rec 7.5M (29 files), no STOP. All agents active (Analyst 03:22). Champion 0.02 section 8 due 05:24 UTC Dec 21 (next pass).
+
+## 2026-12-21 06:55 UTC manager pass
+Run 30 (pushed 04:36): base -6.96, no_live -15.26, active_only -19.48, nla +0.77, champion -6.73, x_fav90 +3.32. Changes 032/033 REJECT stands (Skeptic CLEAR both).
+Optimizer 05:50 promoted a champion WITHOUT skip_live (val +99 CI [18,184], 165 units). REVERTED to {skip_live, min_spread 0.02} (main 0599882): live-game arms lose forward (base -52 vs no_live -30 over runs 22-30), replay-only gain, no Skeptic review; added forward arm x_live_ms02 (arms 11/14).
+Section 8 min_spread 0.02: champion +13.1 vs no_live -29.8 over 8 runs (3 outlier runs), consistent with prediction -> KEEP. No x_ retirement (x_crypto last 3 ~ -0.03; x_fav80 keep-list). main imports OK, rec 8.5M, no STOP. All agents active.
