@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:11:48Z",
+ "updated": "2026-12-21T15:47:23Z",
  "paper_only": true,
  "runs": [
   {
@@ -6683,6 +6683,250 @@
       "max_daily_loss_usd": 15.0,
       "mode": "fav",
       "dip_pk": 0.85
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1797847931,
+   "tag": "ci-50777639728",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 1218,
+   "arms": {
+    "base": {
+     "pnl": -7.0368,
+     "fees": 3.9205,
+     "fills": 118,
+     "volume": 175.8,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 143,
+     "top_markets": [
+      [
+       "tec-nfl-coty-2027-02-11-w-todmon",
+       -0.992
+      ],
+      [
+       "aachc-nfl-wins-2027-01-10-atl-5pt5wins",
+       -0.922
+      ],
+      [
+       "tac-oscars-03-14-2027-bestacto-andsco",
+       -0.512
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -2.5322,
+     "fees": 1.6876,
+     "fills": 41,
+     "volume": 78.81,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 47,
+     "top_markets": [
+      [
+       "tec-nfl-coty-2027-02-11-w-todmon",
+       -0.992
+      ],
+      [
+       "tac-oscars-03-14-2027-bestpic-youcan",
+       -0.481
+      ],
+      [
+       "tec-cfb-champ-2027-01-25-w-nd",
+       -0.288
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": -3.9176,
+     "fees": 1.001,
+     "fills": 87,
+     "volume": 82.18,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 31,
+     "top_markets": [
+      [
+       "kpic-ttwo-gta6units-2026-12-31-gte33m",
+       -0.99
+      ],
+      [
+       "aachc-nfl-wins-2027-01-10-hou-7pt5wins",
+       -0.93
+      ],
+      [
+       "aachc-lal-2027-05-30-topscorer-raphin",
+       -0.897
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": -1.7779,
+     "fees": 0.8962,
+     "fills": 38,
+     "volume": 45.04,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 15,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       -0.59
+      ],
+      [
+       "tec-nfl-dpoy-2027-02-11-w-frewar",
+       -0.35
+      ],
+      [
+       "tec-cbb-champ-2027-04-05-w-ill",
+       -0.265
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": -0.2208,
+     "fees": 0.2739,
+     "fills": 4,
+     "volume": 9.72,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 18,
+     "top_markets": [
+      [
+       "tec-nfl-dpoy-2027-02-11-w-frewar",
+       -0.183
+      ],
+      [
+       "tec-nfl-oroy-2027-02-11-w-cartat",
+       -0.037
+      ],
+      [
+       "tec-nfl-coty-2027-02-11-w-todmon",
+       -0.0
+      ]
+     ],
+     "params": {
+      "min_spread": 0.02,
+      "skip_live": true
+     }
+    },
+    "x_crypto": {
+     "pnl": 0.3572,
+     "fees": 0.1319,
+     "fills": 6,
+     "volume": 7.25,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [
+      [
+       "cpc-btc-hitprice-low-yr-12-31-2026-40k",
+       0.357
+      ]
+     ],
+     "params": {
+      "only_cats": [
+       "crypto"
+      ]
+     }
+    },
+    "x_fav80": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav"
+     }
+    },
+    "x_fav85": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.85
+     }
+    },
+    "x_fav90": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.9
+     }
+    },
+    "x_fav_dip": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "dip_pk": 0.85
+     }
+    },
+    "x_live_ms02": {
+     "pnl": -0.8689,
+     "fees": 0.3563,
+     "fills": 27,
+     "volume": 20.98,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 40,
+     "top_markets": [
+      [
+       "aachc-lal-2027-05-30-topscorer-raphin",
+       -0.898
+      ],
+      [
+       "aachc-nfl-wins-2027-01-10-min-10pt5wins",
+       0.07
+      ],
+      [
+       "tec-nfl-oroy-2027-02-11-w-cartat",
+       -0.037
+      ]
+     ],
+     "params": {
+      "min_spread": 0.02
      }
     }
    }
