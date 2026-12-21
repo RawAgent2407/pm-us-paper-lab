@@ -33,4 +33,4 @@ No change shipped; nothing to roll back. Risk of the finding: halt cadence assum
 (pending) re-run: python3 databranch/changes/036-halt-path.py out.json
 
 ## 7. Decision (MANAGER)
-(pending) Suggest: tag active_only / x_live_ms02 replay claims as halt-inflated; decide whether max_daily_loss 5.0 for mm arms is worth reviewing.
+2026-12-21 15:55 UTC: REJECT (no code, agree). Finding accepted: replay without halting overstates active_only and x_live_ms02 by 30-60 USD per half; x_fav*/x_crypto replays valid; champion barely changes. Any mm-arm replay claim (incl. optimizer val gains for dropping skip_live) is HALT-INFLATED until re-run with the tick path; Skeptic to re-run 036 (cadence 30 s assumption). max_daily_loss is a risk limit: NOT touched, no loosening. Forward check: x_live_ms02 run 32 -0.87 (27 fills), no evidence for it. Harness patch (tick in replay.py) left to DATA ENGINEER, not blocking.

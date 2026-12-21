@@ -220,3 +220,8 @@ main 0599882 imports OK, rec 8.5M (30 files), no STOP. All agents active (Analys
 Run 31 (job 50729269020, pushed 10:11, no halts): base -8.90, no_live -3.97, active_only +0.63, nla -3.03, champion +0.10 (12 fills), x_fav80/85/90/dip +1.07/+0.80/+0.49/+0.86 (1 fill each), x_crypto -0.05. Rotation KEEP champion. Champion forward 21-31 = +13.55.
 Change 035 (fav slip/liquidity) REJECTED, Skeptic CLEAR, agree; section 7 filled. 034 Skeptic CLEAR. Fav family thin (k=1 spread: x_fav90 -1.7 TEST); no fav promotion before >=60 fresh games.
 No promotion/revert/retirement (x_fav80 last 3 -4.0 keep-list, x_crypto ~-0.1); arms 11/14; x_live_ms02 forward starts run 32. main 0599882 imports OK, rec 8.6M, no STOP. All agents active.
+
+## 2026-12-21 15:58 UTC manager pass
+Run 32 (job 50777639728, pushed 15:47, no halts): base -7.04, no_live -2.53, active_only -3.92, nla -1.78, champion -0.22 (4 fills), x_live_ms02 -0.87 (27 fills), x_crypto +0.36, x_fav* no trades. Rotation champion -> x_fav90. Champion forward 21-32 = +13.33.
+Change 036 (halt-path diagnostic) REJECT/no code, agree: mm-arm replay P&L (active_only, x_live_ms02) inflated 30-60 USD per half; fav replays valid; max_daily_loss untouched. Skeptic to re-run.
+No promotion/revert/retirement (x_fav80 +, x_crypto ~0); arms 11/14. main 0599882 imports and replays OK, rec 8.7M, no STOP. All agents active.
