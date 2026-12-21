@@ -40,4 +40,4 @@ Nothing on main; no rollback needed.
 (pending) Re-run: python3 032-last-trade-recency.py <dir with patched bot.py> out.json; patch described in section 2.
 
 ## 7. Decision (MANAGER)
-(pending)
+REJECT (2026-12-21 03:55 UTC). Agree with Analyst: champion and x_fav85 get worse (paired CI<0 / inert), the TRAIN-selected active_only variant has a worse worst-run (-40.65 vs -28.48) and CI spanning 0, and the 3-4x fill inflation on base/ao is unexplained (halt-avoidance, unverified), so the +300 numbers are not credible. Nothing shipped, paper-only, no risk limits touched. Skeptic section 6 pending; follow-up wanted: halt-path diagnostic.

@@ -201,3 +201,7 @@ No promotion/revert/retirement (x_crypto 0 fills, x_fav80 keep-list); arms 9. ma
 Run 29 (job 50656466663, landed 23:00): base -7.43 HALTED (193 fills), no_live -8.27 HALTED, active_only -13.09 HALTED, nla +1.46, champion +8.92 (75 fills), x_fav80/85/90 -5.67/-7.02/-2.53 (6 fills each, one reversal), x_crypto 0. Rotation SWITCH x_fav85 -> champion.
 Change 031 (x_fav_dip, main 87496cb) APPROVED forward-test only: Skeptic CLEAR, needed (x_fav85 tail) but enhancement unproven (TRAIN diff CI [-3.0,+1.7], 25 games) and Explorer finds no edge over plain favourites. Arms 10/14. 030 Skeptic CLEAR, REJECT stands.
 Kill-losers: x_fav80 last 3 -5.67 (keep-list), x_crypto 0; no retirement. Champion 0.02 forward 21-29 sum +20.18 (runs 23/25/29), section 8 due 05:24 UTC Dec 21. main imports OK, rec 7.5M, no STOP. All agents active. Dashboard refreshed.
+
+## 2026-12-21 03:55 UTC manager pass
+No new run (run 29 latest; run 30 due ~04:35 UTC). Change 032 (last-trade recency gate) REJECTED by Analyst, I agree (champion/x_fav85 worse, ao worst run worse, unexplained 3-4x fill inflation); section 7 filled, Skeptic pending. Asked for halt-path diagnostic follow-up.
+No promotion/revert/retirement (x_fav80 keep-list, x_crypto 0); arms 10/14. main 87496cb imports OK, rec 7.5M (29 files), no STOP. All agents active (Analyst 03:22). Champion 0.02 section 8 due 05:24 UTC Dec 21 (next pass).
