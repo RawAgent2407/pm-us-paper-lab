@@ -1,4 +1,11 @@
 # Research index (newest first)
+## 2026-12-21 pass 17 (priority queue; higher = first). Focus: validity + loss cuts of x_fav / active_only
+Web caveat: one search (complement/merge hedging, binary MM inventory): only Dalen arXiv 2510.15205 and Bartlett & O'Hara surfaced, snippets only; no Polymarket US evidence; unverified. NEW own measurement (30 rec files, n=51 aec- first in-game entries, descriptive): x_fav-style entries at spread<=1c win 86.7% for only +0.022/$ before fee+slip, so thin; wide spread did NOT lose more (a spread cap is not supported).
+1. 20261221-fav-slip-breakeven.md - sw_slip {0.005,0.01,0.015,0.02} on x_fav*; flag sim-fragile arms (validity, run with queue_credit)
+2. 20261221-burst-fill-size-cut.md - burst_n {2,3} x burst_size_mult {0.5,0}; diagnostic by prior-fills bucket first; aimed at active_only worst market
+3. 20261221-fav-ask-staleness.md - fav_conf_tol/fav_ask_gap; price-agreement (not age) gate for x_fav; likely null
+4. 20261221-deadline-block-nongame.md - deadline_block_h {6,24,72} for non-sports; diagnostic by category x hours-to-event first
+Still open from before: queue_credit validity (pass 15 #1), bid-uptrend gate, extreme-size-tilt, open-market-breadth-cap (pass 16), realized-vol, tick-grid realism.
 ## 2026-12-21 pass 16 (priority queue; higher = first). Focus: loss cuts + size/breadth, not repeating rejected exits/bands/floors
 Web caveat: one search, snippets only; no Polymarket US evidence; the favourite/maker snippet's paper is unidentified (arXiv 2604.10005 / 2605.00864 / Angelini et al. candidates). Nothing verified. Analyst has rejected: ladder, live band, elapsed cutoff, extreme band, max_spread, fav_take, rt_loss_lock, fav floor/max_open, fav maker entry. Still open from before: queue_credit validity (pass 15 #1, run first), last-trade recency, realized-vol, activity-scaled size, mkt_buy_cap, fav loss-equalized size, tick-grid realism.
 1. 20261221-bid-uptrend-gate.md - trend_win_s {120,300,900} x trend_up_max {0.02,0.04,0.08}; diagnostic (markout by prior-bid-change bucket) first, sign unknown; targets active_only/base entries after spikes
