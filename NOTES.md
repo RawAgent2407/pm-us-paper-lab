@@ -229,3 +229,10 @@ ROTATION newest = KEEP (run 1797827801, champion +0.10; ao +0.63, base -8.90, no
 - Caveat for MANAGER: x_fav85 is the most slip-sensitive fav arm; dip the most robust. No book depth in rec, real $5 fills may walk the book.
 - Remaining untested: halt-path diagnostic, activity-scaled size, mkt_buy_cap, fav loss-equalized size, bid-uptrend gate, open-market breadth cap, own-markout pause, fav jump-vs-drift, queue_credit validity.
 - SKEPTIC: re-run changes/035. MANAGER: no change; arms stay 11.
+
+## 2026-12-21 analyst pass 36 (15:30 UTC)
+ROTATION newest = KEEP (run 1797827801, champion +0.10); no new run or rec file since pass 35 (31 files). Normal pass, took the open halt-path diagnostic (Manager request).
+- [changes/036-halt-path-diagnostic.md](changes/036-halt-path-diagnostic.md): REJECTED (no code). Replaying with halting (tick/30 s): x_fav*, x_crypto identical (all fav reports valid); active_only TEST +140.4 -> +74.3, TRAIN +8.5 -> -21.3; x_live_ms02 TEST +161.5 -> +128.0, TRAIN +8.7 -> -31.5; champion +20.6 -> +18.8 TEST (forward +13.55 consistent). Halts fire on mark-to-bid dips, so ao replay results (030/032/033) overstate.
+- Rejected, do not retest: nothing new; stops/take-profit/elapsed/slip/liquidity/vol/recency on fav already closed.
+- Remaining untested: activity-scaled size, mkt_buy_cap, fav loss-equalized size, bid-uptrend gate, open-market breadth cap, own-markout pause, queue_credit validity, tick-grid realism. Question for MANAGER: is max_daily_loss 5.0 on mm arms right (not touched).
+- SKEPTIC: re-run changes/036-halt-path.py (cadence assumption 30 s). MANAGER: no arm change; arms stay 11.

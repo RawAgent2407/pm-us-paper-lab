@@ -1,0 +1,12 @@
+files 31
+base           TRAIN nohalt   -81.78 halt   -78.64 nHalt  3 worst -11.20->-11.52 | TEST nohalt  -109.25 halt  -129.17 nHalt  8 worst -19.13->-30.48 |
+no_live        TRAIN nohalt   -32.41 halt   -29.95 nHalt  1 worst  -8.18-> -5.71 | TEST nohalt   -47.34 halt   -55.81 nHalt  3 worst -12.31->-15.26 |
+active_only    TRAIN nohalt    +8.50 halt   -21.32 nHalt  5 worst  -9.54->-17.61 | TEST nohalt  +140.38 halt   +74.25 nHalt  4 worst -28.48->-19.43 |
+no_live_active TRAIN nohalt   -17.22 halt   -14.67 nHalt  2 worst  -9.51-> -9.99 | TEST nohalt    -8.66 halt    -1.28 nHalt  1 worst  -6.61-> -4.35 |
+champion       TRAIN nohalt   +23.38 halt   +12.30 nHalt  2 worst  -3.19->-10.12 | TEST nohalt   +20.56 halt   +18.80 nHalt  1 worst  -4.96-> -6.73 |
+x_crypto       TRAIN nohalt    -4.68 halt    -4.68 nHalt  0 worst  -2.34-> -2.34 | TEST nohalt    -7.56 halt    -7.56 nHalt  0 worst  -2.23-> -2.23 |
+x_fav80        TRAIN nohalt   +19.12 halt   +19.12 nHalt  0 worst  +0.00-> +0.00 | TEST nohalt    +3.69 halt    +3.69 nHalt  0 worst  -6.56-> -6.56 |
+x_fav85        TRAIN nohalt   +13.73 halt   +13.73 nHalt  0 worst  +0.00-> +0.00 | TEST nohalt    +7.29 halt    +7.29 nHalt  0 worst  -7.02-> -7.02 |
+x_fav90        TRAIN nohalt    +8.97 halt    +8.97 nHalt  0 worst  +0.00-> +0.00 | TEST nohalt    +4.76 halt    +4.76 nHalt  0 worst  -2.99-> -2.99 |
+x_fav_dip      TRAIN nohalt   +13.12 halt   +13.12 nHalt  0 worst  +0.00-> +0.00 | TEST nohalt   +21.20 halt   +21.20 nHalt  0 worst  -1.70-> -1.70 |
+x_live_ms02    TRAIN nohalt    +8.71 halt   -31.46 nHalt  4 worst -13.28->-18.18 | TEST nohalt  +161.48 halt  +127.99 nHalt  4 worst -23.72->-17.09 |
