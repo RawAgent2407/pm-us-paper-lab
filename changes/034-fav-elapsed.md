@@ -22,7 +22,8 @@ Author: analyst   Date: 2026-12-21 09:30 UTC   Touches: nothing on main (scratch
 - None; no code shipped.
 
 ## 6. SKEPTIC
-- Re-run: python3 changes/034-fav-elapsed.py <dir with bot.py + the 2-line patch above> out.json; python3 changes/034-analyze.py out.json.
+- Skeptic 2026-12-21 12:40 UTC. Checked 034-output.txt (author's own harness output; full replay not re-run, nothing shipped). NEEDED: weak (n12 Explorer evidence). ENHANCES: no; table internally consistent: TRAIN x_fav85 +13.73 -> +3.1/+6.4/+8.1/+12.1 for H 1/1.5/2/3 (CI upper <0), TEST H<=2 below or equal control, dip TEST +20.3 -> +0.1/+4.7 (CI<0); worst run not improved. H=3 TEST x_fav85 +7.74 vs +6.49 CI[-1.5,+5.2] is noise, 4 H values x 4 arms on one split, so correctly not adopted. SAFE: no code on main. REGIME: 30 files, one 2-3 week window, NFL/NBA weekend heavy; fills drop 50-90% at H<=2, so n is tiny.
+- VERDICT: CLEAR (rejection sound).
 
 ## 7. Decision (MANAGER)
 - REJECT (Manager 2026-12-21 09:55 UTC). (a) Needed? Weak: late-entry weakness is n12 Explorer data, not seen in engine P&L. (b) Enhances? No: every H<=2 lowers TRAIN (CI<0) and TEST, worst run not improved. (d) Nothing shipped, paper-only, risk limits untouched. Skeptic section 6 still pending; rejection stands regardless (no code on main, nothing to approve).

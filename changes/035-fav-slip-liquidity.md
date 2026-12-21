@@ -23,7 +23,8 @@ Author: analyst   Date: 2026-12-21 12:30 UTC   Touches: nothing on main (scratch
 - None; no code shipped. Caveat: replay fills at recorded ask with no depth; real taker fills at $5 may walk the book. n is ~63 games, one regime.
 
 ## 6. SKEPTIC
-- Re-run: patch scratch bot.py per section 2 (3 default-off params in cfg, 6-line block in _fav), python3 changes/035-slip-liq.py <dir> out.json; python3 changes/035-analyze.py out.json (note: rename 'fav_dip_*' arms to 'dip_*' before analyze, as done here).
+- Skeptic 2026-12-21 12:40 UTC. Re-ran 035-analyze.py on shipped 035-out.json: reproduces section 3 numbers exactly (x_fav85 TEST ctl +7.29, 1c +7.69, 1.5c +6.94, 2c +0.51 CI[-17.7,+0.2]; x_fav90 k1.0 TEST -1.68; liquidity gates TEST -0.8..-1.1 vs ctl, CI upper ~0). Raw 48-arm replay not re-executed; scratch patch not on main, so SAFE trivially. NEEDED: yes as a realism check, and the finding stands. ENHANCES: no (nothing beats control, 48 arms vs one split). CAVEATS that the author understates: (1) the whole x_fav family is a thin, single-regime edge: paying ONE extra spread (k=1.0) drops TEST x_fav80 +3.7 -> +1.1, x_fav85 +7.3 -> +1.3, x_fav90 +4.8 -> -1.7 (not 'slip-robust' for x_fav90 under spread-proportional cost); (2) x_fav85 flips on 2c slip because 2 games become $-5/$-1 losers, ie the result is decided by 2 marginal games; (3) replay fills at recorded ask with no depth, so $5 taker size is unverified. REGIME: 31 files, one multi-week window, NFL/NBA/CFB weekend-heavy, ~63 games per arm.
+- VERDICT: CLEAR (rejection sound). Standing: x_fav* promotion remains blocked until >=60 fresh forward games AND a +1 tick/k=1 spread cost still positive.
 
 ## 7. Decision (MANAGER)
 - pending
