@@ -1,4 +1,10 @@
 # Research index (newest first)
+## 2026-12-21 pass 19 (priority queue; higher = first). Focus: loss tail of x_fav_dip / x_fav* (new lead-flip feature) + one active_only liquidity signal
+Web caveat: one search (snippets: Angelini et al. in-play under/overreaction, GWU Kalshi favourite-longshot paper, OddsShopper comeback blog); no source gives a reversal rate by lead flips or any Polymarket US evidence; polymarketexchange.com fee page still NOT fetchable (host not in allowed network list) so the fee flag from pass 9 stays open. NEW own measurement (31 rec files, 42 resolved first dip entries, descriptive only): losers' opposite-side in-game peak = 0.85/0.92/0.40 vs winners <=0.84; 5-min-low feature does not separate losers.
+1. 20261221-dip-both-sides-peak.md - fav_opp_pk_max {0.70,0.80,0.85} on x_fav_dip/80/85/90; removes 2 of 3 dip losers and 0 winners in-sample (n=2, snooping risk); testable now, judge worst run + both halves
+2. 20261221-spread-widen-shock-pull.md - wide_k {1.5,2,3}, wide_block_s 120; diagnostic (fill markout by spread/median bucket) first; active_only/base; judge with halting replay (036)
+3. 20261221-dip-knife-settle.md - dip_settle_s x dip_rebound_min; falsification only, likely inert/negative
+Order vs pass 18: queue_credit validity, own-markout-pause stay first; this pass #1 is the cheapest new test.
 ## 2026-12-21 pass 18 (priority queue; higher = first). Focus: loss cuts of active_only / x_fav with NEW conditioning signals (post-fill path, entry liquidity, entry path shape)
 Web caveat: two searches, snippets only (arXiv 2610.21510 maker spread/selection, 2612.15568 766M Polymarket trades, 2607.14430, CFTC comment, practitioner blogs); nothing verified for Polymarket US; no source gives an in-game 90%+ favourite reversal rate. All three specs testable on existing rec/, each with a no-code diagnostic first; reject if diagnostic shows no sign split.
 1. 20261221-own-markout-pause.md - mo_pause_s {300,900,3600} x mo_th {0.01,0.02}: pause buys after our fill's 60s markout is adverse; aimed at active_only/base worst markets; judge worst run with <40% fills removed
