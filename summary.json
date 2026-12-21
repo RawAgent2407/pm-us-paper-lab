@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:00:39Z",
+ "updated": "2026-12-21T04:36:21Z",
  "paper_only": true,
  "runs": [
   {
@@ -6197,6 +6197,248 @@
       [
        "aec-nfl-jax-hou-2026-12-20",
        0.506
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.9
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1797807672,
+   "tag": "ci-50691942797",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 97978,
+   "arms": {
+    "base": {
+     "pnl": -6.9617,
+     "fees": 5.6008,
+     "fills": 141,
+     "volume": 199.73,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 143,
+     "top_markets": [
+      [
+       "asc-nba-okc-atl-2026-12-20-neg-1pt5",
+       4.976
+      ],
+      [
+       "aec-nhl-la-buf-2026-12-20",
+       -4.639
+      ],
+      [
+       "aec-nba-okc-atl-2026-12-20",
+       4.299
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -15.26,
+     "fees": 2.659,
+     "fills": 40,
+     "volume": 72.3,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 47,
+     "top_markets": [
+      [
+       "tec-nfl-oroy-2027-02-11-w-joncol",
+       -7.487
+      ],
+      [
+       "aimrc-code1-2026-12-31-openai",
+       -2.328
+      ],
+      [
+       "tec-nfl-oroy-2027-02-11-w-fermen",
+       -1.844
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": -19.4757,
+     "fees": 0.3916,
+     "fills": 175,
+     "volume": 357.79,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 32,
+     "top_markets": [
+      [
+       "asc-nfl-den-lv-2026-12-20-neg-6pt5",
+       -6.567
+      ],
+      [
+       "aec-nfl-dal-lar-2026-12-20",
+       -6.233
+      ],
+      [
+       "tec-nfl-oroy-2027-02-11-w-joncol",
+       -4.539
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": 0.774,
+     "fees": 0.7078,
+     "fills": 18,
+     "volume": 27.33,
+     "verdict": "PROFIT",
+     "halted": true,
+     "quoted_markets": 7,
+     "top_markets": [
+      [
+       "tec-nfl-oroy-2027-02-11-w-cartat",
+       7.01
+      ],
+      [
+       "tec-nfl-oroy-2027-02-11-w-joncol",
+       -5.963
+      ],
+      [
+       "aimrc-company1-2026-12-31-openai",
+       -0.274
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": -6.7271,
+     "fees": 0.4925,
+     "fills": 17,
+     "volume": 22.75,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 11,
+     "top_markets": [
+      [
+       "tec-nfl-oroy-2027-02-11-w-joncol",
+       -9.137
+      ],
+      [
+       "tec-nfl-oroy-2027-02-11-w-cartat",
+       2.172
+      ],
+      [
+       "tec-nfl-coty-2027-02-11-w-todmon",
+       0.183
+      ]
+     ],
+     "params": {
+      "min_spread": 0.02,
+      "skip_live": true
+     }
+    },
+    "x_crypto": {
+     "pnl": -0.0308,
+     "fees": 0.0994,
+     "fills": 1,
+     "volume": 1.84,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [
+      [
+       "cpc-btc-hitprice-low-yr-12-31-2026-40k",
+       -0.031
+      ]
+     ],
+     "params": {
+      "only_cats": [
+       "crypto"
+      ]
+     }
+    },
+    "x_fav80": {
+     "pnl": 0.5911,
+     "fees": 0.0,
+     "fills": 7,
+     "volume": 35.0,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 7,
+     "top_markets": [
+      [
+       "aec-nfl-den-lv-2026-12-20#NO",
+       -5.069
+      ],
+      [
+       "aec-nfl-dal-lar-2026-12-20#NO",
+       1.181
+      ],
+      [
+       "aec-nba-okc-atl-2026-12-20",
+       1.143
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav"
+     }
+    },
+    "x_fav85": {
+     "pnl": -0.9766,
+     "fees": 0.0,
+     "fills": 7,
+     "volume": 35.0,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 7,
+     "top_markets": [
+      [
+       "aec-nfl-den-lv-2026-12-20#NO",
+       -5.05
+      ],
+      [
+       "aec-nhl-dal-wpg-2026-12-20",
+       0.798
+      ],
+      [
+       "aec-nfl-dal-lar-2026-12-20#NO",
+       0.798
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.85
+     }
+    },
+    "x_fav90": {
+     "pnl": 3.3195,
+     "fees": 0.0,
+     "fills": 7,
+     "volume": 35.0,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 7,
+     "top_markets": [
+      [
+       "aec-nfl-dal-lar-2026-12-20#NO",
+       0.521
+      ],
+      [
+       "aec-nfl-det-min-2026-12-20",
+       0.506
+      ],
+      [
+       "aec-nfl-den-lv-2026-12-20",
+       0.492
       ]
      ],
      "params": {
