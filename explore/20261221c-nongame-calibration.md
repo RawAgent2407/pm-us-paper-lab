@@ -1,0 +1,7 @@
+# Calibration of NON-moneyline markets (asc spreads, tsc totals, futures/props) vs price (2026-12-21 08:40 run, 30 rec files, no new data)
+Script 20261221c-nongame-calibration.py. Outcome inferred from final book (bid>=.94&ask>=.95 -> YES; ask<=.06&bid<=.05 -> NO); first-passage entry per (market,side,price bucket), +1c slip + taker fee 0.0695p(1-p); unit = market; split older 60% / newer 40% by first-seen time; 90% bootstrap CI.
+Results (net/share): 
+- asc (spreads, 26 resolved, 15 train / 10 test): every bucket in-game is ~0 or negative, all test CIs incl 0 except 0.3 bucket -0.07 [-.14,-.01]. No favourite edge; 0.9 bucket train -0.22 (CI<0), test +0.02.
+- tsc (7 resolved) too few; futures/props (tec/aqc/apdc, ~8-9 units/bucket): -0.1..-0.6 everywhere, but resolution inference is selection-biased (only markets that ended at an extreme are 'resolved'; ~half of tec unresolved) -> NOT usable as evidence either way.
+- aec in-game reference replicates: 0.7-0.9 +0.145 train / +0.083 test [.003,.165]; 0.9-0.95 +0.066/+0.036 [-.009,.078] (edge shrinking, same story as 20261221b); longshot buys (<0.3) -0.09..-0.21 both halves (CI<0) = the mirror of the fav edge, not a separate one.
+Verdict: REJECTED as a new family. The favourite-side edge exists only in aec moneylines; spreads/totals show nothing (n too small to claim absence). Longshot-fade = buy-the-favourite (same trade, same decay). Queue unchanged; x_fav* remains UNPROVEN, expected ~0 on newest games (see 20261221b).
