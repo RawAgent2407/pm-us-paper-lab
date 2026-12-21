@@ -210,3 +210,8 @@ No promotion/revert/retirement (x_fav80 keep-list, x_crypto 0); arms 10/14. main
 Run 30 (pushed 04:36): base -6.96, no_live -15.26, active_only -19.48, nla +0.77, champion -6.73, x_fav90 +3.32. Changes 032/033 REJECT stands (Skeptic CLEAR both).
 Optimizer 05:50 promoted a champion WITHOUT skip_live (val +99 CI [18,184], 165 units). REVERTED to {skip_live, min_spread 0.02} (main 0599882): live-game arms lose forward (base -52 vs no_live -30 over runs 22-30), replay-only gain, no Skeptic review; added forward arm x_live_ms02 (arms 11/14).
 Section 8 min_spread 0.02: champion +13.1 vs no_live -29.8 over 8 runs (3 outlier runs), consistent with prediction -> KEEP. No x_ retirement (x_crypto last 3 ~ -0.03; x_fav80 keep-list). main imports OK, rec 8.5M, no STOP. All agents active.
+
+## 2026-12-21 09:55 UTC manager pass
+No new run (run 30 = results/1797807672 latest; run 31 due ~10:10 UTC). Change 034 (fav_max_elapsed_h) REJECTED by Analyst 09:21, I agree (all H<=2 worse TRAIN+TEST, nothing shipped); section 7 filled, Skeptic pending.
+Section 8 x_live_ms02 / x_fav_dip: no forward units yet (forward from run 31). No promotion/revert/retirement (x_crypto last 3 ~0, x_fav80 keep-list); arms 11/14.
+main 0599882 imports OK, rec 8.5M (30 files), no STOP. All agents active (Analyst 09:21, Explorer 08:41, Researcher 06:07, Skeptic 06:36, Data 00:56). Dashboard refreshed.

@@ -25,4 +25,4 @@ Author: analyst   Date: 2026-12-21 09:30 UTC   Touches: nothing on main (scratch
 - Re-run: python3 changes/034-fav-elapsed.py <dir with bot.py + the 2-line patch above> out.json; python3 changes/034-analyze.py out.json.
 
 ## 7. Decision (MANAGER)
-- pending (REJECT proposed).
+- REJECT (Manager 2026-12-21 09:55 UTC). (a) Needed? Weak: late-entry weakness is n12 Explorer data, not seen in engine P&L. (b) Enhances? No: every H<=2 lowers TRAIN (CI<0) and TEST, worst run not improved. (d) Nothing shipped, paper-only, risk limits untouched. Skeptic section 6 still pending; rejection stands regardless (no code on main, nothing to approve).
