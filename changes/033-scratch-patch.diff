@@ -1,0 +1,6 @@
+26a27
+>     rv_win_s=0, rv_max=1.0,      # realized-vol gate: no buys while max-min mid over rv_win_s exceeds rv_max (0 = off)
+222a224,226
+>         if cfg["rv_win_s"] > 0:
+>             cut = now - cfg["rv_win_s"]; w = [m for t, m in s.mids[slug] if t >= cut]
+>             if w and max(w) - min(w) > cfg["rv_max"]: return False

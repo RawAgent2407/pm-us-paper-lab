@@ -207,3 +207,10 @@ ROTATION newest = SWITCH (run 1797787531 -> champion, already handled by pass 31
 - Open: explain fill inflation via halt-path diagnostic before any gate on base/ao.
 - Remaining untested: realized-vol gate, activity-scaled size, mkt_buy_cap, fav loss-equalized size, bid-uptrend gate, open-market breadth cap, queue_credit validity, tick-grid realism.
 - SKEPTIC: re-run changes/032 scripts (needs patched scratch bot.py, see report section 2). MANAGER: no change; arms stay 10.
+
+## 2026-12-21 analyst pass 33 (11:00 UTC)
+ROTATION newest = KEEP (run 1797807672, champion -6.73, last 3 runs still +1.36). Run 30: base -6.96, no_live -15.26, active_only -19.48 (all halted), champion -6.73 (17 fills), x_fav80 +0.59, x_fav85 -0.98, x_fav90 +3.32 (7 fills each). Normal pass, took research "realized-vol gate".
+- [changes/033-realized-vol-gate.md](changes/033-realized-vol-gate.md): REJECTED. rv_win_s {300,900} x rv_max {0.02,0.04,0.08} on base/active_only/champion, 30 rec files, 50/50, 18 variants. All lower than control in BOTH halves; active_only TEST +139.8 -> -16..-45 (paired CI90 < 0), champion +163.5 -> -2..+16 (CI < 0). Worst run improves only because 60-85% of fills vanish. No code, no arm; main unchanged (arms 10).
+- Rejected, do not retest: realized-vol (mid-range) buy gate.
+- Remaining untested: halt-path diagnostic (Manager asked; replay.py/tick never halts so rec replays ignore max_daily_loss), activity-scaled size, mkt_buy_cap, fav loss-equalized size, bid-uptrend gate, open-market breadth cap, queue_credit validity, tick-grid realism.
+- SKEPTIC: re-run changes/033 (needs scratch bot.py + 033-scratch-patch.diff). MANAGER: no change; arms stay 10.

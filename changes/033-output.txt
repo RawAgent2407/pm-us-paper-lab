@@ -1,0 +1,22 @@
+30 15
+base                    TRAIN   -81.78 f 2600 w -11.20 | TEST  -100.35 f 3980 w -19.13
+active_only             TRAIN    +8.50 f 8472 w  -9.54 | TEST  +139.75 f10327 w -28.48
+champion                TRAIN    +8.71 f 1818 w -13.28 | TEST  +163.50 f 3179 w -23.72
+base_rv300_0.02         TRAIN   -86.00 f 1765 w  -9.48 | TEST  -102.14 f 2158 w -12.06 dTEST -1.79 CI[-33.4,+26.5] dTRAIN -4.23
+active_only_rv300_0.02  TRAIN   -19.92 f 1238 w  -4.95 | TEST   -28.42 f 1384 w  -9.16 dTEST -168.16 CI[-340.4,-13.1] dTRAIN -28.42
+champion_rv300_0.02     TRAIN    +5.64 f  319 w  -2.16 | TEST    +0.64 f  481 w  -3.27 dTEST -162.86 CI[-311.6,-31.6] dTRAIN -3.07
+base_rv300_0.04         TRAIN   -87.05 f 1819 w -10.57 | TEST  -112.46 f 2324 w -12.57 dTEST -12.11 CI[-48.1,+15.0] dTRAIN -5.28
+active_only_rv300_0.04  TRAIN   -22.51 f 1493 w  -5.86 | TEST   -44.70 f 1655 w -10.47 dTEST -184.45 CI[-354.3,-32.8] dTRAIN -31.01
+champion_rv300_0.04     TRAIN    -7.79 f  361 w  -3.96 | TEST    +4.70 f  611 w  -6.87 dTEST -158.80 CI[-301.6,-25.3] dTRAIN -16.49
+base_rv300_0.08         TRAIN   -85.86 f 2059 w -10.50 | TEST  -123.82 f 2608 w -21.74 dTEST -23.47 CI[-58.8,-2.0] dTRAIN -4.09
+active_only_rv300_0.08  TRAIN   -41.49 f 3047 w  -8.66 | TEST   -39.82 f 3370 w -17.35 dTEST -179.57 CI[-359.1,-24.5] dTRAIN -49.99
+champion_rv300_0.08     TRAIN   -24.39 f  640 w -12.23 | TEST   +15.97 f 1187 w  -4.50 dTEST -147.53 CI[-293.6,-5.5] dTRAIN -33.10
+base_rv900_0.02         TRAIN   -86.67 f 1742 w  -9.48 | TEST  -106.11 f 2149 w -12.06 dTEST -5.76 CI[-37.8,+24.7] dTRAIN -4.89
+active_only_rv900_0.02  TRAIN   -18.94 f 1078 w  -4.89 | TEST   -15.79 f 1147 w  -4.77 dTEST -155.54 CI[-319.7,-6.2] dTRAIN -27.44
+champion_rv900_0.02     TRAIN    +2.91 f  315 w  -2.17 | TEST    -1.72 f  485 w  -2.84 dTEST -165.22 CI[-312.8,-35.9] dTRAIN -5.79
+base_rv900_0.04         TRAIN   -88.23 f 1808 w -10.54 | TEST  -109.52 f 2295 w -12.57 dTEST -9.17 CI[-46.1,+16.9] dTRAIN -6.45
+active_only_rv900_0.04  TRAIN   -21.45 f 1163 w  -3.94 | TEST   -28.53 f 1365 w  -8.57 dTEST -168.28 CI[-327.0,-25.5] dTRAIN -29.95
+champion_rv900_0.04     TRAIN    -4.29 f  307 w  -2.11 | TEST   -10.49 f  519 w  -6.93 dTEST -173.99 CI[-318.4,-49.0] dTRAIN -13.00
+base_rv900_0.08         TRAIN   -85.30 f 1936 w -10.47 | TEST  -115.63 f 2507 w -13.53 dTEST -15.28 CI[-50.9,+10.9] dTRAIN -3.52
+active_only_rv900_0.08  TRAIN   -30.19 f 1837 w  -6.49 | TEST   -39.33 f 2096 w -10.49 dTEST -179.08 CI[-337.3,-38.9] dTRAIN -38.69
+champion_rv900_0.08     TRAIN    -8.40 f  415 w  -6.51 | TEST    -1.90 f  704 w  -6.67 dTEST -165.40 CI[-302.2,-40.2] dTRAIN -17.11
