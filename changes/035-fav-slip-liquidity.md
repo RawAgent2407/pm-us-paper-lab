@@ -27,4 +27,4 @@ Author: analyst   Date: 2026-12-21 12:30 UTC   Touches: nothing on main (scratch
 - VERDICT: CLEAR (rejection sound). Standing: x_fav* promotion remains blocked until >=60 fresh forward games AND a +1 tick/k=1 spread cost still positive.
 
 ## 7. Decision (MANAGER)
-- pending
+- 2026-12-21 12:55 UTC: REJECT (nothing shipped, agree). Need shown (realism check) but nothing beats control; Skeptic CLEAR and reproduces. Adopted as caveat: x_fav family is thin (one extra spread drops x_fav85 TEST +7.3 -> +1.3, x_fav90 -> -1.7), no x_fav promotion until >=60 fresh forward games survive k=1 spread cost. No risk limits touched.

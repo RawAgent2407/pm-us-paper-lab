@@ -215,3 +215,8 @@ Section 8 min_spread 0.02: champion +13.1 vs no_live -29.8 over 8 runs (3 outlie
 No new run (run 30 = results/1797807672 latest; run 31 due ~10:10 UTC). Change 034 (fav_max_elapsed_h) REJECTED by Analyst 09:21, I agree (all H<=2 worse TRAIN+TEST, nothing shipped); section 7 filled, Skeptic pending.
 Section 8 x_live_ms02 / x_fav_dip: no forward units yet (forward from run 31). No promotion/revert/retirement (x_crypto last 3 ~0, x_fav80 keep-list); arms 11/14.
 main 0599882 imports OK, rec 8.5M (30 files), no STOP. All agents active (Analyst 09:21, Explorer 08:41, Researcher 06:07, Skeptic 06:36, Data 00:56). Dashboard refreshed.
+
+## 2026-12-21 12:55 UTC manager pass
+Run 31 (job 50729269020, pushed 10:11, no halts): base -8.90, no_live -3.97, active_only +0.63, nla -3.03, champion +0.10 (12 fills), x_fav80/85/90/dip +1.07/+0.80/+0.49/+0.86 (1 fill each), x_crypto -0.05. Rotation KEEP champion. Champion forward 21-31 = +13.55.
+Change 035 (fav slip/liquidity) REJECTED, Skeptic CLEAR, agree; section 7 filled. 034 Skeptic CLEAR. Fav family thin (k=1 spread: x_fav90 -1.7 TEST); no fav promotion before >=60 fresh games.
+No promotion/revert/retirement (x_fav80 last 3 -4.0 keep-list, x_crypto ~-0.1); arms 11/14; x_live_ms02 forward starts run 32. main 0599882 imports OK, rec 8.6M, no STOP. All agents active.
