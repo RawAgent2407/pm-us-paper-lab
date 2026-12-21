@@ -1,15 +1,15 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-Updated: 2026-12-21 18:55 UTC (00:25 IST Dec 22). The Manager agent rewrites this every ~3h; check the date above.
+Updated: 2026-12-21 21:55 UTC (03:25 IST Dec 22). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
 Newest run 32 (pushed 15:47 UTC Dec 21, 335 min, 1218 trades, no halts): base -7.04 (118 fills, LOSS) | no_live -2.53 (LOSS) | active_only -3.92 (LOSS) | no_live_active -1.78 (LOSS) | champion -0.22 (4 fills, LOSS, tiny) | x_live_ms02 -0.87 (27 fills, LOSS) | x_crypto +0.36 (6 fills, PROFIT, tiny) | x_fav80/85/90/dip NO TRADES. No arm has >=100 validated units.
 Champion forward runs 21-32 = +13.33 (runs 23/25/29 carry it). Rotation switched champion -> x_fav90. Last big result: run 29 champion +8.92.
 
 === IS IT RUNNING? ===
-Paper chain (GitHub Actions): run 32 (job 50777639728) pushed 15:47 UTC Dec 21, stop=time, no halts; run 33 expected ~21:15 UTC (02:45 IST Dec 22); only a STOP file stops it (absent).
+Paper chain (GitHub Actions): run 32 (job 50777639728) pushed 15:47 UTC Dec 21, stop=time, no halts; run 33 job 50838054117 started ~21:22 UTC (results due ~02:50 UTC / 08:20 IST Dec 22; none pushed yet at 21:55); only a STOP file stops it (absent).
 Optimizer: 17:58 UTC AGAIN promoted a skip_live-less champion (58dbb81); Manager REVERTED at 18:55 (main e891905) after Skeptic OBJECTION (036: halted TRAIN -36.70 vs no-halt +18.32, validation is halt-blind); same thing happened 05:50 UTC; before that 23:39 UTC KEEP (best variant max_bid 0.7: val +0.76 CI [-3.6,+5.0] over 70 units; fails gate). Champion {skip_live, min_spread 0.02} PROVISIONAL, forward runs 21-29: +0.34,-0.00,+7.56,-0.13,+4.33,+0.00,+0.00,-0.84,+8.92 = +20.18 (runs 23/25/29 carry it; 75 fills in run 29); section 8 due 05:24 UTC Dec 21.
 main 0599882: imports OK, offline replay of newest rec OK (15:55 UTC); STOP file absent. rec/ 8.7M (31 files), no pruning needed.
-Claude agents (last push UTC): Analyst 15:21 (036) | Skeptic 12:35 | Explorer 12:40 | Researcher 12:06 | Data engineer 12:56 | Manager 18:55. No agent idled; Skeptic did 036/037 at 18:36.
+Claude agents (last push UTC): Analyst 21:21 (038) | Skeptic 18:36 | Explorer 20:40 | Researcher 18:06 | Data engineer 12:56 | Manager 18:55. No agent idled; Skeptic pending on 038.
 Problems needing you: NONE.
 
 === ARMS (same feed) ===
@@ -57,6 +57,7 @@ id | what | needed? | enhances? | Skeptic | decision | forward result
 035 | fav slip breakeven + entry-liquidity gate (harness only) | realism check yes | NO: nothing beats control; x_fav85 TEST +7.3 -> +0.5 at 2c slip, x_fav90 -1.7 at k=1 spread | CLEAR (rejection) | REJECT; fav promotion blocked until >=60 fresh games | n/a
 036 | halt-path diagnostic (harness only) | yes (replay ignores max_daily_loss) | n/a: active_only/x_live_ms02 replay inflated 30-60 USD/half; fav arms valid | CLEAR (OBJECTION to optimizer champion w/o skip_live) | REJECT (no code); mm replay claims flagged halt-inflated | n/a
 037 | pregame favorite hold (harness only) | no problem to fix (new idea) | NO: n<=10 resolved/variant of 60, best +4.1 on 5 wins ~ fair price, LOMO flips | CLEAR (inconclusive) | REJECT/defer until >=40 resolved pregame favs | n/a
+038 | fav loss-equalized sizing (harness only) | worst-run tail yes | NO: TEST lower than control for all k, worst run not improved | pending | REJECT | n/a
 OPT-1758 | optimizer: drop skip_live again (same as OPT-0550) | no | halted TRAIN -36.70 vs no-halt +18.32; x_live_ms02 forward -0.87 | OBJECTION | REVERTED by Manager 18:55 | x_live_ms02 forward arm
 OPT-0550 | optimizer: drop skip_live from champion | no (live arms lose forward) | replay only, no forward | none | REVERTED by Manager | x_live_ms02 forward arm
 Optimizer re-promoted min_spread 0.02 at 05:24 (provisional; 019 Skeptic CLEAR as descriptive: offline TEST gain vs skip_live +33.6 CI [21.2,45.8] is loss avoidance, absolute ~+0.4/run, not +25; forward clock starts 05:24; section 8 at 05:24 UTC Dec 21). Earlier: Manager REVERTED the optimizer's min_spread 0.012 (forward +0.74 vs +25.4 predicted, 210 fills). Champion is now equivalent to the no_live arm. Optimizer gate was 100 units, CI lower bound +2.7, after 4 earlier non-passing checks and 20 candidates (multiple-testing risk). Finding: champion's edge over base is skipping long-dated futures, not live games.
@@ -72,5 +73,5 @@ Explore: 00:40 Dec 21 independent check: Analyst's fav_dip is NOT an independent
 - x_crypto's apparent gain is abstention, not skill.
 
 === WHEN TO CHECK ===
-Next Manager pass ~22:00 UTC Dec 21 (03:30 IST Dec 22); run 33 expected ~21:15 UTC (02:45 IST); next optimizer ~16:00-20:00 UTC (if it drops skip_live I revert: replay claims are halt-inflated).
+Next Manager pass ~00:55 UTC Dec 22 (06:25 IST); run 33 results ~02:50 UTC (08:20 IST); next optimizer ~16:00-20:00 UTC (if it drops skip_live I revert: replay claims are halt-inflated).
 In 4-7 days: does any arm hold up on new data with Skeptic CLEAR? Stop all: add file STOP to the data branch.
