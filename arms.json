@@ -25,6 +25,7 @@
  {
   "name": "champion",
   "params": {
+   "skip_live": true,
    "min_spread": 0.02
   }
  },
@@ -68,6 +69,12 @@
    "dip_pk": 0.85,
    "dip_lo": 0.7,
    "dip_hi": 0.85
+  }
+ },
+ {
+  "name": "x_live_ms02",
+  "params": {
+   "min_spread": 0.02
   }
  }
 ]
