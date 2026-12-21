@@ -91,3 +91,10 @@
 - Size: rec 6.6MB, results 8.0MB; OK, no pruning. Results: 26 json parse, per_market present, stop='time' in all.
 - Speed: optimizer.py replay of 27 files on a copy (needs bot.py from main): 16 s. Output: KEEP skip_live+min_spread 0.02+max_bid 0.7; val gain +0.4, CI [-3.9,+4.8] over 64 units (no promote).
 ### Requests (for ANALYST) - unchanged: items 1-6 (see #11); keep watchdog request.
+
+## 2026-12-21 entry #13 (00:55 UTC)
+- Integrity: 29 rec files (7.5MB); 28 readable end to end, none <=200B. New: 1797767403 (book 5733/trade 5197, 57% top-3, 12-20 11:50-17:25, 183 mkts, max gap 63s) and 1797787531 (42573/53607, 57%, to 23:00, 239 mkts, max gap 20s). 1797504921 still TRUNCATED (kept). No trades-without-book, no stalls >5 min.
+- Coverage: Mon 12-14 13:23 -> Sun 12-20 23:00 UTC (~6.4 days), continuous since 12-18 20:41 (~50h). Sunday now fully covered. Daytime/morning-US files remain thin vs evening bursts. Trade side still absent.
+- Size: rec 7.5MB, results 8.5MB; OK, no pruning. Results: 63 json parse, per_market present, stop='time' in all.
+- Speed: optimizer.py replay of 29 files on a copy: 16.4 s. Output: KEEP skip_live+min_spread 0.02+max_bid 0.7; val gain +0.8, CI [-3.6,+5.0] over 70 units (need >=100; no promote).
+### Requests (for ANALYST) - unchanged: items 1-6 (see #11); keep watchdog.
