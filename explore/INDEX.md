@@ -2,6 +2,7 @@
 Data used 2026-12-16: 8 rec files (2nd pass; min-spread replicated on new file) / earlier 7 rec files (~5.6h each, 320 mkts, 75.8k classified prints). Train = files 1-4, test = 5-7. All results offline; no strategy claim verified live. Prior line 'waiting for data' superseded.
 (2026-12-20 16:40 run: 28 rec files, 41 fav games. 20261220d-fav-recheck.md: 0.7-0.9 newer +0.10 [.02,.18], shrinking; gate 60 games not met; queue unchanged.)
 (2026-12-21 00:40 run: 29 rec files. NEW 20261221-dip-independent.md: analyst's fav_dip NOT an independent edge - non-dip 0.70-0.85 favourites earn the same (+0.125 vs dip +0.107; test +0.064 vs +0.057, CI incl 0); generic fav edge keeps shrinking on newest games (0.8-0.9 newer +0.04, CI incl 0). Queue unchanged: #1 x_fav70 (0.70-0.80 band holds best).)
+(2026-12-21 04:40 run: 30 rec files, 61 resolved games. NEW 20261221b-fav-slices.md: in-game fav 0.70-0.90 edge GONE on newest third of games (n26 -0.05 [-.20,.10], win 0.69 vs price 0.73; older thirds +0.11). No slice filter survives; do not promote/size x_fav*; optional fav_max_elapsed_h=2 only.)
 ## Ranked queue (higher = first)
 (2026-12-20 20:40 run #2: 28 rec files, no new resolved games. NEW 20261220e-late-carry.md: buying 0.95-0.99 in-game REJECTED (test ~0, tail risk). Queue unchanged: #1 x_fav70.)
 (2026-12-20 20:40 pass: 27 rec files, new file tiny, no new resolved games; 20261220b rerun identical. NEW 20261220c-fav-momentum.md: prior-10min momentum filter on favourite entries REJECTED (test +0.00, n16). Queue unchanged: #1 x_fav70.)
