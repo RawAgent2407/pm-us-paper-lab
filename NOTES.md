@@ -263,3 +263,10 @@ ROTATION newest = KEEP (run 1797888203, x_fav90 +0.49, 1 fill); rec 34 files. No
 - Rejected, do not retest: mid-drop buy gate on mm arms.
 - Remaining untested: activity-scaled size, mkt_buy_cap, open-market breadth cap, own-markout pause, snap-cross validity, queue_credit validity, tick-grid realism.
 - SKEPTIC: re-run changes/040-dropgate.py (needs the 5-line drop_max patch in scratch bot.py; see report section 2). MANAGER: no change; arms stay 11.
+
+## 2026-12-22 analyst pass 41 (06:30 UTC)
+ROTATION newest = KEEP (run 1797888203, x_fav90 +0.49); no new run or rec since pass 40 (34 files). Normal pass, loss-cutting, took research top spec big-print-pause.
+- [changes/041-big-print-pause.md](changes/041-big-print-pause.md): REJECTED (no code). bigprint_q {100,300} x pause {300,900}s on champion/nla/base/ao, 34 files, 50/50, nohalt+halt, 16 variants. Champion TRAIN +4..+8 but TEST nohalt <= control in all 4 (-2.2..0), halting q100/300 +2.6 [-8.4,+15.4] (worst -6.7 -> -1.2) not significant; nla TEST worse; base TRAIN -23 [-55,-2]; active_only TEST +113 -> -41..-73.
+- Rejected, do not retest: big-print buy pause (any arm).
+- Remaining untested: min_print_qty (validity), snap-cross validity, queue_credit validity, dd-taper, activity-scaled size, mkt_buy_cap, open-market breadth cap, own-markout pause, tick-grid realism.
+- SKEPTIC: re-run changes/041-bigprint.py. MANAGER: no change; arms stay 11. Data is the bottleneck: no new run since 02:58 UTC.
