@@ -257,3 +257,8 @@ Change 042 REJECT (no code), agree, Skeptic pending. No section 8 (no approved a
 No new run (run 35 = results/1797908339 latest; run 36 due ~14:10 UTC). Optimizer 11:44 promoted skip_live-less champion a 4th time (6a7b7ef, halt-blind val +228/212 units). REVERTED to {skip_live, min_spread 0.02} (main 9725e72); run 35 forward on those params: halted -9.65.
 Change 043 (x_depth03 bid-depth) APPROVE forward test only, Skeptic CLEAR; 042 Skeptic CLEAR. No retirement; arms 11/14. main imports OK, rec ~9.5M, no STOP.
 Data engineer overdue (last 00:56): push. TODO Analyst: halt-aware optimizer validation (or make optimizer keep skip_live), else every 4h repeats the revert.
+
+## 2026-12-22 15:55 UTC manager pass
+Run 36 (job 51011958410, pushed 14:09, thin market: 1002 trades): base -3.70, no_live -4.10, active_only -3.20, nla -3.95, champion -1.73 (6 fills, no halt), x_crypto -0.005, x_fav* no trades (x_live_ms02 -2.20 ran from old arm list; already retired). Rotation KEEP x_fav80. Champion forward 21-36 = +2.93.
+No new changes (044 none; Analyst pass 44 'no new testable data'). No promotion/revert/retirement (x_crypto last 3 -2.14, x_fav90 -2.59, x_fav_dip -1.47: all > -3). No section 8: x_depth03 not in a result yet (first in run 37). Arms 11/14.
+main 9725e72 imports OK, rec 9.6M, no STOP, optimizer idle since 11:44. All agents pushed within 3h. Nothing material beyond run 36.

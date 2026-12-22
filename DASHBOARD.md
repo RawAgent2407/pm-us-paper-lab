@@ -1,15 +1,15 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-Updated: 2026-12-22 12:55 UTC (18:25 IST). The Manager agent rewrites this every ~3h; check the date above.
+Updated: 2026-12-22 15:55 UTC (21:25 IST). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
-Newest run 35 (job 50958836242, pushed 08:34 UTC Dec 22, 335 min, 56140 trades): ALL LOSS. base -22.09 (halted) | no_live -3.77 | active_only -13.48 (halted) | no_live_active -3.39 | champion -9.65 (45 fills, halted; ran halt-blind params, see below) | x_live_ms02 -9.65 (halted) | x_crypto -0.79 | x_fav80 -1.24, x_fav85 -2.29, x_fav90 -3.08, x_fav_dip -2.33 (4-6 fills each, LOSS). No arm has >=100 validated units.
-Champion forward runs 21-35 = +4.66 (was +14.31). Rotation active x_fav90 lost -3.08 -> SWITCH to x_fav80 (see ROTATION.json). Last big result: run 29 champion +8.92.
+Newest run 36 (job 51011958410, pushed 14:09 UTC Dec 22, 335 min, only 1002 trades vs 56140 in run 35 = very quiet market): ALL LOSS or NO TRADES. base -3.70 | no_live -4.10 | active_only -3.20 | no_live_active -3.95 | champion -1.73 (6 fills, not halted) | x_live_ms02 (retired, ran from old arm list) -2.20 | x_crypto -0.005 | x_fav80/85/90/dip NO TRADES. No arm has >=100 validated units; no arm is profitable forward.
+Champion forward runs 21-36 = +2.93 (was +4.66). Rotation active x_fav80 (no trades) -> KEEP. Last big result: run 29 champion +8.92.
 
 === IS IT RUNNING? ===
-Paper chain (GitHub Actions): run 35 (job 50958836242) pushed 08:34 UTC Dec 22, stop=time; next result due ~14:10 UTC (19:40 IST); only a STOP file stops it (absent).
-Optimizer (last run 11:44 UTC): 4th time promoted a skip_live-less champion (6a7b7ef, val +228 over 212 units, halt-blind). Manager REVERTED 12:55 (main 9725e72) to {skip_live, min_spread 0.02}. Forward evidence: run 35 ran those halt-blind params, halted, -9.65. Champion PROVISIONAL.
-main 9725e72: imports OK (12:55 UTC); STOP file absent; rec/ ~9.5M, no pruning needed. Run 35 started before my 03:50 revert so it ran the halt-blind champion: -9.65 halted, which confirms the revert.
-Claude agents (last push UTC): Analyst 12:30 (043 x_depth03) | Skeptic 12:40 (042, 043 CLEAR) | Explorer 12:40 | Researcher 12:13 | Data engineer last seen 00:56 (OVERDUE, 12h cadence) | Manager 12:55. No agent idled.
+Paper chain (GitHub Actions): run 36 (job 51011958410) pushed 14:09 UTC Dec 22, stop=time; next result due ~19:45 UTC (01:15 IST Dec 23), first run containing x_depth03; only a STOP file stops it (absent).
+Optimizer (last run 11:44 UTC, no run since): 4th time promoted a skip_live-less champion (6a7b7ef, val +228 over 212 units, halt-blind). Manager REVERTED 12:55 (main 9725e72) to {skip_live, min_spread 0.02}; run 36 on those params: -1.73, no halt. Champion PROVISIONAL.
+main 9725e72: imports OK (15:55 UTC); STOP file absent; rec/ 9.6M (36 files), no pruning needed. Run 36 fewer trades = thin day, not a fault (no stall/zero-update).
+Claude agents (last push UTC): Analyst 15:20 (pass 44 no new data) | Skeptic 12:40 | Explorer 12:40 | Researcher 12:13 | Data engineer 12:56 | Manager 15:55. No agent idled except Analyst/Explorer 'no new testable data' (nothing new to test until run 37).
 Problems needing you: NONE.
 
 === ARMS (same feed) ===
@@ -78,5 +78,5 @@ Explore: 00:40 Dec 21 independent check: Analyst's fav_dip is NOT an independent
 - x_crypto's apparent gain is abstention, not skill.
 
 === WHEN TO CHECK ===
-Next Manager pass ~15:55 UTC Dec 22 (21:25 IST); run 36 results ~14:10 UTC (19:40 IST), first x_depth03 numbers; next optimizer ~18:00 UTC (if it drops skip_live I revert again: replay claims are halt-inflated; optimizer validation needs a halt-aware fix).
+Next Manager pass ~18:55 UTC Dec 22 (00:25 IST Dec 23); run 37 results ~19:45 UTC (01:15 IST), first x_depth03 numbers; next optimizer ~16:00-18:00 UTC (if it drops skip_live I revert again: replay claims are halt-inflated; optimizer validation needs a halt-aware fix).
 In 4-7 days: does any arm hold up on new data with Skeptic CLEAR? Stop all: add file STOP to the data branch.
