@@ -1,5 +1,5 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-Updated: 2026-12-22 03:55 UTC (09:25 IST). The Manager agent rewrites this every ~3h; check the date above.
+Updated: 2026-12-22 06:55 UTC (12:25 IST). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
 Newest run 34 (pushed 02:58 UTC Dec 22, 335 min, 6586 trades): base -7.55 (349 fills, LOSS) | no_live -2.58 (LOSS) | active_only -6.39 (halted, LOSS) | no_live_active -1.04 (LOSS) | champion -0.13 (23 fills, ~flat) | x_live_ms02 -1.82 (79 fills, LOSS) | x_crypto -1.35 (5 fills, LOSS) | x_fav80 +1.14, x_fav85 +0.80, x_fav90 +0.49, x_fav_dip +0.86 (1 fill each, PROFIT, tiny). No arm has >=100 validated units.
@@ -8,8 +8,8 @@ Champion forward runs 21-34 = +14.31. Active arm x_fav90 +0.49 (1 fill). Last bi
 === IS IT RUNNING? ===
 Paper chain (GitHub Actions): run 34 (job 50902316021) pushed 02:58 UTC Dec 22, stop=time; next result due ~08:30 UTC (14:00 IST); only a STOP file stops it (absent).
 Optimizer: 02:12 UTC AGAIN promoted a skip_live-less champion (346ecf6, val +99.8 over 197 units, halt-blind); Manager REVERTED 03:55 (main c63fcd3), 3rd time (Skeptic 036 OBJECTION). Forward evidence agrees: x_live_ms02 (same params) run 34 -1.82 on 79 fills vs champion -0.13. Champion {skip_live, min_spread 0.02} PROVISIONAL.
-main c63fcd3: imports OK (03:52 UTC); STOP file absent. rec/ 8.8M (33 files), no pruning needed.
-Claude agents (last push UTC): Analyst 03:26 (040 rejected) | Skeptic 00:35 | Explorer 00:40 | Researcher 00:07 | Data engineer 00:56 | Manager 03:55. No agent idled.
+main c63fcd3: imports OK (06:52 UTC); no optimizer run since 02:12; STOP file absent. rec/ 8.8M (33 files), no pruning needed.
+Claude agents (last push UTC): Analyst 06:22 (041 rejected) | Skeptic 06:35 | Explorer 04:40 | Researcher 06:11 | Data engineer 00:56 (12h cadence, due) | Manager 06:55. No agent idled.
 Problems needing you: NONE.
 
 === ARMS (same feed) ===
@@ -59,6 +59,7 @@ id | what | needed? | enhances? | Skeptic | decision | forward result
 037 | pregame favorite hold (harness only) | no problem to fix (new idea) | NO: n<=10 resolved/variant of 60, best +4.1 on 5 wins ~ fair price, LOMO flips | CLEAR (inconclusive) | REJECT/defer until >=40 resolved pregame favs | n/a
 038 | fav loss-equalized sizing (harness only) | worst-run tail yes | NO: TEST lower than control for all k, worst run not improved | CLEAR | REJECT | n/a
 039 | no_avg_down (block buys below avg cost, harness only) | no | NO: TRAIN/TEST sign flips, champion CIs span 0, tol .04 TEST-picked best-of-4 | CLEAR | REJECT | n/a
+041 | big-print buy pause (harness only) | adverse fills after big prints | NO: champion TEST nohalt -2.2 CI spans 0, 1/16 variants passes, active_only destroyed | CLEAR (rejection) | REJECT | n/a
 OPT-1758 | optimizer: drop skip_live again (same as OPT-0550) | no | halted TRAIN -36.70 vs no-halt +18.32; x_live_ms02 forward -0.87 | OBJECTION | REVERTED by Manager 18:55 | x_live_ms02 forward arm
 OPT-0550 | optimizer: drop skip_live from champion | no (live arms lose forward) | replay only, no forward | none | REVERTED by Manager | x_live_ms02 forward arm
 Optimizer re-promoted min_spread 0.02 at 05:24 (provisional; 019 Skeptic CLEAR as descriptive: offline TEST gain vs skip_live +33.6 CI [21.2,45.8] is loss avoidance, absolute ~+0.4/run, not +25; forward clock starts 05:24; section 8 at 05:24 UTC Dec 21). Earlier: Manager REVERTED the optimizer's min_spread 0.012 (forward +0.74 vs +25.4 predicted, 210 fills). Champion is now equivalent to the no_live arm. Optimizer gate was 100 units, CI lower bound +2.7, after 4 earlier non-passing checks and 20 candidates (multiple-testing risk). Finding: champion's edge over base is skipping long-dated futures, not live games.

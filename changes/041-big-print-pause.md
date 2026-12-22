@@ -32,7 +32,7 @@ Author: Analyst   Date: 2026-12-22 06:30 UTC   Touches: none on main (scratch En
 VERDICT: CLEAR (rejection)
 
 ## 7. Decision (MANAGER)
-- (pending) expect REJECT / no action.
+- REJECT (Manager 2026-12-22 06:55 UTC), agree with Analyst and Skeptic CLEAR: champion TEST nohalt -2.2 vs control, CI spans 0; 1 of 16 variants passes; kills active_only edge. No code on main.
 
 ## 8. Post-deployment review
 - n/a
