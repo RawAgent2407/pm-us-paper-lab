@@ -1,0 +1,6 @@
+simH base_d05 thirds abs [25.9, 61.8, 68.9] diff [98.2, 146.1, 167.4] total 156.6 ex-top3 57.1 top3 [44.3, 37.7, 17.5] units 100 pos/neg 57 43 worst -5.72
+simH base_d04 thirds abs [20.2, 61.1, 78.4] diff [92.5, 145.5, 176.9] total 159.8 ex-top3 59.9 top3 [48.9, 28.7, 22.3] units 130 pos/neg 81 49 worst -6.96
+simH base_d03 thirds abs [14.1, 77.0, 12.7] diff [86.4, 161.3, 111.2] total 103.8 ex-top3 30.0 top3 [42.9, 22.2, 8.7] units 156 pos/neg 85 71 worst -7.13
+thru_penH base_d05 thirds abs [15.5, 45.5, 14.2] diff [87.8, 129.8, 112.7] total 75.2 ex-top3 21.4 top3 [30.4, 14.1, 9.3] units 96 pos/neg 53 43 worst -6.13
+thru_penH base_d04 thirds abs [2.6, 41.0, 2.2] diff [74.9, 125.3, 100.6] total 45.7 ex-top3 -1.8 top3 [21.2, 17.3, 9.0] units 128 pos/neg 69 59 worst -10.41
+thru_penH base_d03 thirds abs [-2.3, 41.8, -11.6] diff [70.0, 126.2, 86.9] total 27.9 ex-top3 -26.7 top3 [31.8, 14.6, 8.2] units 139 pos/neg 65 74 worst -8.62
