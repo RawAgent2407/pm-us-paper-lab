@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T14:09:35Z",
+ "updated": "2026-12-22T19:45:14Z",
  "paper_only": true,
  "runs": [
   {
@@ -7962,6 +7962,237 @@
      ],
      "params": {
       "min_spread": 0.02
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1797948602,
+   "tag": "ci-51078240239",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 1547,
+   "arms": {
+    "base": {
+     "pnl": -8.023,
+     "fees": 5.3854,
+     "fills": 127,
+     "volume": 218.36,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 141,
+     "top_markets": [
+      [
+       "tec-nfl-afcnorth-2027-01-10-w-pit",
+       -1.48
+      ],
+      [
+       "tec-nba-roy-2027-06-18-w-yaxlen",
+       -1.296
+      ],
+      [
+       "aachc-epl-2027-05-30-relegation-ful",
+       -0.683
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -1.9354,
+     "fees": 1.2879,
+     "fills": 29,
+     "volume": 84.97,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 45,
+     "top_markets": [
+      [
+       "tec-nfl-cbpoty-2027-02-11-w-patmah",
+       -0.674
+      ],
+      [
+       "tec-nfl-dpoy-2027-02-11-w-frewar",
+       -0.386
+      ],
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       0.296
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": -1.5335,
+     "fees": 1.0619,
+     "fills": 58,
+     "volume": 100.04,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 29,
+     "top_markets": [
+      [
+       "tec-nfl-nfcchamp-2027-01-31-w-sea",
+       -0.818
+      ],
+      [
+       "tec-nfl-champ-2027-02-14-w-bufbil",
+       -0.313
+      ],
+      [
+       "tec-ucl-final-2026-06-05-w-fcb",
+       -0.267
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": -0.7742,
+     "fees": 0.5029,
+     "fills": 37,
+     "volume": 90.41,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 15,
+     "top_markets": [
+      [
+       "opdc-zelenskyy-presuk-2027-06-30",
+       -0.496
+      ],
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       0.196
+      ],
+      [
+       "tec-nfl-oroy-2027-02-11-w-cartat",
+       -0.179
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": 1.4673,
+     "fees": 0.3979,
+     "fills": 14,
+     "volume": 45.09,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 20,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       1.101
+      ],
+      [
+       "tec-nfl-cbpoty-2027-02-11-w-patmah",
+       0.388
+      ],
+      [
+       "tec-nfl-opoy-2027-02-11-w-jaxsmi",
+       -0.04
+      ]
+     ],
+     "params": {
+      "min_spread": 0.02,
+      "skip_live": true
+     }
+    },
+    "x_crypto": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [],
+     "params": {
+      "only_cats": [
+       "crypto"
+      ]
+     }
+    },
+    "x_fav80": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav"
+     }
+    },
+    "x_fav85": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.85
+     }
+    },
+    "x_fav90": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.9
+     }
+    },
+    "x_fav_dip": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "dip_pk": 0.85
+     }
+    },
+    "x_depth03": {
+     "pnl": -0.2914,
+     "fees": 0.13,
+     "fills": 1,
+     "volume": 2.36,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 144,
+     "top_markets": [
+      [
+       "tec-nba-roy-2027-06-18-w-yaxlen",
+       -0.291
+      ]
+     ],
+     "params": {
+      "bid_depth": 0.03
      }
     }
    }
