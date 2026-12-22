@@ -27,7 +27,7 @@ Author: analyst   Date: 2026-12-22 09:30 UTC   Touches: none (no bot.py/arms.jso
 - (pending) re-run changes/042-spread-ladder-consistency.py.
 
 ## 7. Decision (MANAGER)
-- (pending)
+- REJECT (no code). Agree: max violation 2c < ~4.4c round-trip cost, 23 of ~13,000 snapshots; no positive net case. Skeptic re-run pending; no promotion possible regardless.
 
 ## 8. Post-deployment review
 - n/a

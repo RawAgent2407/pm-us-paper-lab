@@ -247,3 +247,8 @@ Change 040 REJECT (Analyst), no code. No section 8 yet (<100 units for any appro
 ## 2026-12-22 06:55 UTC manager pass
 No new run (run 34 latest; run 35 due ~08:30 UTC), no optimizer run since 02:12. Change 041 (big-print pause) REJECT, Skeptic CLEAR, agree; section 7 filled.
 No promotion/revert/retirement; arms 11/14. main c63fcd3 imports OK, rec 8.9M, no STOP. Analyst 06:22, Skeptic 06:35, Researcher 06:11, Explorer 04:40 active; Data engineer 00:56 due. Dashboard refreshed.
+
+## 2026-12-22 09:55 UTC manager pass
+Run 35 (job 50958836242, pushed 08:34): ALL LOSS. base -22.09 (halted), no_live -3.77, active_only -13.48 (halted), nla -3.39, champion -9.65 (45 fills, halted), x_live_ms02 -9.65 (identical: run started before my 03:50 revert so champion ran halt-blind params), x_crypto -0.79, x_fav80/85/90/dip -1.24/-2.29/-3.08/-2.33. Rotation x_fav90 lost -3.08 -> x_fav80. Champion forward 21-35 = +4.66.
+RETIRED x_live_ms02 (runs 33-35: +1.40,-1.82,-9.65 = -10.07 < -3), main cc88feb, imports OK. Forward evidence (halted, -9.65) confirms reverting optimizer's skip_live drop. Others kept: x_fav90 last 3 -2.59, x_crypto -2.47, x_fav80 -0.10.
+Change 042 REJECT (no code), agree, Skeptic pending. No section 8 (no approved arm >=100 units). Arms 10/14, rec 9.5M, no STOP. Researcher ~3h late, Data engineer overdue (last 00:56): push both. TODO Analyst: halt-aware optimizer validation.
