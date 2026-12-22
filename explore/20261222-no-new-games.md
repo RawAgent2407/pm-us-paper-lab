@@ -1,0 +1,2 @@
+# 2026-12-22 00:40 run: 33 rec files (+1 small), no new resolved games
+Re-ran 20261221b-fav-slices.py: thirds +0.112/+0.116/-0.038 (n19, win 0.70 vs price 0.73); test slices (price, spread, hour, sport) all CI incl 0; NFL test -0.073 n15, NBA test +0.004 n8. No slice filter survives on newer 40%. Only untested residual: fav_max_elapsed_h=2 (optional, unproven). No new family testable with available fields (no side/size/outcome). Verdict unchanged: x_fav* decayed/unproven; do not promote or size. Need >=60 post-12-19 games (have 19).
