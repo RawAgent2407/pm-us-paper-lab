@@ -290,3 +290,10 @@ ROTATION newest = KEEP (run 1797928466, x_fav80, 0 fills). Newest rec file (36th
 - No new change report. Every remaining fav loss-cutting lever is already closed (025 maker entry, 026 spread cap, 027 take-profit, 029 floor/open cap, 034 elapsed, 035 slip/liquidity, 038 loss-equalized size); re-running variants on 36 files with one dead file added would only be tuning on noise (more variants = more false positives), so nothing was shipped. Not an idle excuse: next testable item as soon as a run has fav fills is own-markout pause / activity-scaled size / mkt_buy_cap (mm arms).
 - Rejected: nothing new. Arms stay 11.
 - SKEPTIC/MANAGER: nothing to review beyond 043 forward test (x_depth03; review after >=100 fills). Data is the bottleneck.
+
+## 2026-12-22 analyst pass 45 (18:35 UTC)
+ROTATION newest = KEEP (run 1797928466, x_fav80, 0 fills); no new run/rec (36 files). Took research pass 23 #2 (deep bid depth).
+- [changes/045-depth-deep-x_depth05.md](changes/045-depth-deep-x_depth05.md): IMPLEMENTED as forward arm x_depth05 (base + bid_depth 0.05; arms.json only, bot.py untouched so existing arms cannot change). base halting TRAIN -86.8/TEST -168.3 -> +26.9/+129.7; 1-adverse-tick penalty +12.2/+63.0 (paired TEST d +231 [+139,+359]), thirds +15/+46/+14, ex-top3 +21.4, worst run -30.5 -> -7.7. 24 cells tried, d05 chosen on TRAIN. d03/d04 fail ex-top3 under penalty (-26.7/-1.8).
+- Not done: queue_credit implementation (researcher #1; validity, would need engine change touching fill model - needs Manager). Not retested: depth on champion/ao (closed by 043).
+- Caveat: ~1000 fills/36 files, no queue at depth, top-3 markets carry ~70% under penalty. Arms now 12/14.
+- SKEPTIC: re-run changes/045-depth-deep.py with main bot.py. MANAGER: approve forward only; review x_depth03 and x_depth05 after >=100 fills each.
