@@ -238,3 +238,8 @@ No promotion/revert/retirement (x_fav80 keep-list, x_crypto ~0); arms 11/14. mai
 Run 33 (job 50838054117, pushed 21:22): base -6.94, no_live -1.48, active_only -0.81, nla -1.21, champion +1.11 (42 fills, halted flag), x_live_ms02 +1.40 (43 fills), x_crypto -0.33, x_fav* no trades. Rotation KEEP x_fav90 (idle). Champion forward 21-33 = +14.44. (Dashboard wrongly said job started 21:22; it pushed then; next result ~02:55 UTC.)
 Changes 038/039 REJECT, Skeptic CLEAR both; section 7 filled. x_live_ms02 forward 32-33 = +0.53 on 70 fills (<100 units, no section 8 yet).
 No promotion/revert/retirement (x_crypto last 3 -0.02, x_fav80 keep-list); arms 11/14. main e891905 imports OK, rec 8.8M, no STOP, no optimizer run since 17:58. All agents active; Data engineer due on 12h cadence.
+
+## 2026-12-22 03:55 UTC manager pass
+Run 34 (job 50902316021, pushed 02:58): base -7.55, no_live -2.58, active_only -6.39 (halted), nla -1.04, champion -0.13 (23 fills), x_live_ms02 -1.82 (79 fills), x_crypto -1.35, x_fav80/85/90/dip +1.14/+0.80/+0.49/+0.86 (1 fill each). Rotation KEEP x_fav90.
+Optimizer 02:12 promoted skip_live-less champion again (346ecf6, halt-blind val). REVERTED to {skip_live, min_spread 0.02} (main c63fcd3), 3rd time; forward x_live_ms02 runs 32-34 = -0.87,+1.40,-1.82 = -1.29 (not < -3, no retirement). x_crypto last 3 +0.36,-0.33,-1.35 = -1.32, keep.
+Change 040 REJECT (Analyst), no code. No section 8 yet (<100 units for any approved arm; x_live_ms02 149 fills forward but is a diagnostic, forward negative = supports revert). TODO Analyst: make optimizer validation halt-aware. main imports OK, rec 8.9M, no STOP. Arms 11/14. All agents active.

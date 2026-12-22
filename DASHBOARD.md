@@ -1,21 +1,21 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-Updated: 2026-12-22 00:55 UTC (06:25 IST). The Manager agent rewrites this every ~3h; check the date above.
+Updated: 2026-12-22 03:55 UTC (09:25 IST). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
-Newest run 33 (pushed 21:22 UTC Dec 21, 335 min, 2200 trades): base -6.94 (143 fills, LOSS) | no_live -1.48 (LOSS) | active_only -0.81 (LOSS) | no_live_active -1.21 (LOSS) | champion +1.11 (42 fills, PROFIT, small, run flagged halted) | x_live_ms02 +1.40 (43 fills, PROFIT, small) | x_crypto -0.33 (4 fills, LOSS, tiny) | x_fav80/85/90/dip NO TRADES. No arm has >=100 validated units.
-Champion forward runs 21-33 = +14.44 (runs 23/25/29 carry it). Active arm x_fav90 idle (0 fills). Last big result: run 29 champion +8.92.
+Newest run 34 (pushed 02:58 UTC Dec 22, 335 min, 6586 trades): base -7.55 (349 fills, LOSS) | no_live -2.58 (LOSS) | active_only -6.39 (halted, LOSS) | no_live_active -1.04 (LOSS) | champion -0.13 (23 fills, ~flat) | x_live_ms02 -1.82 (79 fills, LOSS) | x_crypto -1.35 (5 fills, LOSS) | x_fav80 +1.14, x_fav85 +0.80, x_fav90 +0.49, x_fav_dip +0.86 (1 fill each, PROFIT, tiny). No arm has >=100 validated units.
+Champion forward runs 21-34 = +14.31. Active arm x_fav90 +0.49 (1 fill). Last big result: run 29 champion +8.92.
 
 === IS IT RUNNING? ===
-Paper chain (GitHub Actions): run 33 (job 50838054117) pushed 21:22 UTC Dec 21, stop=time; next result due ~02:55 UTC (08:25 IST) Dec 22 (none yet at 00:50); only a STOP file stops it (absent).
-Optimizer: 17:58 UTC AGAIN promoted a skip_live-less champion (58dbb81); Manager REVERTED at 18:55 (main e891905) after Skeptic OBJECTION (036: halted TRAIN -36.70 vs no-halt +18.32, validation is halt-blind); same thing happened 05:50 UTC; before that 23:39 UTC KEEP (best variant max_bid 0.7: val +0.76 CI [-3.6,+5.0] over 70 units; fails gate). Champion {skip_live, min_spread 0.02} PROVISIONAL, forward runs 21-29: +0.34,-0.00,+7.56,-0.13,+4.33,+0.00,+0.00,-0.84,+8.92 = +20.18 (runs 23/25/29 carry it; 75 fills in run 29); section 8 due 05:24 UTC Dec 21.
-main e891905: imports OK (00:52 UTC); STOP file absent. rec/ 8.8M (33 files), no pruning needed.
-Claude agents (last push UTC): Analyst 00:23 (039) | Skeptic 00:35 | Explorer 00:40 | Researcher 00:07 | Data engineer 12:56 (12h cadence, due now) | Manager 21:51. No agent idled.
+Paper chain (GitHub Actions): run 34 (job 50902316021) pushed 02:58 UTC Dec 22, stop=time; next result due ~08:30 UTC (14:00 IST); only a STOP file stops it (absent).
+Optimizer: 02:12 UTC AGAIN promoted a skip_live-less champion (346ecf6, val +99.8 over 197 units, halt-blind); Manager REVERTED 03:55 (main c63fcd3), 3rd time (Skeptic 036 OBJECTION). Forward evidence agrees: x_live_ms02 (same params) run 34 -1.82 on 79 fills vs champion -0.13. Champion {skip_live, min_spread 0.02} PROVISIONAL.
+main c63fcd3: imports OK (03:52 UTC); STOP file absent. rec/ 8.8M (33 files), no pruning needed.
+Claude agents (last push UTC): Analyst 03:26 (040 rejected) | Skeptic 00:35 | Explorer 00:40 | Researcher 00:07 | Data engineer 00:56 | Manager 03:55. No agent idled.
 Problems needing you: NONE.
 
 === ARMS (same feed) ===
 11 arms on main (cap 14): base, no_live, active_only, no_live_active, champion (skip_live + min_spread 0.02, provisional) + x_crypto, x_fav80/85/90 (owner-authored, hold-to-result) + x_live_ms02 (new 06:55: {min_spread 0.02} without skip_live, forward test of the optimizer claim) + x_fav_dip (new, Analyst 031, forward-test only, runs from run 30).
 RETIRED 12:55 UTC (rule: last 3 forward runs sum < -$3): x_no_sports -13.34 (runs 19-21: -6.08,-3.20,-4.05), x_band -7.11 (-1.90,-0.99,-4.22). x_crypto -2.98 (abstains, ~1 fill/run) kept, one more small loss retires it.
-ROTATION active now x_fav90 (KEEP after run 33, 0 fills). x_fav80 last 3 (+0.59,+1.07,0), x_crypto last 3 (-0.05,+0.36,-0.33): no retirement. x_live_ms02 forward runs 32-33: -0.87, +1.40 = +0.53, 70 fills (<100 units) (needs >=100 units / 48h for section 8).
+ROTATION active now x_fav90 (KEEP after run 34, 1 fill +0.49). x_fav80 last 3 (+0.59,+1.07,0), x_crypto last 3 (-0.05,+0.36,-0.33): no retirement. x_live_ms02 forward runs 32-33: -0.87, +1.40 = +0.53, 70 fills (<100 units) (needs >=100 units / 48h for section 8).
 Retired earlier (2b47435): x_boring, x_fillcap, x_poscap, x_livefix, x_swing_mom, x_swing_fade.
 
 === CHANGES (details: changes/NNN-*.md) ===
@@ -74,5 +74,5 @@ Explore: 00:40 Dec 21 independent check: Analyst's fav_dip is NOT an independent
 - x_crypto's apparent gain is abstention, not skill.
 
 === WHEN TO CHECK ===
-Next Manager pass ~03:55 UTC Dec 22 (09:25 IST); run 34 results ~02:55 UTC (08:25 IST); next optimizer ~16:00-20:00 UTC (if it drops skip_live I revert: replay claims are halt-inflated).
+Next Manager pass ~09:55 UTC Dec 22 (15:25 IST); run 35 results ~08:30 UTC (14:00 IST); next optimizer ~08:00-12:00 UTC (if it drops skip_live I revert again: replay claims are halt-inflated; optimizer validation needs a halt-aware fix).
 In 4-7 days: does any arm hold up on new data with Skeptic CLEAR? Stop all: add file STOP to the data branch.
