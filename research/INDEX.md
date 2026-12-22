@@ -1,4 +1,10 @@
 # Research index (newest first)
+## 2026-12-22 pass 21 (priority queue; higher = first). Focus: champion/ao loss cuts via print SIZE and drawdown taper (NEW features) + a validity gate; each has a Researcher prototype (34 rec files, 17/17 split, halting 30 s tick)
+Web caveat: one search (Brown UEA working paper on Betfair in-play adverse selection; sharpbetsclub / STX practitioner posts); no source gives sizes or numbers for Polymarket US; nothing verified. All numbers below are my own replay, preliminary, no CIs; scripts in research/20261222-scripts/. Note: replay.py ignores halts and one rec file is truncated (EOFError), my harness ticks every 30 s and tolerates it.
+1. 20261222-big-print-pause.md - bigprint_q {100,300} x bigprint_pause_s {300,900}: pause buys after a big print at/below bid; champion TRAIN +16.5->+35, TEST +16.6->+19, worst run -10->-3; kills ao/live arms (champion-only filter); check why fills rose
+2. 20261222-dd-taper.md - dd_taper_start {0,.3,.5} x dd_taper_floor {.25,.5}: size taper before max_daily_loss; small +, worst run barely moves; weak
+3. 20261222-min-print-qty.md - min_print_qty {3,10}: validity gate; champion robust, active_only loses 30-85% of TEST P&L at minq 3/10 (odd-lot fragility)
+Order vs pass 20: big-print-pause (champion) and min-print-qty join queue_credit + snap_fill as validity-first; dd-taper last.
 ## 2026-12-22 pass 20 (priority queue; higher = first). Focus: stacking loss of active_only, sim validity of ao, comeback entries of x_fav*
 Web caveat: one search (Betfair in-play efficiency: Angelini et al. IJF 2022, Croxson&Reade 2014 snippets); no study gives late-game reversal rates or any Polymarket US evidence; nothing verified. Own code reading: Paper.on_snap fills full qty when ask touches our bid with no print (new validity path, not covered by queue_credit).
 1. 20261222-snap-cross-fill-validity.md - snap_fill {1,2,0}: share of ao/base P&L from print-less snapshot-cross fills; validity gate, adds no alpha
