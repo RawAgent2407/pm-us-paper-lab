@@ -54,14 +54,6 @@
   }
  },
  {
-  "name": "x_fav90",
-  "params": {
-   "mode": "fav",
-   "fav_th": 0.9,
-   "max_daily_loss_usd": 15.0
-  }
- },
- {
   "name": "x_fav_dip",
   "params": {
    "mode": "fav",
