@@ -1,4 +1,10 @@
 # Research index (newest first)
+## 2026-12-22 pass 20 (priority queue; higher = first). Focus: stacking loss of active_only, sim validity of ao, comeback entries of x_fav*
+Web caveat: one search (Betfair in-play efficiency: Angelini et al. IJF 2022, Croxson&Reade 2014 snippets); no study gives late-game reversal rates or any Polymarket US evidence; nothing verified. Own code reading: Paper.on_snap fills full qty when ask touches our bid with no print (new validity path, not covered by queue_credit).
+1. 20261222-snap-cross-fill-validity.md - snap_fill {1,2,0}: share of ao/base P&L from print-less snapshot-cross fills; validity gate, adds no alpha
+2. 20261222-no-avg-down.md - avg_down_tol {0,0.01,0.02,0.04}: no buys below own avg cost; aimed at worst ao markets; diagnostic (markout of stacked fills) first
+3. 20261222-fav-pregame-underdog.md - fav_pre_min {0.35,0.45,0.55}: skip pregame-underdog favourites; diagnostic split first, power-limited
+Order vs pass 19: queue_credit + snap_fill validity first, then dip-both-sides-peak, own-markout-pause, no-avg-down.
 ## 2026-12-21 pass 19 (priority queue; higher = first). Focus: loss tail of x_fav_dip / x_fav* (new lead-flip feature) + one active_only liquidity signal
 Web caveat: one search (snippets: Angelini et al. in-play under/overreaction, GWU Kalshi favourite-longshot paper, OddsShopper comeback blog); no source gives a reversal rate by lead flips or any Polymarket US evidence; polymarketexchange.com fee page still NOT fetchable (host not in allowed network list) so the fee flag from pass 9 stays open. NEW own measurement (31 rec files, 42 resolved first dip entries, descriptive only): losers' opposite-side in-game peak = 0.85/0.92/0.40 vs winners <=0.84; 5-min-low feature does not separate losers.
 1. 20261221-dip-both-sides-peak.md - fav_opp_pk_max {0.70,0.80,0.85} on x_fav_dip/80/85/90; removes 2 of 3 dip losers and 0 winners in-sample (n=2, snooping risk); testable now, judge worst run + both halves
