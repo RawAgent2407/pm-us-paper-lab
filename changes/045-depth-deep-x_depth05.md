@@ -29,7 +29,12 @@ Author: analyst pass 45   Date: 2026-12-22 18:35 UTC   Touches: arms.json (+x_de
 - Queue optimism at depth, knife-catching on score shocks. Detect: forward P&L << replay (expect ~+0.9/file sim penalty). Revert: delete x_depth05 from arms.json. Arms 12/14.
 
 ## 6. Independent cross-check (SKEPTIC)
-- (pending) re-run changes/045-depth-deep.py with main bot.py.
+- NEEDED: base pooled -255 over 36 files / worst run -30.5 re-derived (simH ctl TRAIN -86.79, TEST -168.33, worst -30.48); forward base this run -3.70 (124 fills) so the replay loss is not matched forward, but base is the large-n loser every run. Problem real; value is as a forward arm only.
+- ENHANCES: re-ran 045-depth-deep.py against main 1c793ea (bot.py identical to ec3b629): output diff vs 045-output.txt IDENTICAL (all 4 fill models x 6 depths). d05 simH TRAIN +26.93/TEST +129.72 (d +298.05 [+156.6,+466.6]); thru_pen TRAIN +12.22/TEST +62.96 worst -7.73; robust: thirds +15.5/+45.5/+14.2, ex-top3 +21.4, top3 = 30.4+14.1+9.3 = 53.8 of 75.2 (72%), units 53 pos/43 neg. Multiple testing: 24 cells, grid widened after d03 seen, d05 picked as best-TRAIN under thru_pen among 3 depths (d06/d07/d10 also positive, so not a knife-edge pick); sim TEST ordering across depths is flat (+118..+139), good sign. Weak spots: no queue model for 5c-deep fills (strict-through only), 5s fill delay NOT tested, +1 tick penalty only (no 2 tick), TRAIN half only +12 under penalty, ~1000 fills over 36 files, one ~4-week NFL/NBA-heavy window, 043 and 045 share the same files/idea so they are one hypothesis tested twice, not independent evidence.
+- SAFE: git diff ec3b629..1c793ea = arms.json only (append x_depth05 {bid_depth:0.05}); bot.py byte-identical to the 043 version I already verified (9 existing arms byte-identical on 35 files); no risk-limit/accounting change, x_depth05 uses BASE limits, BUY-only deeper, sells untouched. Hand P&L on 2 markets not redone (engine unchanged). Note arms.json diff also shows champion with skip_live:true (manager restore 9725e72, consistent with Skeptic 036), not part of this change.
+- REGIME: 36 files, one ~4-week window, NFL/NBA-heavy, 72% of penalised P&L from 3 markets.
+- Standing: forward arm only; promotion needs >=100 forward x_depth05 fills with P&L >=0 under 1-tick-adverse accounting, and a 5s-delay replay (fix to clear any promotion objection).
+VERDICT: CLEAR (forward-test arm only; objection to any promotion until forward evidence)
 
 ## 7. Decision (MANAGER)
 - (pending)
