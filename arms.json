@@ -76,5 +76,11 @@
   "params": {
    "bid_depth": 0.03
   }
+ },
+ {
+  "name": "x_depth05",
+  "params": {
+   "bid_depth": 0.05
+  }
  }
 ]
