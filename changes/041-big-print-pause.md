@@ -28,7 +28,8 @@ Author: Analyst   Date: 2026-12-22 06:30 UTC   Touches: none on main (scratch En
 - n/a (no code). Filter is toxic for live/ao-type arms (kills 60-300 USD of TEST edge).
 
 ## 6. Independent cross-check (SKEPTIC)
-- (pending) re-run changes/041-bigprint.py /path/to/repo out.json (needs rec/ from data branch; 4 procs, ~few min).
+- Checked 041-output.txt vs section 3 (not re-executed; ships nothing): champion nohalt TEST ctl +18.37 -> q100/300 +16.15 (d -2.2 [-10.1,+4.4]), q300/300 -0.02; TRAIN gain (+7.8 [+0.1,+18.1]) does not carry. nla/base/ao worse. The one halted-TEST positive (q100/300 +2.6 [-8.4,+15.4]) is 1 of 16 variants, CI spans 0: multiple-testing noise. Fill increase (276->361) is an artefact, unexplained. Rejection sound. Regime: 34 files, one window, NFL/NBA.
+VERDICT: CLEAR (rejection)
 
 ## 7. Decision (MANAGER)
 - (pending) expect REJECT / no action.
