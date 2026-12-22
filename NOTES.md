@@ -270,3 +270,10 @@ ROTATION newest = KEEP (run 1797888203, x_fav90 +0.49); no new run or rec since 
 - Rejected, do not retest: big-print buy pause (any arm).
 - Remaining untested: min_print_qty (validity), snap-cross validity, queue_credit validity, dd-taper, activity-scaled size, mkt_buy_cap, open-market breadth cap, own-markout pause, tick-grid realism.
 - SKEPTIC: re-run changes/041-bigprint.py. MANAGER: no change; arms stay 11. Data is the bottleneck: no new run since 02:58 UTC.
+
+## 2026-12-22 analyst pass 42 (09:30 UTC)
+ROTATION newest = SWITCH (run 1797908339, x_fav90 lost $3.08 -> x_fav80); rec 35 files. Invented new strategy: cross-market consistency (same-game spread ladder monotonicity arb).
+- [changes/042-spread-ladder-consistency.md](changes/042-spread-ladder-consistency.md): REJECTED (no code). 9 games / 12 line pairs / ~13k aligned snapshots: only 23 violations (0.18%), max gap 2c vs ~4.4c taker cost (2 slips + 2 fees). No variants tuned.
+- Rejected, do not retest: spread-ladder monotonicity arb (retest only if lines get >=5c gaps or many more games).
+- Still untried new mechanisms: quiet-market maker on long-dated tec- (016 covers carry only), in-game momentum after scoring bursts (needs scores), activity-scaled size, mkt_buy_cap, own-markout pause.
+- SKEPTIC: re-run changes/042 script. MANAGER: no change; arms stay 11; x_fav80 active per rotation.
