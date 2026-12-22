@@ -1,0 +1,2 @@
+# 2026-12-22 04:40 run: 34 rec files (+1), still 62 resolved games of 64
+Re-ran 20261221b-fav-slices.py: identical to prior (train n38 +0.110 [.01,.19]; test n30 -0.017 [-.15,.11]; every test slice CI incl 0). Nothing new to split: the new rec file adds no resolved game. Verdict unchanged: x_fav* decayed/unproven, no slice filter survives on newer 40%; do not promote or size. Gate: >=60 post-12-19 games (have 19). No new family testable with available fields (no side/size/outcome).

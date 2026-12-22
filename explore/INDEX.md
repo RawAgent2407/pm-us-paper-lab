@@ -1,5 +1,6 @@
 # Explore index (newest first)
 Data used 2026-12-16: 8 rec files (2nd pass; min-spread replicated on new file) / earlier 7 rec files (~5.6h each, 320 mkts, 75.8k classified prints). Train = files 1-4, test = 5-7. All results offline; no strategy claim verified live. Prior line 'waiting for data' superseded.
+(2026-12-22 04:40 run: 34 rec files, no new resolved games. 20261222b-no-new-games.md identical result; queue unchanged.)
 (2026-12-22 00:40 run: 33 rec files, no new resolved games. 20261222-no-new-games.md identical result; queue unchanged.)
 (2026-12-20 16:40 run: 28 rec files, 41 fav games. 20261220d-fav-recheck.md: 0.7-0.9 newer +0.10 [.02,.18], shrinking; gate 60 games not met; queue unchanged.)
 (2026-12-21 00:40 run: 29 rec files. NEW 20261221-dip-independent.md: analyst's fav_dip NOT an independent edge - non-dip 0.70-0.85 favourites earn the same (+0.125 vs dip +0.107; test +0.064 vs +0.057, CI incl 0); generic fav edge keeps shrinking on newest games (0.8-0.9 newer +0.04, CI incl 0). Queue unchanged: #1 x_fav70 (0.70-0.80 band holds best).)
