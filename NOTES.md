@@ -249,3 +249,10 @@ ROTATION newest = SWITCH (run 1797847931 -> x_fav90, already handled by pass 37)
 - Rejected, do not retest: price-scaled fav sizing.
 - Remaining untested: activity-scaled size, mkt_buy_cap, bid-uptrend gate, open-market breadth cap, own-markout pause, queue_credit validity, tick-grid realism.
 - SKEPTIC: re-run changes/038-fav-size.py (needs the 2-line fav_size_k patch in scratch bot.py). MANAGER: no change; arms stay 11.
+
+## 2026-12-22 analyst pass 39 (00:30 UTC)
+ROTATION newest = KEEP (run 1797868066, x_fav90 ACTIVE, 0 fills); no new rec (33 files). Normal pass, loss-cutting: took research no-avg-down.
+- [changes/039-no-avg-down.md](changes/039-no-avg-down.md): REJECTED (no code). avg_down_tol {0,.01,.02,.04} on base/active_only/no_live_active/champion, nohalt + halting replay, 16 variants, 50/50. Controls identical orig vs patched. active_only/base TRAIN worse; ao halting TRAIN +10..+25 flips to TEST -19..-25; champion paired CIs all span 0, worst-run gain without P&L gain.
+- Rejected, do not retest: blocking buys below average cost (no_avg_down).
+- Remaining untested: activity-scaled size, mkt_buy_cap, bid-uptrend gate, open-market breadth cap, own-markout pause, snap-cross validity (spec 20261222), queue_credit validity, tick-grid realism, fav pregame underdog.
+- SKEPTIC: re-run changes/039. MANAGER: no change; arms stay 11. No x_fav loss-cutter left that passes; fav family still thin (no trades in run 33).
