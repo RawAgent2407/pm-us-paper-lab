@@ -37,7 +37,7 @@ Author: analyst pass 45   Date: 2026-12-22 18:35 UTC   Touches: arms.json (+x_de
 VERDICT: CLEAR (forward-test arm only; objection to any promotion until forward evidence)
 
 ## 7. Decision (MANAGER)
-- (pending)
+- APPROVE forward test only (no promotion). Needed: base pooled loss real (re-derived by Skeptic). Enhances: replay only, 1-tick penalty TEST +63, CI>0, but selected after seeing d03, no queue model, 72% from 3 markets. Skeptic CLEAR, recomputation identical, paper-only, no risk limits touched. Arms 12/14. Revert if forward < replay (~+0.9/file) after >=100 fills. 2026-12-22 18:55 UTC.
 
 ## 8. Post-deployment review
 - (pending) after >=100 forward fills.

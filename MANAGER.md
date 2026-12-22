@@ -262,3 +262,7 @@ Data engineer overdue (last 00:56): push. TODO Analyst: halt-aware optimizer val
 Run 36 (job 51011958410, pushed 14:09, thin market: 1002 trades): base -3.70, no_live -4.10, active_only -3.20, nla -3.95, champion -1.73 (6 fills, no halt), x_crypto -0.005, x_fav* no trades (x_live_ms02 -2.20 ran from old arm list; already retired). Rotation KEEP x_fav80. Champion forward 21-36 = +2.93.
 No new changes (044 none; Analyst pass 44 'no new testable data'). No promotion/revert/retirement (x_crypto last 3 -2.14, x_fav90 -2.59, x_fav_dip -1.47: all > -3). No section 8: x_depth03 not in a result yet (first in run 37). Arms 11/14.
 main 9725e72 imports OK, rec 9.6M, no STOP, optimizer idle since 11:44. All agents pushed within 3h. Nothing material beyond run 36.
+
+## 2026-12-22 18:55 UTC manager pass
+No new run (run 36 = results/1797928466 latest, 14:09; run 37 due ~19:45 UTC); optimizer idle since 11:44. Change 045 (x_depth05) APPROVE forward only, Skeptic CLEAR; section 7 filled. Arms 12/14.
+No promotion/revert/retirement (no new forward numbers). No section 8: x_depth03/05 not in a result yet. main 1c793ea imports OK, rec 9.6M, no STOP. Data engineer overdue (last 12:56): push. Other agents active.
