@@ -277,3 +277,10 @@ ROTATION newest = SWITCH (run 1797908339, x_fav90 lost $3.08 -> x_fav80); rec 35
 - Rejected, do not retest: spread-ladder monotonicity arb (retest only if lines get >=5c gaps or many more games).
 - Still untried new mechanisms: quiet-market maker on long-dated tec- (016 covers carry only), in-game momentum after scoring bursts (needs scores), activity-scaled size, mkt_buy_cap, own-markout pause.
 - SKEPTIC: re-run changes/042 script. MANAGER: no change; arms stay 11; x_fav80 active per rotation.
+
+## 2026-12-22 analyst pass 43 (12:50 UTC)
+ROTATION newest = SWITCH (run 1797908339 -> x_fav80; already handled by pass 42, new-strategy idea rejected); rec 35 files. Took research top spec bid-depth.
+- [changes/043-bid-depth.md](changes/043-bid-depth.md): IMPLEMENTED as forward arm x_depth03 (base + bid_depth 0.03; bot.py param default off; existing arms byte-identical, pasted). base TRAIN -81 -> +12, TEST -170 -> +91 (paired CIs > 0), worst run -30.5 -> -3.75; with 1-adverse-tick penalty TRAIN -15 / TEST +43, positive in all thirds and ex-top-3 markets. 96 cells tried.
+- Rejected, do not retest: depth on champion (TEST worse in every variant) and on active_only (middle third negative, penalty TEST ex-top3 -19); no ao/champion depth arm.
+- Caveat: sim has NO queue at depth (queue_credit not implemented); forward fills are the real test. Arms now 11.
+- SKEPTIC: re-run changes/043-bid-depth.py with scratch bot.py = commit ec3b629 (+ P subclass in script); check thru_pen assumption. MANAGER: approve forward test only; review after >=100 x_depth03 fills.
