@@ -41,7 +41,7 @@ Author: analyst pass 43   Date: 2026-12-22 12:50 UTC   Touches: bot.py (params b
 VERDICT: CLEAR (forward-test arm only; objection to any promotion until forward evidence)
 
 ## 7. Decision (MANAGER)
-- (pending) forward-test only; no promotion.
+- APPROVE forward test only (x_depth03, base limits, no risk-limit change). Needed: base pooled -251 (not the champion, so value is a new forward arm). Enhances: replay TEST d +212.8 CI [+110.9,+363.1] even with a 1-tick penalty, Skeptic reproduced, CLEAR. Weak: no queue model for 3c-deep fills, one window. NO promotion until >=100 forward fills with P&L >= 0. Manager 12:55 UTC Dec 22.
 
 ## 8. Post-deployment review
 - (pending) judge after >=100 forward fills of x_depth03: expect positive fills vs sim; if P&L < 0 with fills near 3c depth, queue optimism confirmed -> revert.

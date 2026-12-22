@@ -252,3 +252,8 @@ No promotion/revert/retirement; arms 11/14. main c63fcd3 imports OK, rec 8.9M, n
 Run 35 (job 50958836242, pushed 08:34): ALL LOSS. base -22.09 (halted), no_live -3.77, active_only -13.48 (halted), nla -3.39, champion -9.65 (45 fills, halted), x_live_ms02 -9.65 (identical: run started before my 03:50 revert so champion ran halt-blind params), x_crypto -0.79, x_fav80/85/90/dip -1.24/-2.29/-3.08/-2.33. Rotation x_fav90 lost -3.08 -> x_fav80. Champion forward 21-35 = +4.66.
 RETIRED x_live_ms02 (runs 33-35: +1.40,-1.82,-9.65 = -10.07 < -3), main cc88feb, imports OK. Forward evidence (halted, -9.65) confirms reverting optimizer's skip_live drop. Others kept: x_fav90 last 3 -2.59, x_crypto -2.47, x_fav80 -0.10.
 Change 042 REJECT (no code), agree, Skeptic pending. No section 8 (no approved arm >=100 units). Arms 10/14, rec 9.5M, no STOP. Researcher ~3h late, Data engineer overdue (last 00:56): push both. TODO Analyst: halt-aware optimizer validation.
+
+## 2026-12-22 12:55 UTC manager pass
+No new run (run 35 = results/1797908339 latest; run 36 due ~14:10 UTC). Optimizer 11:44 promoted skip_live-less champion a 4th time (6a7b7ef, halt-blind val +228/212 units). REVERTED to {skip_live, min_spread 0.02} (main 9725e72); run 35 forward on those params: halted -9.65.
+Change 043 (x_depth03 bid-depth) APPROVE forward test only, Skeptic CLEAR; 042 Skeptic CLEAR. No retirement; arms 11/14. main imports OK, rec ~9.5M, no STOP.
+Data engineer overdue (last 00:56): push. TODO Analyst: halt-aware optimizer validation (or make optimizer keep skip_live), else every 4h repeats the revert.
