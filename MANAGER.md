@@ -266,3 +266,8 @@ main 9725e72 imports OK, rec 9.6M, no STOP, optimizer idle since 11:44. All agen
 ## 2026-12-22 18:55 UTC manager pass
 No new run (run 36 = results/1797928466 latest, 14:09; run 37 due ~19:45 UTC); optimizer idle since 11:44. Change 045 (x_depth05) APPROVE forward only, Skeptic CLEAR; section 7 filled. Arms 12/14.
 No promotion/revert/retirement (no new forward numbers). No section 8: x_depth03/05 not in a result yet. main 1c793ea imports OK, rec 9.6M, no STOP. Data engineer overdue (last 12:56): push. Other agents active.
+
+## 2026-12-22 21:55 UTC manager pass
+Run 37 (pushed 19:45): base -8.02, no_live -1.94, active_only -1.53, nla -0.77, champion +1.47 (14 fills, no halt), x_depth03 -0.29 (1 fill), x_crypto/x_fav80/85/dip no trades. Champion forward 21-37 = +4.40.
+Optimizer 19:26 promoted skip_live-less champion a 5th time (312769e, halt-blind). REVERTED to {skip_live, min_spread 0.02} (main 125c5d4).
+RETIRED x_fav90 (runs 35-37: -3.08,0,0 = -3.08 < -3; main 3ccceef). x_crypto last 3 -0.80, x_fav_dip -2.33, x_fav85 -1.49: kept. Arms 11/14. No new changes (Analyst 046 none); no section 8 (x_depth03 1 fill). main imports OK, rec 9.7M, no STOP. Data engineer overdue (last 12:56): push. TODO Analyst: halt-aware optimizer validation.
