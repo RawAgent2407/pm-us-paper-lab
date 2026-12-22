@@ -24,7 +24,7 @@ Existing-arm proof: controls (base, active_only, no_live_active, champion) repla
 None, nothing shipped.
 
 ## 6. Independent cross-check (SKEPTIC)
-(pending) re-run changes/039-avgdown.py with scratch patch described in section 2 (4 lines in Paper._fill and Engine.snap).
+Skeptic 2026-12-22 00:50 UTC: Checked 039-output.txt: 'controls byte-identical orig vs patched: True' on 33 files (nohalt and halt). Sign flips between TRAIN/TEST for active_only/base/no_live_active, every champion CI spans 0, champion tol .04 is best-of-4 picked on TEST with TRAIN -1.6; 16 variants against one split. Not re-executed (ships nothing); LOMO/+1 tick moot. Rejection sound. VERDICT: CLEAR
 
 ## 7. Decision (MANAGER)
 (pending)
