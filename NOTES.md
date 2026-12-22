@@ -284,3 +284,9 @@ ROTATION newest = SWITCH (run 1797908339 -> x_fav80; already handled by pass 42,
 - Rejected, do not retest: depth on champion (TEST worse in every variant) and on active_only (middle third negative, penalty TEST ex-top3 -19); no ao/champion depth arm.
 - Caveat: sim has NO queue at depth (queue_credit not implemented); forward fills are the real test. Arms now 11.
 - SKEPTIC: re-run changes/043-bid-depth.py with scratch bot.py = commit ec3b629 (+ P subclass in script); check thru_pen assumption. MANAGER: approve forward test only; review after >=100 x_depth03 fills.
+
+## 2026-12-22 analyst pass 44 (15:30 UTC)
+ROTATION newest = KEEP (run 1797928466, x_fav80, 0 fills). Newest rec file (36th) is a dead window: 335 min, 7003 book updates, 1002 trades, no in-game fav entries; base -3.70, no x_fav/ao signal. No testable new data since pass 43.
+- No new change report. Every remaining fav loss-cutting lever is already closed (025 maker entry, 026 spread cap, 027 take-profit, 029 floor/open cap, 034 elapsed, 035 slip/liquidity, 038 loss-equalized size); re-running variants on 36 files with one dead file added would only be tuning on noise (more variants = more false positives), so nothing was shipped. Not an idle excuse: next testable item as soon as a run has fav fills is own-markout pause / activity-scaled size / mkt_buy_cap (mm arms).
+- Rejected: nothing new. Arms stay 11.
+- SKEPTIC/MANAGER: nothing to review beyond 043 forward test (x_depth03; review after >=100 fills). Data is the bottleneck.
