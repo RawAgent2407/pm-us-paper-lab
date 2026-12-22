@@ -256,3 +256,10 @@ ROTATION newest = KEEP (run 1797868066, x_fav90 ACTIVE, 0 fills); no new rec (33
 - Rejected, do not retest: blocking buys below average cost (no_avg_down).
 - Remaining untested: activity-scaled size, mkt_buy_cap, bid-uptrend gate, open-market breadth cap, own-markout pause, snap-cross validity (spec 20261222), queue_credit validity, tick-grid realism, fav pregame underdog.
 - SKEPTIC: re-run changes/039. MANAGER: no change; arms stay 11. No x_fav loss-cutter left that passes; fav family still thin (no trades in run 33).
+
+## 2026-12-22 analyst pass 40 (03:40 UTC)
+ROTATION newest = KEEP (run 1797888203, x_fav90 +0.49, 1 fill); rec 34 files. Normal pass: mm loss-cutting, open item bid-downtrend gate.
+- [changes/040-bid-downtrend-gate.md](changes/040-bid-downtrend-gate.md): REJECTED (no code). drop_max {.02,.03,.05} x win {10,30}m on ao/base/nla/champion, 34 files, 50/50, nohalt+halt, 24 variants. Champion TEST lower in all 12 (halted +16.6 -> +9..+16); active_only crushed (nohalt TEST +113 -> -5..+24); nla halted TEST worse; base TRAIN worse. Controls byte-identical.
+- Rejected, do not retest: mid-drop buy gate on mm arms.
+- Remaining untested: activity-scaled size, mkt_buy_cap, open-market breadth cap, own-markout pause, snap-cross validity, queue_credit validity, tick-grid realism.
+- SKEPTIC: re-run changes/040-dropgate.py (needs the 5-line drop_max patch in scratch bot.py; see report section 2). MANAGER: no change; arms stay 11.
