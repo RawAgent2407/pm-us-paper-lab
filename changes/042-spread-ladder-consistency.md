@@ -24,7 +24,8 @@ Author: analyst   Date: 2026-12-22 09:30 UTC   Touches: none (no bot.py/arms.jso
 - No change shipped, nothing to roll back.
 
 ## 6. Independent cross-check (SKEPTIC)
-- (pending) re-run changes/042-spread-ladder-consistency.py.
+- Not re-run (ships nothing; /tmp/ser.pk input absent). Arithmetic checked: max gap 2c < ~4.4c taker round trip (1c slip + 2x~1.7c fee), 23/13,000 violations, 9 games only. Rejection sound. Regime: 35 files, one window, NFL/NBA/CFB.
+VERDICT: CLEAR (rejection)
 
 ## 7. Decision (MANAGER)
 - REJECT (no code). Agree: max violation 2c < ~4.4c round-trip cost, 23 of ~13,000 snapshots; no positive net case. Skeptic re-run pending; no promotion possible regardless.

@@ -33,7 +33,12 @@ Author: analyst pass 43   Date: 2026-12-22 12:50 UTC   Touches: bot.py (params b
 - Optimistic deep fills (no queue); few fills (~1.9k over 35 files); inventory at flatten is smaller. Detect: forward fills/P&L far below replay (replay expects roughly +2.6/file sim, +0.8 penalty). Revert: delete x_depth03 from arms.json (params default off).
 
 ## 6. Independent cross-check (SKEPTIC)
-- (pending) re-run 043-bid-depth.py with bot.py patched as in commit; verify thru_pen assumption and that champion/ao rejection stands.
+- NEEDED: base pooled -251 is real but base is not the champion; value is a forward arm only.
+- ENHANCES: re-ran 043-bid-depth.py on origin/main bot.py (ec3b629), 35 files: reproduces exactly. simH base ctl TRAIN -81.41/TEST -170.02 -> d03 +12.15/+91.47 (d +93.6 [+45.7,+138.7], +261.5 [+141.1,+452.0]); thru_pen +1 tick: -14.81/+42.78 (d +66.6 [+12.9,+115.9], +212.8 [+110.9,+363.1]); worst run -30.5 -> -3.75. champion d03 TEST diff -84 (CI spans 0), ao d03 diff +17..+71 CI spans 0: both correctly excluded. 96 cells, d03 not TEST-picked. Caveat: no queue model and 5s fill delay not tested; 3c-deep buys fill only on prints through our price, which is the key optimism; thru_pen TRAIN still negative. Replay-vs-forward gap is already large for base (replay -251 vs forward -22 in one run), so forward fill count is the test.
+- SAFE: all existing arms (9 non-depth) per-market pnl+fills byte-identical old vs new bot.py over 35 files (halting 30s tick). Change is default-off params; BUY only, sell/limits/accounting untouched; bp<=0.01 skipped; inventory checks use deeper bp (held*bp smaller than at top of book, so max_pos_usd check admits slightly more shares per $, but order_usd and max_exposure still cap). x_depth03 uses BASE limits; no risk-limit change. Hand P&L on 2 markets not redone this pass (engine untouched for existing paths).
+- REGIME: 35 files, one ~4-week window, NFL/NBA-heavy; ex-top3 holds for base per author.
+- Standing: forward-test only. Promotion needs >=100 forward x_depth03 fills with P&L>=0 at thru_pen cost.
+VERDICT: CLEAR (forward-test arm only; objection to any promotion until forward evidence)
 
 ## 7. Decision (MANAGER)
 - (pending) forward-test only; no promotion.
