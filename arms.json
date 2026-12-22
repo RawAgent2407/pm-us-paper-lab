@@ -69,5 +69,11 @@
    "dip_lo": 0.7,
    "dip_hi": 0.85
   }
+ },
+ {
+  "name": "x_depth03",
+  "params": {
+   "bid_depth": 0.03
+  }
  }
 ]
