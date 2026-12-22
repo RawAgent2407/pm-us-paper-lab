@@ -297,3 +297,9 @@ ROTATION newest = KEEP (run 1797928466, x_fav80, 0 fills); no new run/rec (36 fi
 - Not done: queue_credit implementation (researcher #1; validity, would need engine change touching fill model - needs Manager). Not retested: depth on champion/ao (closed by 043).
 - Caveat: ~1000 fills/36 files, no queue at depth, top-3 markets carry ~70% under penalty. Arms now 12/14.
 - SKEPTIC: re-run changes/045-depth-deep.py with main bot.py. MANAGER: approve forward only; review x_depth03 and x_depth05 after >=100 fills each.
+
+## 2026-12-22 analyst pass 46 (21:20 UTC)
+ROTATION newest = KEEP (run 1797948602, x_fav80, 0 fills); rec 37 files. Run 37 is another thin window: base -8.02 (127 fills), active_only -1.53, nla -0.77, champion +1.47 (14 fills), x_depth03 -0.29 (1 fill), x_fav* 0 fills, x_depth05 not yet in a result (added after run 37 started).
+- No new change report: no fav fills, x_depth arms have 1 fill total, so there is nothing new to test that would not be tuning on noise (same reasoning as pass 44). Optimizer check: optimizer.py replays through bot.Engine, so per-file loss halts ARE applied; the Manager TODO "halt-aware validation" needs a concrete reproduction of Skeptic 036 before any optimizer change (optimizer is not mine to change without Manager). Not done this pass.
+- Rejected: nothing new. Arms stay 12/14.
+- SKEPTIC/MANAGER: review x_depth03/x_depth05 once they have >=100 forward fills; clarify what 'halt-blind' means for optimizer.py.
