@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:20:46Z",
+ "updated": "2026-12-23T06:56:19Z",
  "paper_only": true,
  "runs": [
   {
@@ -8454,6 +8454,296 @@
      "halted": false,
      "quoted_markets": 146,
      "top_markets": [],
+     "params": {
+      "bid_depth": 0.05
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1797988867,
+   "tag": "ci-51217438272",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 18100,
+   "arms": {
+    "base": {
+     "pnl": -17.2482,
+     "fees": 6.5247,
+     "fills": 160,
+     "volume": 333.75,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 143,
+     "top_markets": [
+      [
+       "aec-nba-tor-was-2026-12-22",
+       -5.976
+      ],
+      [
+       "aec-cfb-toledo-gas-2026-12-22",
+       -4.435
+      ],
+      [
+       "aec-nba-dal-gs-2026-12-22",
+       3.181
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -4.9276,
+     "fees": 2.0028,
+     "fills": 45,
+     "volume": 100.47,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 46,
+     "top_markets": [
+      [
+       "tec-nba-eastconf-2027-05-19-w-mia",
+       -3.289
+      ],
+      [
+       "tec-nba-champ-2027-06-18-w-bos",
+       0.41
+      ],
+      [
+       "opdc-trump-resig-2027-12-31",
+       -0.321
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": -8.1124,
+     "fees": 0.07,
+     "fills": 36,
+     "volume": 34.51,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 3,
+     "top_markets": [
+      [
+       "aec-cfb-toledo-gas-2026-12-22",
+       -8.91
+      ],
+      [
+       "asc-cfb-toledo-gas-2026-12-22-pos-13pt5",
+       0.563
+      ],
+      [
+       "asc-cfb-toledo-gas-2026-12-22-pos-10pt5",
+       0.235
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": 0.4045,
+     "fees": 0.2119,
+     "fills": 21,
+     "volume": 21.76,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 11,
+     "top_markets": [
+      [
+       "aimrc-code1-2026-12-31-openai",
+       0.819
+      ],
+      [
+       "tec-nba-mvp-2027-05-17-w-vicwem",
+       -0.185
+      ],
+      [
+       "tec-nfl-coty-2027-02-11-w-kylsha",
+       -0.179
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": -2.7222,
+     "fees": 0.4817,
+     "fills": 11,
+     "volume": 12.79,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 9,
+     "top_markets": [
+      [
+       "aimrc-code1-2026-12-31-anthro",
+       -1.597
+      ],
+      [
+       "tec-nba-eastconf-2027-05-19-w-mia",
+       -1.323
+      ],
+      [
+       "aimrc-code1-2026-12-31-openai",
+       0.198
+      ]
+     ],
+     "params": {
+      "min_spread": 0.02,
+      "skip_live": true
+     }
+    },
+    "x_crypto": {
+     "pnl": -0.3367,
+     "fees": 0.2987,
+     "fills": 3,
+     "volume": 4.98,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [
+      [
+       "cpc-btc-hitprice-low-yr-12-31-2026-40k",
+       -0.337
+      ]
+     ],
+     "params": {
+      "only_cats": [
+       "crypto"
+      ]
+     }
+    },
+    "x_fav80": {
+     "pnl": -3.7044,
+     "fees": 0.0,
+     "fills": 3,
+     "volume": 15.0,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 3,
+     "top_markets": [
+      [
+       "aec-nba-tor-was-2026-12-22",
+       -5.068
+      ],
+      [
+       "aec-nba-dal-gs-2026-12-22",
+       1.143
+      ],
+      [
+       "aec-cfb-toledo-gas-2026-12-22#NO",
+       0.22
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav"
+     }
+    },
+    "x_fav85": {
+     "pnl": 1.6884,
+     "fees": 0.0,
+     "fills": 3,
+     "volume": 15.0,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 3,
+     "top_markets": [
+      [
+       "aec-nba-dal-gs-2026-12-22",
+       0.798
+      ],
+      [
+       "aec-nba-tor-was-2026-12-22#NO",
+       0.671
+      ],
+      [
+       "aec-cfb-toledo-gas-2026-12-22#NO",
+       0.22
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.85
+     }
+    },
+    "x_fav_dip": {
+     "pnl": 1.794,
+     "fees": 0.0,
+     "fills": 2,
+     "volume": 10.0,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 2,
+     "top_markets": [
+      [
+       "aec-nba-dal-gs-2026-12-22",
+       0.931
+      ],
+      [
+       "aec-nba-tor-was-2026-12-22#NO",
+       0.863
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "dip_pk": 0.85
+     }
+    },
+    "x_depth03": {
+     "pnl": -1.4926,
+     "fees": 0.1687,
+     "fills": 55,
+     "volume": 123.21,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 148,
+     "top_markets": [
+      [
+       "aimrc-code1-2026-12-31-openai",
+       -2.743
+      ],
+      [
+       "aec-cfb-toledo-gas-2026-12-22",
+       0.923
+      ],
+      [
+       "aec-nba-tor-was-2026-12-22",
+       0.902
+      ]
+     ],
+     "params": {
+      "bid_depth": 0.03
+     }
+    },
+    "x_depth05": {
+     "pnl": -2.2094,
+     "fees": 0.1219,
+     "fills": 20,
+     "volume": 27.75,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 148,
+     "top_markets": [
+      [
+       "aimrc-code1-2026-12-31-openai",
+       -2.543
+      ],
+      [
+       "aec-cfb-toledo-gas-2026-12-22",
+       0.877
+      ],
+      [
+       "aimrc-code1-2026-12-31-anthro",
+       -0.708
+      ]
+     ],
      "params": {
       "bid_depth": 0.05
      }
