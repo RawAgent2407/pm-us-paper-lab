@@ -1,0 +1,19 @@
+files 41 train 20 test 21
+NO PENALTY
+champ_ctl    TRAIN   +17.66 TEST   +10.25 worst   -6.73/ -10.12 fills 407 fees 8.5 dTEST    +0.00 CI90[+0.0,+0.0] exbest +0.00
+champ_t5     TRAIN   +15.80 TEST   +11.96 worst   -4.96/  -8.24 fills 420 fees 8.4 dTEST    +1.71 CI90[-1.6,+5.6] exbest +0.29
+champ_t8     TRAIN   +17.83 TEST   +11.51 worst   -4.83/  -6.98 fills 423 fees 8.3 dTEST    +1.26 CI90[-2.4,+5.6] exbest +0.07
+champ_t10    TRAIN   +18.60 TEST   +13.08 worst   -4.64/  -6.35 fills 427 fees 8.6 dTEST    +2.83 CI90[-2.8,+8.7] exbest +0.36
+sprsz_ctl    TRAIN   +24.25 TEST   +16.32 worst   -5.63/ -10.12 fills 428 fees 6.6 dTEST    +0.00 CI90[+0.0,+0.0] exbest +0.00
+sprsz_t5     TRAIN   +22.91 TEST   +15.11 worst   -5.62/  -8.24 fills 434 fees 6.7 dTEST    -1.21 CI90[-2.9,+0.2] exbest -1.70
+sprsz_t8     TRAIN   +23.14 TEST   +13.91 worst   -6.42/  -6.98 fills 436 fees 6.5 dTEST    -2.41 CI90[-5.0,-0.3] exbest -2.66
+sprsz_t10    TRAIN   +22.40 TEST   +14.43 worst   -5.42/  -6.35 fills 436 fees 6.4 dTEST    -1.89 CI90[-4.7,+0.5] exbest -2.85
+PENALTY +1tick
+champ_ctl    TRAIN    +5.49 TEST    -3.10 worst   -7.79/ -10.28 fills 401 fees 8.9 dTEST    +0.00 CI90[+0.0,+0.0] exbest +0.00
+champ_t5     TRAIN    +4.12 TEST    -0.34 worst   -6.14/  -8.37 fills 420 fees 8.4 dTEST    +2.76 CI90[-1.0,+7.2] exbest +1.31
+champ_t8     TRAIN    +5.05 TEST    -0.60 worst   -5.96/  -7.09 fills 423 fees 8.3 dTEST    +2.50 CI90[-1.8,+7.3] exbest +1.21
+champ_t10    TRAIN    +5.97 TEST    +1.08 worst   -5.70/  -6.45 fills 423 fees 8.6 dTEST    +4.18 CI90[-1.7,+10.6] exbest +1.76
+sprsz_ctl    TRAIN   +14.44 TEST    +6.36 worst   -6.77/ -10.28 fills 428 fees 6.6 dTEST    +0.00 CI90[+0.0,+0.0] exbest +0.00
+sprsz_t5     TRAIN   +12.37 TEST    +5.41 worst   -6.69/  -8.37 fills 434 fees 6.7 dTEST    -0.95 CI90[-2.4,+0.3] exbest -1.51
+sprsz_t8     TRAIN   +12.94 TEST    +4.36 worst   -7.55/  -7.09 fills 436 fees 6.5 dTEST    -2.00 CI90[-4.4,+0.0] exbest -2.32
+sprsz_t10    TRAIN   +12.50 TEST    +5.12 worst   -6.43/  -6.45 fills 436 fees 6.4 dTEST    -1.24 CI90[-4.0,+0.8] exbest -2.34
