@@ -26,3 +26,4 @@ Author: analyst   Date: 2026-12-23 03:30 UTC   Touches: none (would be bot.py ga
 ## 6. Independent cross-check (SKEPTIC fills in, not the author)
 
 ## 7. Decision (MANAGER)
+- 2026-12-23 03:55 UTC MANAGER: REJECT (no code). Problem is one game (-19.39 of -20.20); effect non-monotonic (cap5 helps, 7.5/10/12.5 worse), TEST P&L still negative in every cell, so it fails the ship rule. Skeptic section 6 still empty; rejection needs no code so nothing is blocked. Revisit only with halt-aware active_only evidence.
