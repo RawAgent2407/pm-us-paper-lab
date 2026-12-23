@@ -1,0 +1,31 @@
+files 41 train 20 test 21
+NO PENALTY
+champ_ctl    TRAIN   +17.66 TEST   +10.25 worst   -6.73/ -10.12 fills 407 fees 8.5 dTEST    +0.00 CI90[+0.0,+0.0] exbest +0.00
+champ_k15    TRAIN   +21.37 TEST   +12.59 worst   -7.81/ -10.12 fills 398 fees 8.1 dTEST    +2.34 CI90[-1.3,+6.9] exbest +0.07
+champ_k2     TRAIN   +19.99 TEST   +11.43 worst   -9.53/ -10.12 fills 382 fees 7.4 dTEST    +1.18 CI90[-5.4,+7.6] exbest -1.09
+champ_k3     TRAIN   +18.93 TEST   +12.37 worst   -7.13/ -10.12 fills 368 fees 7.5 dTEST    +2.12 CI90[-1.2,+6.3] exbest -0.15
+sprsz_ctl    TRAIN   +24.25 TEST   +16.32 worst   -5.63/ -10.12 fills 428 fees 6.6 dTEST    +0.00 CI90[+0.0,+0.0] exbest +0.00
+sprsz_k15    TRAIN   +24.69 TEST   +15.12 worst   -7.43/ -10.12 fills 398 fees 6.3 dTEST    -1.19 CI90[-4.8,+1.1] exbest -1.56
+sprsz_k2     TRAIN   +22.42 TEST   +13.61 worst   -8.72/ -10.12 fills 382 fees 5.6 dTEST    -2.71 CI90[-8.9,+1.4] exbest -2.97
+sprsz_k3     TRAIN   +22.10 TEST   +14.70 worst   -6.32/ -10.12 fills 365 fees 5.5 dTEST    -1.61 CI90[-4.8,+1.2] exbest -4.25
+aosz2_ctl    TRAIN   -17.77 TEST   +29.43 worst  -10.26/ -23.47 fills 2162 fees 3.7 dTEST    +0.00 CI90[+0.0,+0.0] exbest +0.00
+aosz2_k15    TRAIN   +22.32 TEST   +17.70 worst  -16.58/ -20.98 fills 1802 fees 3.5 dTEST   -11.74 CI90[-24.2,-2.2] exbest -12.74
+aosz2_k2     TRAIN   +39.30 TEST   +41.55 worst  -13.53/ -12.79 fills 1798 fees 3.8 dTEST   +12.11 CI90[-28.7,+77.7] exbest -17.44
+aosz2_k3     TRAIN   +13.01 TEST   +58.49 worst   -5.33/  -9.70 fills 2150 fees 4.1 dTEST   +29.06 CI90[-17.5,+85.1] exbest +16.52
+PENALTY +1tick
+champ_ctl    TRAIN    +5.49 TEST    -3.10 worst   -7.79/ -10.28 fills 401 fees 8.9 dTEST    +0.00 CI90[+0.0,+0.0] exbest +0.00
+champ_k15    TRAIN    +8.19 TEST    -0.59 worst   -8.95/ -10.28 fills 388 fees 8.4 dTEST    +2.50 CI90[-1.2,+6.9] exbest +0.36
+champ_k2     TRAIN    +7.16 TEST    -0.93 worst  -10.59/ -10.28 fills 372 fees 7.6 dTEST    +2.17 CI90[-4.6,+8.3] exbest +0.02
+champ_k3     TRAIN    +6.32 TEST    +1.69 worst   -7.90/ -10.28 fills 364 fees 7.4 dTEST    +4.79 CI90[+1.1,+9.2] exbest +2.65
+sprsz_ctl    TRAIN   +14.44 TEST    +6.36 worst   -6.77/ -10.28 fills 428 fees 6.6 dTEST    +0.00 CI90[+0.0,+0.0] exbest +0.00
+sprsz_k15    TRAIN   +15.40 TEST    +5.63 worst   -8.49/ -10.28 fills 398 fees 6.3 dTEST    -0.73 CI90[-4.2,+1.5] exbest -1.07
+sprsz_k2     TRAIN   +13.76 TEST    +4.96 worst   -9.72/ -10.28 fills 382 fees 5.6 dTEST    -1.40 CI90[-7.1,+2.9] exbest -1.83
+sprsz_k3     TRAIN   +13.63 TEST    +6.58 worst   -7.03/ -10.28 fills 365 fees 5.5 dTEST    +0.22 CI90[-2.3,+2.9] exbest -2.89
+aosz2_ctl    TRAIN   -30.08 TEST   -23.29 worst  -16.07/ -19.28 fills 1747 fees 3.7 dTEST    +0.00 CI90[+0.0,+0.0] exbest +0.00
+aosz2_k15    TRAIN    +1.34 TEST   -18.73 worst  -18.48/ -21.45 fills 1770 fees 3.5 dTEST    +4.56 CI90[-29.3,+43.6] exbest -10.55
+aosz2_k2     TRAIN   +15.00 TEST   -20.95 worst  -15.28/ -17.61 fills 1596 fees 3.1 dTEST    +2.34 CI90[-28.4,+42.9] exbest -10.87
+aosz2_k3     TRAIN   -15.10 TEST   +13.03 worst   -6.37/ -12.81 fills 1874 fees 3.6 dTEST   +36.32 CI90[-5.5,+85.9] exbest +24.25
+
+real	0m28.357s
+user	1m29.003s
+sys	0m0.091s

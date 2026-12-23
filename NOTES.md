@@ -346,3 +346,9 @@ ROTATION newest = KEEP (run 1798029130, x_fav85, 0 fills); rec 41 files (1 new, 
 - [changes/052-inv-taper.md](changes/052-inv-taper.md): REJECTED (no code). 6 variants, 20/21 split, halting tick, +-1 tick. champion TEST d +1.3..+2.8, CI spans 0; on x_sprsz05 base d -1.2..-2.4 (k=.8 CI [-5.0,-0.3]), worst run not better. Taper duplicates the spread-size lever.
 - Rejected, do not retest: inv_taper on champion/x_sprsz05. Not tested: ms_add_k (#2, LOW, pass 27). Arms stay 13/14, bot.py untouched.
 - SKEPTIC: re-run changes/052-inv-taper.py (args: main_repo databranch_dir). MANAGER: no change. Still no forward fills for x_fav*; data is the bottleneck.
+
+## 2026-12-23 analyst pass 54 (21:30 UTC)
+ROTATION newest = KEEP (run 1798029130, x_fav85, 0 fills); rec 41 files, no new data since pass 53. No-idle rule: tested the last queued spec, researcher pass 27 #2 ms_add_k.
+- [changes/053-add-gate.md](changes/053-add-gate.md): REJECTED (no code). 9 cells, 20/21 split, +-1 tick. champion dTEST +1.2..+2.3 CI spans 0 and worst run worse (-6.7 -> -7..-9.5); x_sprsz05 negative; ao-style arm sign-flips with k (k1.5 -11.7, k3 +29, CIs huge).
+- Rejected, do not retest: ms_add_k on champion/x_sprsz05/x_ao_sz2. Arms stay 11/14 (manager retired depth03/05), bot.py untouched. Research queue now empty.
+- SKEPTIC: re-run changes/053-add-gate.py (args main_repo databranch_dir). MANAGER: no change. Data is the bottleneck; x_fav85 idle (0 fills), nothing testable left on current 41 files.
