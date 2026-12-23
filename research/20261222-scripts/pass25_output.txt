@@ -42,3 +42,4 @@ base        qc 0.25 ('none',)            TRAIN   -88.8 TEST  -154.4 thirds -65.8
 base        qc 0.25 ('prestart', 15)     TRAIN   -87.7 TEST  -154.4 thirds -64.7/-83.4/-94.0 worst -29.3 fills 10088 fees 137.5
 base        qc 0.25 ('prestart', 45)     TRAIN   -87.6 TEST  -155.5 thirds -64.6/-83.4/-95.2 worst -29.3 fills 10074 fees 137.5
 base        qc 0.25 ('prestart', 120)    TRAIN   -88.8 TEST  -169.4 thirds -65.7/-83.3/-109.1 worst -29.3 fills 9958 fees 137.5
+base        qc 0.25 ('spreadsz', 0.03)   TRAIN   -39.4 TEST   -81.7 thirds -43.6/-22.3/-55.2 worst -15.7 fills 12976 fees 59.9
