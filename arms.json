@@ -64,18 +64,6 @@
   }
  },
  {
-  "name": "x_depth03",
-  "params": {
-   "bid_depth": 0.03
-  }
- },
- {
-  "name": "x_depth05",
-  "params": {
-   "bid_depth": 0.05
-  }
- },
- {
   "name": "x_sprsz05",
   "params": {
    "skip_live": true,
