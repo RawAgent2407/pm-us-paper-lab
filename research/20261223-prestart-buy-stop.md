@@ -1,0 +1,2 @@
+# prestart_buy_stop_min: NEGATIVE / falsification only
+Researcher pass 25. Idea: stop buying N min (15/45/120) before event start so inventory is not carried into the live jump. Prototype (pass25_proto.py ('prestart', N)): champion identical (skip_live already blocks within 2 h), active_only changes < 1 on qc 1.0 at N=15, worse at 45 (worst -20.2 -> -26.2, TEST -35.5), base -172 -> -185 at 120. Inert or negative, do NOT implement. Recorded so it is not re-proposed.
