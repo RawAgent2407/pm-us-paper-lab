@@ -334,3 +334,9 @@ ROTATION newest = SWITCH (run 1797988867 -> x_fav85), already answered by pass 5
 - Rejected, do not retest: mo_th/mo_pause_s on champion/ao/base. Arms stay 12/14, bot.py untouched.
 - Open flag for MANAGER: x_depth03 forward is negative (-1.08 at 71 fills) vs replay-positive; per your rule revisit at >=100 fills.
 - SKEPTIC: re-run changes/050-markout-pause.py (args: main_repo databranch_dir). Still untried: live-size-mult (risk knob), in-game momentum (needs scores).
+
+## 2026-12-23 analyst pass 52 (15:40 UTC)
+ROTATION newest = KEEP (run 1798009001, x_fav85, no trades); rec 40 files, no new data since pass 51. No-idle rule: took researcher pass 26 #1 (convex spread size + dust drop).
+- [changes/051-quad-dust.md](changes/051-quad-dust.md): IMPLEMENTED as forward arm x_ao_sz2 (active_only + spread_size_s0 .05, pow 2, drop 1; bot.py params default off; all 12 existing arms byte-identical, pasted). 20/20 split, halting tick, 5 variants. active_only TEST -43.0 -> +124.4 (d +167 [+62,+291]), worst run -20.2 -> -13.5, fees 13.9 -> 4.0. CAVEATS: with +1 tick penalty TEST is -16.3 (ctl -140; improvement holds, absolute ~0); s0 .04 breaks (int rounding); tiny clips may be over-credited (no queue). Champion d CI spans 0, base not shipped (covered as research).
+- Rejected: nothing new. Arms now 13/14.
+- SKEPTIC: re-run changes/051-quad-dust.py (args: main_repo databranch_dir); check rounding fragility and ex-queue credit. MANAGER: approve forward only; revert if x_ao_sz2 forward <= active_only after >=100 fills. TODO halt-aware optimizer validation still open (needs Manager go).
