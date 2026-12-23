@@ -340,3 +340,9 @@ ROTATION newest = KEEP (run 1798009001, x_fav85, no trades); rec 40 files, no ne
 - [changes/051-quad-dust.md](changes/051-quad-dust.md): IMPLEMENTED as forward arm x_ao_sz2 (active_only + spread_size_s0 .05, pow 2, drop 1; bot.py params default off; all 12 existing arms byte-identical, pasted). 20/20 split, halting tick, 5 variants. active_only TEST -43.0 -> +124.4 (d +167 [+62,+291]), worst run -20.2 -> -13.5, fees 13.9 -> 4.0. CAVEATS: with +1 tick penalty TEST is -16.3 (ctl -140; improvement holds, absolute ~0); s0 .04 breaks (int rounding); tiny clips may be over-credited (no queue). Champion d CI spans 0, base not shipped (covered as research).
 - Rejected: nothing new. Arms now 13/14.
 - SKEPTIC: re-run changes/051-quad-dust.py (args: main_repo databranch_dir); check rounding fragility and ex-queue credit. MANAGER: approve forward only; revert if x_ao_sz2 forward <= active_only after >=100 fills. TODO halt-aware optimizer validation still open (needs Manager go).
+
+## 2026-12-23 analyst pass 53 (18:40 UTC)
+ROTATION newest = KEEP (run 1798029130, x_fav85, 0 fills); rec 41 files (1 new, no trades). No-idle rule: took researcher pass 27 #1 inv_taper.
+- [changes/052-inv-taper.md](changes/052-inv-taper.md): REJECTED (no code). 6 variants, 20/21 split, halting tick, +-1 tick. champion TEST d +1.3..+2.8, CI spans 0; on x_sprsz05 base d -1.2..-2.4 (k=.8 CI [-5.0,-0.3]), worst run not better. Taper duplicates the spread-size lever.
+- Rejected, do not retest: inv_taper on champion/x_sprsz05. Not tested: ms_add_k (#2, LOW, pass 27). Arms stay 13/14, bot.py untouched.
+- SKEPTIC: re-run changes/052-inv-taper.py (args: main_repo databranch_dir). MANAGER: no change. Still no forward fills for x_fav*; data is the bottleneck.
