@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:07:21Z",
+ "updated": "2026-12-23T23:43:06Z",
  "paper_only": true,
  "runs": [
   {
@@ -9253,6 +9253,307 @@
       "min_spread": 0.02,
       "spread_size_s0": 0.05,
       "skip_live": true
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1798049263,
+   "tag": "ci-51402605755",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 10728,
+   "arms": {
+    "base": {
+     "pnl": -6.7283,
+     "fees": 4.0506,
+     "fills": 96,
+     "volume": 209.32,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 139,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-google",
+       -1.366
+      ],
+      [
+       "apdc-nvda-board-departure-2027-03-31",
+       -0.86
+      ],
+      [
+       "ewc-usp-2028-11-07-jonoss",
+       -0.616
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -4.1989,
+     "fees": 1.0363,
+     "fills": 47,
+     "volume": 99.15,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 46,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-google",
+       -2.486
+      ],
+      [
+       "aimrc-code1-2026-12-31-anthro",
+       -0.608
+      ],
+      [
+       "tec-nfl-cbpoty-2027-02-11-w-patmah",
+       -0.306
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": 0.1294,
+     "fees": 0.5689,
+     "fills": 227,
+     "volume": 738.35,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 17,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-google",
+       -2.576
+      ],
+      [
+       "aec-cfb-loulaf-jaxst-2026-12-23",
+       2.378
+      ],
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       1.042
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": -1.9769,
+     "fees": 0.5198,
+     "fills": 40,
+     "volume": 94.49,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 10,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-google",
+       -2.576
+      ],
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       1.042
+      ],
+      [
+       "tec-nfl-oroy-2027-02-11-w-fermen",
+       -0.265
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": 0.7305,
+     "fees": 0.1076,
+     "fills": 10,
+     "volume": 26.53,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 18,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       0.738
+      ],
+      [
+       "tec-nfl-oroy-2027-02-11-w-fermen",
+       0.075
+      ],
+      [
+       "tec-nfl-oroy-2027-02-11-w-cartat",
+       -0.045
+      ]
+     ],
+     "params": {
+      "min_spread": 0.02,
+      "skip_live": true
+     }
+    },
+    "x_crypto": {
+     "pnl": -0.909,
+     "fees": 0.0,
+     "fills": 12,
+     "volume": 28.84,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [
+      [
+       "cpc-btc-hitprice-low-yr-12-31-2026-40k",
+       -0.909
+      ]
+     ],
+     "params": {
+      "only_cats": [
+       "crypto"
+      ]
+     }
+    },
+    "x_fav80": {
+     "pnl": 1.1434,
+     "fees": 0.0,
+     "fills": 1,
+     "volume": 5.0,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [
+      [
+       "aec-cfb-loulaf-jaxst-2026-12-23",
+       1.143
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav"
+     }
+    },
+    "x_fav85": {
+     "pnl": 0.8302,
+     "fees": 0.0,
+     "fills": 1,
+     "volume": 5.0,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [
+      [
+       "aec-cfb-loulaf-jaxst-2026-12-23",
+       0.83
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.85
+     }
+    },
+    "x_fav_dip": {
+     "pnl": 0.8302,
+     "fees": 0.0,
+     "fills": 1,
+     "volume": 5.0,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [
+      [
+       "aec-cfb-loulaf-jaxst-2026-12-23",
+       0.83
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "dip_pk": 0.85
+     }
+    },
+    "x_depth03": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 143,
+     "top_markets": [],
+     "params": {
+      "bid_depth": 0.03
+     }
+    },
+    "x_depth05": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 143,
+     "top_markets": [],
+     "params": {
+      "bid_depth": 0.05
+     }
+    },
+    "x_sprsz05": {
+     "pnl": 0.4563,
+     "fees": 0.0307,
+     "fills": 10,
+     "volume": 18.81,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 18,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       0.432
+      ],
+      [
+       "tec-nfl-oroy-2027-02-11-w-fermen",
+       0.075
+      ],
+      [
+       "aimrc-code1-2026-12-31-anthro",
+       -0.038
+      ]
+     ],
+     "params": {
+      "min_spread": 0.02,
+      "spread_size_s0": 0.05,
+      "skip_live": true
+     }
+    },
+    "x_ao_sz2": {
+     "pnl": 0.4584,
+     "fees": 0.0867,
+     "fills": 61,
+     "volume": 41.36,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 26,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       0.3
+      ],
+      [
+       "aec-cfb-loulaf-jaxst-2026-12-23",
+       0.247
+      ],
+      [
+       "aimrc-company1-2026-12-31-google",
+       -0.082
+      ]
+     ],
+     "params": {
+      "spread_size_pow": 2,
+      "spread_size_drop": 1,
+      "spread_size_s0": 0.05,
+      "min_recent_trades": 3
      }
     }
    }

@@ -225,14 +225,23 @@
    "pnl": 0.0,
    "fills": 0,
    "action": "KEEP (no trades)"
+  },
+  {
+   "run_id": 1798049263,
+   "t": "2026-12-23 23:43 UTC",
+   "active": "x_fav85",
+   "pnl": 0.8302,
+   "fills": 1,
+   "action": "KEEP (made $0.83)"
   }
  ],
  "pooled": {
-  "x_fav85": 8.211,
+  "x_fav85": 9.041,
   "x_fav90": 2.663,
-  "x_fav_dip": 1.193,
-  "x_fav80": 1.067,
-  "x_sprsz05": -1.012,
+  "x_fav80": 2.21,
+  "x_fav_dip": 2.023,
+  "x_ao_sz2": 0.458,
+  "x_sprsz05": -0.556,
   "x_boring": -1.935,
   "x_depth03": -3.039,
   "x_swing_fade": -3.359,
@@ -241,15 +250,15 @@
   "x_depth05": -4.362,
   "x_swing_mom": -5.287,
   "x_livefix": -8.278,
-  "active_only": -12.024,
+  "active_only": -11.894,
   "x_live_ms02": -13.138,
-  "x_crypto": -15.102,
-  "champion": -23.806,
-  "no_live_active": -29.271,
+  "x_crypto": -16.011,
+  "champion": -23.076,
+  "no_live_active": -31.248,
   "x_band": -45.807,
   "x_no_sports": -48.938,
-  "no_live": -117.681,
-  "base": -307.426
+  "no_live": -121.88,
+  "base": -314.155
  },
- "updated": "2026-12-23 18:07 UTC"
+ "updated": "2026-12-23 23:43 UTC"
 }
