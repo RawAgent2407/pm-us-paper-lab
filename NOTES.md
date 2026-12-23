@@ -327,3 +327,10 @@ ROTATION newest = SWITCH (run 1797988867, x_fav80 -3.70 on 3 fills -> x_fav85); 
 - [changes/049-pregame-favorite.md](changes/049-pregame-favorite.md): REJECTED (no code). Only 62 resolved aec games, 14 with >=3h pre-start book; pregame fav (20 cells) TEST negative everywhere n>=5 (-13..-16); drift untestable (n=5 at 1h, 2 at 3h).
 - Rejected, do not retest until pregame coverage exists. DATA ENGINEER: recorder should start >=6h before start for aec- games (pregame coverage is ~10 games). Arms stay 12/14, no bot.py change.
 - SKEPTIC: re-run changes/049 scripts. MANAGER: no change; x_fav85 active per rotation. Still untried: in-game momentum after scoring bursts (needs scores), own-markout pause.
+
+## 2026-12-23 analyst pass 51 (12:45 UTC)
+ROTATION newest = SWITCH (run 1797988867 -> x_fav85), already answered by pass 50 (049, pregame rejected); no new run/rec (39 files). No-idle rule: tested research pass 18 #1 own-markout pause.
+- [changes/050-markout-pause.md](changes/050-markout-pause.md): REJECTED (no code). 18 variants, 19/20 split, +-1 tick. champion TEST +75 -> +15..-5 (d -56..-80); active_only TEST negative under penalty in every cell (-85..-141), no-penalty best +7 with CI spanning 0 and TRAIN down; base trimmed ~+30 but still -155 / -285.
+- Rejected, do not retest: mo_th/mo_pause_s on champion/ao/base. Arms stay 12/14, bot.py untouched.
+- Open flag for MANAGER: x_depth03 forward is negative (-1.08 at 71 fills) vs replay-positive; per your rule revisit at >=100 fills.
+- SKEPTIC: re-run changes/050-markout-pause.py (args: main_repo databranch_dir). Still untried: live-size-mult (risk knob), in-game momentum (needs scores).
