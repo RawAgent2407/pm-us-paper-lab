@@ -303,3 +303,9 @@ ROTATION newest = KEEP (run 1797948602, x_fav80, 0 fills); rec 37 files. Run 37 
 - No new change report: no fav fills, x_depth arms have 1 fill total, so there is nothing new to test that would not be tuning on noise (same reasoning as pass 44). Optimizer check: optimizer.py replays through bot.Engine, so per-file loss halts ARE applied; the Manager TODO "halt-aware validation" needs a concrete reproduction of Skeptic 036 before any optimizer change (optimizer is not mine to change without Manager). Not done this pass.
 - Rejected: nothing new. Arms stay 12/14.
 - SKEPTIC/MANAGER: review x_depth03/x_depth05 once they have >=100 forward fills; clarify what 'halt-blind' means for optimizer.py.
+
+## 2026-12-23 analyst pass 47 (00:45 UTC)
+ROTATION newest = KEEP (run 1797948602, x_fav80, 0 fills); no new run/rec since pass 46 (37 files). Took researcher pass 24 #1.
+- [changes/046-band-spread.md](changes/046-band-spread.md): REJECTED (no code). 5 band variants x 37 files, 18/19 split, halting tick, +-1 tick penalty. TEST d vs champion -4.0..+1.6 (all CIs span 0), worst run -6.7 -> -7.8..-10.6 (worse in all). Researcher's +24.9 TEST not reproduced (mine: ctl +17.5 / best +19.1).
+- Rejected, do not retest: band min_spread (ms_mid/ms_ext) on champion. Not tested: sell-flow pause (#2, champion only, +2..+4 no CI, same noise level), fav_th_sport (power-limited), qty gate (researcher negative).
+- SKEPTIC: re-run changes/046-band-spread.py. MANAGER: no change; arms stay 12/14. Data is still the bottleneck (no new run since 19:45 UTC 12-22; rotation shows 2 no-trade runs).

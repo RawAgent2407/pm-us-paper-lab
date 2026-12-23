@@ -1,0 +1,14 @@
+NO PENALTY
+ctl         TRAIN  +15.53 TEST  +17.51 worstrun -6.73 fills 400 fees 7.8 dTEST +0.00 CI90[+0.0,+0.0] ex-best-mkt-diff +0.00
+b03_015_25  TRAIN  +18.95 TEST  +17.23 worstrun -7.81 fills 299 fees 7.4 dTEST -0.28 CI90[-6.3,+5.6] ex-best-mkt-diff -2.48
+b03_02_30   TRAIN  +17.34 TEST  +19.10 worstrun -7.81 fills 315 fees 6.9 dTEST +1.59 CI90[-2.0,+5.8] ex-best-mkt-diff -0.61
+b04_02_30   TRAIN  +18.12 TEST  +15.54 worstrun -9.53 fills 268 fees 6.3 dTEST -1.97 CI90[-8.9,+4.8] ex-best-mkt-diff -4.17
+b03_015_30  TRAIN  +18.26 TEST  +13.53 worstrun -7.81 fills 338 fees 8.3 dTEST -3.98 CI90[-13.0,+4.3] ex-best-mkt-diff -4.76
+b04_015_25  TRAIN  +19.62 TEST  +14.49 worstrun -9.53 fills 258 fees 7.0 dTEST -3.02 CI90[-11.1,+4.5] ex-best-mkt-diff -5.22
+PENALTY
+ctl         TRAIN   +4.33 TEST   +4.62 worstrun -7.79 fills 394 fees 8.2 dTEST +0.00 CI90[+0.0,+0.0] ex-best-mkt-diff +0.00
+b03_015_25  TRAIN   +4.32 TEST   +6.38 worstrun -8.95 fills 299 fees 7.4 dTEST +1.76 CI90[-3.4,+7.5] ex-best-mkt-diff -0.26
+b03_02_30   TRAIN   +6.63 TEST   +8.21 worstrun -8.95 fills 311 fees 7.0 dTEST +3.59 CI90[-0.5,+8.4] ex-best-mkt-diff +1.57
+b04_02_30   TRAIN   +7.51 TEST   +6.29 worstrun -10.59 fills 267 fees 6.2 dTEST +1.67 CI90[-5.3,+8.5] ex-best-mkt-diff -0.35
+b03_015_30  TRAIN   +3.53 TEST   +1.26 worstrun -8.95 fills 338 fees 8.3 dTEST -3.36 CI90[-12.2,+4.4] ex-best-mkt-diff -4.32
+b04_015_25  TRAIN   +5.11 TEST   +3.98 worstrun -10.59 fills 255 fees 7.0 dTEST -0.64 CI90[-8.7,+6.7] ex-best-mkt-diff -2.66
