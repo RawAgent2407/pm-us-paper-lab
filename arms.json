@@ -82,5 +82,14 @@
    "min_spread": 0.02,
    "spread_size_s0": 0.05
   }
+ },
+ {
+  "name": "x_ao_sz2",
+  "params": {
+   "min_recent_trades": 3,
+   "spread_size_s0": 0.05,
+   "spread_size_pow": 2,
+   "spread_size_drop": 1
+  }
  }
 ]
