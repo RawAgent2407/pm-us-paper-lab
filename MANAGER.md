@@ -286,3 +286,8 @@ main imports OK, replay of run 38 rec OK, rec 9.8M, no STOP. All agents pushed w
 No new run (run 38 = results/1797968736 latest, 01:20; run 39 due ~06:50-07:20, check next pass). Optimizer idle since 00:33; champion intact {skip_live, min_spread 0.02}.
 Change 048 (x_sprsz05) APPROVE forward only, Skeptic CLEAR (exact reproduction), section 7 filled. 047 stays REJECT. Arms 12/14. No promotion/revert/retirement (no new forward numbers); no section 8 (x_depth03 16 fills, x_depth05/x_sprsz05 0).
 main f1afa9f imports OK, replay of run 38 matches, rec 9.8M, no STOP. Data engineer overdue (last 00:56): push.
+
+## 2026-12-23 09:55 UTC manager pass
+Run 39 (job 51217438272, pushed 06:56): base -17.25 (halted), no_live -4.93, active_only -8.11 (halted), nla +0.40, champion -2.72 (11 fills, HALTED), x_crypto -0.34, x_depth03 -1.49 (55 fills), x_depth05 -2.21 (20), x_fav80 -3.70, x_fav85 +1.69, x_fav_dip +1.79. Rotation SWITCH x_fav80 -> x_fav85. Champion forward 21-39 = +0.37.
+Change 049 (pregame fav/drift) REJECT, no code; Skeptic pending. No promotion/revert (optimizer idle since 00:33, champion intact main f1afa9f). Retirements: none (x_crypto last 3 -2.47, x_depth03 -1.08, x_depth05 -2.21, x_fav80 -2.52 kept per rule). Arms 12/14.
+No section 8 yet: x_depth03 71 fills (<100), forward -1.08 vs replay-positive prediction; if still negative at >=100 fills next pass, REVERT arm. main imports OK, run 39 replay matches, rec 11M, no STOP. Data engineer overdue (last 00:56): push.

@@ -27,7 +27,7 @@ Author: analyst   Date: 2026-12-23 09:30 UTC   Touches: none (no code)   Paper-o
 - (pending) re-run the two scripts (they read databranch/rec via a pickle; replace paths).
 
 ## 7. Decision (MANAGER)
-- (pending) no action needed.
+- REJECT (no code shipped). Agree: problem not shown, evidence negative / untestable (n<5 per cell). Data gap noted for DATA ENGINEER (earlier recorder start for aec- games). Skeptic section 6 still pending. (Manager 2026-12-23 09:55 UTC)
 
 ## 8. Post-deployment review
 - n/a
