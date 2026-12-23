@@ -1,0 +1,42 @@
+x_ao_sz2    qc 1.0 ('none',)            TRAIN   +44.0 TEST  +124.4 thirds -3.0/+168.8/+2.7 worst -13.5 fills 12931 fees 9.1
+x_ao_sz2    qc 1.0 ('taper', 0.5)       TRAIN   +47.2 TEST  +101.6 thirds -1.3/+163.0/-12.9 worst -11.1 fills 11450 fees 8.6
+x_ao_sz2    qc 1.0 ('taper', 0.8)       TRAIN   +41.6 TEST  +103.0 thirds -2.0/+158.6/-12.0 worst -10.0 fills 11524 fees 8.4
+x_ao_sz2    qc 1.0 ('taper', 1.0)       TRAIN   +46.4 TEST  +103.9 thirds +5.6/+155.0/-10.3 worst -10.4 fills 11650 fees 8.2
+x_ao_sz2    qc 1.0 ('msadd', 1.5)       TRAIN   +44.7 TEST   +96.8 thirds -2.9/+168.4/-24.0 worst -13.5 fills 12046 fees 9.0
+x_ao_sz2    qc 1.0 ('msadd', 2.0)       TRAIN   +44.2 TEST  +116.3 thirds -2.6/+165.5/-2.3 worst -13.5 fills 11798 fees 8.9
+x_ao_sz2    qc 1.0 ('msadd', 3.0)       TRAIN   +31.6 TEST  +101.0 thirds -3.8/+149.7/-13.2 worst -12.1 fills 10971 fees 8.4
+x_ao_sz2    qc 0.25 ('none',)            TRAIN   +23.6 TEST   +80.2 thirds -13.0/+128.6/-11.7 worst -12.9 fills 14430 fees 7.7
+x_ao_sz2    qc 0.25 ('taper', 0.5)       TRAIN   +33.9 TEST  +100.9 thirds -10.4/+132.9/+12.2 worst -13.1 fills 14339 fees 7.5
+x_ao_sz2    qc 0.25 ('taper', 0.8)       TRAIN   +27.5 TEST   +99.0 thirds -10.9/+125.5/+11.9 worst -13.4 fills 14503 fees 7.3
+x_ao_sz2    qc 0.25 ('taper', 1.0)       TRAIN   +28.8 TEST   +99.5 thirds -7.8/+124.7/+11.5 worst -13.7 fills 14571 fees 7.3
+x_ao_sz2    qc 0.25 ('msadd', 1.5)       TRAIN   +23.1 TEST   +79.0 thirds -12.7/+126.1/-11.4 worst -12.9 fills 13434 fees 7.5
+x_ao_sz2    qc 0.25 ('msadd', 2.0)       TRAIN   +42.1 TEST   +68.6 thirds -12.3/+142.6/-19.6 worst -12.9 fills 13187 fees 7.8
+x_ao_sz2    qc 0.25 ('msadd', 3.0)       TRAIN   +14.7 TEST  +104.8 thirds -12.9/+112.8/+19.6 worst -12.8 fills 13841 fees 7.1
+champion    qc 1.0 ('none',)            TRAIN   +17.7 TEST   +11.4 thirds +15.5/+14.1/-0.6 worst -10.1 fills 691 fees 16.8
+champion    qc 1.0 ('taper', 0.5)       TRAIN   +15.8 TEST   +13.1 thirds +13.7/+13.6/+1.6 worst -8.2 fills 712 fees 16.4
+champion    qc 1.0 ('taper', 0.8)       TRAIN   +17.8 TEST   +12.6 thirds +14.7/+14.4/+1.4 worst -7.0 fills 728 fees 16.0
+champion    qc 1.0 ('taper', 1.0)       TRAIN   +18.6 TEST   +14.2 thirds +14.2/+15.3/+3.3 worst -6.3 fills 733 fees 16.7
+champion    qc 1.0 ('msadd', 1.5)       TRAIN   +21.2 TEST   +14.4 thirds +17.0/+16.3/+2.4 worst -10.1 fills 709 fees 15.7
+champion    qc 1.0 ('msadd', 2.0)       TRAIN   +21.4 TEST   +12.1 thirds +17.1/+16.5/-0.2 worst -10.1 fills 686 fees 15.1
+champion    qc 1.0 ('msadd', 3.0)       TRAIN   +19.6 TEST   +13.5 thirds +16.7/+15.2/+1.2 worst -10.1 fills 659 fees 14.9
+champion    qc 0.25 ('none',)            TRAIN   +11.8 TEST    -0.6 thirds +7.6/+7.9/-4.3 worst -8.2 fills 788 fees 15.3
+champion    qc 0.25 ('taper', 0.5)       TRAIN   +11.4 TEST    -0.2 thirds +7.7/+7.5/-3.9 worst -7.0 fills 794 fees 14.8
+champion    qc 0.25 ('taper', 0.8)       TRAIN   +11.7 TEST    +2.3 thirds +8.6/+7.0/-1.6 worst -6.3 fills 821 fees 14.6
+champion    qc 0.25 ('taper', 1.0)       TRAIN   +10.4 TEST    +4.7 thirds +7.6/+6.8/+0.8 worst -7.1 fills 847 fees 14.7
+champion    qc 0.25 ('msadd', 1.5)       TRAIN   +12.6 TEST    +1.6 thirds +8.2/+8.2/-2.2 worst -8.2 fills 776 fees 14.6
+champion    qc 0.25 ('msadd', 2.0)       TRAIN   +12.7 TEST    -0.3 thirds +8.2/+8.2/-4.1 worst -9.3 fills 753 fees 14.3
+champion    qc 0.25 ('msadd', 3.0)       TRAIN    +9.6 TEST    +4.1 thirds +7.9/+5.6/+0.3 worst -8.2 fills 730 fees 14.0
+active_only qc 1.0 ('none',)            TRAIN   +41.4 TEST   -43.0 thirds -14.9/+102.1/-88.7 worst -20.2 fills 12029 fees 26.9
+active_only qc 1.0 ('taper', 0.5)       TRAIN   +46.8 TEST   -53.4 thirds -4.3/+81.0/-83.2 worst -21.3 fills 12805 fees 26.3
+active_only qc 1.0 ('taper', 0.8)       TRAIN   +25.9 TEST   -45.4 thirds -23.1/+77.8/-74.1 worst -19.6 fills 13415 fees 24.7
+active_only qc 1.0 ('taper', 1.0)       TRAIN   +31.1 TEST   -55.5 thirds -15.7/+71.0/-79.6 worst -19.1 fills 13602 fees 25.2
+active_only qc 1.0 ('msadd', 1.5)       TRAIN   +54.3 TEST   -49.1 thirds +12.9/+70.7/-78.4 worst -19.2 fills 11900 fees 23.9
+active_only qc 1.0 ('msadd', 2.0)       TRAIN   +49.8 TEST   -42.6 thirds +14.0/+71.1/-77.9 worst -18.6 fills 11585 fees 24.4
+active_only qc 1.0 ('msadd', 3.0)       TRAIN   +37.9 TEST   -26.8 thirds +8.4/+62.4/-59.7 worst -17.4 fills 10906 fees 24.7
+active_only qc 0.25 ('none',)            TRAIN   +11.2 TEST   -51.5 thirds -28.2/+64.8/-77.0 worst -21.7 fills 16011 fees 26.7
+active_only qc 0.25 ('taper', 0.5)       TRAIN    +8.5 TEST   -65.8 thirds -27.1/+58.9/-89.1 worst -23.8 fills 16615 fees 27.6
+active_only qc 0.25 ('taper', 0.8)       TRAIN    -1.0 TEST   -59.1 thirds -37.6/+56.1/-78.6 worst -21.6 fills 16198 fees 27.0
+active_only qc 0.25 ('taper', 1.0)       TRAIN    -0.8 TEST   -66.8 thirds -37.5/+55.5/-85.6 worst -22.5 fills 16262 fees 26.0
+active_only qc 0.25 ('msadd', 1.5)       TRAIN   -12.7 TEST   -66.6 thirds -35.6/+45.6/-89.2 worst -22.3 fills 12893 fees 22.2
+active_only qc 0.25 ('msadd', 2.0)       TRAIN   -15.7 TEST   -60.2 thirds -34.8/+45.3/-86.4 worst -23.7 fills 12889 fees 22.7
+active_only qc 0.25 ('msadd', 3.0)       TRAIN   -12.6 TEST   -32.9 thirds -28.2/+40.7/-58.0 worst -16.1 fills 13435 fees 22.5
