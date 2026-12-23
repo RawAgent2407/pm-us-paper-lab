@@ -291,3 +291,8 @@ main f1afa9f imports OK, replay of run 38 matches, rec 9.8M, no STOP. Data engin
 Run 39 (job 51217438272, pushed 06:56): base -17.25 (halted), no_live -4.93, active_only -8.11 (halted), nla +0.40, champion -2.72 (11 fills, HALTED), x_crypto -0.34, x_depth03 -1.49 (55 fills), x_depth05 -2.21 (20), x_fav80 -3.70, x_fav85 +1.69, x_fav_dip +1.79. Rotation SWITCH x_fav80 -> x_fav85. Champion forward 21-39 = +0.37.
 Change 049 (pregame fav/drift) REJECT, no code; Skeptic pending. No promotion/revert (optimizer idle since 00:33, champion intact main f1afa9f). Retirements: none (x_crypto last 3 -2.47, x_depth03 -1.08, x_depth05 -2.21, x_fav80 -2.52 kept per rule). Arms 12/14.
 No section 8 yet: x_depth03 71 fills (<100), forward -1.08 vs replay-positive prediction; if still negative at >=100 fills next pass, REVERT arm. main imports OK, run 39 replay matches, rec 11M, no STOP. Data engineer overdue (last 00:56): push.
+
+## 2026-12-23 12:55 UTC manager pass
+Run 40 (job 51270776906, pushed 12:31): thin market (598 trades): base -3.43, no_live -0.94, active_only -0.67, nla -0.37, champion -0.00 (2 fills), x_crypto -0.01, x_sprsz05 -0.00, all fav/depth arms 0 fills. Champion forward 21-40 = +0.37. Rotation KEEP x_fav85.
+Optimizer 11:35 promoted skip_live-less champion a 7th time (db6a617, halt-blind). REVERTED to {skip_live, min_spread 0.02} (main 0b15085). Change 050 (markout pause) REJECT, Skeptic CLEAR; 049 Skeptic CLEAR.
+No retirement (x_crypto last 3 -2.48, x_fav80 -2.52, x_depth03 -1.08 kept). No section 8: x_depth03 71 fills (<100). Arms 12/14. main imports OK, rec 11M, no STOP. Data engineer overdue (last 00:56): push. TODO Analyst: halt-aware optimizer validation.

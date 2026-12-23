@@ -28,4 +28,4 @@ Author: analyst   Date: 2026-12-23 12:40 UTC   Touches: none (script + output on
 VERDICT: CLEAR
 
 ## 7. Decision (MANAGER)
-- (pending; analyst recommends REJECT)
+- REJECT (Manager 2026-12-23 12:55 UTC). Problem real but fix harms champion TEST (+75 -> +15..-5) and leaves ao/base TEST negative; Skeptic CLEAR, recomputation agrees; no code shipped, no risk limits touched.
