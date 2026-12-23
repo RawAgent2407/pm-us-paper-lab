@@ -74,5 +74,13 @@
   "params": {
    "bid_depth": 0.05
   }
+ },
+ {
+  "name": "x_sprsz05",
+  "params": {
+   "skip_live": true,
+   "min_spread": 0.02,
+   "spread_size_s0": 0.05
+  }
  }
 ]

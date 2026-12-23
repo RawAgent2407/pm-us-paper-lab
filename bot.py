@@ -22,6 +22,7 @@ CFG = dict(n_markets=400, taker_theta=0.0695, kill_file="KILL")
 BASE = dict(                    # per-arm defaults; arms.json overrides any of these
     order_usd=5.0, max_pos_usd=10.0, max_exposure_usd=25.0, max_daily_loss_usd=5.0,
     min_spread=0.008, min_bid=0.10, max_bid=0.90,
+    spread_size_s0=0.0,        # mm: scale BUY qty by min(1, spread/s0) (0 = off; changes/048)
     bid_depth=0.0, bid_depth_k=0.0,   # mm: post the BUY this far (price / fraction of spread) below best bid (0 = off)
     skip_live=False,            # skip markets whose game/event starts within live_lead_hours (or already started)
     live_lead_hours=2.0,
@@ -90,7 +91,9 @@ def strategy(cfg, s: Snap, pos: dict, expo: float, allowed: bool) -> list:
         return out
     if not (cfg["min_bid"] <= s.bid <= cfg["max_bid"]) or s.ask - s.bid < cfg["min_spread"] or (bp is not None and bp >= ap): return out
     if bp is not None and held * bp < cfg["max_pos_usd"] and expo + cfg["order_usd"] <= cfg["max_exposure_usd"]:
-        out.append(Order(s.slug, "BUY_LONG", bp, max(1, int(cfg["order_usd"] / bp))))
+        q = max(1, int(cfg["order_usd"] / bp))
+        if cfg.get("spread_size_s0", 0): q = max(1, int(q * min(1.0, (s.ask - s.bid) / cfg["spread_size_s0"])))
+        out.append(Order(s.slug, "BUY_LONG", bp, q))
     if held > 0: out.append(Order(s.slug, "SELL_LONG", ap, held))
     return out
 
