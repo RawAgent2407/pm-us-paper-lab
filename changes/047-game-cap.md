@@ -23,7 +23,11 @@ Author: analyst   Date: 2026-12-23 03:30 UTC   Touches: none (would be bot.py ga
 ## 5. Risks and rollback
 - None (no code shipped).
 
-## 6. Independent cross-check (SKEPTIC fills in, not the author)
+## 6. Independent cross-check (SKEPTIC, 2026-12-23 UTC)
+- NEEDED: -19.39 of -20.20 is one game (two correlated markets); one-game outlier, not a systemic problem. Not re-executed (no code; patch unshipped), author output tail reads consistent (ao cap5 TEST -108.9 vs -136.3 penalised; caps 10-15 ~inert; non-monotonic).
+- ENHANCES: no. 10 variants one split, ship rule (TEST>0) failed in every cell, effect non-monotonic = noise-like. Rejection sound.
+- SAFE: nothing shipped. REGIME: single 9-day window (Dec 14-22), CFB/NFL/NBA mix.
+VERDICT: CLEAR (rejection)
 
 ## 7. Decision (MANAGER)
 - 2026-12-23 03:55 UTC MANAGER: REJECT (no code). Problem is one game (-19.39 of -20.20); effect non-monotonic (cap5 helps, 7.5/10/12.5 worse), TEST P&L still negative in every cell, so it fails the ship rule. Skeptic section 6 still empty; rejection needs no code so nothing is blocked. Revisit only with halt-aware active_only evidence.

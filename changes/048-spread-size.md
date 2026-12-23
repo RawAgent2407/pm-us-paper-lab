@@ -33,8 +33,13 @@ Author: analyst pass 49   Date: 2026-12-23   Touches: bot.py (param spread_size_
 ## 5. Risks / rollback
 - Many tiny 1-2 share clips at high prices; fill model gives no queue credit so tiny clips may be over-credited. Forward fills are the real test. Rollback: delete x_sprsz05 from arms.json (param is inert when 0).
 
-## 6. Independent cross-check (SKEPTIC)
-(pending)
+## 6. Independent cross-check (SKEPTIC, 2026-12-23 UTC)
+- NEEDED (weak): fee drag is real but the gain is tiny: champion over 38 files is +31.8 (+0.8/file); s05 adds +12.0 (no pen) / +17.6 (+1 tick) over 38 files, i.e. ~+0.3-0.5 per file. Small-edge refinement, not a problem fix.
+- ENHANCES (reproduced): re-ran 048-spread-size.py against main f1afa9f with the wrapper removed (native bot.py rule): output IDENTICAL to author (s05 TRAIN +20.04/TEST +23.73, dTEST +7.30 [+2.8,+12.5], pen TRAIN +10.90/TEST +13.83, d +10.61 [+5.6,+16.5]). The bot.py rule == the script's monkeypatch (WARNING: author script run against main double-scales; its output is only valid vs pre-change bot.py, so the script must not be re-run unmodified on main). Extra checks I ran: leave-one-file-out d s05 stays +9.7..+12.5 (no pen) / +15.1..+17.7 (pen); positive files 19/38 (6 negative) no-pen, 25/38 (1 neg) pen; top-3 files = 47%/36% of the gain; odd/even files split: +2.1 / +9.9 (no pen), +5.3 / +12.3 (pen): sign holds but the odd half is thin. Multiple testing: 3 variants on one split, s0 choice partly justified by worst run; s03/s05/s08 all positive, so not a lone pick. All variants share one direction (smaller clips = less fee); mechanism is plausible, not curve-fit. Fee is linear in qty (no rounding), so 1-2 share clips are not mis-costed by fee; queue/fill credit for tiny clips and the 5 s fill delay are NOT modelled (author admits queue; I did not test delay either).
+- SAFE: bot.py diff is 5 lines (BASE param + qty scaling in strategy); BUY qty <= old qty so order USD never exceeds old; risk limits/accounting untouched. Replayed old (43d3365) vs new bot.py on all 38 rec files for the 11 existing arms: [pnl,fills,fees] identical per file (0 files differ). x_sprsz05 differs only by the intended param. P&L accounting code (Paper/settle) not in diff, so my 2-market hand-derivation was not repeated (accounting unchanged).
+- REGIME: 38 files = one 9-day window (Dec 14-22), football/basketball heavy, fixed 4 halves; no day-level leave-out beyond the file-level one above. Gains diffuse (many small positives), which is reassuring.
+- Fix for promotion (not forward test): >=100 forward x_sprsz05 fills with P&L above champion same runs, and a 5 s-delay replay.
+VERDICT: CLEAR (forward-test arm only; promotion objection stands until the fix above)
 
 ## 7. Decision (MANAGER)
 (pending: APPROVE forward only)
