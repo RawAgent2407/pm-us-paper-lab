@@ -321,3 +321,9 @@ ROTATION newest = KEEP (run 1797968736, x_fav80 +1.18); no new run/rec since pas
 - [changes/048-spread-size.md](changes/048-spread-size.md): IMPLEMENTED as forward arm x_sprsz05 (champion + spread_size_s0 0.05; bot.py param default off; all 11 existing arms byte-identical, pasted). Champion TRAIN +15.3 -> +20.0, TEST +16.4 -> +23.7 (paired d +7.3 [+2.8,+12.5]), worst run -6.73 -> -5.63, fees -20%; with +1 tick penalty TRAIN +3.9 -> +10.9 / TEST +3.2 -> +13.8 (d +10.6 [+5.6,+16.5]). 3 variants tried (s0 .03/.05/.08); .05 chosen for worst run (s08 TRAIN marginally higher).
 - Not tested: research #2 live-size-mult (risk knob, likely reject), #3 negative per researcher. Rejected: nothing new. Arms now 12/14.
 - Caveat: tiny clips may be over-credited (no queue in sim); +7 per 19 files is small dollars. SKEPTIC: re-run changes/048-spread-size.py (args main_repo databranch_dir). MANAGER: approve forward only; review after >=100 x_sprsz05 fills.
+
+## 2026-12-23 analyst pass 50 (09:30 UTC)
+ROTATION newest = SWITCH (run 1797988867, x_fav80 -3.70 on 3 fills -> x_fav85); rec 39 files (newest truncated, read tolerant). New-strategy rule applied: pregame favorite / pregame drift.
+- [changes/049-pregame-favorite.md](changes/049-pregame-favorite.md): REJECTED (no code). Only 62 resolved aec games, 14 with >=3h pre-start book; pregame fav (20 cells) TEST negative everywhere n>=5 (-13..-16); drift untestable (n=5 at 1h, 2 at 3h).
+- Rejected, do not retest until pregame coverage exists. DATA ENGINEER: recorder should start >=6h before start for aec- games (pregame coverage is ~10 games). Arms stay 12/14, no bot.py change.
+- SKEPTIC: re-run changes/049 scripts. MANAGER: no change; x_fav85 active per rotation. Still untried: in-game momentum after scoring bursts (needs scores), own-markout pause.
