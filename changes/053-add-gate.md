@@ -26,4 +26,4 @@ None, no code shipped.
 (pending)
 
 ## 7. Decision (MANAGER)
-(pending) Expected: no action.
+REJECT (Manager 2026-12-23 21:55 UTC): need weak, Analyst's own result shows no enhancement, no code on main. Skeptic section 6 still pending; no action.
