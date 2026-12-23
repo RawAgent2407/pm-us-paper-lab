@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:45:14Z",
+ "updated": "2026-12-23T01:20:46Z",
  "paper_only": true,
  "runs": [
   {
@@ -8193,6 +8193,269 @@
      ],
      "params": {
       "bid_depth": 0.03
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1797968736,
+   "tag": "ci-51152796543",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 10866,
+   "arms": {
+    "base": {
+     "pnl": -8.636,
+     "fees": 6.431,
+     "fills": 125,
+     "volume": 218.99,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 140,
+     "top_markets": [
+      [
+       "opdc-zelenskyy-presuk-2027-06-30",
+       -1.268
+      ],
+      [
+       "enwc-uspres-nom-rep-2028-rondes",
+       -0.992
+      ],
+      [
+       "tec-nfl-coty-2027-02-11-w-johhar",
+       -0.73
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -4.1738,
+     "fees": 2.8137,
+     "fills": 40,
+     "volume": 84.97,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 45,
+     "top_markets": [
+      [
+       "opdc-zelenskyy-presuk-2027-06-30",
+       -1.268
+      ],
+      [
+       "tec-nfl-coty-2027-02-11-w-johhar",
+       -0.73
+      ],
+      [
+       "opdc-trump-resig-2027-12-31",
+       -0.321
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": -20.2018,
+     "fees": 0.6429,
+     "fills": 71,
+     "volume": 198.04,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 11,
+     "top_markets": [
+      [
+       "aec-cfb-del-miaoh-2026-12-22",
+       -9.789
+      ],
+      [
+       "asc-cfb-del-miaoh-2026-12-22-neg-3pt5",
+       -9.603
+      ],
+      [
+       "opdc-zelenskyy-presuk-2027-06-30",
+       -0.76
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": -1.2393,
+     "fees": 0.9824,
+     "fills": 20,
+     "volume": 41.9,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 13,
+     "top_markets": [
+      [
+       "opdc-zelenskyy-presuk-2027-06-30",
+       -0.76
+      ],
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       -0.288
+      ],
+      [
+       "tec-nfl-oroy-2027-02-11-w-fermen",
+       -0.122
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": -1.3117,
+     "fees": 0.6932,
+     "fills": 45,
+     "volume": 108.79,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 33,
+     "top_markets": [
+      [
+       "aimc-anthropic-claude-6-2027-03-31",
+       -0.825
+      ],
+      [
+       "tec-nba-roy-2027-06-18-w-daracu",
+       -0.304
+      ],
+      [
+       "aec-cfb-del-miaoh-2026-12-22",
+       0.137
+      ]
+     ],
+     "params": {
+      "min_spread": 0.02
+     }
+    },
+    "x_crypto": {
+     "pnl": -2.1282,
+     "fees": 0.0,
+     "fills": 16,
+     "volume": 27.44,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [
+      [
+       "cpc-btc-hitprice-low-yr-12-31-2026-40k",
+       -2.128
+      ]
+     ],
+     "params": {
+      "only_cats": [
+       "crypto"
+      ]
+     }
+    },
+    "x_fav80": {
+     "pnl": 1.1805,
+     "fees": 0.0,
+     "fills": 1,
+     "volume": 5.0,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [
+      [
+       "aec-cfb-del-miaoh-2026-12-22#NO",
+       1.181
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav"
+     }
+    },
+    "x_fav85": {
+     "pnl": 0.7334,
+     "fees": 0.0,
+     "fills": 1,
+     "volume": 5.0,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [
+      [
+       "aec-cfb-del-miaoh-2026-12-22#NO",
+       0.733
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.85
+     }
+    },
+    "x_fav90": {
+     "pnl": 0.4918,
+     "fees": 0.0,
+     "fills": 1,
+     "volume": 5.0,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [
+      [
+       "aec-cfb-del-miaoh-2026-12-22#NO",
+       0.492
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.9
+     }
+    },
+    "x_fav_dip": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "dip_pk": 0.85
+     }
+    },
+    "x_depth03": {
+     "pnl": 0.7016,
+     "fees": 0.0,
+     "fills": 15,
+     "volume": 39.26,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 146,
+     "top_markets": [
+      [
+       "aec-cfb-del-miaoh-2026-12-22",
+       0.702
+      ]
+     ],
+     "params": {
+      "bid_depth": 0.03
+     }
+    },
+    "x_depth05": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 146,
+     "top_markets": [],
+     "params": {
+      "bid_depth": 0.05
      }
     }
    }
