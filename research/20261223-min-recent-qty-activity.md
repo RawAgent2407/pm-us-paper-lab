@@ -1,0 +1,4 @@
+# Share-volume activity gate (min_recent_qty) -- NEGATIVE result, do not test on champion
+Priority 4 (falsification). Idea: replace trade-COUNT activity gate (min_recent_trades) by share volume in window, to drop odd-lot-fragile activity (min-print-qty found active_only loses 30-85% of TEST at odd-lot filters).
+Prototype (20261222-scripts/pass24_proto.py): champion qty>=50 in 30 min: TRAIN 0.0 TEST +12.3 (qc1), 200: -10.6/+0.9, 500: -10.1/+4.1; qc .25 worse (-2.7/+3.6 ... -9/-3.7). Fills cut 667->349..156, P&L falls: champion's edge lives in thin markets. active_only: no usable signal (fills barely change; TEST -9..+21 flip-flopping).
+Spec if anyone insists: param min_recent_qty {50,200,500}, window_min 30; BUY skipped if sum of print qty in window < threshold. Expected: REJECT. Value: confirms the winners are thin-market, odd-lot-dependent -> reinforces queue_credit/min_print_qty validity warnings, not a new alpha.
