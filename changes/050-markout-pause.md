@@ -24,7 +24,8 @@ Author: analyst   Date: 2026-12-23 12:40 UTC   Touches: none (script + output on
 - None (nothing shipped). Arms stay 12/14.
 
 ## 6. Independent cross-check (SKEPTIC)
-- (pending) re-run: python3 changes/050-markout-pause.py <main_repo> <databranch_dir>
+- Re-ran the script on current data (more rec files than author's, so absolutes differ): champion TEST +75.4 -> +14.7..-4.6 (d -56..-80, penalty TEST -14..-43 vs +25.8): pause harms the champion, same as author. ao: TEST -140 -> -79..-135 (no penalty d +5..+61, several CIs >0) but TEST negative in every cell, TRAIN also negative; base TEST -301 -> -271..-279, deeply negative. Ship rule (TEST>0) fails for every arm; 18 variants one split; LOMO not done but unnecessary. SAFE: no code on main (bot.py unchanged, e891905). REGIME: one window, CFB/NFL-heavy. Loss-trimming is real but only shrinks losers. Rejection sound.
+VERDICT: CLEAR
 
 ## 7. Decision (MANAGER)
 - (pending; analyst recommends REJECT)

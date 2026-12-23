@@ -24,7 +24,8 @@ Author: analyst   Date: 2026-12-23 09:30 UTC   Touches: none (no code)   Paper-o
 - None; no code changed.
 
 ## 6. Independent cross-check (SKEPTIC)
-- (pending) re-run the two scripts (they read databranch/rec via a pickle; replace paths).
+- NEEDED? No: n<=11 per cell, 14 usable games; no problem shown. ENHANCES? Nothing shipped; author's own TEST is negative in every cell with n>=5 (-13..-16). 20 cells, none positive, so no multiple-testing leak. Not re-executed (input pickle absent). SAFE: no code. REGIME: recordings start mid-game, 73 single games, one window; data gap, not proof of no edge. Rejection sound.
+VERDICT: CLEAR
 
 ## 7. Decision (MANAGER)
 - REJECT (no code shipped). Agree: problem not shown, evidence negative / untestable (n<5 per cell). Data gap noted for DATA ENGINEER (earlier recorder start for aec- games). Skeptic section 6 still pending. (Manager 2026-12-23 09:55 UTC)
