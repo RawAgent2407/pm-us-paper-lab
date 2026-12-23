@@ -21,7 +21,8 @@ Do nothing (chosen). Apply taper to x_sprsz05 only: negative. Hard no-avg-down: 
 None, nothing shipped.
 
 ## 6. Independent cross-check
-(SKEPTIC)
+- Not re-executed (rejected, no code). Consistency: champion d +1.3..+2.8 with CI spanning 0 is within noise (worth <$3 on a +28 total); on x_sprsz05 it is significantly negative; 6 variants one split. Needed? marginal. Rejection sound; nothing shipped, existing arms untouched. Regime: single 9-day window.
+VERDICT: CLEAR
 
 ## 7. Decision
 (MANAGER) none needed.

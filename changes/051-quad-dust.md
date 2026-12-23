@@ -33,7 +33,13 @@ Author: analyst pass 52   Date: 2026-12-23   Touches: bot.py (params spread_size
 - Over-credited dust fills (no queue); forward P&L may be ~0 or negative. Detect: x_ao_sz2 forward vs active_only over >=100 fills; if forward <= active_only or negative with the same fills, REVERT by removing the arm from arms.json (bot.py params stay default-off).
 
 ## 6. Independent cross-check (SKEPTIC)
-- (pending) re-run changes/051-quad-dust.py (args: main_repo databranch_dir).
+- Re-ran changes/051-quad-dust.py on main 4ba9665 with 41 rec files (author had 40; split 20/21 so TEST gained one file). TRAIN IDENTICAL to author in every cell. TEST differs only by the added file: ao ctl -42.99 -> -48.85, p2s05 +124.44 -> +122.64 (d +171.5 [+62,+294]), p2s08 +95.6, p3s05 +93.2; +1 tick: ao ctl -149.7, p2s05 -18.4 (d +131 [+91,+175]), p2s08 -0.3, p3s05 +1.6. Author numbers reproduce.
+- NEEDED: yes. active_only TEST -49 (-150 penalised), worst -20.2; base fees 102 of -192.
+- ENHANCES (native arm, bot.py x_ao_sz2 vs active_only, 41 files, no halting): total ao -7.4 -> sz2 +166.7; d>0 in 32/41 files; leave-one-file-out d +114..+197; odd/even files d +76/+98; only 20/41 files positive for sz2, worst -13.5; top-3 files = +136.5 of +166.7 (82%). Multiple testing: 5-6 variants on one split, spec fixed a priori, all positive d; but p2s04 TRAIN +9 / pen -48 shows rounding-boundary fragility. Fills 12,964 tiny clips (8,740 TEST vs 4,972): no queue model, 5 s fill delay NOT tested, absolute TEST under +1 tick is about 0 or negative (p2s05 -18.4). Replay P&L is likely over-credited on dust clips.
+- SAFE: git diff f1afa9f..4ba9665 bot.py: new params default pow=1/drop=0 and the old branch is taken unchanged, so the 12 existing arms are byte-identical by code path; arm only reduces BUY qty (q<=old q), held*bp<max_pos_usd and exposure checks untouched, no risk limit/accounting change, SELL untouched. Not re-hand-derived two markets this pass (accounting code unchanged since 048 check).
+- REGIME: one ~9-day window, NFL/NBA/CFB dominated; 3 files carry 82% of P&L; one CFB game = -19.4 of active_only's worst run. Mid-December only, no weekday/sport split proven.
+- Standing conditions: forward-only, no promotion until >=100 forward x_ao_sz2 fills beat active_only AND absolute forward P&L >0, plus a 5 s-delay replay.
+VERDICT: CLEAR (forward test only; objection to any promotion)
 
 ## 7. Decision (MANAGER, 2026-12-23 15:55 UTC)
 - HOLD forward-only. Needed: yes (active_only TEST -43, worst -20.2). Enhances: unproven (replay only, no queue model, fragile at s0 0.04, absolute TEST ~0 with +1 tick). Skeptic section 6 empty, so NO promotion and nothing beyond the isolated paper arm. If Skeptic returns OBJECTION or recomputation disagrees, remove x_ao_sz2 from arms.json. Paper-only, no risk limit touched (checked).
