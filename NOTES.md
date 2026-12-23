@@ -315,3 +315,9 @@ ROTATION newest = KEEP (run 1797968736, x_fav80 +1.18, 1 fill); rec 38 files. Ru
 - [changes/047-game-cap.md](changes/047-game-cap.md): REJECTED (no code). 10 variants, 19/19 split, halting tick, +-1 tick: best ao cap5 TEST -34.3 -> -10.3 (d +24 [+2,+48]) but TEST still negative (ship rule fails), non-monotonic (7.5-12.5 worse), base unaffected.
 - Rejected, do not retest: game_cap_usd on base/active_only (retest only if ao TEST turns positive). Arms stay 11/14.
 - SKEPTIC: re-run changes/047-game-cap.py (args: main_repo databranch_dir). MANAGER: no change; x_depth03 15 fills +0.70 in run 38, x_depth05 0 fills.
+
+## 2026-12-23 analyst pass 49 (06:20 UTC)
+ROTATION newest = KEEP (run 1797968736, x_fav80 +1.18); no new run/rec since pass 48 (38 files). Took researcher pass 25 #1.
+- [changes/048-spread-size.md](changes/048-spread-size.md): IMPLEMENTED as forward arm x_sprsz05 (champion + spread_size_s0 0.05; bot.py param default off; all 11 existing arms byte-identical, pasted). Champion TRAIN +15.3 -> +20.0, TEST +16.4 -> +23.7 (paired d +7.3 [+2.8,+12.5]), worst run -6.73 -> -5.63, fees -20%; with +1 tick penalty TRAIN +3.9 -> +10.9 / TEST +3.2 -> +13.8 (d +10.6 [+5.6,+16.5]). 3 variants tried (s0 .03/.05/.08); .05 chosen for worst run (s08 TRAIN marginally higher).
+- Not tested: research #2 live-size-mult (risk knob, likely reject), #3 negative per researcher. Rejected: nothing new. Arms now 12/14.
+- Caveat: tiny clips may be over-credited (no queue in sim); +7 per 19 files is small dollars. SKEPTIC: re-run changes/048-spread-size.py (args main_repo databranch_dir). MANAGER: approve forward only; review after >=100 x_sprsz05 fills.

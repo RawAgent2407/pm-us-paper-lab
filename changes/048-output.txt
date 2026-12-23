@@ -1,0 +1,10 @@
+NO PENALTY
+ctl         TRAIN  +15.33 TEST  +16.43 worstrun -6.73 fills 406 fees 8.4 dTEST +0.00 CI90[+0.0,+0.0] ex-best-mkt-diff +0.00
+s03         TRAIN  +17.39 TEST  +22.62 worstrun -6.73 fills 422 fees 8.0 dTEST +6.19 CI90[+1.9,+11.8] ex-best-mkt-diff +3.97
+s05         TRAIN  +20.04 TEST  +23.73 worstrun -5.63 fills 428 fees 6.7 dTEST +7.30 CI90[+2.8,+12.5] ex-best-mkt-diff +5.06
+s08         TRAIN  +20.48 TEST  +22.68 worstrun -7.57 fills 422 fees 5.3 dTEST +6.25 CI90[+0.3,+12.8] ex-best-mkt-diff +3.87
+PENALTY
+ctl         TRAIN   +3.91 TEST   +3.22 worstrun -7.79 fills 400 fees 8.8 dTEST +0.00 CI90[+0.0,+0.0] ex-best-mkt-diff +0.00
+s03         TRAIN   +6.69 TEST   +9.95 worstrun -7.79 fills 410 fees 8.4 dTEST +6.73 CI90[+2.2,+11.9] ex-best-mkt-diff +4.67
+s05         TRAIN  +10.90 TEST  +13.83 worstrun -6.77 fills 428 fees 6.7 dTEST +10.61 CI90[+5.6,+16.5] ex-best-mkt-diff +8.51
+s08         TRAIN  +13.26 TEST  +14.55 worstrun -8.80 fills 422 fees 5.3 dTEST +11.33 CI90[+4.9,+18.1] ex-best-mkt-diff +9.04
