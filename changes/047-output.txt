@@ -1,0 +1,27 @@
+files 38 train 19
+NO PENALTY
+ao         TRAIN  +41.55 TEST  -34.33 worst -20.20 fills 5033 dTEST +0.00 CI90[+0.0,+0.0] exbest +0.00
+ao_c5      TRAIN  +57.44 TEST  -10.28 worst -16.71 fills 5526 dTEST +24.05 CI90[+2.1,+48.2] exbest +9.89
+ao_c7.5    TRAIN  +39.86 TEST  -39.29 worst -22.23 fills 4733 dTEST -4.97 CI90[-30.7,+18.7] exbest -9.63
+ao_c10     TRAIN  +51.98 TEST  -41.17 worst -20.18 fills 5046 dTEST -6.84 CI90[-18.3,+1.6] exbest -10.62
+ao_c12.5   TRAIN  +36.82 TEST  -41.89 worst -22.83 fills 5052 dTEST -7.56 CI90[-15.8,+0.0] exbest -11.49
+ao_c15     TRAIN  +41.69 TEST  -34.06 worst -20.20 fills 5029 dTEST +0.26 CI90[+0.0,+0.8] exbest -0.00
+base       TRAIN -100.32 TEST -171.46 worst -30.48 fills 3243 dTEST +0.00 CI90[+0.0,+0.0] exbest +0.00
+base_c5    TRAIN -103.16 TEST -167.72 worst -26.12 fills 3152 dTEST +3.75 CI90[-3.5,+12.6] exbest -1.12
+base_c7.5  TRAIN -104.72 TEST -171.99 worst -31.78 fills 3182 dTEST -0.53 CI90[-3.1,+1.8] exbest -1.41
+base_c10   TRAIN -100.36 TEST -171.46 worst -30.48 fills 3243 dTEST +0.00 CI90[+0.0,+0.0] exbest +0.00
+base_c12.5 TRAIN -100.32 TEST -171.46 worst -30.48 fills 3243 dTEST +0.00 CI90[+0.0,+0.0] exbest +0.00
+base_c15   TRAIN -100.32 TEST -171.46 worst -30.48 fills 3243 dTEST +0.00 CI90[+0.0,+0.0] exbest +0.00
+PENALTY
+ao         TRAIN -122.35 TEST -136.28 worst -22.85 fills 1740 dTEST +0.00 CI90[+0.0,+0.0] exbest +0.00
+ao_c5      TRAIN  -97.36 TEST -108.92 worst -14.66 fills 1781 dTEST +27.36 CI90[+7.9,+51.0] exbest +18.61
+ao_c7.5    TRAIN  -90.35 TEST -109.78 worst -25.69 fills 1731 dTEST +26.50 CI90[+2.0,+54.3] exbest +20.61
+ao_c10     TRAIN -118.03 TEST -135.00 worst -22.72 fills 1774 dTEST +1.28 CI90[-2.3,+5.9] exbest -3.23
+ao_c12.5   TRAIN -117.54 TEST -136.02 worst -22.72 fills 1752 dTEST +0.26 CI90[-1.2,+1.9] exbest -4.25
+ao_c15     TRAIN -122.35 TEST -136.28 worst -22.85 fills 1740 dTEST +0.00 CI90[+0.0,+0.0] exbest +0.00
+base       TRAIN -249.51 TEST -288.09 worst -27.72 fills 2684 dTEST +0.00 CI90[+0.0,+0.0] exbest +0.00
+base_c5    TRAIN -255.20 TEST -280.92 worst -27.66 fills 2642 dTEST +7.16 CI90[-2.0,+19.1] exbest +2.27
+base_c7.5  TRAIN -265.71 TEST -285.65 worst -27.66 fills 2672 dTEST +2.44 CI90[-8.0,+13.4] exbest -2.46
+base_c10   TRAIN -261.90 TEST -288.09 worst -27.72 fills 2684 dTEST +0.00 CI90[+0.0,+0.0] exbest +0.00
+base_c12.5 TRAIN -249.51 TEST -288.09 worst -27.72 fills 2684 dTEST +0.00 CI90[+0.0,+0.0] exbest +0.00
+base_c15   TRAIN -249.51 TEST -288.09 worst -27.72 fills 2684 dTEST +0.00 CI90[+0.0,+0.0] exbest +0.00

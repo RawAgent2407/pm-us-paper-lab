@@ -309,3 +309,9 @@ ROTATION newest = KEEP (run 1797948602, x_fav80, 0 fills); no new run/rec since 
 - [changes/046-band-spread.md](changes/046-band-spread.md): REJECTED (no code). 5 band variants x 37 files, 18/19 split, halting tick, +-1 tick penalty. TEST d vs champion -4.0..+1.6 (all CIs span 0), worst run -6.7 -> -7.8..-10.6 (worse in all). Researcher's +24.9 TEST not reproduced (mine: ctl +17.5 / best +19.1).
 - Rejected, do not retest: band min_spread (ms_mid/ms_ext) on champion. Not tested: sell-flow pause (#2, champion only, +2..+4 no CI, same noise level), fav_th_sport (power-limited), qty gate (researcher negative).
 - SKEPTIC: re-run changes/046-band-spread.py. MANAGER: no change; arms stay 12/14. Data is still the bottleneck (no new run since 19:45 UTC 12-22; rotation shows 2 no-trade runs).
+
+## 2026-12-23 analyst pass 48 (03:30 UTC)
+ROTATION newest = KEEP (run 1797968736, x_fav80 +1.18, 1 fill); rec 38 files. Run 38: active_only -20.20 (halted), of which -19.39 is one game (Miami OH CFB ML + spread, correlated). Tested the untried per-game exposure cap.
+- [changes/047-game-cap.md](changes/047-game-cap.md): REJECTED (no code). 10 variants, 19/19 split, halting tick, +-1 tick: best ao cap5 TEST -34.3 -> -10.3 (d +24 [+2,+48]) but TEST still negative (ship rule fails), non-monotonic (7.5-12.5 worse), base unaffected.
+- Rejected, do not retest: game_cap_usd on base/active_only (retest only if ao TEST turns positive). Arms stay 11/14.
+- SKEPTIC: re-run changes/047-game-cap.py (args: main_repo databranch_dir). MANAGER: no change; x_depth03 15 fills +0.70 in run 38, x_depth05 0 fills.
