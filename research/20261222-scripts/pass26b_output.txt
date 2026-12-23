@@ -1,0 +1,16 @@
+champ_nl    qc 1.0 ('none',)            TRAIN   +15.3 TEST   +13.7 thirds +15.5/+14.1/-0.6 worst -10.1 fills 689 fees 16.8
+champ_nl    qc 1.0 ('capsp', 0.03)      TRAIN   +15.3 TEST   +13.8 thirds +15.5/+14.1/-0.5 worst -10.1 fills 687 fees 16.8
+champ_nl    qc 1.0 ('capsp', 0.05)      TRAIN   +18.7 TEST   +20.7 thirds +16.9/+16.2/+6.4 worst -10.1 fills 721 fees 16.3
+champ_nl    qc 1.0 ('feesz', 2.0)       TRAIN   +16.5 TEST   +19.9 thirds +16.8/+15.9/+3.7 worst -10.1 fills 755 fees 15.7
+champ_nl    qc 1.0 ('feesz', 3.0)       TRAIN   +18.0 TEST   +19.9 thirds +18.1/+15.9/+3.9 worst -10.1 fills 765 fees 14.2
+champ_nl    qc 1.0 ('feesz', 4.5)       TRAIN   +19.0 TEST   +20.3 thirds +18.9/+16.1/+4.3 worst -10.1 fills 774 fees 11.7
+champ_nl    qc 1.0 ('spreadsz2', 0.05)  TRAIN   +20.7 TEST   +18.6 thirds +19.7/+17.2/+2.3 worst -10.1 fills 755 fees 9.9
+champ_nl    qc 1.0 ('capsp_sz', 0.05)   TRAIN   +18.6 TEST   +22.3 thirds +18.5/+16.2/+6.3 worst -10.1 fills 749 fees 12.5
+champ_nl    qc 0.25 ('none',)            TRAIN    +8.3 TEST    +2.9 thirds +7.6/+7.9/-4.3 worst -8.2 fills 786 fees 15.3
+champ_nl    qc 0.25 ('capsp', 0.03)      TRAIN    +8.3 TEST    +2.8 thirds +7.6/+7.9/-4.4 worst -8.2 fills 781 fees 15.3
+champ_nl    qc 0.25 ('capsp', 0.05)      TRAIN    +8.5 TEST    +5.8 thirds +8.1/+7.7/-1.5 worst -8.2 fills 817 fees 14.9
+champ_nl    qc 0.25 ('feesz', 2.0)       TRAIN    +9.7 TEST    +5.0 thirds +8.8/+8.1/-2.3 worst -8.2 fills 826 fees 14.5
+champ_nl    qc 0.25 ('feesz', 3.0)       TRAIN   +10.5 TEST    +6.2 thirds +9.5/+8.2/-1.1 worst -8.2 fills 841 fees 13.0
+champ_nl    qc 0.25 ('feesz', 4.5)       TRAIN   +11.4 TEST    +7.8 thirds +10.1/+8.7/+0.4 worst -8.2 fills 862 fees 11.1
+champ_nl    qc 0.25 ('spreadsz2', 0.05)  TRAIN   +14.1 TEST    +8.8 thirds +11.0/+10.5/+1.4 worst -8.2 fills 867 fees 9.4
+champ_nl    qc 0.25 ('capsp_sz', 0.05)   TRAIN   +10.7 TEST    +8.3 thirds +10.1/+7.9/+1.0 worst -8.2 fills 840 fees 11.5
