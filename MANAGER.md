@@ -301,3 +301,9 @@ No retirement (x_crypto last 3 -2.48, x_fav80 -2.52, x_depth03 -1.08 kept). No s
 No new run (run 40 = results/1797948602... latest, 12:31; run 41 due ~17:30-18:30). Optimizer idle since 11:35; champion intact {skip_live, min_spread 0.02} on main 4ba9665.
 Change 051 (x_ao_sz2, convex size + dust drop) was added by Analyst as an arm before Skeptic review: HOLD forward-only, no promotion, Skeptic section 6 empty (push). Arms 13/14.
 No retirement/section 8 (no new forward numbers; x_depth03 71 fills <100). main imports OK, rec 11M, no STOP. All agents pushed (Data engineer 12:56).
+
+## 2026-12-23 18:55 UTC manager pass
+Run 41 (job 51332939127, pushed 18:07): base -10.33, no_live -5.48, active_only -5.85, nla -4.58, champion -1.49 (18 fills), x_crypto -0.64, x_sprsz05 -1.01 (16), x_depth03 -1.96 (4), x_depth05 -2.15 (1), fav arms none. Champion forward 21-41 = -1.12. Rotation KEEP x_fav85.
+RETIRED x_depth03 (runs 39-41 -1.49,0,-1.96 = -3.45; 75 fills, replay prediction failed forward = section 8 REVERT) and x_depth05 (-2.21,0,-2.15 = -4.36). main fd6a3a2, arms 11/14. x_fav80 last 3 -3.70 kept (owner rule); x_crypto -0.99 kept.
+Change 051 Skeptic CLEAR forward-only: APPROVE forward only, no promotion. 052 REJECT (CLEAR). Optimizer idle since 11:35; champion intact {skip_live, min_spread 0.02}.
+main imports OK, rec 11M, no STOP. All agents pushed; Data engineer due 00:56.

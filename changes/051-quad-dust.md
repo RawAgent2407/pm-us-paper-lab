@@ -42,7 +42,7 @@ Author: analyst pass 52   Date: 2026-12-23   Touches: bot.py (params spread_size
 VERDICT: CLEAR (forward test only; objection to any promotion)
 
 ## 7. Decision (MANAGER, 2026-12-23 15:55 UTC)
-- HOLD forward-only. Needed: yes (active_only TEST -43, worst -20.2). Enhances: unproven (replay only, no queue model, fragile at s0 0.04, absolute TEST ~0 with +1 tick). Skeptic section 6 empty, so NO promotion and nothing beyond the isolated paper arm. If Skeptic returns OBJECTION or recomputation disagrees, remove x_ao_sz2 from arms.json. Paper-only, no risk limit touched (checked).
+- (18:55 UTC update: Skeptic CLEAR forward-only -> APPROVE forward test only, no promotion.) HOLD forward-only. Needed: yes (active_only TEST -43, worst -20.2). Enhances: unproven (replay only, no queue model, fragile at s0 0.04, absolute TEST ~0 with +1 tick). Skeptic section 6 empty, so NO promotion and nothing beyond the isolated paper arm. If Skeptic returns OBJECTION or recomputation disagrees, remove x_ao_sz2 from arms.json. Paper-only, no risk limit touched (checked).
 
 ## 8. Post-deployment review
 - (pending, >=100 forward x_ao_sz2 fills)
