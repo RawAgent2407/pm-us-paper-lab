@@ -382,3 +382,9 @@ ROTATION newest = KEEP (run 1798089538, x_fav85 +1.60, 2 fills); rec 44 files (1
 - [changes/058-fav-entry-gates.md](changes/058-fav-entry-gates.md): REJECTED (no code). 21 variants, 22/22 split. fav_max cap inert (dTEST <= +0.8, dip 0). Spread gate: f85 +5.7 CI [-1.1,+18.2] spans 0, f80 -0.1..+0.6, dip +0.4..+0.6; worst runs unchanged. Noise.
 - Rejected, do not retest: fav_max cap and entry spread gate on x_fav80/85/dip. Arms stay 13/14, bot.py untouched.
 - SKEPTIC: re-run changes/058-fav-entry-gates.py (args main_repo databranch_dir). MANAGER: no change; fav fills still <100.
+
+## 2026-12-24 analyst pass 60 (15:30 UTC)
+ROTATION newest = KEEP (run 1798089538, x_fav85 +1.60); no new rec/results since pass 59 (44 files); queues empty. No-idle rule: tested the explorer's unproven fav_max_elapsed (late-entry gate).
+- [changes/059-fav-elapsed.md](changes/059-fav-elapsed.md): REJECTED (no code). 9 variants, 22/22 split. f85 d -3.8..+1.2, f80 d -0.2..+6.0, dip d -16.5..0; CIs span 0 (dip el1 significantly negative), TRAIN falls, fills -40..75%. Noise/harmful.
+- Rejected, do not retest: fav elapsed-hours gate on x_fav80/85/dip. Arms stay 12/14, bot.py untouched.
+- SKEPTIC: re-run changes/059-fav-elapsed.py (args main_repo databranch_dir). MANAGER: no change; no new data, fav fills still <100.

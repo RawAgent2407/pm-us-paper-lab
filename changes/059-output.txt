@@ -1,0 +1,13 @@
+files 44 train 22 test 22
+f85_ctl   TRAIN  +21.85 TEST   +5.12 worstTEST  -7.02 fillsTEST 43 dTEST   +0.00 CI90[+0.0,+0.0]
+f85_el1   TRAIN   +5.52 TEST   +1.34 worstTEST  -3.41 fillsTEST 11 dTEST   -3.78 CI90[-14.8,+7.1]
+f85_el2   TRAIN  +13.18 TEST   +6.29 worstTEST  -7.85 fillsTEST 26 dTEST   +1.17 CI90[-8.2,+12.6]
+f85_el3   TRAIN  +22.24 TEST   +4.17 worstTEST  -7.02 fillsTEST 41 dTEST   -0.95 CI90[-2.4,+0.0]
+f80_ctl   TRAIN  +30.92 TEST   -4.14 worstTEST  -6.56 fillsTEST 45 dTEST   +0.00 CI90[+0.0,+0.0]
+f80_el1   TRAIN   +7.61 TEST   -0.78 worstTEST  -3.89 fillsTEST 14 dTEST   +3.37 CI90[-8.3,+15.3]
+f80_el2   TRAIN  +21.04 TEST   +1.87 worstTEST  -7.81 fillsTEST 31 dTEST   +6.02 CI90[-4.8,+18.2]
+f80_el3   TRAIN  +29.78 TEST   -4.36 worstTEST  -6.56 fillsTEST 44 dTEST   -0.22 CI90[-0.7,+0.0]
+dip_ctl   TRAIN  +23.58 TEST  +16.78 worstTEST  -2.33 fillsTEST 34 dTEST   +0.00 CI90[+0.0,+0.0]
+dip_el1   TRAIN   +5.08 TEST   +0.32 worstTEST  -3.36 fillsTEST 9 dTEST  -16.46 CI90[-29.3,-4.4]
+dip_el2   TRAIN  +10.29 TEST   +9.33 worstTEST  -3.36 fillsTEST 19 dTEST   -7.45 CI90[-17.3,+2.9]
+dip_el3   TRAIN  +22.72 TEST  +16.78 worstTEST  -2.33 fillsTEST 34 dTEST   +0.00 CI90[+0.0,+0.0]
