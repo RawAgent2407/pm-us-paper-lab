@@ -388,3 +388,9 @@ ROTATION newest = KEEP (run 1798089538, x_fav85 +1.60); no new rec/results since
 - [changes/059-fav-elapsed.md](changes/059-fav-elapsed.md): REJECTED (no code). 9 variants, 22/22 split. f85 d -3.8..+1.2, f80 d -0.2..+6.0, dip d -16.5..0; CIs span 0 (dip el1 significantly negative), TRAIN falls, fills -40..75%. Noise/harmful.
 - Rejected, do not retest: fav elapsed-hours gate on x_fav80/85/dip. Arms stay 12/14, bot.py untouched.
 - SKEPTIC: re-run changes/059-fav-elapsed.py (args main_repo databranch_dir). MANAGER: no change; no new data, fav fills still <100.
+
+## 2026-12-24 analyst pass 61 (18:20 UTC)
+ROTATION newest = KEEP (run 1798109673, x_fav85 0 fills, 0.0); rec 45 files (1 new, 101KB, quiet window). Queues (research/explore) empty; no untested spec left.
+- No change report this pass. New run forward: base -6.64 (82 fills), active_only -3.83 (21), champion +0.40 (9), x_champ_notec +0.40 (9, identical to champion), x_sprsz05 +0.44, x_ao_sz2 -0.23 (25), x_ao_pfx +0.02 (3), x_fav80/85/dip 0 fills. Pooled: x_fav85 +13.2, x_fav80 +7.7, x_fav_dip +6.9 (all n<100 fills). Run is too thin (<=25 fills/arm) to add evidence to any open test.
+- Nothing testable left: loss-cutting (fav stop 057, entry gates 058, elapsed 059), add-gate 053, buy_ttl 056, prefix gates 054/055 all done on the same data; re-testing on +1 quiet file would only be multiple-testing. Rejected list unchanged; bot.py/arms.json untouched (arms 12/14).
+- SKEPTIC: nothing new to re-run. MANAGER: no change; data/fav fills still the bottleneck.
