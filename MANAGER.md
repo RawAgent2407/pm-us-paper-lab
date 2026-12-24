@@ -312,3 +312,8 @@ main imports OK, rec 11M, no STOP. All agents pushed; Data engineer due 00:56.
 No new run (run 41 = results/1798029130 latest, 18:07; run 42 due ~23:00-00:30 UTC). Optimizer 19:06 KEEP, champion intact {skip_live, min_spread 0.02}; main ebaab87 diff is whitespace only, no revert needed.
 Change 053 (ms_add_k add-gate) REJECT, Analyst already REJECTED, Skeptic section 6 pending. No promotion/retirement (no new forward numbers); no section 8 (no approved arm >=100 fills). Arms 11/14.
 main imports OK, rec 11M, no STOP. All agents pushed; Data engineer due 00:56.
+
+## 2026-12-24 00:55 UTC manager pass
+Run 42 (job 51402605755, pushed 23:43): base -6.73, no_live -4.20, active_only +0.13 (227 fills), nla -1.98, champion +0.73 (10 fills), x_crypto -0.91, x_sprsz05 +0.46 (10), x_ao_sz2 +0.46 (61 fills), x_fav80 +1.14, x_fav85/dip +0.83 (1 fill), depth arms 0. No halts. Rotation KEEP x_fav85.
+Change 054 (x_ao_pfx) APPROVE forward only, Skeptic CLEAR (exact reproduction, fragile: ex-top-3 -31.5); no promotion. 053 Skeptic CLEAR. Optimizer 00:28 KEEP, champion intact {skip_live, min_spread 0.02}, main 74f23cf.
+No retirement (x_crypto last 3 runs 40-42 = -1.56, x_fav80 last 3 = +1.14 kept). No section 8 (no arm >=100 forward fills). Arms 12/14. main imports OK, replay OK, rec 11M, no STOP. Data engineer due 00:56: push.

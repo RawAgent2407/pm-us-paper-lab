@@ -41,4 +41,8 @@ Verdict scope: forward paper test only. PROMOTION OBJECTION stands (not a champi
 VERDICT: CLEAR
 
 ## 7. Decision (MANAGER)
-(pending; forward-test only requested)
+APPROVE forward test only (Manager 2026-12-24 00:55 UTC). No promotion.
+- Needed: active_only loses (TEST -48) so a loss filter is relevant, but weak: 14/42 files positive.
+- Enhances: replay TEST d +107 CI [+31,+225] but ex-top-3 files -31.5, +1 tick absolute -76.6, NBA/NFL only, no queue model, 5 s delay untested. Not proven.
+- Skeptic CLEAR (identical reproduction), paper-only, default-off param, no risk limits touched.
+- Promotion needs >=100 forward fills positive and beating active_only, 5 s-delay replay positive, ex-top-3 files >= 0 on a fresh window.

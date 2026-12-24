@@ -1,19 +1,19 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-Updated: 2026-12-23 21:55 UTC (03:25 IST Dec 24). The Manager agent rewrites this every ~3h; check the date above.
+Updated: 2026-12-24 00:55 UTC (06:25 IST Dec 24). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
-Newest run 41 (pushed 18:07 UTC Dec 23, stop=time, 1282 trades): base -10.33 LOSS (114 fills) | no_live -5.48 LOSS | active_only -5.85 LOSS | no_live_active -4.58 LOSS | champion -1.49 LOSS (18 fills) | x_crypto -0.64 | x_sprsz05 -1.01 (16 fills) | x_depth03 -1.96 (4 fills) | x_depth05 -2.15 (1 fill) | x_fav80/85/dip NO TRADES. No arm has >=100 validated units; no arm is proven profitable forward.
-Champion forward runs 21-41 = -1.12 (provisional, about zero/negative; runs 38-41 all losses or flat). Rotation: x_fav85 idle (0 fills) -> KEEP. Last big result: run 29 champion +8.92.
+Newest run 42 (pushed 23:43 UTC Dec 23, stop=time, 10728 trades): base -6.73 LOSS (96 fills) | no_live -4.20 LOSS | active_only +0.13 (227 fills, about zero) | no_live_active -1.98 LOSS | champion +0.73 PROFIT (10 fills) | x_crypto -0.91 LOSS | x_sprsz05 +0.46 (10 fills) | x_ao_sz2 +0.46 (61 fills, first forward result) | x_fav80 +1.14, x_fav85/dip +0.83 (1 fill each). No arm has >=100 validated forward units; nothing is proven profitable.
+Champion forward runs 21-42 = about -0.4 (provisional, ~zero). Rotation: x_fav85 +0.83 -> KEEP. Last big result: run 29 champion +8.92.
 
 === IS IT RUNNING? ===
-Paper chain (GitHub Actions): run 41 (job 51332939127, id 1798029130) pushed 18:07 UTC Dec 23 (3.8h old); run 42 due ~23:00-00:30 UTC; only a STOP file stops it (absent).
-Optimizer: 19:06 UTC Dec 23 KEEP (champion {skip_live, min_spread 0.02}; its main commit ebaab87 is whitespace only). Last skip_live-less promotion 11:35 was REVERTED 12:55 (main 0b15085). Skeptic 036 OBJECTION stands. TODO Analyst: halt-aware validation (still not done, so every ~6-12h repeats this).
-main ebaab87: imports OK (21:55 UTC); rec/ 11M (41 files), no pruning needed.
-Claude agents (last push UTC): Skeptic 18:38 (053 review pending) (051 CLEAR forward-only, 052 CLEAR) | Analyst 21:21 (053 add-gate REJECTED) | Researcher 18:14 | Explorer 20:40 | Data engineer 12:56 (6h, due 00:56) | Manager 21:55. No agent idle.
+Paper chain (GitHub Actions): run 42 (job 51402605755, id 1798049263) pushed 23:43 UTC Dec 23 (1.2h old); run 43 due ~05:00-06:30 UTC; only a STOP file stops it (absent). No halted arms, no errors in run 42.
+Optimizer: 00:28 UTC Dec 24 KEEP (champion {skip_live, min_spread 0.02}; main 74f23cf only adds arm x_ao_pfx). Skeptic 036 OBJECTION to dropping skip_live stands; I revert if it does.
+main 74f23cf: imports OK, replay of newest rec file OK (00:55 UTC); rec/ 11M (42 files), no pruning needed.
+Claude agents (last push UTC): Skeptic 00:37 (053/054 CLEAR) | Analyst 00:24 (054 x_ao_pfx) | Researcher 00:15 | Explorer 00:40 | Data engineer 12:56 (12h old, due 00:56: watch) | Manager 00:55. No agent idle.
 Problems needing you: NONE.
 
 === ARMS (same feed) ===
-11 arms on main (cap 14; x_ao_sz2 added 15:24 by change 051, active_only + quad spread size, not yet in a result; x_sprsz05 18 fills, -1.01): base, no_live, active_only, no_live_active, champion (skip_live + min_spread 0.02, provisional) + x_crypto, x_fav80/85 (owner-authored, hold-to-result) + x_fav_dip (Analyst 031) + x_sprsz05 (change 048, champion + spread-scaled BUY size, 2 forward fills, -0.00).
+12 arms on main (cap 14; x_ao_sz2 change 051 run 42 +0.46 on 61 fills; x_ao_pfx added 00:24 Dec 24 by change 054, active_only + allow_prefix aec, not yet in a result): base, no_live, active_only, no_live_active, champion (skip_live + min_spread 0.02, provisional) + x_crypto, x_fav80/85 (owner-authored, hold-to-result) + x_fav_dip (Analyst 031) + x_sprsz05 (change 048, champion + spread-scaled BUY size, 2 forward fills, -0.00).
 RETIRED x_depth03 18:55 UTC Dec 23: runs 39-41 = -1.49,0,-1.96 = -3.45 < -3 (75 fills; replay-positive prediction failed forward). RETIRED x_depth05 18:55 UTC Dec 23: runs 39-41 = -2.21,0,-2.15 = -4.36 (21 fills). x_fav80 last 3 = -3.70 but kept by owner rule (hold-to-result, 1 reversal).
 RETIRED x_fav90 21:55 UTC Dec 22: runs 35-37 = -3.08,0,0 = -3.08 < -3 (one reversal loss).
 RETIRED x_live_ms02 09:55 UTC Dec 22: runs 33-35 = +1.40,-1.82,-9.65 = -10.07. Earlier RETIRED 12:55 UTC (rule: last 3 forward runs sum < -$3): x_no_sports -13.34 (runs 19-21: -6.08,-3.20,-4.05), x_band -7.11 (-1.90,-0.99,-4.22). x_crypto last 3 runs (38-40) -2.48, kept (retires if < -3).
@@ -68,9 +68,10 @@ id | what | needed? | enhances? | Skeptic | decision | forward result
 049 | pregame favorite / drift (no code) | no (data gap: ~14 games with >=3h pregame book) | NO: 20 cells TEST negative where n>=5; drift untestable | CLEAR (rejection, 12:50) | REJECT (no code, Manager 09:55) | n/a
 050 | own-markout buy pause (harness only) | loss tail yes | NO: champion TEST +75 -> +15..-5 (harmed), ao/base TEST negative everywhere | CLEAR | REJECT (Manager 12:55) | n/a
 048 | spread-scaled BUY size, arm x_sprsz05 | weak (~+0.3-0.5/file) | replay TEST d +7.30 CI [+2.8,+12.5], +1 tick +10.61; no queue model | CLEAR (forward only; promotion objection stands) | APPROVE forward test only | run 41: -1.01 on 16 fills (LOSS; <100 units)
-051 | convex spread-scaled BUY size + dust drop, arm x_ao_sz2 (active_only) | yes (active_only TEST -43, worst -20.2) | replay TEST d +167 CI [+62,+291]; fragile (s0 0.04 breaks), no queue model, +1 tick abs ~0 | CLEAR (forward only; promotion objection, 18:38) | APPROVE forward test only, no promotion (Manager 18:55); 5s-delay replay + >=100 fills needed | none yet (arm not in a result)
+051 | convex spread-scaled BUY size + dust drop, arm x_ao_sz2 (active_only) | yes (active_only TEST -43, worst -20.2) | replay TEST d +167 CI [+62,+291]; fragile (s0 0.04 breaks), no queue model, +1 tick abs ~0 | CLEAR (forward only; promotion objection, 18:38) | APPROVE forward test only, no promotion (Manager 18:55); 5s-delay replay + >=100 fills needed | run 42: +0.46 on 61 fills (<100)
 052 | inv_taper soft inventory size taper (no code) | no | NO (Analyst: REJECTED) | CLEAR | REJECT | n/a
-053 | ms_add_k: BUY while holding needs wider spread (harness only) | weak (researcher rank LOW) | NO (Analyst: REJECTED) | pending | REJECT (Manager 21:55) | n/a
+053 | ms_add_k: BUY while holding needs wider spread (harness only) | weak (researcher rank LOW) | NO (Analyst: REJECTED) | CLEAR (00:50) | REJECT (Manager 21:55) | n/a
+054 | x_ao_pfx: active_only + allow_prefix aec, arm x_ao_pfx | weak (ao TEST -48; 14/42 files positive) | replay TEST d +107 CI [+31,+225] but ex-top-3 files -31.5, +1 tick abs -76.6, NBA/NFL only | CLEAR (forward only; promotion objection, 00:50) | APPROVE forward test only, no promotion (Manager 00:55) | none yet (arm not in a result)
 OPT-1135 | optimizer: drop skip_live (7th time) | no | halt-blind; run 35 forward -9.65 halted | OBJECTION (036) | REVERTED by Manager 12:55 Dec 23 | next run
 OPT-0033 | optimizer: drop skip_live (6th time) | no | halt-blind; run 35 forward -9.65 halted | OBJECTION (036) | REVERTED by Manager 00:55 Dec 23 | next run
 OPT-1925 | optimizer: drop skip_live (5th time) | no | halt-blind; run 35 forward -9.65 halted | OBJECTION (036) | REVERTED by Manager 21:55 | run 37 champion +1.47
@@ -90,5 +91,5 @@ Explore: 00:40 Dec 21 independent check: Analyst's fav_dip is NOT an independent
 - x_crypto's apparent gain is abstention, not skill.
 
 === WHEN TO CHECK ===
-Next Manager pass ~00:55 UTC Dec 24 (06:25 IST); run 42 results ~23:00-00:30 UTC (04:30-06:00 IST Dec 24); next optimizer ~17:00-23:00 UTC (I revert if it drops skip_live). First forward x_ao_sz2 result in run 42.
+Next Manager pass ~03:55 UTC Dec 24 (09:25 IST); run 43 results ~05:00-06:30 UTC (10:30-12:00 IST); next optimizer ~06:00-12:00 UTC (I revert if it drops skip_live). First forward x_ao_pfx result in run 43. Data engineer due 00:56 UTC.
 In 4-7 days: does any arm hold up on new data with Skeptic CLEAR? Stop all: add file STOP to the data branch.
