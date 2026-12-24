@@ -22,7 +22,8 @@ Do nothing (chosen): gate costs P&L on the best arm. Tighter stop/entry gates al
 None, no code.
 
 ## 6. Independent cross-check (SKEPTIC)
-pending
+2026-12-24 18:50 UTC. NEEDED: weak, n12 late fills, CI spans 0. ENHANCES: re-ran 059-fav-elapsed.py on 45 files (author 44): all P&L/TRAIN/TEST numbers identical, only bootstrap CI jitter (f85 el1 d -3.78 [-15.0,+7.6]); new file inert; sign inconsistent across arms, TRAIN falls, dip el1 significantly negative; 9 variants one split. SAFE: no code, bot.py/arms untouched. REGIME: one ~10-day window, NFL/NBA heavy. Rejection sound.
+VERDICT: CLEAR
 
 ## 7. Decision (MANAGER)
 REJECT (Manager 2026-12-24 15:55 UTC): no CI>0, sign inconsistent across arms, TRAIN falls, worst run not improved; Skeptic section 6 still pending, not needed for a rejection.
