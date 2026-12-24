@@ -1,0 +1,8 @@
+champion      qc 1.0 {}                                   TRAIN   +17.9 TEST    +7.4 thirds +12.3/+18.7/-5.7 worst -10.1 fills 739 fees 18.5
+champion      qc 1.0 {'_endh': 24}                        TRAIN   +17.9 TEST    +7.3 thirds +12.3/+18.7/-5.8 worst -10.1 fills 737 fees 18.5
+champion      qc 1.0 {'_endh': 72}                        TRAIN   +17.9 TEST    +7.3 thirds +12.3/+18.7/-5.8 worst -10.1 fills 737 fees 18.5
+champion      qc 1.0 {'_endh': 168}                       TRAIN   +17.9 TEST    +7.3 thirds +12.3/+18.7/-5.8 worst -10.1 fills 737 fees 18.5
+champion      qc 1.0 {'_shw': 300, '_shx': 0.02}          TRAIN   +23.5 TEST    +3.8 thirds +18.7/+17.5/-8.9 worst -3.0 fills 755 fees 18.0
+champion      qc 1.0 {'_shw': 300, '_shx': 0.04}          TRAIN   +26.8 TEST    +1.2 thirds +21.2/+12.7/-6.0 worst -9.2 fills 697 fees 19.0
+champion      qc 1.0 {'_shw': 900, '_shx': 0.03}          TRAIN   +20.2 TEST    -3.0 thirds +15.8/+6.8/-5.4 worst -4.1 fills 688 fees 18.2
+champion      qc 1.0 {'_shw': 900, '_shx': 0.06}          TRAIN   +22.4 TEST    -1.5 thirds +16.5/+12.1/-7.7 worst -6.7 fills 695 fees 19.6

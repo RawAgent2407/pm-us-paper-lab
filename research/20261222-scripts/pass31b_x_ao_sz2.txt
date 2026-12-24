@@ -1,0 +1,4 @@
+x_ao_sz2      qc 1.0 {'_shw': 300, '_shx': 0.02, '_shs': 1} TRAIN   +42.1 TEST   +62.3 thirds -1.3/+98.9/+6.8 worst -10.2 fills 9881 fees 8.9
+x_ao_sz2      qc 1.0 {'_shw': 300, '_shx': 0.02, '_shs': -1} TRAIN   +47.6 TEST   +43.3 thirds +23.2/+80.4/-12.7 worst -8.6 fills 8180 fees 8.1
+x_ao_sz2      qc 1.0 {'_shw': 900, '_shx': 0.04, '_shs': 1} TRAIN   +66.0 TEST   +91.9 thirds +12.6/+147.4/-2.0 worst -9.6 fills 10382 fees 9.4
+x_ao_sz2      qc 1.0 {'_shw': 900, '_shx': 0.04, '_shs': -1} TRAIN   +44.5 TEST  +176.7 thirds +25.6/+39.1/+156.6 worst -8.8 fills 9342 fees 8.6

@@ -1,0 +1,5 @@
+# NEGATIVE: pre-resolution buy stop (`end_stop_h`) and symmetric/up mid-shock pause - do not implement
+Pass 31, 2026-12-24. Own replay (44 files, halting 30 s tick, qc 1.0, NO CIs), scripts pass31_proto.py / pass31b_proto.py.
+1. Pre-resolution buy stop: no BUY when event_time (min(gameStart,endDate)) - now < H h, H in {24,72,168}. Champion: identical to base (+17.9/+7.3 vs +17.9/+7.4, worst -10.1) = inert (futures near 12-31 already limited elsewhere). x_ao_sz2 inert (+65.5/+103.1). active_only WORSE (TRAIN +77 -> +54..+61, worst -20.2 -> -26.2). The aimrc 12-31 losers are not cured by a calendar cut.
+2. Symmetric mid-shock pause |dmid| >= X in W: champion mixed (worst -10.1 -> -3..-9 but TEST +7.4 -> +1.2/-3.0), x_ao_sz2 alpha DESTROYED (TRAIN +65 -> +2..+9), active_only worse (TRAIN +77 -> -37..-61). Implies x_ao_sz2 earns from buying after moves.
+3. UP-only pause (after a rise): champion +19.1/+9.3 vs base +17.9/+7.4 at 300/.02 but worst -10.1 unchanged; x_ao_sz2 TRAIN +65 -> +42 at 300/.02 (worse); active_only unchanged TEST -105. Not a lever. Only the DOWN-only variant is worth testing (20261224-down-shock-buy-pause.md).
