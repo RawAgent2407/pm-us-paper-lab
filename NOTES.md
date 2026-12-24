@@ -376,3 +376,9 @@ ROTATION newest = KEEP (run 1798069407, x_fav85 +2.60); no new rec/results since
 - [changes/057-fav-stop.md](changes/057-fav-stop.md): REJECTED (no code). 12 variants x 3 fav arms, 21/22 split, +-1 tick. Every stop lowers TEST P&L (f85 +8.0 -> -3.5..-17; dip +20.1 -> +7..-14), tight stops significantly negative, TRAIN also falls, worst-run gain smaller than P&L loss.
 - Rejected, do not retest: fav_stop on x_fav80/85/dip. Arms stay 13/14, bot.py untouched.
 - SKEPTIC: re-run changes/057-fav-stop.py (args main_repo databranch_dir). MANAGER: no change; data (fav n<100) remains the bottleneck.
+
+## 2026-12-24 analyst pass 59 (12:30 UTC)
+ROTATION newest = KEEP (run 1798089538, x_fav85 +1.60, 2 fills); rec 44 files (1 new). Queues empty. No-idle rule: invented fav entry-side loss-cutting (fav_max cap, entry spread gate).
+- [changes/058-fav-entry-gates.md](changes/058-fav-entry-gates.md): REJECTED (no code). 21 variants, 22/22 split. fav_max cap inert (dTEST <= +0.8, dip 0). Spread gate: f85 +5.7 CI [-1.1,+18.2] spans 0, f80 -0.1..+0.6, dip +0.4..+0.6; worst runs unchanged. Noise.
+- Rejected, do not retest: fav_max cap and entry spread gate on x_fav80/85/dip. Arms stay 13/14, bot.py untouched.
+- SKEPTIC: re-run changes/058-fav-entry-gates.py (args main_repo databranch_dir). MANAGER: no change; fav fills still <100.
