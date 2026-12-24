@@ -322,3 +322,8 @@ No retirement (x_crypto last 3 runs 40-42 = -1.56, x_fav80 last 3 = +1.14 kept).
 No new run (run 42 = results/1798049263, 23:43 UTC, latest; run 43 due ~05:00-06:30). Optimizer idle since 00:28 KEEP; champion intact {skip_live, min_spread 0.02}, main 9973019.
 Change 055 (x_champ_notec, skip futures prefix tec) APPROVE forward only, no promotion: dTEST CI [-15.5,+20.9] spans 0; Skeptic pending. Arms 13/14.
 No retirement/section 8 (no new forward numbers, no approved arm >=100 fills). main imports OK, replay OK, rec 11M, no STOP. All agents pushed.
+
+## 2026-12-24 06:55 UTC manager pass
+Run 43 (job 51466070244, pushed 05:18): base -9.94, no_live -1.21, active_only -12.61 (1172 fills, HALTED), nla -0.40, champion -0.78 (6 fills), x_crypto +1.06, x_sprsz05 -0.61, x_ao_sz2 -0.05 (565 fills), x_fav80 +3.37, x_fav85 +2.60, x_fav_dip +2.88. Rotation KEEP x_fav85. Champion forward 21-43 about -1.2.
+Change 055 Skeptic CLEAR forward only: APPROVE forward only, no promotion. 056 REJECT (Skeptic CLEAR). Section 8 x_ao_sz2 (626 fills, +0.41): avoids active_only's halt/loss, absolute ~0, no promotion, stays forward.
+No retirement (x_crypto 41-43 -0.49, x_sprsz05 -1.16). Optimizer idle since 00:28, champion intact, main 9973019 imports OK, rec 11M, no STOP. Arms 13/14. All agents pushed.
