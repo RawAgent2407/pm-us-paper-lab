@@ -1,15 +1,15 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-Updated: 2026-12-24 12:55 UTC (18:25 IST Dec 24). The Manager agent rewrites this every ~3h; check the date above.
+Updated: 2026-12-24 15:55 UTC (21:25 IST Dec 24). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
 Newest run 44 (pushed ~10:54 UTC Dec 24, stop=time, 13540 trades): base -24.23 LOSS (218 fills, HALTED) | no_live -3.16 LOSS | active_only -8.12 LOSS (157, HALTED) | no_live_active -0.04 | champion -2.96 LOSS (7 fills) | x_crypto -2.99 LOSS | x_sprsz05 -3.00 LOSS (RETIRED) | x_champ_notec -3.03 LOSS (6) | x_ao_pfx -8.12 LOSS (identical to active_only, halted) | x_ao_sz2 +1.81 PROFIT (435 tiny fills) | x_fav80 +2.07, x_fav85 +1.60, x_fav_dip +2.01 (2 fills each, INCONCLUSIVE).
 Only x_ao_sz2 has >=100 forward fills (1061 over runs 42-44, +2.22 total, ~zero per fill); nothing is proven profitable. Champion forward runs 21-44 about -1.3 (still ~zero/negative). Last big result: run 29 champion +8.92.
 
 === IS IT RUNNING? ===
-Paper chain (GitHub Actions): run 44 (job 51516542587, id 1798089538) pushed ~10:54 UTC Dec 24 (2h old); run 45 due ~16:00-17:30 UTC; only a STOP file stops it (absent). Halts in run 44: base and active_only/x_ao_pfx (max_daily_loss, expected for those arms); no errors.
+Paper chain (GitHub Actions): run 44 (job 51516542587, id 1798089538) pushed ~10:54 UTC Dec 24 (2h old); run 45 due ~16:00-17:30 UTC (not yet pushed at 15:55); only a STOP file stops it (absent). Halts in run 44: base and active_only/x_ao_pfx (max_daily_loss, expected for those arms); no errors.
 Optimizer: 11:39 UTC Dec 24 KEEP (champion {skip_live, min_spread 0.02}; val gain CI spans 0); next ~12:00-18:00 UTC (I revert if it drops skip_live).
 main 2f911bf (my retirement commit): imports OK, 12 arms parse, rec/ 11M (44 files), no pruning needed, no STOP.
-Claude agents (last push UTC): Skeptic 12:36 (057, 058 CLEAR rejections) | Analyst 12:21 (058 rejected) | Researcher 12:10 (pass 30) | Explorer 12:40 (fav rerun10) | Data engineer 00:56 (due ~12:56) | Manager 12:55. No agent idle.
+Claude agents (last push UTC): Skeptic 12:36 (057, 058 CLEAR rejections) | Analyst 15:20 (059 rejected) | Researcher 12:10 (pass 30) | Explorer 12:40 (fav rerun10) | Data engineer 00:56 (due ~12:56) | Manager 12:55. No agent idle.
 Problems needing you: NONE.
 
 === ARMS (same feed) ===
@@ -67,6 +67,7 @@ id | what | needed? | enhances? | Skeptic | decision | forward result
 045 | deeper bid depth 0.05, arm x_depth05 | yes (base pooled -255, worst -30.5) | replay thru_pen TEST +63 CI>0, d05 picked after seeing d03, no queue model | CLEAR (forward only) | APPROVE forward test only | RETIRED 18:55 Dec 23: runs 39-41 -4.36 (LOSS)
 047 | per-game exposure cap for active_only (no code) | one game = -19.39 of run 38 loss | NO: non-monotonic, TEST P&L still negative in every cell | CLEAR (rejection) | REJECT (Manager 06:58) | n/a
 049 | pregame favorite / drift (no code) | no (data gap: ~14 games with >=3h pregame book) | NO: 20 cells TEST negative where n>=5; drift untestable | CLEAR (rejection, 12:50) | REJECT (no code, Manager 09:55) | n/a
+059 | fav max-elapsed entry gate (harness only) | weak (Explorer n12) | NO: signs inconsistent, all CIs span 0 except dip el1 negative, TRAIN falls | pending (Analyst REJECTED) | REJECT (Manager 15:55) | n/a
 058 | fav entry gates: fav_max, spread gate (harness only) | marginal (<100 fills/arm) | NO: spread gate CI spans 0, no replication on x_fav80 | CLEAR (rejection, 12:50) | REJECT (Manager 12:55) | n/a
 050 | own-markout buy pause (harness only) | loss tail yes | NO: champion TEST +75 -> +15..-5 (harmed), ao/base TEST negative everywhere | CLEAR | REJECT (Manager 12:55) | n/a
 048 | spread-scaled BUY size, arm x_sprsz05 | weak (~+0.3-0.5/file) | replay TEST d +7.30 CI [+2.8,+12.5], +1 tick +10.61; no queue model | CLEAR (forward only; promotion objection stands) | APPROVE forward test only, then REVERTED (section 8) | RETIRED 12:55 Dec 24: runs 42-44 -3.15 (LOSS vs replay-positive prediction)
@@ -96,5 +97,5 @@ Explore: 00:40 Dec 21 independent check: Analyst's fav_dip is NOT an independent
 - x_crypto's apparent gain is abstention, not skill.
 
 === WHEN TO CHECK ===
-Next Manager pass ~15:55 UTC Dec 24 (21:25 IST); run 45 results ~16:00-17:30 UTC (21:30-23:00 IST); next optimizer ~12:00-18:00 UTC (I revert if it drops skip_live). x_ao_pfx/x_champ_notec have 1 forward run each (-8.12, -3.03). Data engineer due ~12:56 UTC (18:26 IST).
+Next Manager pass ~18:55 UTC Dec 24 (00:25 IST Dec 25); run 45 results ~16:00-17:30 UTC (21:30-23:00 IST); next optimizer ~12:00-18:00 UTC (I revert if it drops skip_live). x_ao_pfx/x_champ_notec have 1 forward run each (-8.12, -3.03). Data engineer due ~12:56 UTC (18:26 IST).
 In 4-7 days: does any arm hold up on new data with Skeptic CLEAR? Stop all: add file STOP to the data branch.

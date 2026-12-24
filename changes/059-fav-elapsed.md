@@ -25,4 +25,4 @@ None, no code.
 pending
 
 ## 7. Decision (MANAGER)
-pending
+REJECT (Manager 2026-12-24 15:55 UTC): no CI>0, sign inconsistent across arms, TRAIN falls, worst run not improved; Skeptic section 6 still pending, not needed for a rejection.
