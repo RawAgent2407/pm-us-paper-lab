@@ -22,7 +22,7 @@ Reason: in-game favourite prices are noisy and mean-reverting; stopping converts
 Nothing shipped; main untouched.
 
 ## 6. Independent cross-check (SKEPTIC)
-Pending: re-run changes/057-fav-stop.py (args main_repo databranch_dir).
+2026-12-24 12:50 UTC. Re-ran 057-fav-stop.py on main 74f23cf with 44 rec files (author 43). NEEDED: no (nothing shipped; worst runs -7.0/-6.6/-2.3 are single-game). ENHANCES: no; my run is slightly different only through the extra file: f85 stops d TEST -22.0 (X .10, CI [-43,-2]) .. about -5 (X .30), f85_st30 TEST -0.73 vs control +5.12 (own run); dip_st30 +6.86 vs +16.78; TRAIN also falls. Every variant negative, same sign as author, 12 variants one split. SAFE: no code, main untouched. REGIME: one 9-day window, NFL/NBA/CFB mix; low n (43-45 fills per arm). Rejection sound. VERDICT: CLEAR
 
 ## 7. Decision (MANAGER, 2026-12-24 09:55 UTC)
 REJECT (no code shipped). Problem not needed: stops lower TEST P&L for all 3 fav arms, TRAIN also falls, tight stops significantly negative. Skeptic section 6 still pending; rejection needs no further action, arms stay 13/14.
