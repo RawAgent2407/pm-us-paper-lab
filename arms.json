@@ -88,5 +88,15 @@
     "aec"
    ]
   }
+ },
+ {
+  "name": "x_champ_notec",
+  "params": {
+   "skip_live": true,
+   "min_spread": 0.02,
+   "skip_prefix": [
+    "tec"
+   ]
+  }
  }
 ]
