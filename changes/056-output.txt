@@ -1,0 +1,35 @@
+files 43 train 21 test 22
+NO PENALTY
+ao_ctl       TRAIN   +40.92 TEST   -60.80 worstTEST  -20.20 fills 6185 fees 16.0 dTEST    +0.00 CI90[+0.0,+0.0] LOMO-min -78.2
+ao_ttl300    TRAIN   +67.74 TEST   -29.49 worstTEST  -20.33 fills 7355 fees 10.4 dTEST   +31.31 CI90[+1.3,+65.7] LOMO-min -46.8
+ao_ttl900    TRAIN   +61.76 TEST   -41.45 worstTEST  -19.90 fills 7296 fees 10.3 dTEST   +19.35 CI90[-6.0,+52.0] LOMO-min -58.8
+ao_ttl1800   TRAIN   +45.48 TEST   -32.70 worstTEST  -19.90 fills 5600 fees 11.3 dTEST   +28.10 CI90[+5.4,+54.1] LOMO-min -50.1
+sz2_ctl      TRAIN   +48.45 TEST  +118.65 worstTEST  -13.46 fills 9192 fees 4.1 dTEST    +0.00 CI90[+0.0,+0.0] LOMO-min +89.6
+sz2_ttl300   TRAIN   +48.90 TEST   +98.43 worstTEST  -13.45 fills 8990 fees 3.9 dTEST   -20.21 CI90[-63.4,+1.9] LOMO-min +71.9
+sz2_ttl900   TRAIN   +49.35 TEST  +119.63 worstTEST  -13.46 fills 9100 fees 3.9 dTEST    +0.99 CI90[+0.3,+2.1] LOMO-min +90.5
+sz2_ttl1800  TRAIN   +49.03 TEST  +119.50 worstTEST  -13.46 fills 9151 fees 4.0 dTEST    +0.85 CI90[+0.2,+2.0] LOMO-min +90.4
+pfx_ctl      TRAIN   +34.68 TEST   +55.79 worstTEST  -13.48 fills 10325 fees 0.8 dTEST    +0.00 CI90[+0.0,+0.0] LOMO-min +30.8
+pfx_ttl300   TRAIN   +29.77 TEST   +55.82 worstTEST  -13.48 fills 10324 fees 0.8 dTEST    +0.03 CI90[+0.0,+0.1] LOMO-min +30.8
+pfx_ttl900   TRAIN   +34.58 TEST   +55.79 worstTEST  -13.48 fills 10325 fees 0.8 dTEST    +0.00 CI90[+0.0,+0.0] LOMO-min +30.8
+pfx_ttl1800  TRAIN   +34.58 TEST   +55.79 worstTEST  -13.48 fills 10325 fees 0.8 dTEST    +0.00 CI90[+0.0,+0.0] LOMO-min +30.8
+ch_ctl       TRAIN   +17.46 TEST   +10.40 worstTEST   -6.73 fills 407 fees 8.5 dTEST    +0.00 CI90[+0.0,+0.0] LOMO-min -1.1
+ch_ttl300    TRAIN   +12.44 TEST   +12.43 worstTEST   -6.73 fills 359 fees 7.2 dTEST    +2.03 CI90[+0.6,+3.7] LOMO-min +0.5
+ch_ttl900    TRAIN   +19.44 TEST   +11.21 worstTEST   -6.73 fills 373 fees 7.7 dTEST    +0.81 CI90[-1.0,+2.5] LOMO-min -0.3
+ch_ttl1800   TRAIN   +15.44 TEST   +10.85 worstTEST   -6.73 fills 386 fees 7.8 dTEST    +0.45 CI90[-1.2,+2.1] LOMO-min -0.6
+PENALTY +1tick
+ao_ctl       TRAIN  -133.48 TEST  -155.51 worstTEST  -22.85 fills 1824 fees 12.9 dTEST    +0.00 CI90[+0.0,+0.0] LOMO-min -166.3
+ao_ttl300    TRAIN  -104.17 TEST  -129.41 worstTEST  -22.31 fills 2313 fees 8.0 dTEST   +26.10 CI90[+12.2,+41.6] LOMO-min -140.2
+ao_ttl900    TRAIN  -116.44 TEST  -133.21 worstTEST  -22.31 fills 2075 fees 8.2 dTEST   +22.29 CI90[+9.7,+36.1] LOMO-min -144.0
+ao_ttl1800   TRAIN  -125.17 TEST  -133.80 worstTEST  -22.31 fills 1927 fees 9.2 dTEST   +21.71 CI90[+7.7,+37.0] LOMO-min -144.6
+sz2_ctl      TRAIN   +11.58 TEST   -26.20 worstTEST  -15.68 fills 4482 fees 3.8 dTEST    +0.00 CI90[+0.0,+0.0] LOMO-min -36.6
+sz2_ttl300   TRAIN   +13.30 TEST   -25.02 worstTEST  -15.68 fills 4330 fees 3.4 dTEST    +1.18 CI90[-0.6,+2.6] LOMO-min -35.3
+sz2_ttl900   TRAIN   +13.21 TEST   -24.81 worstTEST  -15.68 fills 4405 fees 3.6 dTEST    +1.39 CI90[+0.8,+2.2] LOMO-min -35.2
+sz2_ttl1800  TRAIN   +12.65 TEST   -25.19 worstTEST  -15.68 fills 4448 fees 3.7 dTEST    +1.01 CI90[+0.4,+1.9] LOMO-min -35.6
+pfx_ctl      TRAIN   -82.28 TEST   -78.41 worstTEST  -16.06 fills 1787 fees 1.0 dTEST    +0.00 CI90[+0.0,+0.0] LOMO-min -86.6
+pfx_ttl300   TRAIN   -76.94 TEST   -82.09 worstTEST  -16.06 fills 1793 fees 0.8 dTEST    -3.68 CI90[-11.1,+0.0] LOMO-min -90.3
+pfx_ttl900   TRAIN   -82.25 TEST   -78.41 worstTEST  -16.06 fills 1787 fees 1.0 dTEST    +0.00 CI90[+0.0,+0.0] LOMO-min -86.6
+pfx_ttl1800  TRAIN   -82.25 TEST   -78.41 worstTEST  -16.06 fills 1787 fees 1.0 dTEST    +0.00 CI90[+0.0,+0.0] LOMO-min -86.6
+ch_ctl       TRAIN    +4.58 TEST    -3.37 worstTEST   -7.79 fills 401 fees 8.8 dTEST    +0.00 CI90[+0.0,+0.0] LOMO-min -14.4
+ch_ttl300    TRAIN    +1.17 TEST    -0.22 worstTEST   -7.79 fills 353 fees 7.6 dTEST    +3.14 CI90[+1.7,+4.7] LOMO-min -11.9
+ch_ttl900    TRAIN    +6.79 TEST    -1.98 worstTEST   -7.79 fills 367 fees 8.1 dTEST    +1.39 CI90[-0.4,+3.3] LOMO-min -13.0
+ch_ttl1800   TRAIN    +3.06 TEST    -2.47 worstTEST   -7.79 fills 380 fees 8.2 dTEST    +0.90 CI90[-0.8,+2.6] LOMO-min -13.5

@@ -364,3 +364,9 @@ ROTATION newest = KEEP (run 1798049263, x_fav85 +0.83); no new rec/results since
 - [changes/055-champ-skip-tec.md](changes/055-champ-skip-tec.md): IMPLEMENTED as forward arm x_champ_notec (champion + skip_prefix [tec]; bot.py param default off; 12 existing arms byte-identical, pasted). 21/21 split: champion TEST +11.2 -> +15.0, worst -6.73 -> -1.73, fills 401 -> 191, fees 7.9 -> 4.0; +1 tick -2.2 -> +6.6. dTEST CI [-15.5,+20.9] spans 0 = INCONCLUSIVE, fee/fill trim only. 4 variants.
 - Rejected: skipping aimrc (TEST -3.5, d -14.7 CI [-31.4,-1.0]); asc adds nothing. Arms now 13/14.
 - SKEPTIC: re-run changes/055-champ-skip-prefix.py (args main_repo databranch_dir); check tec selection was on same files. MANAGER: forward only; revert if fills don't drop >=30% or P&L < champion after >=100 fills.
+
+## 2026-12-24 analyst pass 57 (06:20 UTC)
+ROTATION newest = KEEP (run 1798069407, x_fav85 +2.60, 5 fills); rec 43 files. No-idle rule: took researcher pass 29 #1 (buy_ttl_s stale-book cancel).
+- [changes/056-buy-ttl.md](changes/056-buy-ttl.md): REJECTED (no code). 12 variants, 21/22 split, halting tick, +-1 tick. Helps only the losing active_only (TEST -61 -> -30, still negative; fills up = replay artefact risk); x_ao_pfx 0.0, x_ao_sz2 -20..+1 (CI spans 0), champion +2 (noise), worst run unchanged on every arm.
+- Rejected, do not retest: buy_ttl_s on x_ao_sz2/x_ao_pfx/champion. Pass 29 #2 (rel-spread gate) was already negative. Research queue empty again; arms stay 13/14, bot.py untouched.
+- SKEPTIC: re-run changes/056-buy-ttl.py (args main_repo databranch_dir). MANAGER: no change; x_fav85 remains active, +3.4 over 6 fills pooled-positive is the only forward edge, data still the bottleneck.
