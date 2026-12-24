@@ -79,5 +79,14 @@
    "spread_size_pow": 2,
    "spread_size_drop": 1
   }
+ },
+ {
+  "name": "x_ao_pfx",
+  "params": {
+   "min_recent_trades": 3,
+   "allow_prefix": [
+    "aec"
+   ]
+  }
  }
 ]

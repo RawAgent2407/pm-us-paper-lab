@@ -31,6 +31,7 @@ BASE = dict(                    # per-arm defaults; arms.json overrides any of t
     window_min=30,
     skip_cats=[],               # never buy in these market categories (see category()): sports, crypto, culture, other
     only_cats=[],               # if set, buy only in these categories
+    allow_prefix=[],            # if set, buy only in markets whose slug's first token is listed (e.g. aec); exits unchanged (changes/054)
     max_fills_per_hour=0,       # per market: stop buying after this many fills in the last hour (0 = off)
     live_max_age_hours=0,       # skip_live fix: event time older than this many hours = long-dated future, not live (0 = old rule)
     mode="mm",                  # "mm" = market making; "swing" = taker entries on moves; "fav" = buy the in-game favorite, hold to the result
@@ -219,6 +220,7 @@ class Engine:
             out.setdefault(f"{h // 60}m", {})[c] = dict(qty=round(q, 2), usd=round(v, 4), c_per_share=round(100 * v / q, 3) if q else None)
         return out
     def allowed(s, cfg, slug, now, n=None):
+        if cfg.get("allow_prefix") and slug.split("-")[0] not in cfg["allow_prefix"]: return False
         cat = category(slug) if (cfg["skip_cats"] or cfg["only_cats"]) else None
         if cat and (cat in cfg["skip_cats"] or (cfg["only_cats"] and cat not in cfg["only_cats"])): return False
         if cfg["max_fills_per_hour"] > 0 and n is not None:
