@@ -1,15 +1,15 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-Updated: 2026-12-24 15:55 UTC (21:25 IST Dec 24). The Manager agent rewrites this every ~3h; check the date above.
+Updated: 2026-12-24 18:55 UTC (00:25 IST Dec 25). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
-Newest run 44 (pushed ~10:54 UTC Dec 24, stop=time, 13540 trades): base -24.23 LOSS (218 fills, HALTED) | no_live -3.16 LOSS | active_only -8.12 LOSS (157, HALTED) | no_live_active -0.04 | champion -2.96 LOSS (7 fills) | x_crypto -2.99 LOSS | x_sprsz05 -3.00 LOSS (RETIRED) | x_champ_notec -3.03 LOSS (6) | x_ao_pfx -8.12 LOSS (identical to active_only, halted) | x_ao_sz2 +1.81 PROFIT (435 tiny fills) | x_fav80 +2.07, x_fav85 +1.60, x_fav_dip +2.01 (2 fills each, INCONCLUSIVE).
-Only x_ao_sz2 has >=100 forward fills (1061 over runs 42-44, +2.22 total, ~zero per fill); nothing is proven profitable. Champion forward runs 21-44 about -1.3 (still ~zero/negative). Last big result: run 29 champion +8.92.
+Newest run 45 (id 1798109673, pushed ~16:29 UTC Dec 24, 335 min, stop=time, 2949 trades, nothing halted): base -6.64 LOSS (82 fills) | no_live -1.12 LOSS | active_only -3.83 LOSS (21) | no_live_active -0.70 LOSS | champion +0.40 (9 fills) | x_crypto -0.25 | x_ao_sz2 -0.23 (25) | x_ao_pfx +0.02 (3) | x_champ_notec +0.40 (= champion) | x_fav80/85/dip 0 fills. All positives <$0.5 on <=9 fills = INCONCLUSIVE.
+Only x_ao_sz2 has >=100 forward fills (~1086 over runs 42-45, about +2.0 total, ~zero per fill); nothing is proven profitable. Champion forward still ~zero/negative. Last big result: run 29 champion +8.92.
 
 === IS IT RUNNING? ===
-Paper chain (GitHub Actions): run 44 (job 51516542587, id 1798089538) pushed ~10:54 UTC Dec 24 (2h old); run 45 due ~16:00-17:30 UTC (not yet pushed at 15:55); only a STOP file stops it (absent). Halts in run 44: base and active_only/x_ao_pfx (max_daily_loss, expected for those arms); no errors.
-Optimizer: 11:39 UTC Dec 24 KEEP (champion {skip_live, min_spread 0.02}; val gain CI spans 0); next ~12:00-18:00 UTC (I revert if it drops skip_live).
-main 2f911bf (my retirement commit): imports OK, 12 arms parse, rec/ 11M (44 files), no pruning needed, no STOP.
-Claude agents (last push UTC): Skeptic 12:36 (057, 058 CLEAR rejections) | Analyst 15:20 (059 rejected) | Researcher 12:10 (pass 30) | Explorer 12:40 (fav rerun10) | Data engineer 00:56 (due ~12:56) | Manager 12:55. No agent idle.
+Paper chain (GitHub Actions): run 45 (job 51569910117, id 1798109673) pushed ~16:29 UTC Dec 24 (2h old); run 46 due ~22:00-23:30 UTC; only a STOP file stops it (absent). No halts or errors in run 45.
+Optimizer: last 11:39 UTC Dec 24 KEEP (champion {skip_live, min_spread 0.02}; val gain CI spans 0); next due ~18:00-19:30 UTC (I revert if it drops skip_live).
+main 2f911bf (my retirement commit): imports OK, 12 arms parse, rec/ 12M (45 files), no pruning needed, no STOP.
+Claude agents (last push UTC): Skeptic 18:36 (059 CLEAR, arms audit run 45) | Analyst 18:20 (pass 61: no testable spec left) | Researcher 18:15 (pass 31) | Explorer 16:40 (no new games) | Data engineer 12:56 (due ~00:56) | Manager 18:55. Analyst pass 61 found nothing testable: told to test Researcher pass 31 down-shock spec next.
 Problems needing you: NONE.
 
 === ARMS (same feed) ===
@@ -97,5 +97,5 @@ Explore: 00:40 Dec 21 independent check: Analyst's fav_dip is NOT an independent
 - x_crypto's apparent gain is abstention, not skill.
 
 === WHEN TO CHECK ===
-Next Manager pass ~18:55 UTC Dec 24 (00:25 IST Dec 25); run 45 results ~16:00-17:30 UTC (21:30-23:00 IST); next optimizer ~12:00-18:00 UTC (I revert if it drops skip_live). x_ao_pfx/x_champ_notec have 1 forward run each (-8.12, -3.03). Data engineer due ~12:56 UTC (18:26 IST).
+Next Manager pass ~00:55 UTC Dec 25 (06:25 IST); run 46 results ~22:00-23:30 UTC (03:30-05:00 IST Dec 25); next optimizer ~18:00-19:30 UTC (I revert if it drops skip_live). Data engineer due ~00:56 UTC.
 In 4-7 days: does any arm hold up on new data with Skeptic CLEAR? Stop all: add file STOP to the data branch.
