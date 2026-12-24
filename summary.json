@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T23:43:06Z",
+ "updated": "2026-12-24T05:18:38Z",
  "paper_only": true,
  "runs": [
   {
@@ -9547,6 +9547,305 @@
       [
        "aimrc-company1-2026-12-31-google",
        -0.082
+      ]
+     ],
+     "params": {
+      "spread_size_pow": 2,
+      "spread_size_drop": 1,
+      "spread_size_s0": 0.05,
+      "min_recent_trades": 3
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1798069407,
+   "tag": "ci-51466070244",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 37857,
+   "arms": {
+    "base": {
+     "pnl": -9.9403,
+     "fees": 7.1667,
+     "fills": 156,
+     "volume": 307.03,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 143,
+     "top_markets": [
+      [
+       "rxcpc-usrxcpi-fall-2027-yes",
+       -1.318
+      ],
+      [
+       "tac-oscars-nom-2027-01-31-bestpic-dunthr",
+       -0.843
+      ],
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       0.684
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -1.2076,
+     "fees": 1.651,
+     "fills": 46,
+     "volume": 108.62,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 48,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       0.684
+      ],
+      [
+       "tec-nfl-oroy-2027-02-11-w-fermen",
+       -0.437
+      ],
+      [
+       "tec-nba-champ-2027-06-18-w-sas",
+       -0.273
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": -12.6077,
+     "fees": 0.502,
+     "fills": 1172,
+     "volume": 4395.26,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 25,
+     "top_markets": [
+      [
+       "aec-cfb-librty-nmx-2026-12-23",
+       -7.013
+      ],
+      [
+       "aec-nba-gs-lac-2026-12-23",
+       -5.005
+      ],
+      [
+       "aec-nba-okc-no-2026-12-23",
+       -3.869
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": -0.3984,
+     "fees": 0.4205,
+     "fills": 16,
+     "volume": 50.22,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 9,
+     "top_markets": [
+      [
+       "tec-nba-mvp-2027-05-17-w-lukdon",
+       -0.707
+      ],
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       0.498
+      ],
+      [
+       "tec-nfl-droy-2027-02-11-w-davbai",
+       -0.142
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": -0.7774,
+     "fees": 0.6087,
+     "fills": 6,
+     "volume": 14.18,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 17,
+     "top_markets": [
+      [
+       "tec-nba-mvp-2027-05-17-w-lukdon",
+       -0.509
+      ],
+      [
+       "ewc-pres-fra-2027-04-11-marlep",
+       -0.183
+      ],
+      [
+       "tec-nfl-opoy-2027-02-11-w-jaxsmi",
+       -0.085
+      ]
+     ],
+     "params": {
+      "min_spread": 0.02,
+      "skip_live": true
+     }
+    },
+    "x_crypto": {
+     "pnl": 1.0612,
+     "fees": 0.0635,
+     "fills": 20,
+     "volume": 47.48,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [
+      [
+       "cpc-btc-hitprice-low-yr-12-31-2026-40k",
+       1.061
+      ]
+     ],
+     "params": {
+      "only_cats": [
+       "crypto"
+      ]
+     }
+    },
+    "x_fav80": {
+     "pnl": 3.3721,
+     "fees": 0.1595,
+     "fills": 6,
+     "volume": 30.0,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 6,
+     "top_markets": [
+      [
+       "aec-nba-okc-no-2026-12-23",
+       1.143
+      ],
+      [
+       "aec-nba-cle-was-2026-12-23",
+       1.143
+      ],
+      [
+       "aec-cfb-librty-nmx-2026-12-23#NO",
+       1.071
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav"
+     }
+    },
+    "x_fav85": {
+     "pnl": 2.6035,
+     "fees": 0.072,
+     "fills": 5,
+     "volume": 25.0,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 5,
+     "top_markets": [
+      [
+       "aec-cfb-librty-nmx-2026-12-23#NO",
+       0.83
+      ],
+      [
+       "aec-nba-okc-no-2026-12-23",
+       0.798
+      ],
+      [
+       "aec-nba-cle-was-2026-12-23",
+       0.798
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.85
+     }
+    },
+    "x_fav_dip": {
+     "pnl": 2.8827,
+     "fees": 0.0728,
+     "fills": 5,
+     "volume": 25.0,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 5,
+     "top_markets": [
+      [
+       "aec-nba-okc-no-2026-12-23",
+       0.863
+      ],
+      [
+       "aec-cfb-librty-nmx-2026-12-23#NO",
+       0.863
+      ],
+      [
+       "aec-nba-cle-was-2026-12-23",
+       0.863
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "dip_pk": 0.85
+     }
+    },
+    "x_sprsz05": {
+     "pnl": -0.6146,
+     "fees": 0.3936,
+     "fills": 5,
+     "volume": 8.5,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 17,
+     "top_markets": [
+      [
+       "tec-nba-mvp-2027-05-17-w-lukdon",
+       -0.509
+      ],
+      [
+       "ewc-pres-fra-2027-04-11-marlep",
+       -0.073
+      ],
+      [
+       "tec-nfl-opoy-2027-02-11-w-jaxsmi",
+       -0.033
+      ]
+     ],
+     "params": {
+      "min_spread": 0.02,
+      "spread_size_s0": 0.05,
+      "skip_live": true
+     }
+    },
+    "x_ao_sz2": {
+     "pnl": -0.0465,
+     "fees": 0.1908,
+     "fills": 565,
+     "volume": 495.48,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 35,
+     "top_markets": [
+      [
+       "aec-nba-dal-sac-2026-12-23",
+       0.884
+      ],
+      [
+       "aec-cfb-librty-nmx-2026-12-23",
+       -0.799
+      ],
+      [
+       "aec-nba-gs-lac-2026-12-23",
+       -0.285
       ]
      ],
      "params": {
