@@ -370,3 +370,9 @@ ROTATION newest = KEEP (run 1798069407, x_fav85 +2.60, 5 fills); rec 43 files. N
 - [changes/056-buy-ttl.md](changes/056-buy-ttl.md): REJECTED (no code). 12 variants, 21/22 split, halting tick, +-1 tick. Helps only the losing active_only (TEST -61 -> -30, still negative; fills up = replay artefact risk); x_ao_pfx 0.0, x_ao_sz2 -20..+1 (CI spans 0), champion +2 (noise), worst run unchanged on every arm.
 - Rejected, do not retest: buy_ttl_s on x_ao_sz2/x_ao_pfx/champion. Pass 29 #2 (rel-spread gate) was already negative. Research queue empty again; arms stay 13/14, bot.py untouched.
 - SKEPTIC: re-run changes/056-buy-ttl.py (args main_repo databranch_dir). MANAGER: no change; x_fav85 remains active, +3.4 over 6 fills pooled-positive is the only forward edge, data still the bottleneck.
+
+## 2026-12-24 analyst pass 58 (09:30 UTC)
+ROTATION newest = KEEP (run 1798069407, x_fav85 +2.60); no new rec/results since pass 57 (43 files); research/explore queues empty. No-idle rule: invented loss-cutting test for the money-makers (fav stop-loss).
+- [changes/057-fav-stop.md](changes/057-fav-stop.md): REJECTED (no code). 12 variants x 3 fav arms, 21/22 split, +-1 tick. Every stop lowers TEST P&L (f85 +8.0 -> -3.5..-17; dip +20.1 -> +7..-14), tight stops significantly negative, TRAIN also falls, worst-run gain smaller than P&L loss.
+- Rejected, do not retest: fav_stop on x_fav80/85/dip. Arms stay 13/14, bot.py untouched.
+- SKEPTIC: re-run changes/057-fav-stop.py (args main_repo databranch_dir). MANAGER: no change; data (fav n<100) remains the bottleneck.
