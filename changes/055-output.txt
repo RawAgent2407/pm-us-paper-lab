@@ -1,0 +1,11 @@
+files 42 train 21 test 21
+NO PENALTY
+ch_ctl       TRAIN   +17.46 TEST   +11.18 worstTEST   -6.73 worstTRAIN  -10.12 fills 401 fees 7.9 dTEST    +0.00 CI90[+0.0,+0.0] LOMO-min -0.3 haltedTEST 2
+ch_tec       TRAIN   +21.87 TEST   +15.01 worstTEST   -1.73 worstTRAIN  -10.12 fills 191 fees 4.0 dTEST    +3.83 CI90[-15.5,+20.9] LOMO-min +3.5 haltedTEST 1
+ch_tec_asc   TRAIN   +21.87 TEST   +15.01 worstTEST   -1.73 worstTRAIN  -10.12 fills 191 fees 4.0 dTEST    +3.83 CI90[-16.4,+21.6] LOMO-min +3.5 haltedTEST 1
+ch_aimrc     TRAIN   +17.16 TEST    -3.49 worstTEST   -6.73 worstTRAIN   -1.75 fills 267 fees 6.6 dTEST   -14.67 CI90[-31.4,-1.0] LOMO-min -9.5 haltedTEST 1
+PENALTY +1tick
+ch_ctl       TRAIN    +4.58 TEST    -2.16 worstTEST   -7.79 worstTRAIN  -10.28 fills 395 fees 8.2 dTEST    +0.00 CI90[+0.0,+0.0] LOMO-min -13.2 haltedTEST 3
+ch_tec       TRAIN   +11.35 TEST    +6.56 worstTEST   -2.00 worstTRAIN  -10.28 fills 183 fees 4.6 dTEST    +8.72 CI90[-8.8,+25.9] LOMO-min -4.5 haltedTEST 3
+ch_tec_asc   TRAIN   +11.35 TEST    +6.56 worstTEST   -2.00 worstTRAIN  -10.28 fills 183 fees 4.6 dTEST    +8.72 CI90[-7.8,+26.6] LOMO-min -4.5 haltedTEST 3
+ch_aimrc     TRAIN    +7.20 TEST   -10.83 worstTEST   -7.79 worstTRAIN   -2.78 fills 267 fees 6.6 dTEST    -8.68 CI90[-24.2,+4.1] LOMO-min -15.7 haltedTEST 1

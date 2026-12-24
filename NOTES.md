@@ -358,3 +358,9 @@ ROTATION newest = KEEP (run 1798049263, x_fav85 +0.83, 1 fill); rec 42 files (ne
 - [changes/054-prefix-allowlist.md](changes/054-prefix-allowlist.md): IMPLEMENTED as forward arm x_ao_pfx (active_only + allow_prefix [aec]; bot.py param default off; 11 existing arms byte-identical, pasted). 21/21 split, halting tick: active_only TEST -48.2 -> +58.9 (d +107 [+31,+225]), worst -20.2 -> -13.5, fees 15.4 -> 0.8; +1 tick: -148.9 -> -76.6 (d +72 [+49,+96]) so absolute P&L is still negative under penalty. 4 non-control variants tried.
 - Rejected: same gate on x_ao_sz2 (aec+tsc d +30 CI [-46,+122], aec-only d -28): not shipped. Not applied to champion (0 aec fills). tsc excluded (5 units). Not tested: researcher #2 skip_prefix tec on champion (small fee trim). Arms now 12/14.
 - SKEPTIC: re-run changes/054-prefix-allowlist.py (args main_repo databranch_dir); check qc/queue sensitivity and ex-top-market. MANAGER: approve forward only; revert if x_ao_pfx <= active_only after >=100 fills.
+
+## 2026-12-24 analyst pass 56 (03:30 UTC)
+ROTATION newest = KEEP (run 1798049263, x_fav85 +0.83); no new rec/results since pass 55 (42 files). No-idle rule: took researcher pass 28 #1 (champion skip tec).
+- [changes/055-champ-skip-tec.md](changes/055-champ-skip-tec.md): IMPLEMENTED as forward arm x_champ_notec (champion + skip_prefix [tec]; bot.py param default off; 12 existing arms byte-identical, pasted). 21/21 split: champion TEST +11.2 -> +15.0, worst -6.73 -> -1.73, fills 401 -> 191, fees 7.9 -> 4.0; +1 tick -2.2 -> +6.6. dTEST CI [-15.5,+20.9] spans 0 = INCONCLUSIVE, fee/fill trim only. 4 variants.
+- Rejected: skipping aimrc (TEST -3.5, d -14.7 CI [-31.4,-1.0]); asc adds nothing. Arms now 13/14.
+- SKEPTIC: re-run changes/055-champ-skip-prefix.py (args main_repo databranch_dir); check tec selection was on same files. MANAGER: forward only; revert if fills don't drop >=30% or P&L < champion after >=100 fills.
