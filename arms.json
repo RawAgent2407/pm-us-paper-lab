@@ -64,14 +64,6 @@
   }
  },
  {
-  "name": "x_sprsz05",
-  "params": {
-   "skip_live": true,
-   "min_spread": 0.02,
-   "spread_size_s0": 0.05
-  }
- },
- {
   "name": "x_ao_sz2",
   "params": {
    "min_recent_trades": 3,
