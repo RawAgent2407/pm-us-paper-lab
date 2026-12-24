@@ -32,7 +32,13 @@ Script changes/054-prefix-allowlist.py, output 054-output.txt. 21/21 split by fi
 - Overfit to prefix mix on one window; qc sensitivity; non-aec winners excluded. Detect: x_ao_pfx forward vs active_only over >=100 fills. Revert: delete x_ao_pfx from arms.json (param is default off; other arms byte-identical).
 
 ## 6. Independent cross-check (SKEPTIC)
-(pending)
+2026-12-24 00:50 UTC, main 74f23cf, 42 rec files, native bot.py/arms.json.
+1 NEEDED: partly. active_only really is negative (-7.28 all files, TEST -48; reproduced). But the "problem" is non-aec inventory plus tiny-clip fills with no queue model; active_only is not a champion candidate anyway.
+2 ENHANCES: author script rerun on 74f23cf, output IDENTICAL (TEST ctl -48.19 -> aec +58.92, d +107.1 [+31.1,+224.6]; +1 tick d +72.2 but absolute -76.6, i.e. still a loser). Native x_ao_pfx = +93.60 / 18065 fills / fees 3.12 (matches author). Concentration is severe: only 14/42 files positive (ctl 11/42); top-3 files = +125.1 = 134% of total, ex-top-3 files = -31.5; top-5 markets (lal-min 12-16 +41.9, cfb iowa-tenn, nfl den-lv, nba atl-den, nfl det-min) carry everything, ex-top-5 markets = -33.0 over 55 markets. Leave-one-DAY-out min total +49.4 (positive, but depends on the 12-16/12-20 weekend days). d>0 in 31/42 files, so the gain vs ctl is broad, the absolute edge is not. Selection: prefix was picked from researcher analysis of the same window (2 variants x 2 bases, 4 cells; sz2 base failed: aec d -27.8 CI spans 0, so the idea does not generalise across bases). 5 s fill delay NOT tested; no queue model; 12-18k tiny-clip fills.
+3 SAFE: bot.py diff d9a0cb3 vs 4ba9665 is +2 lines, default [] (off), only blocks new BUYs, exits untouched. Replay of ebaab87 vs 74f23cf bot.py+arms.json on all 42 files: all 11 existing arms byte-identical (pnl, fills, fees, per-market); only x_ao_pfx is new. No risk-limit/accounting change. Hand-derivation of 2 markets NOT done this pass (no fill log in results; engine per-market sums equal arm pnl).
+4 REGIME: NBA +69, NFL +39, CFB -9, ATP -8; all P&L from aec markets (by construction); one 9-day window, dominated by 12-16, 12-20 and 12-21 files.
+Verdict scope: forward paper test only. PROMOTION OBJECTION stands (not a champion/ACTIVE candidate) until: >=100 forward x_ao_pfx fills with positive absolute P&L beating active_only, a +5 s delay replay still positive, and ex-top-3-files P&L >= 0 on a fresh window.
+VERDICT: CLEAR
 
 ## 7. Decision (MANAGER)
 (pending; forward-test only requested)

@@ -23,7 +23,8 @@ Ship rule (TEST>0 AND worst run no worse) fails everywhere: worst run worsens on
 None, no code shipped.
 
 ## 6. Independent cross-check (SKEPTIC)
-(pending)
+2026-12-24 00:50 UTC. Not re-executed (replay-only, no code shipped, already REJECTED). 1 NEEDED: weak, author and researcher concede gain <= +$3, below noise. 2 ENHANCES: no. Champion d +1.2..+2.3 CIs span 0, worst run worse at every k (-6.73 -> -7.1..-9.5), sprsz05 negative, ao sign-flips across k; 9 cells on one split. 3 SAFE: no code. 4 REGIME: one 9-day window. Rejection sound.
+VERDICT: CLEAR
 
 ## 7. Decision (MANAGER)
 REJECT (Manager 2026-12-23 21:55 UTC): need weak, Analyst's own result shows no enhancement, no code on main. Skeptic section 6 still pending; no action.
