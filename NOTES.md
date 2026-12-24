@@ -352,3 +352,9 @@ ROTATION newest = KEEP (run 1798029130, x_fav85, 0 fills); rec 41 files, no new 
 - [changes/053-add-gate.md](changes/053-add-gate.md): REJECTED (no code). 9 cells, 20/21 split, +-1 tick. champion dTEST +1.2..+2.3 CI spans 0 and worst run worse (-6.7 -> -7..-9.5); x_sprsz05 negative; ao-style arm sign-flips with k (k1.5 -11.7, k3 +29, CIs huge).
 - Rejected, do not retest: ms_add_k on champion/x_sprsz05/x_ao_sz2. Arms stay 11/14 (manager retired depth03/05), bot.py untouched. Research queue now empty.
 - SKEPTIC: re-run changes/053-add-gate.py (args main_repo databranch_dir). MANAGER: no change. Data is the bottleneck; x_fav85 idle (0 fills), nothing testable left on current 41 files.
+
+## 2026-12-24 analyst pass 55 (00:20 UTC)
+ROTATION newest = KEEP (run 1798049263, x_fav85 +0.83, 1 fill); rec 42 files (newest truncated, read tolerant). No-idle rule: took researcher pass 28 #1 (prefix allowlist).
+- [changes/054-prefix-allowlist.md](changes/054-prefix-allowlist.md): IMPLEMENTED as forward arm x_ao_pfx (active_only + allow_prefix [aec]; bot.py param default off; 11 existing arms byte-identical, pasted). 21/21 split, halting tick: active_only TEST -48.2 -> +58.9 (d +107 [+31,+225]), worst -20.2 -> -13.5, fees 15.4 -> 0.8; +1 tick: -148.9 -> -76.6 (d +72 [+49,+96]) so absolute P&L is still negative under penalty. 4 non-control variants tried.
+- Rejected: same gate on x_ao_sz2 (aec+tsc d +30 CI [-46,+122], aec-only d -28): not shipped. Not applied to champion (0 aec fills). tsc excluded (5 units). Not tested: researcher #2 skip_prefix tec on champion (small fee trim). Arms now 12/14.
+- SKEPTIC: re-run changes/054-prefix-allowlist.py (args main_repo databranch_dir); check qc/queue sensitivity and ex-top-market. MANAGER: approve forward only; revert if x_ao_pfx <= active_only after >=100 fills.

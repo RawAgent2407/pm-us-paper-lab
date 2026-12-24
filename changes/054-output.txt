@@ -1,0 +1,15 @@
+files 42 train 21 test 21
+NO PENALTY
+ao_ctl       TRAIN   +40.92 TEST   -48.19 worstTEST  -20.20 worstTRAIN  -17.61 fills 5013 fees 15.4 dTEST    +0.00 CI90[+0.0,+0.0] LOMO-min -65.5 haltedTEST 8
+ao_aec_tsc   TRAIN   +62.29 TEST   +51.30 worstTEST  -13.48 worstTRAIN  -15.62 fills 9279 fees 0.8 dTEST   +99.49 CI90[+16.9,+220.4] LOMO-min +26.7 haltedTEST 6
+ao_aec       TRAIN   +34.68 TEST   +58.92 worstTEST  -13.48 worstTRAIN  -15.62 fills 9147 fees 0.8 dTEST  +107.11 CI90[+31.1,+224.6] LOMO-min +33.9 haltedTEST 6
+sz2_ctl      TRAIN   +48.45 TEST  +118.69 worstTEST  -13.46 worstTRAIN   -9.62 fills 8627 fees 3.9 dTEST    +0.00 CI90[+0.0,+0.0] LOMO-min +89.6 haltedTEST 3
+sz2_aec_tsc  TRAIN   +43.72 TEST  +148.54 worstTEST   -6.55 worstTRAIN   -6.68 fills 7850 fees 0.1 dTEST   +29.84 CI90[-45.5,+122.4] LOMO-min +92.1 haltedTEST 2
+sz2_aec      TRAIN   +35.44 TEST   +90.89 worstTEST   -7.61 worstTRAIN   -6.68 fills 7287 fees 0.1 dTEST   -27.80 CI90[-119.2,+70.4] LOMO-min +57.8 haltedTEST 2
+PENALTY +1tick
+ao_ctl       TRAIN  -133.48 TEST  -148.88 worstTEST  -22.85 worstTRAIN  -24.77 fills 1626 fees 12.3 dTEST    +0.00 CI90[+0.0,+0.0] LOMO-min -159.7 haltedTEST 12
+ao_aec_tsc   TRAIN   -87.78 TEST   -73.70 worstTEST  -16.06 worstTRAIN  -16.33 fills 1535 fees 1.0 dTEST   +75.18 CI90[+51.2,+98.4] LOMO-min -85.0 haltedTEST 11
+ao_aec       TRAIN   -82.28 TEST   -76.64 worstTEST  -16.06 worstTRAIN  -12.11 fills 1559 fees 1.0 dTEST   +72.23 CI90[+49.4,+95.7] LOMO-min -84.8 haltedTEST 11
+sz2_ctl      TRAIN   +11.58 TEST   -20.54 worstTEST  -15.68 worstTRAIN   -9.92 fills 4077 fees 3.7 dTEST    +0.00 CI90[+0.0,+0.0] LOMO-min -31.0 haltedTEST 6
+sz2_aec_tsc  TRAIN   -15.09 TEST   -20.76 worstTEST  -16.06 worstTRAIN   -9.22 fills 4149 fees 0.1 dTEST    -0.22 CI90[-55.9,+67.4] LOMO-min -35.1 haltedTEST 5
+sz2_aec      TRAIN   -27.67 TEST   -17.10 worstTEST  -10.05 worstTRAIN   -9.22 fills 4067 fees 0.1 dTEST    +3.44 CI90[-48.6,+66.0] LOMO-min -31.5 haltedTEST 5
