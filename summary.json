@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:29:47Z",
+ "updated": "2026-12-24T22:05:24Z",
  "paper_only": true,
  "runs": [
   {
@@ -10482,6 +10482,285 @@
       [
        "aec-boxing-jakpau-ceddou-2026-12-25",
        0.108
+      ]
+     ],
+     "params": {
+      "min_spread": 0.02,
+      "skip_live": true,
+      "skip_prefix": [
+       "tec"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1798129811,
+   "tag": "ci-51625106306",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 7184,
+   "arms": {
+    "base": {
+     "pnl": -8.2456,
+     "fees": 5.7637,
+     "fills": 94,
+     "volume": 214.78,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 138,
+     "top_markets": [
+      [
+       "tec-nba-roy-2027-06-18-w-cameboo",
+       -0.949
+      ],
+      [
+       "tec-nfl-nfcnorth-2027-01-10-w-min",
+       -0.639
+      ],
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       -0.492
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -2.9951,
+     "fees": 2.0887,
+     "fills": 54,
+     "volume": 123.41,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 48,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       -0.492
+      ],
+      [
+       "tec-nba-westconf-2027-05-29-w-min",
+       -0.342
+      ],
+      [
+       "tec-nba-champ-2027-06-18-w-bos",
+       -0.342
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": -0.6596,
+     "fees": 0.5419,
+     "fills": 103,
+     "volume": 290.99,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 19,
+     "top_markets": [
+      [
+       "cpc-btc-pricerange-yr-12-31-2026-57500",
+       -2.058
+      ],
+      [
+       "aec-boxing-jakpau-ceddou-2026-12-25",
+       1.14
+      ],
+      [
+       "tsc-nfl-hou-phi-2026-12-24-total-36pt5",
+       0.567
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": 1.4457,
+     "fees": 0.5413,
+     "fills": 93,
+     "volume": 292.16,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 11,
+     "top_markets": [
+      [
+       "aec-boxing-jakpau-ceddou-2026-12-25",
+       1.188
+      ],
+      [
+       "tsc-nfl-hou-phi-2026-12-24-total-36pt5",
+       0.567
+      ],
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       -0.446
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": 0.3328,
+     "fees": 0.5393,
+     "fills": 32,
+     "volume": 79.73,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 18,
+     "top_markets": [
+      [
+       "aec-boxing-jakpau-ceddou-2026-12-25",
+       0.685
+      ],
+      [
+       "tec-nba-mvp-2027-05-17-w-lukdon",
+       -0.313
+      ],
+      [
+       "tec-nba-champ-2027-06-18-w-sas",
+       -0.273
+      ]
+     ],
+     "params": {
+      "min_spread": 0.02,
+      "skip_live": true
+     }
+    },
+    "x_crypto": {
+     "pnl": -2.6608,
+     "fees": 0.1618,
+     "fills": 2,
+     "volume": 4.95,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [
+      [
+       "cpc-btc-pricerange-yr-12-31-2026-57500",
+       -2.661
+      ]
+     ],
+     "params": {
+      "only_cats": [
+       "crypto"
+      ]
+     }
+    },
+    "x_fav80": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav"
+     }
+    },
+    "x_fav85": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.85
+     }
+    },
+    "x_fav_dip": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "dip_pk": 0.85
+     }
+    },
+    "x_ao_sz2": {
+     "pnl": -0.0943,
+     "fees": 0.1229,
+     "fills": 33,
+     "volume": 10.31,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 26,
+     "top_markets": [
+      [
+       "arankc-ucl-2027-01-27-lgphasetop-fcb",
+       -0.075
+      ],
+      [
+       "aec-boxing-jakpau-ceddou-2026-12-25",
+       0.074
+      ],
+      [
+       "tec-nfl-cbpoty-2027-02-11-w-patmah",
+       0.072
+      ]
+     ],
+     "params": {
+      "spread_size_pow": 2,
+      "spread_size_drop": 1,
+      "spread_size_s0": 0.05,
+      "min_recent_trades": 3
+     }
+    },
+    "x_ao_pfx": {
+     "pnl": 1.1035,
+     "fees": 0.0782,
+     "fills": 41,
+     "volume": 136.71,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [
+      [
+       "aec-boxing-jakpau-ceddou-2026-12-25",
+       1.103
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3,
+      "allow_prefix": [
+       "aec"
+      ]
+     }
+    },
+    "x_champ_notec": {
+     "pnl": 0.6841,
+     "fees": 0.0007,
+     "fills": 26,
+     "volume": 59.62,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 7,
+     "top_markets": [
+      [
+       "aec-boxing-jakpau-ceddou-2026-12-25",
+       0.685
+      ],
+      [
+       "aimrc-code1-2026-12-31-anthro",
+       -0.001
       ]
      ],
      "params": {
