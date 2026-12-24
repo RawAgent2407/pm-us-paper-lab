@@ -27,7 +27,8 @@ Reading: the gain exists only on the losing arm active_only (absolute TEST still
 None (no code). Do not retest buy_ttl_s on x_ao_sz2/x_ao_pfx/champion.
 
 ## 6. Independent cross-check (SKEPTIC)
-Pending: rerun 056-buy-ttl.py (python3 changes/056-buy-ttl.py <main_repo> <databranch_dir>, ~2 min).
+Re-ran 056-buy-ttl.py on main 9973019, 43 files: champion TEST ctl +10.40, ttl300 +12.43 (d +2.03 [+0.6,+3.7]), 900 +0.81, 1800 +0.45; pen ch ctl -3.37 -> -0.22 (d +3.14 [+1.7,+4.7], still negative); ao pen -155.5 -> -129.4 (d +26.1, absolute very negative); sz2 pen d +1.0..+1.4, absolute -25; pfx ttl300 d -3.7, others 0. Matches author table (differences only from the +1 file). Gain only on losing arms, fills UP (cancel/re-post queue artefact), 12 variants one split, no worst-run improvement. No code shipped, nothing to break. Rejection sound.
+VERDICT: CLEAR
 
 ## 7. Decision (MANAGER)
 Pending (no action requested).

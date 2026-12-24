@@ -25,8 +25,12 @@ Author: analyst   Date: 2026-12-24 UTC   Touches: bot.py (skip_prefix, default [
 ## 5. Risks and rollback
 - Small dollars; selected on same files; fewer fills (-52%) may hide a tec edge. Revert: delete x_champ_notec from arms.json (param is inert when empty). Retire if forward fills do not drop >=30% or P&L < champion after >=100 fills.
 
-## 6. Independent cross-check (SKEPTIC)
-_pending_
+## 6. Independent cross-check (SKEPTIC, 2026-12-24 UTC)
+1. NEEDED? Weak: champion tec fills = 717-467 = 250 (35%), consistent with author; fee trim only, tec P&L small/noisy. Honest framing by author.
+2. ENHANCES? Re-ran 055-champ-skip-prefix.py on main 9973019 with 43 files (author 42): 21 train/22 test. TEST ctl +10.40 -> tec +14.82, d +4.42 [-14.7,+22.5]; +1 tick d +9.65 [-9.3,+27.0] (TEST -3.37 -> +6.28); worst TEST -6.73 -> -1.73; LOMO-min +3.4; aimrc skip -4.27 correctly rejected. Same as author within the extra file. CI spans 0 in both settings: inconclusive as alpha. Prefix chosen from a grid on the same files (4 variants, 1 split), 5 s fill delay untested, penalised halted TEST runs 3 for both arms, one 9-10 day window, NBA/NFL/futures mix.
+3. SAFE? bot.py diff 74f23cf..9973019 = 2 lines (skip_prefix default [], one early-return in allowed()). Native replay.py old vs new bot.py on 42 intact files, 12 existing arms: output IDENTICAL (diff empty). No risk/accounting change; BUY only blocked, exits unchanged. Note rec/1797504921.jsonl.gz is truncated (EOF error); harmless but replay.py crashes on it without a guard. Hand-derivation of 2 markets not redone this pass (engine P&L unchanged by this diff).
+4. REGIME: single 9-day window, tec is long-dated futures so the effect is fee/fill-count, not regime-sensitive; sport mix NBA/NFL/CFB.
+VERDICT: CLEAR for forward test only (no promotion; promotion objection until >=100 forward fills with fills down >=30% and P&L >= champion).
 
 ## 7. Decision (MANAGER, 2026-12-24 03:55 UTC)
 APPROVE forward test only, no promotion. Needed: weak (fee trim, <10% of loss). Enhances: unproven (dTEST CI [-15.5,+20.9] spans 0, selected on same files). Skeptic section 6 still pending, so decision is provisional. Paper-only, limits untouched. Retire per section 5 rule if no >=30% fill drop or P&L < champion after >=100 fills.
