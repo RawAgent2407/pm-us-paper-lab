@@ -1,0 +1,16 @@
+champion    qc 1.0 ('none',)          TRAIN   +17.5 TEST   +10.4 thirds +15.5/+13.3/-0.9 worst -10.1 fills 723 fees 17.8
+champion    qc 1.0 ('ttl', 300)       TRAIN   +12.4 TEST   +12.4 thirds +15.4/+8.9/+0.6 worst -10.1 fills 669 fees 16.2
+champion    qc 1.0 ('ttl', 900)       TRAIN   +19.4 TEST   +11.2 thirds +17.6/+13.1/-0.0 worst -10.1 fills 706 fees 17.3
+champion    qc 1.0 ('ttl', 1800)      TRAIN   +15.4 TEST   +10.9 thirds +15.5/+10.8/+0.0 worst -10.1 fills 692 fees 17.2
+champion    qc 1.0 ('rel', 0, 1.0)    TRAIN    +9.2 TEST   +10.1 thirds +6.7/+12.7/-0.0 worst -10.1 fills 687 fees 15.6
+champion    qc 1.0 ('rel', 0, 1.5)    TRAIN   +14.7 TEST    +8.9 thirds +12.2/+13.3/-2.0 worst -10.1 fills 710 fees 15.8
+champion    qc 1.0 ('rel', 1.0, 99)   TRAIN   +21.0 TEST    -3.7 thirds +14.3/+19.0/-15.9 worst -11.2 fills 569 fees 15.6
+champion    qc 1.0 ('rel', 0.7, 99)   TRAIN   +24.3 TEST    +3.3 thirds +14.3/+22.3/-8.9 worst -10.1 fills 619 fees 16.1
+active_only qc 1.0 ('none',)          TRAIN   +40.9 TEST   -60.8 thirds -15.0/+99.8/-104.7 worst -20.2 fills 13466 fees 29.4
+active_only qc 1.0 ('ttl', 300)       TRAIN   +67.7 TEST   -29.5 thirds +4.2/+130.4/-96.3 worst -20.3 fills 15358 fees 20.0
+active_only qc 1.0 ('ttl', 900)       TRAIN   +61.8 TEST   -41.5 thirds -1.4/+128.8/-107.1 worst -19.9 fills 15077 fees 20.2
+active_only qc 1.0 ('ttl', 1800)      TRAIN   +45.5 TEST   -32.7 thirds -11.9/+116.1/-91.5 worst -19.9 fills 13056 fees 21.9
+active_only qc 1.0 ('rel', 0, 1.0)    TRAIN    -2.4 TEST   -55.9 thirds -7.8/+23.6/-74.0 worst -15.6 fills 12618 fees 31.7
+active_only qc 1.0 ('rel', 0, 1.5)    TRAIN    +5.0 TEST   -62.5 thirds -33.5/+65.0/-89.0 worst -24.1 fills 12410 fees 30.2
+active_only qc 1.0 ('rel', 1.0, 99)   TRAIN   +12.2 TEST   -64.4 thirds -20.6/+67.1/-98.7 worst -26.9 fills 11002 fees 26.6
+active_only qc 1.0 ('rel', 0.7, 99)   TRAIN   +14.9 TEST   -60.1 thirds -21.6/+74.1/-97.7 worst -25.9 fills 11972 fees 26.9
