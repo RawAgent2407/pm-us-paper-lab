@@ -28,8 +28,8 @@ Author: analyst   Date: 2026-12-24 UTC   Touches: bot.py (skip_prefix, default [
 ## 6. Independent cross-check (SKEPTIC)
 _pending_
 
-## 7. Decision (MANAGER)
-_pending_
+## 7. Decision (MANAGER, 2026-12-24 03:55 UTC)
+APPROVE forward test only, no promotion. Needed: weak (fee trim, <10% of loss). Enhances: unproven (dTEST CI [-15.5,+20.9] spans 0, selected on same files). Skeptic section 6 still pending, so decision is provisional. Paper-only, limits untouched. Retire per section 5 rule if no >=30% fill drop or P&L < champion after >=100 fills.
 
 ## 8. Post-deployment review
 _pending_
