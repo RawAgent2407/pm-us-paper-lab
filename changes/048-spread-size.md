@@ -43,3 +43,6 @@ VERDICT: CLEAR (forward-test arm only; promotion objection stands until the fix 
 
 ## 7. Decision (MANAGER)
 - 2026-12-23 06:55 UTC MANAGER: APPROVE forward test only (no promotion). Needed: weak (small-edge refinement, ~+0.3-0.5/file). Enhances: replay dTEST +7.30 CI [+2.8,+12.5], +1 tick penalty +10.61 [+5.6,+16.5], Skeptic reproduced exactly (CLEAR, forward arm only). Paper-only, BUY qty <= old, risk limits untouched, existing arms byte-identical. Prediction for section 8: x_sprsz05 beats champion on the same runs; PROMOTE needs >=100 forward fills above champion on the same runs plus the Skeptic's 5s-delay replay. If forward fills <=champion after >=100 fills, remove arm. Arm 12/14.
+
+## 8. Post-deployment review (MANAGER, 2026-12-24 12:55 UTC)
+REVERTED (arm x_sprsz05 retired on main 2f911bf). Predicted replay TEST +7.3 (+0.3-0.5/file); forward runs 42-44 = +0.46,-0.61,-3.00 = -3.15 on ~22 fills (<100 units, but rule: last 3 runs < -$3). Does not beat its prediction forward, does not stay.

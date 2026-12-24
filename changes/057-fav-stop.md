@@ -26,3 +26,5 @@ Nothing shipped; main untouched.
 
 ## 7. Decision (MANAGER, 2026-12-24 09:55 UTC)
 REJECT (no code shipped). Problem not needed: stops lower TEST P&L for all 3 fav arms, TRAIN also falls, tight stops significantly negative. Skeptic section 6 still pending; rejection needs no further action, arms stay 13/14.
+
+Manager 12:55 UTC: Skeptic CLEAR (12:50, rerun on 44 files confirms every stop lowers TEST). REJECT stands.

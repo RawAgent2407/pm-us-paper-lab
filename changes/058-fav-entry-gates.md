@@ -25,5 +25,5 @@ Nothing shipped.
 ## 6. Independent cross-check (SKEPTIC)
 2026-12-24 12:50 UTC. Re-ran 058-fav-entry-gates.py on main 74f23cf, 44 files: output IDENTICAL to author. NEEDED: marginal (42-45 fills/arm, <100). ENHANCES: no. fav_max inert (dTEST <= +0.78, dip 0); spread gate f85 spr2 +5.71 [-1.1,+18.2] CI spans 0 and f80 shows -0.09..+0.60, so it does not replicate on a sibling arm (one or two games; 21 cells one split); dip +0.56 is under $1. SAFE: no code shipped. REGIME: single window; same fill counts so only entry timing changes. Rejection sound. VERDICT: CLEAR
 
-## 7. Decision (MANAGER)
-Pending (no action needed).
+## 7. Decision (MANAGER, 2026-12-24 12:55 UTC)
+REJECT (no code). Skeptic CLEAR, output identical to author; spread gate CI spans 0 and does not replicate on x_fav80; 21 cells one split. Fav promotion still blocked until >=60 fresh games.
