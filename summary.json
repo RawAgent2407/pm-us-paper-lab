@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:18:38Z",
+ "updated": "2026-12-24T10:54:12Z",
  "paper_only": true,
  "runs": [
   {
@@ -9853,6 +9853,332 @@
       "spread_size_drop": 1,
       "spread_size_s0": 0.05,
       "min_recent_trades": 3
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1798089538,
+   "tag": "ci-51516542587",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 13540,
+   "arms": {
+    "base": {
+     "pnl": -24.2349,
+     "fees": 2.858,
+     "fills": 218,
+     "volume": 684.7,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 139,
+     "top_markets": [
+      [
+       "aec-nba-gs-lac-2026-12-23",
+       -17.224
+      ],
+      [
+       "cpc-btc-hitprice-low-yr-12-31-2026-40k",
+       -2.049
+      ],
+      [
+       "lawec-usleg-aisfty-2027-06-30",
+       -2.018
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -3.1607,
+     "fees": 0.9668,
+     "fills": 30,
+     "volume": 33.04,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 47,
+     "top_markets": [
+      [
+       "lawec-usleg-aisfty-2027-06-30",
+       -2.018
+      ],
+      [
+       "tec-nba-eastconf-2027-05-19-w-phi",
+       -0.639
+      ],
+      [
+       "tec-cfb-champ-2027-01-25-w-uga",
+       -0.183
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": -8.1218,
+     "fees": 0.0419,
+     "fills": 157,
+     "volume": 574.36,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 3,
+     "top_markets": [
+      [
+       "aec-nba-gs-lac-2026-12-23",
+       -9.89
+      ],
+      [
+       "aec-nba-dal-sac-2026-12-23",
+       1.768
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": -0.0361,
+     "fees": 0.0,
+     "fills": 11,
+     "volume": 18.83,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 7,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-openai",
+       -0.036
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": -2.9589,
+     "fees": 0.4471,
+     "fills": 7,
+     "volume": 10.53,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 18,
+     "top_markets": [
+      [
+       "lawec-usleg-aisfty-2027-06-30",
+       -2.018
+      ],
+      [
+       "apdc-trumpadmin-2026-kaspat",
+       -1.016
+      ],
+      [
+       "tec-nba-champ-2027-06-18-w-bos",
+       0.075
+      ]
+     ],
+     "params": {
+      "min_spread": 0.02,
+      "skip_live": true
+     }
+    },
+    "x_crypto": {
+     "pnl": -2.9866,
+     "fees": 0.3133,
+     "fills": 8,
+     "volume": 12.46,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [
+      [
+       "cpc-btc-hitprice-low-yr-12-31-2026-40k",
+       -2.987
+      ]
+     ],
+     "params": {
+      "only_cats": [
+       "crypto"
+      ]
+     }
+    },
+    "x_fav80": {
+     "pnl": 2.0741,
+     "fees": 0.0,
+     "fills": 2,
+     "volume": 10.0,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 2,
+     "top_markets": [
+      [
+       "aec-nba-dal-sac-2026-12-23",
+       1.143
+      ],
+      [
+       "aec-nba-gs-lac-2026-12-23#NO",
+       0.931
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav"
+     }
+    },
+    "x_fav85": {
+     "pnl": 1.5951,
+     "fees": 0.0,
+     "fills": 2,
+     "volume": 10.0,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 2,
+     "top_markets": [
+      [
+       "aec-nba-dal-sac-2026-12-23",
+       0.798
+      ],
+      [
+       "aec-nba-gs-lac-2026-12-23#NO",
+       0.798
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.85
+     }
+    },
+    "x_fav_dip": {
+     "pnl": 2.0067,
+     "fees": 0.0,
+     "fills": 2,
+     "volume": 10.0,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 2,
+     "top_markets": [
+      [
+       "aec-nba-dal-sac-2026-12-23",
+       1.143
+      ],
+      [
+       "aec-nba-gs-lac-2026-12-23#NO",
+       0.863
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "dip_pk": 0.85
+     }
+    },
+    "x_sprsz05": {
+     "pnl": -3.0037,
+     "fees": 0.2489,
+     "fills": 7,
+     "volume": 7.54,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 18,
+     "top_markets": [
+      [
+       "lawec-usleg-aisfty-2027-06-30",
+       -2.018
+      ],
+      [
+       "apdc-trumpadmin-2026-kaspat",
+       -1.016
+      ],
+      [
+       "tec-nba-champ-2027-06-18-w-bos",
+       0.03
+      ]
+     ],
+     "params": {
+      "min_spread": 0.02,
+      "spread_size_s0": 0.05,
+      "skip_live": true
+     }
+    },
+    "x_ao_sz2": {
+     "pnl": 1.8145,
+     "fees": 0.0167,
+     "fills": 435,
+     "volume": 177.57,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 24,
+     "top_markets": [
+      [
+       "aec-nba-gs-lac-2026-12-23",
+       1.688
+      ],
+      [
+       "aec-nba-dal-sac-2026-12-23",
+       0.196
+      ],
+      [
+       "aqc-nfl-2027-01-10-playoffq-lar",
+       -0.04
+      ]
+     ],
+     "params": {
+      "spread_size_pow": 2,
+      "spread_size_drop": 1,
+      "spread_size_s0": 0.05,
+      "min_recent_trades": 3
+     }
+    },
+    "x_ao_pfx": {
+     "pnl": -8.1218,
+     "fees": 0.0419,
+     "fills": 157,
+     "volume": 574.36,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 2,
+     "top_markets": [
+      [
+       "aec-nba-gs-lac-2026-12-23",
+       -9.89
+      ],
+      [
+       "aec-nba-dal-sac-2026-12-23",
+       1.768
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3,
+      "allow_prefix": [
+       "aec"
+      ]
+     }
+    },
+    "x_champ_notec": {
+     "pnl": -3.0336,
+     "fees": 0.1168,
+     "fills": 6,
+     "volume": 5.54,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 8,
+     "top_markets": [
+      [
+       "lawec-usleg-aisfty-2027-06-30",
+       -2.018
+      ],
+      [
+       "apdc-trumpadmin-2026-kaspat",
+       -1.016
+      ]
+     ],
+     "params": {
+      "min_spread": 0.02,
+      "skip_live": true,
+      "skip_prefix": [
+       "tec"
+      ]
      }
     }
    }

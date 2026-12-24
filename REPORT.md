@@ -1,23 +1,23 @@
 # Paper lab report
 
-runs=42  total_minutes=13745 (~229.1 h)  trades_seen=836467  price-convention in/inverted=831536/212
+runs=43  total_minutes=14080 (~234.7 h)  trades_seen=850007  price-convention in/inverted=844858/214
 
-stops: {'time': 42} 
+stops: {'time': 43} 
 
 | arm | fills | volume $ | P&L $ | P&L per $100 vol | 90% CI of P&L | vs base (paired) | verdict | halted runs |
 |---|---|---|---|---|---|---|---|---|
-| base | 7328 | 14696 | -324.101 | -2.21 | [-380.28, -266.77] | - | - | 12 |
-| no_live | 2339 | 3935 | -123.090 | -3.13 | [-151.52, -97.66] | +201.011 [+143.802, +258.382] | BETTER | 4 |
-| active_only | 13494 | 42152 | -24.501 | -0.06 | [-144.59, +99.54] | +299.599 [+172.470, +431.418] | BETTER | 14 |
-| no_live_active | 1802 | 3131 | -31.647 | -1.01 | [-68.49, +6.19] | +292.454 [+225.280, +359.500] | BETTER | 5 |
+| base | 7546 | 15381 | -348.336 | -2.26 | [-414.09, -286.80] | - | - | 13 |
+| no_live | 2369 | 3968 | -126.251 | -3.18 | [-154.92, -100.24] | +222.085 [+161.333, +288.265] | BETTER | 4 |
+| active_only | 13651 | 42726 | -32.623 | -0.08 | [-151.00, +92.67] | +315.712 [+197.033, +445.349] | BETTER | 15 |
+| no_live_active | 1813 | 3149 | -31.683 | -1.01 | [-68.17, +6.00] | +316.653 [+247.194, +388.259] | BETTER | 5 |
 
-units (run x market with activity) = 2024. 
+units (run x market with activity) = 2056. 
 
 Worst markets for the best-total arm:
-  aec-nba-chi-mia-2026-12-21: -18.226
-  aimrc-company1-2026-12-31-google: -16.318
-  aec-atp-matalv-juafic-2026-12-20: -13.055
-  asc-cfb-kenest-tulsa-2026-12-15-pos-4pt5: -11.557
-  aec-cfb-del-miaoh-2026-12-22: -9.789
+  aimrc-company1-2026-12-31-google: -21.424
+  aimrc-company1-2026-12-31-anthro: -9.470
+  tec-nfl-oroy-2027-02-11-w-joncol: -5.652
+  tec-nfl-dpoy-2027-02-11-w-frewar: -4.197
+  tec-nfl-dpoy-2027-02-11-w-wiland: -3.896
 
 Notes: P&L = cash flow + open inventory at last bid - full taker fee on flatten. Fills use real trade prints (conservative, no queue credit, no rebates).
