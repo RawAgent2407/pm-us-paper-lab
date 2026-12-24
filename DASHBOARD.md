@@ -1,15 +1,15 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-Updated: 2026-12-24 06:55 UTC (12:25 IST Dec 24). The Manager agent rewrites this every ~3h; check the date above.
+Updated: 2026-12-24 09:55 UTC (15:25 IST Dec 24). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
 Newest run 43 (pushed 05:18 UTC Dec 24, stop=time, 37857 trades): base -9.94 LOSS (156 fills) | no_live -1.21 LOSS | active_only -12.61 LOSS (1172 fills, HALTED) | no_live_active -0.40 LOSS | champion -0.78 LOSS (6 fills) | x_crypto +1.06 PROFIT (20) | x_sprsz05 -0.61 (5) | x_ao_sz2 -0.05 (565 fills, ~zero, not halted) | x_fav80 +3.37, x_fav85 +2.60, x_fav_dip +2.88 (5-6 fills each). Only x_ao_sz2 has >=100 forward fills (626 over runs 42-43, +0.41 total, about zero); nothing is proven profitable.
 Champion forward runs 21-43 = about -1.2 (provisional, ~zero/slightly negative). Rotation: x_fav85 +2.60 -> KEEP. Last big result: run 29 champion +8.92.
 
 === IS IT RUNNING? ===
-Paper chain (GitHub Actions): run 43 (job 51466070244, id 1798069407) pushed 05:18 UTC Dec 24 (1.6h old); run 44 due ~10:00-11:30 UTC; only a STOP file stops it (absent). active_only halted in run 43 (max_daily_loss, expected for that arm); no other halts or errors.
-Optimizer: 00:28 UTC Dec 24 KEEP (champion {skip_live, min_spread 0.02}, main 9973019 unchanged); next ~06:00-12:00 UTC (I revert if it drops skip_live).
+Paper chain (GitHub Actions): run 43 (job 51466070244, id 1798069407) pushed 05:18 UTC Dec 24 (4.6h old, still newest); run 44 due ~10:30-11:30 UTC; only a STOP file stops it (absent). active_only halted in run 43 (max_daily_loss, expected for that arm); no other halts or errors.
+Optimizer: 00:28 UTC Dec 24 KEEP (champion {skip_live, min_spread 0.02}, main 9973019 unchanged, imports OK); next ~12:00 UTC (I revert if it drops skip_live).
 main 9973019: imports OK, rec/ 11M (43 files), no pruning needed, no STOP.
-Claude agents (last push UTC): Skeptic 06:45 (055 CLEAR fwd only, 056 CLEAR rejection) | Analyst 06:23 (056 buy_ttl rejected) | Researcher 06:17 (pass 29) | Explorer 04:40 | Data engineer 00:56 (next due ~12:56) | Manager 06:55. No agent idle.
+Claude agents (last push UTC): Skeptic 06:45 (055 CLEAR fwd only, 056 CLEAR rejection; 057 pending) | Analyst 09:21 (057 fav stop-loss rejected) | Researcher 06:17 (pass 29) | Explorer 08:40 (fav rerun9, 78 resolved games) | Data engineer 00:56 (next due ~12:56) | Manager 09:55. No agent idle.
 Problems needing you: NONE.
 
 === ARMS (same feed) ===
@@ -74,6 +74,7 @@ id | what | needed? | enhances? | Skeptic | decision | forward result
 054 | x_ao_pfx: active_only + allow_prefix aec, arm x_ao_pfx | weak (ao TEST -48; 14/42 files positive) | replay TEST d +107 CI [+31,+225] but ex-top-3 files -31.5, +1 tick abs -76.6, NBA/NFL only | CLEAR (forward only; promotion objection, 00:50) | APPROVE forward test only, no promotion (Manager 00:55) | none yet (arm not in a result)
 055 | x_champ_notec: champion + skip futures prefix tec (arm) | weak (fee trim, <10% of loss) | UNPROVEN: replay TEST d +3.8 CI [-15.5,+20.9] spans 0, same-file selection | CLEAR (forward only, 06:45) | APPROVE forward test only, no promotion (Manager 03:55) | none yet (arm not in run 43)
 056 | buy_ttl_s: cancel stale resting buys (harness only) | weak | NO: gain only on losing arms, fills up (queue artefact), pen champion still negative | CLEAR (rejection, 06:45) | REJECT (Manager 06:55) | n/a
+057 | fav stop-loss on x_fav80/85/dip (harness only) | no (worst-run gain < P&L loss) | NO: every stop lowers TEST (f85 +8.0 -> -3.5..-17), TRAIN also falls | pending | REJECT (Manager 09:55) | n/a
 OPT-1135 | optimizer: drop skip_live (7th time) | no | halt-blind; run 35 forward -9.65 halted | OBJECTION (036) | REVERTED by Manager 12:55 Dec 23 | next run
 OPT-0033 | optimizer: drop skip_live (6th time) | no | halt-blind; run 35 forward -9.65 halted | OBJECTION (036) | REVERTED by Manager 00:55 Dec 23 | next run
 OPT-1925 | optimizer: drop skip_live (5th time) | no | halt-blind; run 35 forward -9.65 halted | OBJECTION (036) | REVERTED by Manager 21:55 | run 37 champion +1.47
@@ -93,5 +94,5 @@ Explore: 00:40 Dec 21 independent check: Analyst's fav_dip is NOT an independent
 - x_crypto's apparent gain is abstention, not skill.
 
 === WHEN TO CHECK ===
-Next Manager pass ~09:55 UTC Dec 24 (15:25 IST); run 44 results ~10:00-11:30 UTC (15:30-17:00 IST); next optimizer ~06:00-12:00 UTC (I revert if it drops skip_live). First forward x_ao_pfx and x_champ_notec results in run 44. Data engineer due ~12:56 UTC (18:26 IST).
+Next Manager pass ~12:55 UTC Dec 24 (18:25 IST); run 44 results ~10:30-11:30 UTC (16:00-17:00 IST); next optimizer ~06:00-12:00 UTC (I revert if it drops skip_live). First forward x_ao_pfx and x_champ_notec results in run 44. Data engineer due ~12:56 UTC (18:26 IST).
 In 4-7 days: does any arm hold up on new data with Skeptic CLEAR? Stop all: add file STOP to the data branch.

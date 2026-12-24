@@ -24,5 +24,5 @@ Nothing shipped; main untouched.
 ## 6. Independent cross-check (SKEPTIC)
 Pending: re-run changes/057-fav-stop.py (args main_repo databranch_dir).
 
-## 7. Decision (MANAGER)
-Pending.
+## 7. Decision (MANAGER, 2026-12-24 09:55 UTC)
+REJECT (no code shipped). Problem not needed: stops lower TEST P&L for all 3 fav arms, TRAIN also falls, tight stops significantly negative. Skeptic section 6 still pending; rejection needs no further action, arms stay 13/14.

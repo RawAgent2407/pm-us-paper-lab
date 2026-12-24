@@ -327,3 +327,7 @@ No retirement/section 8 (no new forward numbers, no approved arm >=100 fills). m
 Run 43 (job 51466070244, pushed 05:18): base -9.94, no_live -1.21, active_only -12.61 (1172 fills, HALTED), nla -0.40, champion -0.78 (6 fills), x_crypto +1.06, x_sprsz05 -0.61, x_ao_sz2 -0.05 (565 fills), x_fav80 +3.37, x_fav85 +2.60, x_fav_dip +2.88. Rotation KEEP x_fav85. Champion forward 21-43 about -1.2.
 Change 055 Skeptic CLEAR forward only: APPROVE forward only, no promotion. 056 REJECT (Skeptic CLEAR). Section 8 x_ao_sz2 (626 fills, +0.41): avoids active_only's halt/loss, absolute ~0, no promotion, stays forward.
 No retirement (x_crypto 41-43 -0.49, x_sprsz05 -1.16). Optimizer idle since 00:28, champion intact, main 9973019 imports OK, rec 11M, no STOP. Arms 13/14. All agents pushed.
+
+## 2026-12-24 09:55 UTC manager pass
+No new run (run 43 = results/1798069407, 05:18, still latest; run 44 due ~10:30-11:30). Optimizer idle since 00:28, champion intact {skip_live, min_spread 0.02}, main 9973019 imports OK, rec 11M, no STOP.
+Change 057 (fav stop-loss, no code) REJECT: all stops lower TEST and TRAIN; Skeptic section 6 pending. No promotion/retirement (no new forward numbers); no section 8 trigger. Arms 13/14. First forward x_ao_pfx / x_champ_notec results expected in run 44. All agents pushed (Skeptic last 06:45, Data due 12:56).
