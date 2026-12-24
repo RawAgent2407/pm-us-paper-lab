@@ -1,0 +1,8 @@
+champion      qc 0.25 {}                                         TRAIN   +11.8 TEST    -3.0 thirds +7.6/+12.8/-11.5 worst -8.2 fills 829 fees 16.0
+champion      qc 0.25 {'min_bid': 0.15, 'max_bid': 0.85}         TRAIN    +5.0 TEST    +3.2 thirds +7.1/+9.1/-8.1 worst -8.2 fills 693 fees 15.4
+champion      qc 0.25 {'min_bid': 0.2, 'max_bid': 0.8}           TRAIN    +4.6 TEST    +3.1 thirds +4.3/+9.5/-6.0 worst -8.2 fills 647 fees 14.0
+champion      qc 0.25 {'min_bid': 0.3, 'max_bid': 0.7}           TRAIN    +7.8 TEST    +6.8 thirds +6.5/+5.7/+2.4 worst -2.0 fills 473 fees 8.9
+champion      qc 0.25 {'max_pos_usd': 5.0}                       TRAIN   +10.3 TEST    +1.5 thirds +7.2/+10.4/-5.7 worst -7.5 fills 839 fees 15.4
+champion      qc 0.25 {'max_pos_usd': 7.5}                       TRAIN   +10.8 TEST    -3.2 thirds +7.0/+12.3/-11.7 worst -8.2 fills 820 fees 15.6
+champion      qc 0.25 {'order_usd': 2.5, 'max_pos_usd': 5.0}     TRAIN   +10.6 TEST    -0.9 thirds +7.9/+8.9/-7.1 worst -4.5 fills 1005 fees 11.2
+champion      qc 0.25 {'min_bid': 0.05, 'max_bid': 0.95}         TRAIN    +4.5 TEST   +16.2 thirds +4.9/+3.4/+12.4 worst -8.2 fills 1044 fees 20.6

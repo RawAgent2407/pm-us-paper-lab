@@ -1,0 +1,8 @@
+x_champ_notec qc 1.0 {}                                         TRAIN   +21.9 TEST   +11.8 thirds +17.2/+17.2/-0.7 worst -10.1 fills 474 fees 10.8
+x_champ_notec qc 1.0 {'min_bid': 0.15, 'max_bid': 0.85}         TRAIN   +16.0 TEST   +12.5 thirds +16.4/+12.5/-0.4 worst -10.1 fills 392 fees 10.2
+x_champ_notec qc 1.0 {'min_bid': 0.2, 'max_bid': 0.8}           TRAIN   +11.2 TEST   +16.7 thirds +8.7/+19.5/-0.3 worst -10.1 fills 335 fees 8.4
+x_champ_notec qc 1.0 {'min_bid': 0.3, 'max_bid': 0.7}           TRAIN   +15.8 TEST    +1.2 thirds +13.0/+6.6/-2.6 worst -2.0 fills 208 fees 5.9
+x_champ_notec qc 1.0 {'max_pos_usd': 5.0}                       TRAIN   +20.7 TEST   +11.5 thirds +17.0/+16.1/-1.0 worst -6.3 fills 452 fees 10.5
+x_champ_notec qc 1.0 {'max_pos_usd': 7.5}                       TRAIN   +21.9 TEST   +11.9 thirds +16.9/+17.4/-0.5 worst -6.3 fills 456 fees 10.7
+x_champ_notec qc 1.0 {'order_usd': 2.5, 'max_pos_usd': 5.0}     TRAIN   +21.4 TEST    +6.6 thirds +17.1/+11.3/-0.5 worst -2.0 fills 501 fees 6.2
+x_champ_notec qc 1.0 {'min_bid': 0.05, 'max_bid': 0.95}         TRAIN    +7.4 TEST   +37.7 thirds +6.8/+10.3/+27.9 worst -10.2 fills 590 fees 15.3
