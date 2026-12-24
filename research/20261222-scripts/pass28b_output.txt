@@ -1,0 +1,42 @@
+active_only qc 1.0 ('none',)          TRAIN   +40.9 TEST   -48.2 thirds -15.0/+99.8/-92.1 worst -20.2 fills 12294 fees 28.9
+active_only qc 1.0 ('allow', {'tsc', 'aec'}) TRAIN   +62.3 TEST   +51.3 thirds -5.6/+119.3/-0.2 worst -15.6 fills 19891 fees 2.9
+active_only qc 1.0 ('allow', {'aec'}) TRAIN   +34.7 TEST   +58.9 thirds -4.5/+98.3/-0.2 worst -15.6 fills 18065 fees 3.1
+active_only qc 1.0 ('skip', {'tec', 'asc', 'aimrc', 'aachc'}) TRAIN   +54.8 TEST   +34.8 thirds -0.1/+105.9/-16.2 worst -15.8 fills 18864 fees 18.7
+active_only qc 1.0 ('skip', {'asc'})  TRAIN   +54.3 TEST   -25.1 thirds +4.8/+98.0/-73.6 worst -15.8 fills 14695 fees 29.9
+active_only qc 1.0 ('skip', {'tec'})  TRAIN   +25.1 TEST   -31.8 thirds -29.1/+107.6/-85.2 worst -20.2 fills 12538 fees 21.3
+active_only qc 1.0 ('skip', {'aimrc'}) TRAIN   +51.5 TEST   -47.3 thirds -8.1/+96.0/-83.5 worst -20.2 fills 12409 fees 27.7
+active_only qc 1.0 ('skip', {'tec', 'asc'}) TRAIN   +34.3 TEST   +13.4 thirds -15.2/+109.7/-46.8 worst -15.8 fills 17481 fees 22.5
+active_only qc 0.25 ('none',)          TRAIN   +10.1 TEST   -57.9 thirds -28.3/+62.3/-81.9 worst -21.7 fills 16294 fees 28.8
+active_only qc 0.25 ('allow', {'tsc', 'aec'}) TRAIN   +31.4 TEST   +31.2 thirds -20.0/+108.4/-25.9 worst -16.4 fills 20667 fees 3.0
+active_only qc 0.25 ('allow', {'aec'}) TRAIN    +1.2 TEST    -2.8 thirds -16.3/+40.6/-25.9 worst -16.4 fills 18100 fees 3.0
+active_only qc 0.25 ('skip', {'tec', 'asc', 'aimrc', 'aachc'}) TRAIN   +22.7 TEST   +28.0 thirds -14.5/+91.4/-26.3 worst -16.4 fills 19833 fees 15.9
+active_only qc 0.25 ('skip', {'asc'})  TRAIN   +21.4 TEST   -68.1 thirds -12.7/+42.8/-76.7 worst -16.4 fills 17444 fees 29.6
+active_only qc 0.25 ('skip', {'tec'})  TRAIN    -7.7 TEST   -55.3 thirds -47.7/+63.3/-78.6 worst -21.7 fills 15351 fees 20.1
+active_only qc 0.25 ('skip', {'aimrc'}) TRAIN   +12.7 TEST   -44.4 thirds -32.3/+70.6/-70.0 worst -21.7 fills 16757 fees 26.3
+active_only qc 0.25 ('skip', {'tec', 'asc'}) TRAIN    -5.2 TEST   -43.6 thirds -41.0/+54.7/-62.5 worst -16.4 fills 18593 fees 21.1
+champion    qc 1.0 ('none',)          TRAIN   +17.5 TEST   +11.2 thirds +15.5/+13.3/-0.2 worst -10.1 fills 717 fees 17.2
+champion    qc 1.0 ('allow', {'aec', 'tsc'}) TRAIN    +0.0 TEST    +0.0 thirds +0.0/+0.0/+0.0 worst +0.0 fills 0 fees 0.0
+champion    qc 1.0 ('allow', {'aec'}) TRAIN    +0.0 TEST    +0.0 thirds +0.0/+0.0/+0.0 worst +0.0 fills 0 fees 0.0
+champion    qc 1.0 ('skip', {'aachc', 'asc', 'aimrc', 'tec'}) TRAIN   +20.2 TEST    -1.7 thirds +12.9/+7.1/-1.6 worst -0.9 fills 152 fees 4.7
+champion    qc 1.0 ('skip', {'asc'})  TRAIN   +17.5 TEST   +11.2 thirds +15.5/+13.3/-0.2 worst -10.1 fills 717 fees 17.2
+champion    qc 1.0 ('skip', {'tec'})  TRAIN   +21.9 TEST   +15.0 thirds +17.2/+16.9/+2.8 worst -10.1 fills 467 fees 10.5
+champion    qc 1.0 ('skip', {'aimrc'}) TRAIN   +17.2 TEST    -3.5 thirds +14.4/+0.7/-1.4 worst -6.7 fills 475 fees 14.5
+champion    qc 1.0 ('skip', {'asc', 'tec'}) TRAIN   +21.9 TEST   +15.0 thirds +17.2/+16.9/+2.8 worst -10.1 fills 467 fees 10.5
+champion    qc 0.25 ('none',)          TRAIN   +11.7 TEST    -0.3 thirds +7.6/+7.5/-3.7 worst -8.2 fills 816 fees 15.5
+champion    qc 0.25 ('allow', {'aec', 'tsc'}) TRAIN    +0.0 TEST    +0.0 thirds +0.0/+0.0/+0.0 worst +0.0 fills 0 fees 0.0
+champion    qc 0.25 ('allow', {'aec'}) TRAIN    +0.0 TEST    +0.0 thirds +0.0/+0.0/+0.0 worst +0.0 fills 0 fees 0.0
+champion    qc 0.25 ('skip', {'aachc', 'asc', 'aimrc', 'tec'}) TRAIN   +12.1 TEST    -1.2 thirds +5.4/+6.6/-1.1 worst -0.8 fills 172 fees 4.9
+champion    qc 0.25 ('skip', {'asc'})  TRAIN   +11.7 TEST    -0.3 thirds +7.6/+7.5/-3.7 worst -8.2 fills 816 fees 15.5
+champion    qc 0.25 ('skip', {'tec'})  TRAIN   +11.3 TEST    +4.3 thirds +8.3/+7.0/+0.3 worst -8.2 fills 527 fees 10.4
+champion    qc 0.25 ('skip', {'aimrc'}) TRAIN   +11.6 TEST    -5.0 thirds +5.4/+4.4/-3.2 worst -6.1 fills 548 fees 12.9
+champion    qc 0.25 ('skip', {'asc', 'tec'}) TRAIN   +11.3 TEST    +4.3 thirds +8.3/+7.0/+0.3 worst -8.2 fills 527 fees 10.4
+x_ao_sz2    qc 1.0 ('none',)          TRAIN   +48.4 TEST  +118.7 thirds -3.1/+169.4/+0.8 worst -13.5 fills 13025 fees 9.5
+x_ao_sz2    qc 1.0 ('allow', {'aec', 'tsc'}) TRAIN   +43.7 TEST  +148.5 thirds +20.2/+108.7/+63.3 worst -6.7 fills 11564 fees 0.5
+x_ao_sz2    qc 1.0 ('allow', {'aec'}) TRAIN   +35.4 TEST   +90.9 thirds +23.9/+92.7/+9.8 worst -7.6 fills 10854 fees 0.5
+x_ao_sz2    qc 1.0 ('skip', {'aachc', 'tec', 'aimrc', 'asc'}) TRAIN   +46.9 TEST  +147.8 thirds +28.3/+103.5/+62.9 worst -6.7 fills 12171 fees 4.1
+x_ao_sz2    qc 1.0 ('skip', {'asc'})  TRAIN   +44.0 TEST   +73.6 thirds +26.8/+113.6/-22.7 worst -9.6 fills 12118 fees 9.2
+x_ao_sz2    qc 1.0 ('skip', {'tec'})  TRAIN   +48.9 TEST  +147.9 thirds -3.3/+170.2/+29.9 worst -9.7 fills 14037 fees 7.8
+x_ao_sz2    qc 1.0 ('skip', {'aimrc'}) TRAIN   +46.6 TEST   +41.1 thirds -5.5/+97.5/-4.2 worst -13.5 fills 9062 fees 7.4
+x_ao_sz2    qc 1.0 ('skip', {'tec', 'asc'}) TRAIN   +44.1 TEST  +160.3 thirds +26.4/+114.3/+63.7 worst -9.7 fills 13181 fees 7.5
+x_ao_sz2    qc 0.25 ('none',)          TRAIN   +26.3 TEST   +77.1 thirds -13.0/+129.0/-12.5 worst -12.9 fills 14532 fees 7.9
+x_ao_sz2    qc 0.25 ('allow', {'aec', 'tsc'}) TRAIN   +21.2 TEST  +123.7 thirds +12.3/+75.6/+57.0 worst -6.6 fills 13108 fees 0.3

@@ -1,0 +1,52 @@
+['params', 'pnl', 'fees', 'fills', 'volume', 'verdict', 'halted', 'quoted_markets', 'per_market', 'markout', 'open_pos']
+total -7.3 markets 204
+  -16.32 other   files[6, 8, 12, 14, 19, 30] aimrc-company1-2026-12-31-google
+  -14.41 sports  files[33, 34] aec-nba-chi-mia-2026-12-21
+  -13.05 sports  files[28] aec-atp-matalv-juafic-2026-12-20
+  -11.56 sports  files[7] asc-cfb-kenest-tulsa-2026-12-15-pos-4pt5
+   -9.79 sports  files[37] aec-cfb-del-miaoh-2026-12-22
+   -9.60 sports  files[37] asc-cfb-del-miaoh-2026-12-22-neg-3pt5
+   -9.23 sports  files[1] aec-atp-leoros-loamas-2026-12-14
+   -8.91 sports  files[38] aec-cfb-toledo-gas-2026-12-22
+   -7.54 other   files[8, 9, 10, 11, 12, 15] aimrc-company1-2026-12-31-anthro
+   -6.57 sports  files[29] asc-nfl-den-lv-2026-12-20-neg-6pt5
+   -6.23 sports  files[29] aec-nfl-dal-lar-2026-12-20
+   -5.46 crypto  files[4, 5, 10, 11, 15, 20] cpc-btc-hitprice-low-yr-12-31-2026-40k
+   -5.33 sports  files[3] aec-nba-tor-cha-2026-12-14
+   -5.28 sports  files[2, 3] aec-nfl-pit-jax-2026-12-14
+...
+   +7.73 sports  files[21] aec-nba-lal-min-2026-12-18
+   +9.97 sports  files[25] tsc-cfb-txtech-mia-2026-12-19-total-64pt5
+  +10.52 sports  files[15] aec-atp-gonvil-sanfue-2026-12-17
+  +13.47 sports  files[24] asc-cfb-iowa-tenn-2026-12-19-pos-3pt5
+  +17.35 sports  files[21] aec-nba-gs-tor-2026-12-18
+  +20.29 sports  files[17] aec-nba-atl-den-2026-12-17
+  +32.07 sports  files[17] tsc-nfl-sf-lac-2026-12-17-total-50pt5
+  +39.41 sports  files[12] aec-nba-lal-min-2026-12-16
+[(('sports', 'asc'), -22.744400000000006), (('other', 'aimrc'), -20.609600000000004), (('sports', 'tec'), -18.208099999999998), (('sports', 'aachc'), -6.8576999999999995), (('crypto', 'cpc'), -5.463899999999999), (('other', 'snapc'), -4.2644), (('sports', 'atc'), -3.7208), (('other', 'pnwpc'), -3.5734999999999997), (('other', 'aimc'), -3.356), (('other', 'opdc'), -1.5132), (('culture', 'tac'), -1.3678), (('sports', 'aqc'), -1.3385), (('other', 'apdc'), -1.2386), (('other', 'kpic'), -0.986), (('other', 'ewc'), -0.8933000000000001), (('sports', 'astatc'), -0.5725), (('other', 'lawec'), -0.3274), (('sports', 'arankc'), -0.1098), (('other', 'rdc'), -0.0648), (('other', 'pvwc'), -0.0001), (('sports', 'pntcf'), 0.0036), (('other', 'aec'), 0.2878), (('other', 'ipcc'), 0.45520000000000005), (('other', 'enwc'), 0.7839), (('sports', 'aec'), 40.27220000000001), (('sports', 'tsc'), 48.1311)]
+prefix  TRAIN(pnl,units)  TEST(pnl,units)
+aachc        -2.4   26       -4.5   27
+aec         +52.2   37      -11.7   24
+aimc         -3.3    4       -0.0    1
+aimrc       -12.3   30       -8.3   20
+apdc         -1.3    7       +0.0    2
+aqc          -0.3   12       -1.0   19
+arankc       +0.0    0       -0.1    1
+asc         -10.7   11      -12.1   13
+astatc       -0.5    6       -0.1    3
+atc          -0.6    2       -3.1    4
+cpc          -4.0    6       -1.5    5
+enwc         -0.2    1       +1.0    3
+ewc          -0.5    1       -0.4    2
+ipcc         +0.7    2       -0.3    1
+kpic         +0.0    1       -1.0    1
+lawec        -0.3    5       +0.0    1
+opdc         -0.4    1       -1.1    3
+pntcf        +0.0    1       +0.0    0
+pnwpc        -3.6    4       +0.0    0
+pvwc         +0.0    0       -0.0    1
+rdc          +0.0    0       -0.1    1
+snapc        -4.3    2       +0.0    0
+tac          -0.7    5       -0.7    6
+tec          -3.6   62      -14.7   70
+tsc         +36.9    2      +11.2    3
