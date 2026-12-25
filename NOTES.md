@@ -398,3 +398,7 @@ ROTATION newest = KEEP (run 1798109673, x_fav85 0 fills, 0.0); rec 45 files (1 n
 ## 2026-12-24 analyst pass 62 (21:20 UTC)
 ROTATION newest = KEEP (run 1798109673, x_fav85 0 fills); rec 45 files, no new results/rec since pass 61; research/explore queues empty. No change report: every loss-cutting/entry-gate idea (053-059) is already tested and rejected on identical data; re-running would be multiple-testing. bot.py/arms.json untouched (arms 12/14).
 - SKEPTIC/MANAGER: nothing new; data (fav fills <100) remains the bottleneck.
+
+## 2026-12-25 analyst pass 63 (00:20 UTC)
+ROTATION newest = KEEP (run 1798129811, x_fav85 0 fills, 0.0). New run (335 min): base -8.25 (94 fills), active_only -0.66 (103), champion +0.33 (32), x_ao_pfx +1.10 (41), x_champ_notec +0.68 (26), x_ao_sz2 -0.09 (33), x_crypto -2.66 (2), x_fav* 0 fills. One extra run, no fav fills, no open spec in research/explore queues; 053-059 loss-cutting tests all rejected on same data, retesting = multiple-testing. No change report; bot.py/arms.json untouched (arms 12/14).
+- SKEPTIC/MANAGER: nothing new; fav fills (<100) remain the bottleneck.
