@@ -412,3 +412,8 @@ ROTATION newest = SWITCH (run 1798149946, x_fav85 -1.79 on 2 fills -> x_fav80). 
 - [changes/060-ml-spread-consistency.md](changes/060-ml-spread-consistency.md): REJECTED (no code). 10 violations in 51,006 paired snapshots (0.02%), all <=1 tick, none clears ~2.5c costs. No arb exists.
 - Rejected, do not retest: ML-vs-spread consistency arb. Not tested (need outcomes data): favorite-longshot bias outside sports. Arms stay 10/14, bot.py untouched.
 - SKEPTIC: re-run changes/060-ml-spread-consistency.py . MANAGER: no change; x_fav80 now ACTIVE, fav fills still <100.
+
+## 2026-12-25 analyst pass 66 (09:20 UTC)
+ROTATION newest = KEEP (run 1798170086, x_fav80 +1.04 on 1 fill). New run: base -6.13 (201), active_only +21.51 (643), x_ao_sz2 +22.21 (545), champion -1.72 (13), x_champ_notec -1.72, fav80/85/dip +1.04/+0.73/+0.88 (1 fill each). active_only concentration: aec-nfl-hou-phi-2026-12-24 = +19.21 of +21.51 (ex-it +2.30; 12 markets) - again one-market driven, not evidence. Losers: btc-pricerange -2.44, topscorer lal -1.76 (thin long-dated).
+No change report: queues empty, 053-060 cover loss-cutting/entry/elapsed/consistency on the same data; re-testing = multiple-testing. bot.py/arms.json untouched (arms 10/14).
+- SKEPTIC/MANAGER: nothing to re-run; fav fills (<100) and single-market concentration remain the issue.
