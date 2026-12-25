@@ -26,7 +26,7 @@ SKEPTIC 2026-12-25: re-ran, identical (10/51,006, all <=1 tick, none clears ~2.5
 VERDICT: CLEAR
 
 ## 7. Decision (MANAGER)
-pending
+REJECT (Manager 2026-12-25 06:50 UTC): inert, 10 violations in 51,006 pairs all <=1 tick, none clears ~2.5c costs; Skeptic CLEAR and identical. No code, no arm.
 
 ## 8. Post-deployment review
 n/a

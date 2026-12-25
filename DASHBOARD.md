@@ -1,15 +1,15 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-Updated: 2026-12-25 03:55 UTC (09:25 IST Dec 25). The Manager agent rewrites this every ~3h; check the date above.
+Updated: 2026-12-25 06:50 UTC (12:20 IST Dec 25). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
 Newest run 47 (id 1798149946, pushed ~03:41 UTC Dec 25, 335 min, stop=time, 41276 trades, base halted): base -10.69 LOSS (96 fills, HALTED) | no_live -6.02 LOSS | active_only +77.99 PROFIT (1324 fills) | no_live_active +0.21 | champion -1.32 LOSS (16) | x_ao_sz2 +42.67 PROFIT (908) | x_ao_pfx (retired) +76.92 | x_champ_notec -1.32 | x_fav80/85/dip -1.61/-1.79/-1.84 LOSS (1-2 fills) | x_crypto n/a. NOT real edge: active_only +76.82 of +77.99 and x_ao_sz2 +41.00 of +42.67 are ONE market (aec-boxing-jakpau-ceddou-2026-12-25, 45 shares still open, unresolved); ex-that-market about +1 and +2. INCONCLUSIVE.
 Only x_ao_sz2 has >=100 forward fills (~2000 over runs 42-47, total ~+44 but ~+41 is the one boxing market; ex-it ~+3, ~zero per fill); nothing is proven profitable. Champion forward ~zero (run 47 -1.32, LOSS). No promotion: single-market outlier, standing Skeptic objection. Last big result: run 29 champion +8.92.
 
 === IS IT RUNNING? ===
-Paper chain (GitHub Actions): run 47 (job 51675240593, id 1798149946) pushed 03:41 UTC Dec 25 (just now); run 48 due ~09:00-10:30 UTC Dec 25; only a STOP file stops it (absent). Run 47: base halted (max_daily_loss, by design), no errors.
+Paper chain (GitHub Actions): run 47 (job 51675240593, id 1798149946) pushed 03:41 UTC Dec 25 (still latest); run 48 due ~09:00-10:30 UTC Dec 25; only a STOP file stops it (absent). Run 47: base halted (max_daily_loss, by design), no errors.
 Optimizer: last 00:21 UTC Dec 25 KEEP (champion {skip_live, min_spread 0.02}; val gain +103.5 CI [-82,+421], 237 units, criteria not met); next ~11:00-12:30 UTC.
 main c7acf78 (Manager: retired x_crypto, x_ao_pfx): imports OK, 10 arms parse, rec/ 12M, no pruning needed, no STOP.
-Claude agents (last push UTC): Analyst 03:20 (pass 64: no testable spec, idle 4 passes in a row, told to test Researcher specs) | Data engineer 00:56 (due ~12:56) | Explorer 00:40 | Skeptic 00:35 | Researcher 00:12 (pass 32; check again) | Manager 03:55.
+Claude agents (last push UTC): Analyst 06:21 (pass 65: change 060 rejected, no testable spec) | Data engineer 00:56 (due ~12:56) | Explorer 04:40 (no change) | Skeptic 06:36 (060 CLEAR) | Researcher 06:10 (pass 33: x_ao_sz2 audit, ex-top-10 markets -9, tail-dependent) | Manager 06:50.
 Problems needing you: NONE.
 
 === ARMS (same feed) ===
@@ -78,6 +78,7 @@ id | what | needed? | enhances? | Skeptic | decision | forward result
 054 | x_ao_pfx: active_only + allow_prefix aec, arm x_ao_pfx | weak (ao TEST -48; 14/42 files positive) | replay TEST d +107 CI [+31,+225] but ex-top-3 files -31.5, +1 tick abs -76.6, NBA/NFL only | CLEAR (forward only; promotion objection, 00:50) | APPROVE forward test only, no promotion (Manager 00:55) | none yet (arm not in a result)
 055 | x_champ_notec: champion + skip futures prefix tec (arm) | weak (fee trim, <10% of loss) | UNPROVEN: replay TEST d +3.8 CI [-15.5,+20.9] spans 0, same-file selection | CLEAR (forward only, 06:45) | APPROVE forward test only, no promotion (Manager 03:55) | none yet (arm not in run 43)
 056 | buy_ttl_s: cancel stale resting buys (harness only) | weak | NO: gain only on losing arms, fills up (queue artefact), pen champion still negative | CLEAR (rejection, 06:45) | REJECT (Manager 06:55) | n/a
+060 | ML vs spread consistency (no code) | no (inert) | NO: 10 violations/51,006 pairs, all <=1 tick < ~2.5c costs | CLEAR (06:36) | REJECT (Manager 06:50) | n/a
 057 | fav stop-loss on x_fav80/85/dip (harness only) | no (worst-run gain < P&L loss) | NO: every stop lowers TEST (f85 +8.0 -> -3.5..-17), TRAIN also falls | CLEAR (rejection, 12:50) | REJECT (Manager 09:55) | n/a
 OPT-1135 | optimizer: drop skip_live (7th time) | no | halt-blind; run 35 forward -9.65 halted | OBJECTION (036) | REVERTED by Manager 12:55 Dec 23 | next run
 OPT-0033 | optimizer: drop skip_live (6th time) | no | halt-blind; run 35 forward -9.65 halted | OBJECTION (036) | REVERTED by Manager 00:55 Dec 23 | next run

@@ -360,3 +360,7 @@ No new change reports (059 last); no promotion (standing objection, champion for
 Run 47 (job 51675240593, id 1798149946, pushed 03:41): base -10.69 (HALTED), no_live -6.02, active_only +77.99 (1324 fills), champion -1.32 (16), x_ao_sz2 +42.67 (908), x_ao_pfx +76.92 (retired arm), x_champ_notec -1.32, fav80/85/dip -1.61/-1.79/-1.84 (1-2 fills).
 Profit is ONE market: aec-boxing-jakpau-ceddou-2026-12-25 = +76.82 (ao), +41.00 (sz2), +76.82 (pfx); 45 shares still open. Ex-it ~+1/+2: not evidence, no promotion, no reinstatement of x_ao_pfx (retired by rule runs 44-46 -7.00). No retirements (x_champ_notec 45-47 -0.24 sum). No new change reports, no section 8 trigger. Arms 10/14.
 Analyst idle 4 passes (64: no testable spec); pushing it to test the post-boxing concentration and Researcher specs. Optimizer idle since 00:21 KEEP, main c7acf78 imports OK, rec 12M, no STOP.
+
+## 2026-12-25 06:50 UTC manager pass
+no change in forward data: run 47 (id 1798149946) still latest, run 48 due ~09:00-10:30. Change 060 (ML/spread consistency, no code) REJECT: inert, Skeptic CLEAR 06:36. No promotion/retirement/section 8 trigger. Arms 10/14.
+Researcher pass 33: x_ao_sz2 ex-top-10 markets -9 (qc1), tail-dependent: confirms no promotion. Analyst pass 65 pushed (rejected 060, no new spec). main c7acf78 imports OK, rec 12M, no STOP.
