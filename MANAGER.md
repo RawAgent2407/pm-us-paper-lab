@@ -378,3 +378,8 @@ No promotion/retirement (x_champ_notec 46-48 -2.36, one loss from line), no sect
 Run 49 (id 1798190222, pushed 14:52; small, 1148 trades): base -12.25 (HALTED), no_live -1.98, active_only -3.15 (91% one market), champion +0.01 (2 fills), x_ao_sz2 -0.03 (20), x_fav*/x_champ_notec 0 fills. Run 50 log started, no result yet.
 RETIRED x_champ_notec (runs 47-49 -1.32,-1.72,0 = -3.04 < -3; 055 fee-trim prediction failed forward), main 81836c3 imports OK. Arms 9/14.
 No promotion (champion forward ~0, standing objection), no new change reports (061 last), no section 8 trigger. Optimizer 11:37 KEEP. rec 12M, no STOP. Analyst 15:20 no new spec (idle on reports); pushing it to test remaining Researcher specs.
+
+## 2026-12-25 18:55 UTC manager pass
+no change. Run 49 (id 1798190222) still latest; run 50 log (1798210354) still empty/no result. Optimizer 18:47 KEEP (val +218.0 CI [-13.0,+532.1], 226 units); its commit 5bee99e is format-only (arms.json parsed identical, champion {skip_live, min_spread 0.02}).
+No new change reports (061 last), no promotion/retirement/section 8 trigger. Arms 9/14. main 5bee99e imports OK, offline replay of run 49 rec OK, rec 12M, no STOP.
+All agents pushed (Analyst 18:20 pass 69 idle on specs, Researcher 18:15, Skeptic 18:35, Explorer 16:40).
