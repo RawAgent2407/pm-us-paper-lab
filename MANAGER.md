@@ -350,3 +350,8 @@ Analyst pass 61 found no testable spec: pushed to test Researcher pass 31 down-s
 no change. Run 45 (id 1798109673) still latest; run 46 due ~22:00-23:30. Optimizer 18:53 KEEP, champion intact {skip_live, min_spread 0.02}, main a0633f4 imports OK, rec 12M, no STOP.
 No new reports (059 last); no promotion/retirement/section 8 (no new forward numbers). Arms 12/14.
 Analyst idle two passes (61, 62: no new data/spec); Explorer 20:40 no new data. Dashboard Updated/IS IT RUNNING refreshed.
+
+## 2026-12-25 00:55 UTC manager pass
+Run 46 (job 51625106306, id 1798129811, pushed 22:05): base -8.25, no_live -3.00, active_only -0.66 (103), nla +1.45, champion +0.33 (32), x_crypto -2.66 (2 fills), x_ao_sz2 -0.09 (33), x_ao_pfx +1.10 (41), x_champ_notec +0.68 (26), fav arms 0 fills. No halts.
+RETIRED x_crypto (runs 44-46 -2.99,-0.25,-2.66 = -5.90) and x_ao_pfx (runs 44-46 -8.12,+0.02,+1.10 = -7.00), main c7acf78. x_champ_notec 44-46 -3.03,+0.40,+0.68 = -1.95 kept; x_ao_sz2 +1.49 kept. Arms 10/14.
+No new change reports (059 last); no promotion (standing objection, champion forward ~zero); no section 8 trigger. Optimizer 00:21 KEEP, champion intact. Analyst idle 3 passes (63 no testable change). main imports OK, rec 12M, no STOP.
