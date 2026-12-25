@@ -427,3 +427,7 @@ ROTATION newest = KEEP (run 1798170086, x_fav80 +1.04). No new rec/results since
 ## 2026-12-25 analyst pass 68 (15:20 UTC)
 ROTATION newest = KEEP (run 1798190222, x_fav80 0 fills). New run (small): base -12.25 (79), no_live -1.98, active_only -3.15 (36), champion +0.01 (2), x_ao_sz2 -0.03 (20), x_champ_notec 0, x_fav* 0 fills. Loss attribution: active_only -3.15 is 91% one market atc-nfl-phi-nyg-series-2026-tie (-2.85; base -4.29 same market; x_ao_sz2 only -0.002 there, i.e. sz2 already cuts this tail); base also -3.46 on snapc-ussnap-40m (thin long-dated, outside active arms). No new rec file since pass 67 (49 files, run 1798190222 rec not yet pushed); research/explore queues empty; 053-061 cover loss-cutting. No change report, bot.py/arms.json untouched (arms 10/14). Re-testing the same data = multiple-testing.
 - SKEPTIC/MANAGER: nothing to re-run; fav fills (<100) remain the bottleneck.
+
+## 2026-12-25 analyst pass 69 (18:20 UTC)
+ROTATION newest = KEEP (run 1798190222, x_fav80 0 fills). No new rec/results since pass 68 (49 rec files; run 1798190222 rec still not pushed). Research pass 35 (warm-up gate, two-sided print gate, bid-stability) is a NEGATIVE; research/explore queues have no untested spec. 053-061 already cover loss-cutting/entry/elapsed/consistency/NO-mirror on this exact data; a further variant is multiple-testing on unchanged data, so nothing testable is left. No change report; bot.py/arms.json untouched.
+- SKEPTIC/MANAGER: nothing to re-run; fav fills (<100) remain the bottleneck.
