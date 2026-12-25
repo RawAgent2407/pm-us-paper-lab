@@ -1,0 +1,2 @@
+# 2026-12-25 00:40 run: 46 rec files (+1), still 80 resolved games of 83
+Reran 20261221b-fav-slices.py: identical (train n50 +0.081 [-.005,.163]; test n38 +0.010 [-.109,.116]); thirds by start +0.133/-0.010/+0.042; newest 15 entries in 0.70-0.80 band +0.057 [-.13,.20]. No slice survives (nfl test -0.144 n15, 0.70-0.75 test -0.006 n29). Fav edge decayed to ~0 OOS; do not size/promote x_fav*. Queue unchanged.
