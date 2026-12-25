@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:16:41Z",
+ "updated": "2026-12-25T14:52:15Z",
  "paper_only": true,
  "runs": [
   {
@@ -11325,6 +11325,214 @@
        0.0
       ]
      ],
+     "params": {
+      "min_spread": 0.02,
+      "skip_live": true,
+      "skip_prefix": [
+       "tec"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1798190222,
+   "tag": "ci-51761549727",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 1148,
+   "arms": {
+    "base": {
+     "pnl": -12.2503,
+     "fees": 3.6276,
+     "fills": 79,
+     "volume": 89.42,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 137,
+     "top_markets": [
+      [
+       "atc-nfl-phi-nyg-series-2026-tie",
+       -4.289
+      ],
+      [
+       "snapc-ussnap-40m-2027-12-31-gte40m",
+       -3.456
+      ],
+      [
+       "aqc-nfl-2027-01-10-playoffq-cle",
+       -0.383
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -1.9788,
+     "fees": 1.705,
+     "fills": 28,
+     "volume": 39.29,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 47,
+     "top_markets": [
+      [
+       "rdc-usfed-fomc-2027-01-27-nochng",
+       -0.351
+      ],
+      [
+       "opdc-trump-resig-2027-12-31",
+       -0.321
+      ],
+      [
+       "tec-atp-ao-2027-01-31-w-caralc",
+       -0.304
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": -3.1481,
+     "fees": 0.4251,
+     "fills": 36,
+     "volume": 23.63,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 13,
+     "top_markets": [
+      [
+       "atc-nfl-phi-nyg-series-2026-tie",
+       -2.854
+      ],
+      [
+       "tec-nfl-champ-2027-02-14-w-bufbil",
+       -0.166
+      ],
+      [
+       "atc-nfl-dal-nyg-series-2026-tie",
+       -0.089
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 2,
+     "top_markets": [],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": 0.011,
+     "fees": 0.034,
+     "fills": 2,
+     "volume": 4.41,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 9,
+     "top_markets": [
+      [
+       "tec-nfl-droy-2027-02-11-w-davbai",
+       0.011
+      ]
+     ],
+     "params": {
+      "min_spread": 0.02,
+      "skip_live": true
+     }
+    },
+    "x_fav80": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav"
+     }
+    },
+    "x_fav85": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.85
+     }
+    },
+    "x_fav_dip": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "dip_pk": 0.85
+     }
+    },
+    "x_ao_sz2": {
+     "pnl": -0.0272,
+     "fees": 0.0138,
+     "fills": 20,
+     "volume": 1.23,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 10,
+     "top_markets": [
+      [
+       "atc-nfl-dal-nyg-series-2026-tie",
+       -0.012
+      ],
+      [
+       "tec-nfl-champ-2027-02-14-w-bufbil",
+       -0.011
+      ],
+      [
+       "snapc-ussnap-40m-2027-12-31-gte40m",
+       -0.002
+      ]
+     ],
+     "params": {
+      "spread_size_pow": 2,
+      "spread_size_drop": 1,
+      "spread_size_s0": 0.05,
+      "min_recent_trades": 3
+     }
+    },
+    "x_champ_notec": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 4,
+     "top_markets": [],
      "params": {
       "min_spread": 0.02,
       "skip_live": true,
