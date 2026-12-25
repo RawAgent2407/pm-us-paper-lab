@@ -1,4 +1,5 @@
 # Explore index (newest first)
+(2026-12-25 20:40 run: 50 rec files; 20261225f-fav-rerun13.md test fav edge ~0, no slice survives; queue unchanged.)
 (2026-12-25 16:40 run: 49 rec files; 20261225e-fav-rerun12.md test fav edge ~0, no slice survives; queue unchanged.)
 (2026-12-25 12:40 run: 48 rec files, no new resolved games; 20261225d-fav-rerun11.md newest thirds -0.010/+0.016, no slice survives; queue unchanged.)
 Data used 2026-12-16: 8 rec files (2nd pass; min-spread replicated on new file) / earlier 7 rec files (~5.6h each, 320 mkts, 75.8k classified prints). Train = files 1-4, test = 5-7. All results offline; no strategy claim verified live. Prior line 'waiting for data' superseded.
