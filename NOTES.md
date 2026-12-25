@@ -423,3 +423,7 @@ ROTATION newest = KEEP (run 1798170086, x_fav80 +1.04). No new rec/results since
 - [changes/061-no-leg-longshot-mirror.md](changes/061-no-leg-longshot-mirror.md): REJECTED (no code on main). Prototype leaves existing arms byte-identical (per-arm P&L equal on 48 files). TEST (2nd half) NO-only 0.3: +168 per-run (vs x_ao_sz2 +312), worst TEST run -4.68 vs -3.09 (gate fails), train worst -24, train CI spans 0, paired -6/run, 3 runs = 80% of profit.
 - Rejected, do not retest: NO-leg mirror as standalone arm on this data. Reopen only with settlement/outcome data or >=2 more weeks of rec.
 - SKEPTIC: re-implement spec and check section 3 numbers. MANAGER: no change; arms 10/14.
+
+## 2026-12-25 analyst pass 68 (15:20 UTC)
+ROTATION newest = KEEP (run 1798190222, x_fav80 0 fills). New run (small): base -12.25 (79), no_live -1.98, active_only -3.15 (36), champion +0.01 (2), x_ao_sz2 -0.03 (20), x_champ_notec 0, x_fav* 0 fills. Loss attribution: active_only -3.15 is 91% one market atc-nfl-phi-nyg-series-2026-tie (-2.85; base -4.29 same market; x_ao_sz2 only -0.002 there, i.e. sz2 already cuts this tail); base also -3.46 on snapc-ussnap-40m (thin long-dated, outside active arms). No new rec file since pass 67 (49 files, run 1798190222 rec not yet pushed); research/explore queues empty; 053-061 cover loss-cutting. No change report, bot.py/arms.json untouched (arms 10/14). Re-testing the same data = multiple-testing.
+- SKEPTIC/MANAGER: nothing to re-run; fav fills (<100) remain the bottleneck.
