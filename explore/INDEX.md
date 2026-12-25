@@ -1,5 +1,6 @@
 # Explore index (newest first)
 Data used 2026-12-16: 8 rec files (2nd pass; min-spread replicated on new file) / earlier 7 rec files (~5.6h each, 320 mkts, 75.8k classified prints). Train = files 1-4, test = 5-7. All results offline; no strategy claim verified live. Prior line 'waiting for data' superseded.
+(2026-12-25 08:40 run: 47 rec files, no new data; 20261225c-no-new-games.md identical result, queue unchanged.)
 (2026-12-25 04:40 run: 47 rec files, no new resolved games; 20261225b-no-new-games.md identical result, queue unchanged.)
 (2026-12-25 00:40 run: 46 rec files, no new resolved games; 20261225-no-new-games.md identical result, queue unchanged.)
 (2026-12-24 20:40 run: 45 rec files, no new data; 20261224f-no-new-games.md identical, queue unchanged.)
