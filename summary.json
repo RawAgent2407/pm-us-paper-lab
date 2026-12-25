@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:05:24Z",
+ "updated": "2026-12-25T03:41:03Z",
  "paper_only": true,
  "runs": [
   {
@@ -10761,6 +10761,311 @@
       [
        "aimrc-code1-2026-12-31-anthro",
        -0.001
+      ]
+     ],
+     "params": {
+      "min_spread": 0.02,
+      "skip_live": true,
+      "skip_prefix": [
+       "tec"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1798149946,
+   "tag": "ci-51675240593",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 41276,
+   "arms": {
+    "base": {
+     "pnl": -10.6923,
+     "fees": 4.7695,
+     "fills": 96,
+     "volume": 172.24,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 138,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       -4.036
+      ],
+      [
+       "tec-nba-roy-2027-06-18-w-yaxlen",
+       -1.302
+      ],
+      [
+       "tec-nba-eastconf-2027-05-19-w-nyk",
+       -1.265
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -6.0198,
+     "fees": 1.3407,
+     "fills": 50,
+     "volume": 87.26,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 47,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-anthro",
+       -4.036
+      ],
+      [
+       "tec-nba-eastconf-2027-05-19-w-nyk",
+       -1.265
+      ],
+      [
+       "opdc-zelenskyy-presuk-2027-06-30",
+       -0.304
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": 77.9928,
+     "fees": 1.0445,
+     "fills": 1324,
+     "volume": 5351.88,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 22,
+     "top_markets": [
+      [
+       "aec-boxing-jakpau-ceddou-2026-12-25",
+       76.819
+      ],
+      [
+       "tsc-nfl-hou-phi-2026-12-24-total-36pt5",
+       2.162
+      ],
+      [
+       "aachc-nfl-wins-2027-01-10-hou-7pt5wins",
+       -1.874
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": 0.2135,
+     "fees": 0.1345,
+     "fills": 14,
+     "volume": 31.68,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 9,
+     "top_markets": [
+      [
+       "aimrc-code1-2026-12-31-openai",
+       0.216
+      ],
+      [
+       "tec-nfl-dpoy-2027-02-11-w-frewar",
+       -0.142
+      ],
+      [
+       "aimrc-company1-2026-12-31-openai",
+       0.14
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": -1.324,
+     "fees": 0.357,
+     "fills": 16,
+     "volume": 36.23,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 17,
+     "top_markets": [
+      [
+       "aimrc-code1-2026-12-31-anthro",
+       -1.663
+      ],
+      [
+       "aimrc-code1-2026-12-31-openai",
+       0.504
+      ],
+      [
+       "ewc-pres-fra-2027-04-11-marlep",
+       -0.165
+      ]
+     ],
+     "params": {
+      "min_spread": 0.02,
+      "skip_live": true
+     }
+    },
+    "x_crypto": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "only_cats": [
+       "crypto"
+      ]
+     }
+    },
+    "x_fav80": {
+     "pnl": -1.6056,
+     "fees": 0.107,
+     "fills": 2,
+     "volume": 10.0,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 2,
+     "top_markets": [
+      [
+       "aec-nfl-hou-phi-2026-12-24",
+       -1.677
+      ],
+      [
+       "aec-cfb-wyom-tulane-2026-12-24",
+       0.071
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav"
+     }
+    },
+    "x_fav85": {
+     "pnl": -1.7878,
+     "fees": 0.1007,
+     "fills": 2,
+     "volume": 10.0,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 2,
+     "top_markets": [
+      [
+       "aec-nfl-hou-phi-2026-12-24",
+       -1.859
+      ],
+      [
+       "aec-cfb-wyom-tulane-2026-12-24",
+       0.071
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.85
+     }
+    },
+    "x_fav_dip": {
+     "pnl": -1.8416,
+     "fees": 0.1013,
+     "fills": 1,
+     "volume": 5.0,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [
+      [
+       "aec-nfl-hou-phi-2026-12-24",
+       -1.842
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "dip_pk": 0.85
+     }
+    },
+    "x_ao_sz2": {
+     "pnl": 42.6656,
+     "fees": 0.0593,
+     "fills": 908,
+     "volume": 1620.98,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 26,
+     "top_markets": [
+      [
+       "aec-boxing-jakpau-ceddou-2026-12-25",
+       41.001
+      ],
+      [
+       "tsc-nfl-hou-phi-2026-12-24-total-36pt5",
+       1.43
+      ],
+      [
+       "aec-nfl-hou-phi-2026-12-24",
+       0.378
+      ]
+     ],
+     "params": {
+      "spread_size_pow": 2,
+      "spread_size_drop": 1,
+      "spread_size_s0": 0.05,
+      "min_recent_trades": 3
+     }
+    },
+    "x_ao_pfx": {
+     "pnl": 76.9171,
+     "fees": 0.031,
+     "fills": 1268,
+     "volume": 5374.47,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 2,
+     "top_markets": [
+      [
+       "aec-boxing-jakpau-ceddou-2026-12-25",
+       76.819
+      ],
+      [
+       "aec-nfl-hou-phi-2026-12-24",
+       0.098
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3,
+      "allow_prefix": [
+       "aec"
+      ]
+     }
+    },
+    "x_champ_notec": {
+     "pnl": -1.324,
+     "fees": 0.357,
+     "fills": 16,
+     "volume": 36.23,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 6,
+     "top_markets": [
+      [
+       "aimrc-code1-2026-12-31-anthro",
+       -1.663
+      ],
+      [
+       "aimrc-code1-2026-12-31-openai",
+       0.504
+      ],
+      [
+       "ewc-pres-fra-2027-04-11-marlep",
+       -0.165
       ]
      ],
      "params": {
