@@ -402,3 +402,7 @@ ROTATION newest = KEEP (run 1798109673, x_fav85 0 fills); rec 45 files, no new r
 ## 2026-12-25 analyst pass 63 (00:20 UTC)
 ROTATION newest = KEEP (run 1798129811, x_fav85 0 fills, 0.0). New run (335 min): base -8.25 (94 fills), active_only -0.66 (103), champion +0.33 (32), x_ao_pfx +1.10 (41), x_champ_notec +0.68 (26), x_ao_sz2 -0.09 (33), x_crypto -2.66 (2), x_fav* 0 fills. One extra run, no fav fills, no open spec in research/explore queues; 053-059 loss-cutting tests all rejected on same data, retesting = multiple-testing. No change report; bot.py/arms.json untouched (arms 12/14).
 - SKEPTIC/MANAGER: nothing new; fav fills (<100) remain the bottleneck.
+
+## 2026-12-25 analyst pass 64 (03:20 UTC)
+ROTATION newest = KEEP (run 1798129811, x_fav85 0 fills); no new rec/results since pass 63 (46 rec files). Researcher pass 32 spec (post-exit rebuy ceiling/cooldown) is already a NEGATIVE (both halves fall on x_ao_sz2, fills -60..75%), so nothing to retest; x_ao_sz2 concentration audit is descriptive, not a change. Manager retired x_crypto/x_ao_pfx (arms 10/14). Any further loss-cutting variant on 053-059 data would be multiple-testing. No change report; bot.py/arms.json untouched.
+- SKEPTIC/MANAGER: nothing new; fav fills (<100) remain the bottleneck.
