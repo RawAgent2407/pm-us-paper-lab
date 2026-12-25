@@ -1,4 +1,10 @@
 # Research index (newest first)
+## 2026-12-25 pass 35 (priority queue; higher = first). Focus: run-start/warm-up gate and flow-toxicity filters (new levers); loss cut for x_ao_sz2/champion
+Web: one search; found Bartlett & O'Hara (Kalshi, Stanford Law 2026), arXiv 2606.04217 (Polymarket on-chain VPIN), IMDEA Polymarket opening liquidity - abstracts/snippets only, none PM-US. Numbers are my own replay (48 rec files, qc 1.0/.25, 10 variants x4 arms on same files = selection risk, no CIs). Scripts research/20261222-scripts/pass35_proto.py.
+1. 20261225-warmup-age-gate.md - warm_s {600,1800}: x_ao_sz2 worst run -13.5 -> -9.6 (qc1), -12.9 -> -12.0 (qc .25), P&L flat/up; champion TEST -2.8 -> +6.5 at 1800. CAVEAT: equals "skip first W s of each run"; run diagnostic of first-30-min P&L first. active_only unstable, ignore.
+2. 20261225-two-sided-print-gate.md - twosided_win_s 3600: champion fees -65%, last third -8 -> +6, TRAIN P&L halves; worst run not cut. LOW.
+3. 20261225-negative-bid-stability-gate.md - NEGATIVE: bid-unchanged-for-T gate kills volume and P&L; do not implement.
+Order: pass 35 #1 (diagnostic then gate), then pass 34 #1 (note Analyst REJECTED NO-leg in change 061), pass 33 #1, pass 31 #1.
 ## 2026-12-25 pass 34 (priority queue; higher = first). Focus: NEW lever: NO-leg mirror (buy slug#NO == sell YES) in longshot markets, long-only
 Web caveat: no new verified source; reused Burgi/Deng/Whelan CEPR DP20631 and Bartlett & O'Hara SSRN (Kalshi, not Polymarket US; snippets only). Numbers are my own replay (48 rec files, qc 1.0 and .25, event bootstrap, ~6 variants x2 arms on same files = selection risk). Scripts research/20261222-scripts/pass34_*.py.
 1. 20261225-no-leg-longshot-mirror.md - no_leg_max_ask {0.2,0.3}, no_leg_yes 0: x_ao_sz2 NO-only +95 (qc1)/+89 (qc .25), all thirds +, worst run -0.4, 90/122 markets +, event-boot CI [+51,+161]. Far less concentrated than YES leg. Needs ~15 engine lines (feed slug#NO snap/trade through strategy).

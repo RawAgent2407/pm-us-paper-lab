@@ -1,0 +1,2 @@
+# NEGATIVE: require best bid unchanged for T s before quoting BUY (pass 35)
+Rule tested: BUY only if best bid unchanged >= {30,120,600} s. Champion qc1: fills 802 -> 298/194/79, worst -10.1 -> -2.8/-2.0/-0.2 but TRAIN +25.4 -> +12.1/+3.8/+3.9 and TEST -2.8 -> -3.0/-3.9/-0.1; active_only at 30 s: TRAIN +73 -> -2.9, TEST -9.5 -> -21.7 (fills 15.7k -> 2k). It kills the P&L with the volume (edge lives in quotes that move). Do not implement; a pure risk dial is available via max_pos_usd (pass 30).

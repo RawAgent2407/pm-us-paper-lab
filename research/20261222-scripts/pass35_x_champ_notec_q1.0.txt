@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/user/pm-us-paper-lab/databranch/research/20261222-scripts/pass35_proto.py", line 52, in <module>
+    OV.clear(); OV.update(v); out=[run(f,arm) for f in files]; P=[r['pnl'] for r in out]
+                                   ~~~^^^^^^^
+  File "/home/user/pm-us-paper-lab/databranch/research/20261222-scripts/pass35_proto.py", line 29, in run
+    a=dict(ALL[arm]); a['params']=dict(a['params']); eng=None; last=0
+           ~~~^^^^^
+KeyError: 'x_champ_notec'
