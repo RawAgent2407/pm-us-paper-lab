@@ -1,94 +1,77 @@
 [
- {
-  "name": "base",
-  "params": {}
- },
- {
-  "name": "no_live",
-  "params": {
-   "skip_live": true
+  {
+    "name": "base",
+    "params": {}
+  },
+  {
+    "name": "no_live",
+    "params": {
+      "skip_live": true
+    }
+  },
+  {
+    "name": "active_only",
+    "params": {
+      "min_recent_trades": 3
+    }
+  },
+  {
+    "name": "no_live_active",
+    "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+    }
+  },
+  {
+    "name": "champion",
+    "params": {
+      "skip_live": true,
+      "min_spread": 0.02
+    }
+  },
+  {
+    "name": "x_fav80",
+    "params": {
+      "mode": "fav",
+      "fav_th": 0.8,
+      "max_daily_loss_usd": 15.0
+    }
+  },
+  {
+    "name": "x_fav85",
+    "params": {
+      "mode": "fav",
+      "fav_th": 0.85,
+      "max_daily_loss_usd": 15.0
+    }
+  },
+  {
+    "name": "x_fav_dip",
+    "params": {
+      "mode": "fav",
+      "max_daily_loss_usd": 15.0,
+      "dip_pk": 0.85,
+      "dip_lo": 0.7,
+      "dip_hi": 0.85
+    }
+  },
+  {
+    "name": "x_ao_sz2",
+    "params": {
+      "min_recent_trades": 3,
+      "spread_size_s0": 0.05,
+      "spread_size_pow": 2,
+      "spread_size_drop": 1
+    }
+  },
+  {
+    "name": "x_champ_notec",
+    "params": {
+      "skip_live": true,
+      "min_spread": 0.02,
+      "skip_prefix": [
+        "tec"
+      ]
+    }
   }
- },
- {
-  "name": "active_only",
-  "params": {
-   "min_recent_trades": 3
-  }
- },
- {
-  "name": "no_live_active",
-  "params": {
-   "skip_live": true,
-   "min_recent_trades": 3
-  }
- },
- {
-  "name": "champion",
-  "params": {
-   "skip_live": true,
-   "min_spread": 0.02
-  }
- },
- {
-  "name": "x_crypto",
-  "params": {
-   "only_cats": [
-    "crypto"
-   ]
-  }
- },
- {
-  "name": "x_fav80",
-  "params": {
-   "mode": "fav",
-   "fav_th": 0.8,
-   "max_daily_loss_usd": 15.0
-  }
- },
- {
-  "name": "x_fav85",
-  "params": {
-   "mode": "fav",
-   "fav_th": 0.85,
-   "max_daily_loss_usd": 15.0
-  }
- },
- {
-  "name": "x_fav_dip",
-  "params": {
-   "mode": "fav",
-   "max_daily_loss_usd": 15.0,
-   "dip_pk": 0.85,
-   "dip_lo": 0.7,
-   "dip_hi": 0.85
-  }
- },
- {
-  "name": "x_ao_sz2",
-  "params": {
-   "min_recent_trades": 3,
-   "spread_size_s0": 0.05,
-   "spread_size_pow": 2,
-   "spread_size_drop": 1
-  }
- },
- {
-  "name": "x_ao_pfx",
-  "params": {
-   "min_recent_trades": 3,
-   "allow_prefix": [
-    "aec"
-   ]
-  }
- },
- {
-  "name": "x_champ_notec",
-  "params": {
-   "skip_live": true,
-   "min_spread": 0.02,
-   "skip_prefix": [
-    "tec"
-   ]
-  }
- }
 ]
