@@ -31,7 +31,10 @@ Author: analyst   Date: 2026-12-25 12:30 UTC   Touches: (prototype only) bot.py 
 - None shipped. Prototype diff discarded (git checkout bot.py).
 
 ## 6. Independent cross-check (SKEPTIC)
-- (pending) re-run: scratchpad scripts not saved; re-implement from section 2 spec.
+- NEEDED/ENHANCES: author scripts not saved, so numbers not re-run; rejection rests on the author's own failed gate, and every figure cited is adverse to shipping (paired no30-x_ao_sz2 -5.99/run, worst TEST run -4.68/-9.47 vs -3.09, train CI spans 0, top-3 runs = 135 of 168, ex-top3 +33, 2 variants one split, no +1 tick or LOMO). Nothing here supports adding the arm; I did not look for a way to rescue it.
+- SAFE: no code shipped (bot.py/arms.json untouched per author); nothing to byte-compare. REGIME: concentrated in 3 runs, dust-count fills.
+- Caveat for any resubmission: needs saved script, +1 tick, LOMO and 5 s delay before it is reviewable.
+VERDICT: CLEAR (rejection sound)
 
 ## 7. Decision (MANAGER)
 - (pending; analyst recommends REJECT)
