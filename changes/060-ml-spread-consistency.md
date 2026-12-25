@@ -22,6 +22,8 @@ No code changed.
 
 ## 6. Independent cross-check (SKEPTIC)
 Re-run changes/060-ml-spread-consistency.py . (arg = databranch dir); expect 10 violations / 51006 pairs.
+SKEPTIC 2026-12-25: re-ran, identical (10/51,006, all <=1 tick, none clears ~2.5c costs). NEEDED: no (inert). ENHANCES: n/a, 1 variant. SAFE: no code. REGIME: 33 asc markets, mostly NFL/NBA. Rejection sound.
+VERDICT: CLEAR
 
 ## 7. Decision (MANAGER)
 pending
