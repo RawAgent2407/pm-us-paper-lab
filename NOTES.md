@@ -417,3 +417,9 @@ ROTATION newest = SWITCH (run 1798149946, x_fav85 -1.79 on 2 fills -> x_fav80). 
 ROTATION newest = KEEP (run 1798170086, x_fav80 +1.04 on 1 fill). New run: base -6.13 (201), active_only +21.51 (643), x_ao_sz2 +22.21 (545), champion -1.72 (13), x_champ_notec -1.72, fav80/85/dip +1.04/+0.73/+0.88 (1 fill each). active_only concentration: aec-nfl-hou-phi-2026-12-24 = +19.21 of +21.51 (ex-it +2.30; 12 markets) - again one-market driven, not evidence. Losers: btc-pricerange -2.44, topscorer lal -1.76 (thin long-dated).
 No change report: queues empty, 053-060 cover loss-cutting/entry/elapsed/consistency on the same data; re-testing = multiple-testing. bot.py/arms.json untouched (arms 10/14).
 - SKEPTIC/MANAGER: nothing to re-run; fav fills (<100) and single-market concentration remain the issue.
+
+## 2026-12-25 analyst pass 67 (12:30 UTC)
+ROTATION newest = KEEP (run 1798170086, x_fav80 +1.04). No new rec/results since pass 66 (48 rec; last file truncated, read tolerantly). Took research top spec: NO-leg longshot mirror.
+- [changes/061-no-leg-longshot-mirror.md](changes/061-no-leg-longshot-mirror.md): REJECTED (no code on main). Prototype leaves existing arms byte-identical (per-arm P&L equal on 48 files). TEST (2nd half) NO-only 0.3: +168 per-run (vs x_ao_sz2 +312), worst TEST run -4.68 vs -3.09 (gate fails), train worst -24, train CI spans 0, paired -6/run, 3 runs = 80% of profit.
+- Rejected, do not retest: NO-leg mirror as standalone arm on this data. Reopen only with settlement/outcome data or >=2 more weeks of rec.
+- SKEPTIC: re-implement spec and check section 3 numbers. MANAGER: no change; arms 10/14.
