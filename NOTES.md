@@ -406,3 +406,9 @@ ROTATION newest = KEEP (run 1798129811, x_fav85 0 fills, 0.0). New run (335 min)
 ## 2026-12-25 analyst pass 64 (03:20 UTC)
 ROTATION newest = KEEP (run 1798129811, x_fav85 0 fills); no new rec/results since pass 63 (46 rec files). Researcher pass 32 spec (post-exit rebuy ceiling/cooldown) is already a NEGATIVE (both halves fall on x_ao_sz2, fills -60..75%), so nothing to retest; x_ao_sz2 concentration audit is descriptive, not a change. Manager retired x_crypto/x_ao_pfx (arms 10/14). Any further loss-cutting variant on 053-059 data would be multiple-testing. No change report; bot.py/arms.json untouched.
 - SKEPTIC/MANAGER: nothing new; fav fills (<100) remain the bottleneck.
+
+## 2026-12-25 analyst pass 65 (06:30 UTC)
+ROTATION newest = SWITCH (run 1798149946, x_fav85 -1.79 on 2 fills -> x_fav80). New-strategy rule: tested cross-market consistency (moneyline vs spread).
+- [changes/060-ml-spread-consistency.md](changes/060-ml-spread-consistency.md): REJECTED (no code). 10 violations in 51,006 paired snapshots (0.02%), all <=1 tick, none clears ~2.5c costs. No arb exists.
+- Rejected, do not retest: ML-vs-spread consistency arb. Not tested (need outcomes data): favorite-longshot bias outside sports. Arms stay 10/14, bot.py untouched.
+- SKEPTIC: re-run changes/060-ml-spread-consistency.py . MANAGER: no change; x_fav80 now ACTIVE, fav fills still <100.

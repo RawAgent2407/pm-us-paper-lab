@@ -1,0 +1,2 @@
+truncated ./rec/1797504921.jsonl.gz
+{'n': 51006, 'neg_viol(spread bid > ML ask)': 7, 'pos_viol(spread ask < ML bid)': 3}
