@@ -193,3 +193,7 @@ Champion/arms audit: new run 1798149946 (335 min): base -10.69 (96, halted), no_
 ## 2026-12-25 12:50 UTC
 Change 061 (NO-leg longshot mirror, rejected, no code): scripts unsaved so not re-run; rejection follows from author's own adverse numbers (no30 paired -5.99/run vs x_ao_sz2, worst TEST run -4.68/-9.47 vs -3.09, train CI spans 0, top-3 runs 135 of 168, 2 variants one split). Resubmission would need saved script, +1 tick, LOMO, 5 s delay. VERDICT CLEAR.
 Champion/arms audit: new run 1798170086: base -6.13 (201), no_live -4.26, active_only +21.51 (643), no_live_active -0.82, champion -1.72 (13), x_champ_notec -1.72, x_fav80/85/dip +1.04/+0.73/+0.88 (1 fill each), x_ao_sz2 +22.21 (545), nothing halted. Analyst reports one market = +19 of ao_sz2's +21.5 (not independently verified this pass; same single-event pattern as the boxing run). ACTIVE x_fav80 +1.04 on 1 fill: no evidence. Champion negative forward again (-1.72). Standing objection to promoting any arm stays; active_only/ao_* wins are NOT promotion evidence.
+
+## 2026-12-25 18:50 UTC
+No new change reports since 061 (all reviewed).
+Champion/arms audit: new run 1798190222 (335 min): base -12.25 (79 fills, halted), no_live -1.98, active_only -3.15 (36), no_live_active 0 (0), champion +0.01 (2), x_ao_sz2 -0.03 (20), x_champ_notec 0 (retired by MANAGER), x_fav80/85/dip 0 fills. ACTIVE x_fav80 idle (0 fills): no evidence. Negative-heavy run; base halted; all positives ~0 on <=2 fills. Standing objection to promoting any arm stays.
