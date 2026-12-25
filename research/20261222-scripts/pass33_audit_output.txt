@@ -1,0 +1,14 @@
+== qc1.0 runs=47 total +211.3 TRAIN +65.4 TEST +145.8 pos runs 22 neg 20 flat 5
+ top3 runs [62.3, 46.2, 42.7] share of total 0.72 ex-top3 runs total 60.1
+ markets 580 total 211.3 ex-top1/3/10 [167.9, 97.8, -9.0] | TEST-only ex-top1/3/10 [104.8, 49.3, -21.4]
+ top5 markets [('asc-nfl-sf-lac-2026-12-17-neg-9pt5', 43.3), ('aec-boxing-jakpau-ceddou-2026-12-25', 41.0), ('aec-nfl-atl-was-2026-12-20', 29.1), ('asc-cfb-txtech-mia-2026-12-19-pos-7pt5', 26.5), ('aec-cfb-txtech-mia-2026-12-19', 24.9)]
+ bottom3 markets [('asc-nfl-sf-lac-2026-12-17-neg-10pt5', -13.5), ('aimrc-company1-2026-12-31-google', -10.1), ('asc-nfl-chi-buf-2026-12-19-pos-3pt5', -9.9)]
+ events 103 ex-top1/3 event [167.2, 89.3]  top3 events [('2026-12-19|asc-cfb', 44.0), ('2026-12-25|aec-boxing', 41.1), ('2026-12-19|aec-cfb', 36.8)]
+ market win rate 0.46 median market pnl -0.0001
+== qc0.25 runs=47 total +139.7 TRAIN +39.4 TEST +100.2 pos runs 19 neg 22 flat 6
+ top3 runs [52.3, 40.3, 36.3] share of total 0.92 ex-top3 runs total 10.8
+ markets 568 total 139.7 ex-top1/3/10 [98.9, 39.1, -32.6] | TEST-only ex-top1/3/10 [65.1, 20.6, -17.0]
+ top5 markets [('asc-nfl-sf-lac-2026-12-17-neg-9pt5', 40.7), ('aec-boxing-jakpau-ceddou-2026-12-25', 35.2), ('asc-cfb-txtech-mia-2026-12-19-pos-7pt5', 24.7), ('aec-cfb-txtech-mia-2026-12-19', 19.8), ('tsc-nfl-sf-lac-2026-12-17-total-50pt5', 10.9)]
+ bottom3 markets [('asc-nfl-sf-lac-2026-12-17-neg-10pt5', -14.5), ('asc-nfl-chi-buf-2026-12-19-pos-3pt5', -10.7), ('aimrc-company1-2026-12-31-google', -8.2)]
+ events 102 ex-top1/3 event [101.0, 36.8]  top3 events [('2026-12-19|asc-cfb', 38.6), ('2026-12-25|aec-boxing', 35.2), ('2026-12-17|asc-nfl', 29.0)]
+ market win rate 0.4 median market pnl 0.0

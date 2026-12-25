@@ -1,0 +1,2 @@
+a1.pkl events 166 total 211.3 90% CI 83.2 354.8 | median-event 0.0 | trimmed(top5 removed) total 56.6
+a25.pkl events 164 total 139.7 90% CI 38.7 255.6 | median-event 0.01 | trimmed(top5 removed) total 17.8

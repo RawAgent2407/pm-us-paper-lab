@@ -1,4 +1,9 @@
 # Research index (newest first)
+## 2026-12-25 pass 33 (priority queue; higher = first). Focus: validity audit of the main winner (done, numbers below) - NO new strategy lever
+Web caveat: one search (Bartlett & O'Hara Kalshi again); nothing verified for Polymarket US in-play. Numbers are my own replay (47 rec files, qc 1.0 and .25, event-bootstrap, ~12 variants this week on same files = selection risk). Scripts research/20261222-scripts/pass33_*.py.
+1. 20261225-xao-sz2-audit-result-and-promotion-gate.md - RESULT of pass-32 audit: x_ao_sz2 total +211 (qc1) / +140 (qc .25); ex-top-10 markets -9 / -33; top-3 runs = 72% / 92%; 22 of 47 runs positive; event-bootstrap 90% CI [+83,+355] / [+39,+256]; ex-top-5 events +57 / +18. Tail-dependent, not a proven maker edge. Spec = promotion gate (no code).
+No new lever: remaining ideas need book sizes (rec/ lacks them) or are already covered/negative (short-longshot, prefix allowlist, event cap). Honest: more recordings, not more variants.
+Order: pass 33 #1 (gate), then pass 32 #1 closed by it, pass 31 #1 (dshock), pass 30 #1 (position cap).
 ## 2026-12-25 pass 32 (priority queue; higher = first). Focus: post-exit re-buy discipline on winners (tested, negative) + validity audit
 Web caveat: one search (Bartlett & O'Hara Kalshi adverse selection again; nothing on in-play quoting or Polymarket US). Numbers are my own replay (46 rec files, halves by file, qc 1.0 only, NO CIs, 9 variants x3 arms). Script research/20261222-scripts/pass32_proto.py + pass32_*.txt.
 1. 20261225-xao-sz2-concentration-audit.md - NO CODE: ex-top-3 markets/events and per-run sign count for x_ao_sz2 (thirds -4/+180/-7 says edge may be a few games). Do first.
