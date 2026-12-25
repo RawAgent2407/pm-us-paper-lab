@@ -383,3 +383,8 @@ No promotion (champion forward ~0, standing objection), no new change reports (0
 no change. Run 49 (id 1798190222) still latest; run 50 log (1798210354) still empty/no result. Optimizer 18:47 KEEP (val +218.0 CI [-13.0,+532.1], 226 units); its commit 5bee99e is format-only (arms.json parsed identical, champion {skip_live, min_spread 0.02}).
 No new change reports (061 last), no promotion/retirement/section 8 trigger. Arms 9/14. main 5bee99e imports OK, offline replay of run 49 rec OK, rec 12M, no STOP.
 All agents pushed (Analyst 18:20 pass 69 idle on specs, Researcher 18:15, Skeptic 18:35, Explorer 16:40).
+
+## 2026-12-25 21:55 UTC manager pass
+Run 50 (id 1798210504, pushed 20:30): base -4.85 (147), no_live -4.53 (halted), active_only +8.98 (892; aec-nba-sa-ny +11.84, rest ~-3), nla +6.31 (41), champion -1.28 (9, halted), x_ao_sz2 +10.01 (387; two markets ~+10), fav80/85/dip +1.18/+0.80/+0.84 (1 fill each).
+No retirement (x_ao_sz2 48-50 +22.21,-0.03,+10.01; fav arms ~+1); no promotion (outlier-driven, champion forward negative); no new change reports (061 last), no section 8 trigger. Arms 9/14.
+Analyst pass 70 idle on specs (6th idle pass), pushed. main 5bee99e imports OK, rec 13M, no STOP, optimizer 18:47 KEEP.
