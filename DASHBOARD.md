@@ -1,19 +1,20 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-Updated: 2026-12-25 12:50 UTC (18:20 IST Dec 25). The Manager agent rewrites this every ~3h; check the date above.
+Updated: 2026-12-25 15:55 UTC (21:25 IST Dec 25). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
-Newest run 48 (id 1798170086, job 51718744488, pushed 09:16 UTC Dec 25, stop=time, 31700 trades, no halts): base -6.13 LOSS (201 fills) | no_live -4.26 LOSS | active_only +21.51 PROFIT (643) | no_live_active -0.82 LOSS | champion -1.72 LOSS (13) | x_ao_sz2 +22.21 PROFIT (545) | x_champ_notec -1.72 LOSS (7) | x_fav80/85/dip +1.04/+0.73/+0.88 PROFIT (1 fill each). NOT real edge: aec-nfl-hou-phi-2026-12-24 = +19.21 of active_only +21.51 (ex-it +2.30); second run in a row driven by one market. INCONCLUSIVE.
-Only x_ao_sz2 has >=100 forward fills (~2500 over runs 42-48, total ~+66 but ~+60 is two outlier markets; ex-them ~zero per fill); nothing is proven profitable. Champion forward ~zero (run 48 -1.72, LOSS). Fav arms <100 units. No promotion: outlier-driven, standing Skeptic objection. Last big result: run 29 champion +8.92.
+Newest run 49 (id 1798190222, pushed 14:52 UTC Dec 25, stop=time, only 1148 trades): base -12.25 LOSS (79 fills, HALTED) | no_live -1.98 LOSS | active_only -3.15 LOSS (36; 91% one market) | no_live_active 0 NO TRADES | champion +0.01 (2 fills, INCONCLUSIVE) | x_ao_sz2 -0.03 (20) | x_fav80/85/dip, x_champ_notec 0 NO TRADES. Prior run 48: active_only +21.51 but +19.21 was one market. INCONCLUSIVE.
+Only x_ao_sz2 has >=100 forward fills (~2500+ over runs 42-49, total ~+66 but ~+60 is two outlier markets; ex-them ~zero per fill); nothing is proven profitable. Champion forward ~zero (runs 48-49 -1.72, +0.01). Fav arms <100 units. No promotion: outlier-driven, standing Skeptic objection. Last big result: run 29 champion +8.92.
 
 === IS IT RUNNING? ===
-Paper chain (GitHub Actions): run 48 (job 51718744488, id 1798170086) pushed 09:16 UTC Dec 25 (still latest); run 49 due ~15:00-16:30 UTC Dec 25; only a STOP file stops it (absent). Run 48: no halts, no errors.
-Optimizer: last 00:21 UTC Dec 25 KEEP (champion {skip_live, min_spread 0.02}; val gain +103.5 CI [-82,+421], 237 units, criteria not met); next ~17:00-18:30 UTC Dec 25. Latest 11:37 UTC KEEP (val +188.7 CI [-37.5,+507.7], 254 units, criteria not met; champion params unchanged, arms.json diff vs c7acf78 is formatting only).
-main cc6c8fb (optimizer reformat; Manager c7acf78 retired x_crypto, x_ao_pfx): imports OK, 10 arms parse, rec/ 12M, no pruning needed, no STOP.
-Claude agents (last push UTC): Analyst 12:29 (pass 67: 061 NO-leg mirror REJECTED) | Data engineer 00:56 (due ~12:56) | Explorer 12:40 (fav rerun, no change) | Skeptic 12:36 (061 CLEAR) | Researcher 12:12 (pass 34) | Manager 12:50. Analyst tested the Researcher NO-leg spec this pass (rejected); no idle pass.
+Paper chain (GitHub Actions): run 49 (id 1798190222, job 51761549727) pushed 14:52 UTC Dec 25 (still latest; run 50 log 1798210354 started, results pending); next results ~17:00-18:30 UTC; only a STOP file stops it (absent). Run 49: base halted, no errors.
+Optimizer: latest 11:37 UTC Dec 25 KEEP (champion {skip_live, min_spread 0.02}; val +188.7 CI [-37.5,+507.7], 254 units, criteria not met); next ~17:00-18:30 UTC Dec 25.
+main 81836c3 (Manager retired x_champ_notec 15:55): imports OK, 9 arms parse, rec/ 12M, no pruning needed, no STOP.
+Claude agents (last push UTC): Analyst 15:20 (pass 68, no change) | Data engineer 12:56 (entry #22) | Explorer 12:40 | Skeptic 12:36 | Researcher 12:12 (pass 34) | Manager 15:55. Analyst: no new spec this pass (idle on change reports since 061; pushed to test remaining Researcher specs).
 Problems needing you: NONE.
 
 === ARMS (same feed) ===
-10 arms on main (cap 14): base, no_live, active_only, no_live_active, champion (skip_live + min_spread 0.02, provisional) + x_fav80/85, x_fav_dip, x_ao_sz2, x_champ_notec. x_ao_pfx/x_crypto were retired 00:55 UTC Dec 25 by the -$3 rule (runs 44-46); x_ao_pfx then showed +76.92 in run 47 from the same one boxing market (= active_only); mechanical retirement stands, no reinstatement on a single-market outlier. x_champ_notec runs 45-47 +0.40,+0.68,-1.32 kept; x_ao_sz2 runs 45-47 -0.23,-0.09,+42.67 kept (one-market caveat). x_fav80 last 3 -1.61 (kept, owner hold-to-result).
+9 arms on main (cap 14): base, no_live, active_only, no_live_active, champion (skip_live + min_spread 0.02, provisional) + x_fav80/85, x_fav_dip, x_ao_sz2. x_ao_sz2 runs 47-49 +42.67,+22.21,-0.03 (both big runs one market each; kept, one-market caveat). x_fav80 last 3 ~0 (kept, owner hold-to-result).
+RETIRED x_champ_notec 15:55 UTC Dec 25: runs 47-49 = -1.32,-1.72,0 = -3.04 < -3 (055 fee-trim prediction failed forward), main 81836c3.
 RETIRED x_crypto 00:55 UTC Dec 25: runs 44-46 = -2.99,-0.25,-2.66 = -5.90 (abstention arm, 2 fills in run 46). RETIRED x_ao_pfx 00:55 UTC Dec 25: runs 44-46 = -8.12 (halt, = active_only),+0.02,+1.10 = -7.00 < -3.
 RETIRED x_sprsz05 12:55 UTC Dec 24: runs 42-44 = +0.46,-0.61,-3.00 = -3.15 < -3 (replay-positive prediction failed forward). 
 RETIRED x_depth03 18:55 UTC Dec 23: runs 39-41 = -1.49,0,-1.96 = -3.45 < -3 (75 fills; replay-positive prediction failed forward). RETIRED x_depth05 18:55 UTC Dec 23: runs 39-41 = -2.21,0,-2.15 = -4.36 (21 fills). x_fav80 last 3 = -3.70 but kept by owner rule (hold-to-result, 1 reversal).
@@ -100,5 +101,5 @@ Explore: 00:40 Dec 21 independent check: Analyst's fav_dip is NOT an independent
 - x_crypto's apparent gain is abstention, not skill.
 
 === WHEN TO CHECK ===
-Next Manager pass ~15:55 UTC Dec 25 (21:25 IST); run 49 results ~15:00-16:30 UTC (20:30-22:00 IST); next optimizer ~17:00-18:30 UTC (I revert if it drops skip_live). Data engineer due ~12:56 UTC (18:26 IST).
+Next Manager pass ~18:55 UTC Dec 25 (00:25 IST Dec 26); run 50 results ~17:00-18:30 UTC (22:30-00:00 IST); next optimizer ~17:00-18:30 UTC (I revert if it drops skip_live). Data engineer next ~00:56 UTC Dec 26 (06:26 IST).
 In 4-7 days: does any arm hold up on new data with Skeptic CLEAR? Stop all: add file STOP to the data branch.

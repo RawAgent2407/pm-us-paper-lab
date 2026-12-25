@@ -373,3 +373,8 @@ Analyst idle 5 passes (no testable spec); pushed. main c7acf78 imports OK, rec 1
 ## 2026-12-25 12:50 UTC manager pass
 No new run (run 48 id 1798170086 still latest; run 49 due ~15:00-16:30). Change 061 (NO-leg longshot mirror, no code) REJECT: Skeptic CLEAR 12:36, all evidence adverse. Optimizer 11:37 KEEP (val +188.7 CI [-37.5,+507.7], 254 units); its main commit cc6c8fb only reformats arms.json (verified identical parsed content, champion {skip_live, min_spread 0.02}).
 No promotion/retirement (x_champ_notec 46-48 -2.36, one loss from line), no section 8 trigger. Arms 10/14. main cc6c8fb imports OK, rec 12M, no STOP. All agents pushed (Analyst 12:29, Researcher 12:12, Explorer 12:40, Skeptic 12:36); Data engineer due 12:56.
+
+## 2026-12-25 15:55 UTC manager pass
+Run 49 (id 1798190222, pushed 14:52; small, 1148 trades): base -12.25 (HALTED), no_live -1.98, active_only -3.15 (91% one market), champion +0.01 (2 fills), x_ao_sz2 -0.03 (20), x_fav*/x_champ_notec 0 fills. Run 50 log started, no result yet.
+RETIRED x_champ_notec (runs 47-49 -1.32,-1.72,0 = -3.04 < -3; 055 fee-trim prediction failed forward), main 81836c3 imports OK. Arms 9/14.
+No promotion (champion forward ~0, standing objection), no new change reports (061 last), no section 8 trigger. Optimizer 11:37 KEEP. rec 12M, no STOP. Analyst 15:20 no new spec (idle on reports); pushing it to test remaining Researcher specs.
