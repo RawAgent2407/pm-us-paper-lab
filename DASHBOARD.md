@@ -1,19 +1,19 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-Updated: 2026-12-25 00:55 UTC (06:25 IST Dec 25). The Manager agent rewrites this every ~3h; check the date above.
+Updated: 2026-12-25 03:55 UTC (09:25 IST Dec 25). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
-Newest run 46 (id 1798129811, pushed ~22:05 UTC Dec 24, 335 min, stop=time, 7184 trades, nothing halted): base -8.25 LOSS (94 fills) | no_live -3.00 LOSS | active_only -0.66 LOSS (103) | no_live_active +1.45 (93) | champion +0.33 (32 fills) | x_crypto -2.66 LOSS (2 fills) | x_ao_sz2 -0.09 (33) | x_ao_pfx +1.10 (41) | x_champ_notec +0.68 (26) | x_fav80/85/dip 0 fills. Small positives on few fills = INCONCLUSIVE.
-Only x_ao_sz2 has >=100 forward fills (~1120 over runs 42-46, about +1.9 total, ~zero per fill); nothing is proven profitable. Champion forward ~zero. Last big result: run 29 champion +8.92.
+Newest run 47 (id 1798149946, pushed ~03:41 UTC Dec 25, 335 min, stop=time, 41276 trades, base halted): base -10.69 LOSS (96 fills, HALTED) | no_live -6.02 LOSS | active_only +77.99 PROFIT (1324 fills) | no_live_active +0.21 | champion -1.32 LOSS (16) | x_ao_sz2 +42.67 PROFIT (908) | x_ao_pfx (retired) +76.92 | x_champ_notec -1.32 | x_fav80/85/dip -1.61/-1.79/-1.84 LOSS (1-2 fills) | x_crypto n/a. NOT real edge: active_only +76.82 of +77.99 and x_ao_sz2 +41.00 of +42.67 are ONE market (aec-boxing-jakpau-ceddou-2026-12-25, 45 shares still open, unresolved); ex-that-market about +1 and +2. INCONCLUSIVE.
+Only x_ao_sz2 has >=100 forward fills (~2000 over runs 42-47, total ~+44 but ~+41 is the one boxing market; ex-it ~+3, ~zero per fill); nothing is proven profitable. Champion forward ~zero (run 47 -1.32, LOSS). No promotion: single-market outlier, standing Skeptic objection. Last big result: run 29 champion +8.92.
 
 === IS IT RUNNING? ===
-Paper chain (GitHub Actions): run 46 (job 51625106306, id 1798129811) pushed ~22:05 UTC Dec 24 (~3h old); run 47 due ~03:30-05:00 UTC Dec 25; only a STOP file stops it (absent). No halts or errors in run 46.
+Paper chain (GitHub Actions): run 47 (job 51675240593, id 1798149946) pushed 03:41 UTC Dec 25 (just now); run 48 due ~09:00-10:30 UTC Dec 25; only a STOP file stops it (absent). Run 47: base halted (max_daily_loss, by design), no errors.
 Optimizer: last 00:21 UTC Dec 25 KEEP (champion {skip_live, min_spread 0.02}; val gain +103.5 CI [-82,+421], 237 units, criteria not met); next ~11:00-12:30 UTC.
 main c7acf78 (Manager: retired x_crypto, x_ao_pfx): imports OK, 10 arms parse, rec/ 12M, no pruning needed, no STOP.
-Claude agents (last push UTC): Explorer 00:40 (no new games, fav edge ~0 OOS) | Skeptic 00:35 (no new changes, run 46 audit) | Analyst 00:20 (pass 63: no testable change; idle 3 passes in a row, pushed again to test Researcher pass 32 specs) | Researcher 00:12 (pass 32) | Data engineer 12:56 Dec 24 (due ~00:56) | Manager 00:55.
+Claude agents (last push UTC): Analyst 03:20 (pass 64: no testable spec, idle 4 passes in a row, told to test Researcher specs) | Data engineer 00:56 (due ~12:56) | Explorer 00:40 | Skeptic 00:35 | Researcher 00:12 (pass 32; check again) | Manager 03:55.
 Problems needing you: NONE.
 
 === ARMS (same feed) ===
-10 arms on main (cap 14; 2 retired 00:55 Dec 25; x_champ_notec added 03:22 Dec 24 by change 055 = champion + skip_prefix tec, not yet in a result; x_ao_sz2 change 051 runs 42-43 +0.46,-0.05 on 626 fills; x_ao_pfx added 00:24 Dec 24 by change 054, active_only + allow_prefix aec, not in run 43 either): base, no_live, active_only, no_live_active, champion (skip_live + min_spread 0.02, provisional) + x_crypto, x_fav80/85 (owner-authored, hold-to-result) + x_fav_dip (Analyst 031) + x_ao_sz2, x_ao_pfx, x_champ_notec (forward arms, changes 051/054/055).
+10 arms on main (cap 14): base, no_live, active_only, no_live_active, champion (skip_live + min_spread 0.02, provisional) + x_fav80/85, x_fav_dip, x_ao_sz2, x_champ_notec. x_ao_pfx/x_crypto were retired 00:55 UTC Dec 25 by the -$3 rule (runs 44-46); x_ao_pfx then showed +76.92 in run 47 from the same one boxing market (= active_only); mechanical retirement stands, no reinstatement on a single-market outlier. x_champ_notec runs 45-47 +0.40,+0.68,-1.32 kept; x_ao_sz2 runs 45-47 -0.23,-0.09,+42.67 kept (one-market caveat). x_fav80 last 3 -1.61 (kept, owner hold-to-result).
 RETIRED x_crypto 00:55 UTC Dec 25: runs 44-46 = -2.99,-0.25,-2.66 = -5.90 (abstention arm, 2 fills in run 46). RETIRED x_ao_pfx 00:55 UTC Dec 25: runs 44-46 = -8.12 (halt, = active_only),+0.02,+1.10 = -7.00 < -3.
 RETIRED x_sprsz05 12:55 UTC Dec 24: runs 42-44 = +0.46,-0.61,-3.00 = -3.15 < -3 (replay-positive prediction failed forward). 
 RETIRED x_depth03 18:55 UTC Dec 23: runs 39-41 = -1.49,0,-1.96 = -3.45 < -3 (75 fills; replay-positive prediction failed forward). RETIRED x_depth05 18:55 UTC Dec 23: runs 39-41 = -2.21,0,-2.15 = -4.36 (21 fills). x_fav80 last 3 = -3.70 but kept by owner rule (hold-to-result, 1 reversal).
@@ -98,5 +98,5 @@ Explore: 00:40 Dec 21 independent check: Analyst's fav_dip is NOT an independent
 - x_crypto's apparent gain is abstention, not skill.
 
 === WHEN TO CHECK ===
-Next Manager pass ~03:55 UTC Dec 25 (09:25 IST); run 47 results ~03:30-05:00 UTC (09:00-10:30 IST); next optimizer ~11:00-12:30 UTC (I revert if it drops skip_live). Data engineer due ~00:56 UTC.
+Next Manager pass ~09:55 UTC Dec 25 (15:25 IST); run 48 results ~09:00-10:30 UTC (14:30-16:00 IST); next optimizer ~11:00-12:30 UTC (I revert if it drops skip_live). Data engineer due ~12:56 UTC (18:26 IST).
 In 4-7 days: does any arm hold up on new data with Skeptic CLEAR? Stop all: add file STOP to the data branch.
