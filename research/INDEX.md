@@ -1,4 +1,9 @@
 # Research index (newest first)
+## 2026-12-25 pass 34 (priority queue; higher = first). Focus: NEW lever: NO-leg mirror (buy slug#NO == sell YES) in longshot markets, long-only
+Web caveat: no new verified source; reused Burgi/Deng/Whelan CEPR DP20631 and Bartlett & O'Hara SSRN (Kalshi, not Polymarket US; snippets only). Numbers are my own replay (48 rec files, qc 1.0 and .25, event bootstrap, ~6 variants x2 arms on same files = selection risk). Scripts research/20261222-scripts/pass34_*.py.
+1. 20261225-no-leg-longshot-mirror.md - no_leg_max_ask {0.2,0.3}, no_leg_yes 0: x_ao_sz2 NO-only +95 (qc1)/+89 (qc .25), all thirds +, worst run -0.4, 90/122 markets +, event-boot CI [+51,+161]. Far less concentrated than YES leg. Needs ~15 engine lines (feed slug#NO snap/trade through strategy).
+2. 20261225-no-leg-ablation-and-negatives.md - champion null (+1.6), stacking on YES leg adds nothing, full-symmetric result untrusted (26k dust fills).
+Order: pass 34 #1 (new arm, stand-alone), then pass 33 #1 gate, pass 31 #1, pass 30 #1.
 ## 2026-12-25 pass 33 (priority queue; higher = first). Focus: validity audit of the main winner (done, numbers below) - NO new strategy lever
 Web caveat: one search (Bartlett & O'Hara Kalshi again); nothing verified for Polymarket US in-play. Numbers are my own replay (47 rec files, qc 1.0 and .25, event-bootstrap, ~12 variants this week on same files = selection risk). Scripts research/20261222-scripts/pass33_*.py.
 1. 20261225-xao-sz2-audit-result-and-promotion-gate.md - RESULT of pass-32 audit: x_ao_sz2 total +211 (qc1) / +140 (qc .25); ex-top-10 markets -9 / -33; top-3 runs = 72% / 92%; 22 of 47 runs positive; event-bootstrap 90% CI [+83,+355] / [+39,+256]; ex-top-5 events +57 / +18. Tail-dependent, not a proven maker edge. Spec = promotion gate (no code).

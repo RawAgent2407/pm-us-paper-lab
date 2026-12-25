@@ -1,0 +1,6 @@
+champion      qc 1.0 {}                         TOT   +22.6 TRAIN   +25.4 TEST    -2.8 thirds +15.2/+15.7/-8.3 worst -10.1 fills 800 fees 19.6 NOleg +0.0
+champion      qc 1.0 {'_nohi': 0.3}             TOT    +3.8 TRAIN   +18.1 TEST   -14.3 thirds +15.2/+0.3/-11.7 worst -13.2 fills 896 fees 19.7 NOleg -8.3
+champion      qc 1.0 {'_nohi': 0.2}             TOT   +14.3 TRAIN   +25.2 TEST   -11.0 thirds +13.8/+9.0/-8.6 worst -13.2 fills 823 fees 18.7 NOleg -5.5
+champion      qc 1.0 {'_nohi': 0.5}             TOT    +3.4 TRAIN   +17.4 TEST   -14.0 thirds +16.8/-2.1/-11.3 worst -13.2 fills 911 fees 20.7 NOleg -4.4
+champion      qc 1.0 {'_nohi': 1.0}             TOT   -10.3 TRAIN    +3.3 TEST   -13.7 thirds +7.5/-2.8/-15.0 worst -13.2 fills 995 fees 27.1 NOleg -11.0
+champion      qc 1.0 {'_nohi': 0.3, '_yes': 0}  TOT    +1.6 TRAIN    -0.3 TEST    +1.9 thirds -0.7/+1.9/+0.4 worst -1.4 fills 367 fees 6.7 NOleg +1.6

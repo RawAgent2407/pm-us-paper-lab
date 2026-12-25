@@ -1,0 +1,3 @@
+x_ao_sz2 qc 0.25 nohi 0.3 total 89.0 markets 123 pos 91 top3 [3.6, 3.8, 29.9] ex-top5 44.7 worst [-1.1, -0.8, -0.6] runs+ 31 / 48
+events 93 ex-top3 events 51.0 top3 [3.9, 4.1, 29.9]
+event-boot 90% CI 48.2 148.0

@@ -1,0 +1,6 @@
+x_ao_sz2      qc 1.0 {}                         TOT  +233.5 TRAIN   +75.5 TEST  +158.0 thirds -3.6/+178.8/+58.3 worst -13.5 fills 15535 fees 10.3 NOleg +0.0
+x_ao_sz2      qc 1.0 {'_nohi': 0.3}             TOT  +189.0 TRAIN   +72.8 TEST  +116.2 thirds -12.5/+134.6/+66.8 worst -13.8 fills 15738 fees 10.1 NOleg +2.6
+x_ao_sz2      qc 1.0 {'_nohi': 0.2}             TOT  +236.7 TRAIN   +67.9 TEST  +168.9 thirds +16.0/+155.9/+64.8 worst -13.8 fills 16034 fees 10.6 NOleg +6.5
+x_ao_sz2      qc 1.0 {'_nohi': 0.5}             TOT  +208.9 TRAIN   +99.1 TEST  +109.8 thirds +28.5/+101.2/+79.3 worst -13.9 fills 15991 fees 11.4 NOleg +47.8
+x_ao_sz2      qc 1.0 {'_nohi': 1.0}             TOT  +360.7 TRAIN  +111.3 TEST  +249.4 thirds +51.2/+165.3/+144.2 worst -12.8 fills 26205 fees 14.6 NOleg +175.8
+x_ao_sz2      qc 1.0 {'_nohi': 0.3, '_yes': 0}  TOT   +95.5 TRAIN   +25.8 TEST   +69.6 thirds +14.7/+29.8/+51.0 worst -0.4 fills 2785 fees 2.7 NOleg +95.5
