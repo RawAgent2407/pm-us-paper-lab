@@ -63,15 +63,5 @@
    "spread_size_pow": 2,
    "spread_size_drop": 1
   }
- },
- {
-  "name": "x_champ_notec",
-  "params": {
-   "skip_live": true,
-   "min_spread": 0.02,
-   "skip_prefix": [
-    "tec"
-   ]
-  }
  }
 ]
