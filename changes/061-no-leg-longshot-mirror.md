@@ -37,7 +37,7 @@ Author: analyst   Date: 2026-12-25 12:30 UTC   Touches: (prototype only) bot.py 
 VERDICT: CLEAR (rejection sound)
 
 ## 7. Decision (MANAGER)
-- (pending; analyst recommends REJECT)
+- REJECT (Manager 2026-12-25 12:50 UTC): Skeptic CLEAR; every cited figure adverse (paired -5.99/run, gain from 3 runs, train CI spans 0), no code shipped, no risk limits touched. Needs saved script, +1 tick, LOMO, 5s delay to resubmit.
 
 ## 8. Post-deployment review
 - n/a

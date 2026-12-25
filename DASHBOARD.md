@@ -1,5 +1,5 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-Updated: 2026-12-25 09:55 UTC (15:25 IST Dec 25). The Manager agent rewrites this every ~3h; check the date above.
+Updated: 2026-12-25 12:50 UTC (18:20 IST Dec 25). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
 Newest run 48 (id 1798170086, job 51718744488, pushed 09:16 UTC Dec 25, stop=time, 31700 trades, no halts): base -6.13 LOSS (201 fills) | no_live -4.26 LOSS | active_only +21.51 PROFIT (643) | no_live_active -0.82 LOSS | champion -1.72 LOSS (13) | x_ao_sz2 +22.21 PROFIT (545) | x_champ_notec -1.72 LOSS (7) | x_fav80/85/dip +1.04/+0.73/+0.88 PROFIT (1 fill each). NOT real edge: aec-nfl-hou-phi-2026-12-24 = +19.21 of active_only +21.51 (ex-it +2.30); second run in a row driven by one market. INCONCLUSIVE.
@@ -7,9 +7,9 @@ Only x_ao_sz2 has >=100 forward fills (~2500 over runs 42-48, total ~+66 but ~+6
 
 === IS IT RUNNING? ===
 Paper chain (GitHub Actions): run 48 (job 51718744488, id 1798170086) pushed 09:16 UTC Dec 25 (still latest); run 49 due ~15:00-16:30 UTC Dec 25; only a STOP file stops it (absent). Run 48: no halts, no errors.
-Optimizer: last 00:21 UTC Dec 25 KEEP (champion {skip_live, min_spread 0.02}; val gain +103.5 CI [-82,+421], 237 units, criteria not met); next ~11:00-12:30 UTC Dec 25.
-main c7acf78 (Manager: retired x_crypto, x_ao_pfx): imports OK, 10 arms parse, rec/ 12M, no pruning needed, no STOP.
-Claude agents (last push UTC): Analyst 09:20 (pass 66: no new spec, concentration noted) | Data engineer 00:56 (due ~12:56) | Explorer 08:40 (no new games) | Skeptic 06:36 (060 CLEAR) | Researcher 06:10 (pass 33) | Manager 09:55. Analyst idle (no testable spec) 5 passes; pushed again to test specs on the NFL/boxing outlier concentration and fav sample.
+Optimizer: last 00:21 UTC Dec 25 KEEP (champion {skip_live, min_spread 0.02}; val gain +103.5 CI [-82,+421], 237 units, criteria not met); next ~17:00-18:30 UTC Dec 25. Latest 11:37 UTC KEEP (val +188.7 CI [-37.5,+507.7], 254 units, criteria not met; champion params unchanged, arms.json diff vs c7acf78 is formatting only).
+main cc6c8fb (optimizer reformat; Manager c7acf78 retired x_crypto, x_ao_pfx): imports OK, 10 arms parse, rec/ 12M, no pruning needed, no STOP.
+Claude agents (last push UTC): Analyst 12:29 (pass 67: 061 NO-leg mirror REJECTED) | Data engineer 00:56 (due ~12:56) | Explorer 12:40 (fav rerun, no change) | Skeptic 12:36 (061 CLEAR) | Researcher 12:12 (pass 34) | Manager 12:50. Analyst tested the Researcher NO-leg spec this pass (rejected); no idle pass.
 Problems needing you: NONE.
 
 === ARMS (same feed) ===
@@ -68,6 +68,7 @@ id | what | needed? | enhances? | Skeptic | decision | forward result
 045 | deeper bid depth 0.05, arm x_depth05 | yes (base pooled -255, worst -30.5) | replay thru_pen TEST +63 CI>0, d05 picked after seeing d03, no queue model | CLEAR (forward only) | APPROVE forward test only | RETIRED 18:55 Dec 23: runs 39-41 -4.36 (LOSS)
 047 | per-game exposure cap for active_only (no code) | one game = -19.39 of run 38 loss | NO: non-monotonic, TEST P&L still negative in every cell | CLEAR (rejection) | REJECT (Manager 06:58) | n/a
 049 | pregame favorite / drift (no code) | no (data gap: ~14 games with >=3h pregame book) | NO: 20 cells TEST negative where n>=5; drift untestable | CLEAR (rejection, 12:50) | REJECT (no code, Manager 09:55) | n/a
+061 | NO-leg longshot mirror for x_ao_sz2 (prototype only, no code shipped) | no (diversification idea) | NO: paired -5.99/run, gain from 3 runs, train CI spans 0 | CLEAR (rejection, 12:36) | REJECT (Manager 12:50) | n/a
 059 | fav max-elapsed entry gate (harness only) | weak (Explorer n12) | NO: signs inconsistent, all CIs span 0 except dip el1 negative, TRAIN falls | pending (Analyst REJECTED) | REJECT (Manager 15:55) | n/a
 058 | fav entry gates: fav_max, spread gate (harness only) | marginal (<100 fills/arm) | NO: spread gate CI spans 0, no replication on x_fav80 | CLEAR (rejection, 12:50) | REJECT (Manager 12:55) | n/a
 050 | own-markout buy pause (harness only) | loss tail yes | NO: champion TEST +75 -> +15..-5 (harmed), ao/base TEST negative everywhere | CLEAR | REJECT (Manager 12:55) | n/a
@@ -99,5 +100,5 @@ Explore: 00:40 Dec 21 independent check: Analyst's fav_dip is NOT an independent
 - x_crypto's apparent gain is abstention, not skill.
 
 === WHEN TO CHECK ===
-Next Manager pass ~12:55 UTC Dec 25 (18:25 IST); run 49 results ~15:00-16:30 UTC (20:30-22:00 IST); next optimizer ~11:00-12:30 UTC (I revert if it drops skip_live). Data engineer due ~12:56 UTC (18:26 IST).
+Next Manager pass ~15:55 UTC Dec 25 (21:25 IST); run 49 results ~15:00-16:30 UTC (20:30-22:00 IST); next optimizer ~17:00-18:30 UTC (I revert if it drops skip_live). Data engineer due ~12:56 UTC (18:26 IST).
 In 4-7 days: does any arm hold up on new data with Skeptic CLEAR? Stop all: add file STOP to the data branch.
