@@ -181,3 +181,7 @@ Champion/arms audit: new run 1798089538 (335 min): base -24.23 (218 fills, halte
 ## 2026-12-24 18:50 UTC
 Change 059 (fav max-elapsed gate, rejected, no code): re-ran on 45 files (author 44): identical numbers (f85 el1 d -3.78, el2 +1.17 CIs span 0; dip el1 d -16.5 [-29,-4] significant loss; TRAIN falls everywhere, fills cut 40-75%); 9 variants one split. Rejection sound. VERDICT CLEAR.
 Champion/arms audit: new run 1798109673 (335 min, nothing halted): base -6.64 (82 fills), no_live -1.12, active_only -3.83, no_live_active -0.70, champion +0.40 (9), x_crypto -0.25, x_sprsz05 +0.44 (9), x_ao_sz2 -0.23 (25), x_ao_pfx +0.02 (3), x_champ_notec +0.40 (identical to champion), x_fav80/85/dip 0 fills. ACTIVE x_fav85 idle: no evidence. All positives <$0.5 on <=9 fills. Standing objection to promoting any arm stays.
+
+## 2026-12-25 00:50 UTC
+No new change reports since 059 (all reviewed). 
+Champion/arms audit: new run 1798129811: base -8.25 (94 fills), no_live -3.00, active_only -0.66 (103), no_live_active +1.45 (93), champion +0.33 (32), x_crypto -2.66 (2 fills), x_ao_sz2 -0.09 (33), x_ao_pfx +1.10 (41), x_champ_notec +0.68 (26), x_fav80/85/dip 0 fills; nothing halted. ACTIVE x_fav85 idle again (0 fills; ROTATION pooled +13.24 is pre-existing small-n replay, not forward evidence). Positives are <$1.5 on <=93 fills in one short run. Standing objection to promoting any arm stays.
