@@ -1,4 +1,9 @@
 # Research index (newest first)
+## 2026-12-25 pass 32 (priority queue; higher = first). Focus: post-exit re-buy discipline on winners (tested, negative) + validity audit
+Web caveat: one search (Bartlett & O'Hara Kalshi adverse selection again; nothing on in-play quoting or Polymarket US). Numbers are my own replay (46 rec files, halves by file, qc 1.0 only, NO CIs, 9 variants x3 arms). Script research/20261222-scripts/pass32_proto.py + pass32_*.txt.
+1. 20261225-xao-sz2-concentration-audit.md - NO CODE: ex-top-3 markets/events and per-run sign count for x_ao_sz2 (thirds -4/+180/-7 says edge may be a few games). Do first.
+2. 20261225-negative-postexit-rebuy-ceiling-cooldown.md - NEGATIVE: block re-buy above last exit price / cooldown after sell: champion inert, x_ao_sz2 TEST +103 -> +12..+53, active_only cooldown much worse; do not implement.
+No new positive spec: the lever space on rec/ (no book sizes) is exhausted for champion/x_fav*; honest answer is more data, not more variants.
 ## 2026-12-24 pass 31 (priority queue; higher = first). Focus: mid-shock conditioning (new feature: signed mid move over W) + calendar stop falsification
 Web caveat: one search (snippets: NBER Kalshi adverse selection, arXiv 2508.16588, 2607.17991, 2510.15205); nothing on in-play quote-pull or Polymarket US verified, so the specs are own-data hypotheses. Numbers are my own replay (44 rec files, halves by file, halting 30 s tick, qc 1.0 and .25 for the keeper, NO CIs, ~12 variants x3 arms on the same files = selection risk). Scripts research/20261222-scripts/pass31*_proto.py + pass31*_*.txt.
 1. 20261224-down-shock-buy-pause.md - dshock_win_s {300,600,900} x dshock_drop {.02,.03,.04}: skip BUY after a mid DROP. Champion worst run -10/-8 -> -2..-4 at qc1 and .25 (TEST flat/down), x_ao_sz2 worst -13.5 -> -8.5 (TEST gain is one third, TRAIN down), active_only total -32 -> +10 (qc1) but weak at qc .25. Loss cut, not proven alpha.
