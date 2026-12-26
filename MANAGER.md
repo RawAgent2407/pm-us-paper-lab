@@ -393,3 +393,8 @@ Analyst pass 70 idle on specs (6th idle pass), pushed. main 5bee99e imports OK, 
 no change. Run 50 (id 1798210504) still latest; run 51 (job 51843806400, started 20:30) in progress, due ~02:05. Optimizer 00:11 KEEP (val +224.2 CI [-6.3,+524.1], 218 units), champion intact.
 No new change reports (061 last), no promotion/retirement/section 8 trigger. Arms 9/14. main 5bee99e imports OK, offline replay of run 50 rec OK, rec 13M, no STOP.
 Analyst pass 71 idle again (7th idle pass); Researcher 00:12, Skeptic 00:36, Explorer 00:40 pushed. Pushing Analyst to test remaining specs on run 51 data.
+
+## 2026-12-26 03:55 UTC manager pass
+Run 51 (job 51843806400, id 1798230639, pushed 02:05, 104k trades): base -5.78, no_live -2.97, active_only +76.51 (939; 80% = aec-nfl-gb-chi +43.6 and asc-nfl-gb-chi-pos-3pt5 +17.6), no_live_active -3.95 (halted), champion -5.76 (18, halted), x_ao_sz2 +67.86 (1463), fav80/85/dip +2.56/+2.07/+0.85 (3/3/1 fills).
+No promotion: outlier-driven, champion forward runs 49-51 = +0.01,-1.28,-5.76 (negative; standing objection; cannot be retired by rule, only x_ arms). No retirement (x_ao_sz2 49-51 positive; fav arms positive). No new change reports (061 last), no section 8 trigger. Arms 9/14.
+Analyst pass 72 idle (8th); flagged on dashboard. main 5bee99e imports OK, rec 14M, no STOP. Optimizer 00:11 KEEP. Run 51 rec not yet pushed.
