@@ -1,0 +1,3 @@
+x_ao_sz2      qc 1.0 {'_bw': 3600, '_bd': 0.05, '_bm': 1.5} TRAIN  +226.1 TEST  +175.9 thirds -6.3/+231.6/+176.7 worst -14.4 fills 17362 fees 12.8
+x_ao_sz2      qc 1.0 {'_bw': 3600, '_bd': 0.05, '_bm': 2.0} TRAIN  +128.4 TEST  +192.6 thirds -16.6/+163.4/+174.2 worst -20.3 fills 11413 fees 11.1
+x_ao_sz2      qc 1.0 {'_bw': 3600, '_bd': 0.05, '_bm': 1.0, '_bdown': 0.5} TRAIN  +192.1 TEST  +158.2 thirds +17.7/+187.0/+145.6 worst -12.9 fills 18794 fees 8.3

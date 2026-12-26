@@ -1,0 +1,3 @@
+x_ao_sz2      qc 0.25 {'_rank': 6}                 TRAIN   +59.3 TEST   +66.2 thirds +28.7/+35.6/+61.2 worst -8.0 fills 1274 fees 2.4
+x_ao_sz2      qc 0.25 {'_rank': 10}                TRAIN    -7.1 TEST   +57.7 thirds -13.9/+24.8/+39.7 worst -13.4 fills 2776 fees 3.9
+x_ao_sz2      qc 0.25 {'_rank': 15}                TRAIN   +31.9 TEST  +132.9 thirds -18.9/+85.7/+98.0 worst -12.1 fills 7880 fees 5.5
