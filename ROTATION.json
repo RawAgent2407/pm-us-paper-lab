@@ -321,11 +321,19 @@
    "pnl": -4.3455,
    "fills": 1,
    "action": "KEEP (lost $-4.35 this run, but last 3 runs still $+1.73)"
+  },
+  {
+   "run_id": 1798291070,
+   "t": "2026-12-26 18:53 UTC",
+   "active": "x_fav80",
+   "pnl": 0.0,
+   "fills": 0,
+   "action": "KEEP (no trades)"
   }
  ],
  "pooled": {
-  "x_ao_sz2": 148.818,
-  "active_only": 136.172,
+  "x_ao_sz2": 148.812,
+  "active_only": 136.119,
   "x_ao_pfx": 69.919,
   "x_fav85": 13.201,
   "x_fav80": 9.996,
@@ -343,12 +351,12 @@
   "x_livefix": -8.278,
   "x_live_ms02": -13.138,
   "x_crypto": -20.852,
-  "no_live_active": -35.805,
-  "champion": -38.281,
+  "no_live_active": -36.105,
+  "champion": -37.717,
   "x_band": -45.807,
   "x_no_sports": -48.938,
-  "no_live": -155.16,
-  "base": -431.631
+  "no_live": -156.957,
+  "base": -437.231
  },
- "updated": "2026-12-26 13:17 UTC"
+ "updated": "2026-12-26 18:53 UTC"
 }

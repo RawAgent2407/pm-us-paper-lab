@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:17:15Z",
+ "updated": "2026-12-26T18:53:03Z",
  "paper_only": true,
  "runs": [
   {
@@ -12486,6 +12486,218 @@
       [
        "aec-itfwo-ellsei-vicmil-2026-12-26",
        -5.464
+      ]
+     ],
+     "params": {
+      "spread_size_pow": 2,
+      "spread_size_drop": 1,
+      "spread_size_s0": 0.05,
+      "min_recent_trades": 3
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1798291070,
+   "tag": "ci-51953184994",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 3577,
+   "arms": {
+    "base": {
+     "pnl": -5.5993,
+     "fees": 5.7577,
+     "fills": 104,
+     "volume": 206.43,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 133,
+     "top_markets": [
+      [
+       "aimrc-code1-2026-12-31-anthro",
+       1.936
+      ],
+      [
+       "tec-nfl-dpoy-2027-02-11-w-frewar",
+       -1.479
+      ],
+      [
+       "tec-nfl-afcnorth-2027-01-10-w-cle",
+       -0.73
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -1.7972,
+     "fees": 2.6635,
+     "fills": 47,
+     "volume": 103.31,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 48,
+     "top_markets": [
+      [
+       "aimrc-code1-2026-12-31-anthro",
+       1.936
+      ],
+      [
+       "tec-nfl-dpoy-2027-02-11-w-frewar",
+       -1.479
+      ],
+      [
+       "opdc-zelenskyy-presuk-2027-06-30",
+       -0.337
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": -0.0529,
+     "fees": 0.4328,
+     "fills": 45,
+     "volume": 73.57,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 17,
+     "top_markets": [
+      [
+       "tec-nfl-dpoy-2027-02-11-w-frewar",
+       -0.418
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-josall",
+       0.397
+      ],
+      [
+       "tec-nfl-opoy-2027-02-11-w-jahgib",
+       -0.283
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": -0.3009,
+     "fees": 0.4328,
+     "fills": 41,
+     "volume": 63.34,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 13,
+     "top_markets": [
+      [
+       "tec-nfl-dpoy-2027-02-11-w-frewar",
+       -0.418
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-josall",
+       0.397
+      ],
+      [
+       "tec-nfl-opoy-2027-02-11-w-jahgib",
+       -0.283
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": 0.5643,
+     "fees": 0.1831,
+     "fills": 12,
+     "volume": 21.69,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 18,
+     "top_markets": [
+      [
+       "aimrc-code1-2026-12-31-anthro",
+       1.936
+      ],
+      [
+       "lawec-usleg-aisfty-2027-06-30",
+       -1.319
+      ],
+      [
+       "tec-nfl-droy-2027-02-11-w-davbai",
+       -0.044
+      ]
+     ],
+     "params": {
+      "min_spread": 0.02,
+      "skip_live": true
+     }
+    },
+    "x_fav80": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav"
+     }
+    },
+    "x_fav85": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.85
+     }
+    },
+    "x_fav_dip": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "dip_pk": 0.85
+     }
+    },
+    "x_ao_sz2": {
+     "pnl": -0.0061,
+     "fees": 0.0283,
+     "fills": 20,
+     "volume": 3.01,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 19,
+     "top_markets": [
+      [
+       "aachc-epl-2027-05-30-relegation-ful",
+       -0.05
+      ],
+      [
+       "ewc-usp-2028-11-07-jonoss",
+       0.032
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-josall",
+       0.012
       ]
      ],
      "params": {
