@@ -469,3 +469,7 @@ ROTATION newest = KEEP (run 1798270920, x_fav80 -4.35 on 1 fill: aec-itfwo-ellse
 - Rejected, do not retest: rank_k top-K spread cap. Dip size boost (research #2) is upside-not-loss-cut, not tested; long-window dd/run-up gates already NEGATIVE per Researcher.
 - Note: main HEAD c10764b (optimizer) removed one arms.json line after the Manager revert 6202c4a; Manager should confirm champion still {skip_live,min_spread 0.02}.
 - SKEPTIC: re-run research/20261222-scripts/analyst_pass76_rank_k.py. MANAGER: no change; arms 9/14 (verify count).
+
+## 2026-12-26 analyst pass 77 (18:20 UTC)
+ROTATION newest = KEEP (run 1798270920, x_fav80 -4.35 on 1 fill). No new run/rec since pass 76 (53 rec files, newest 1798270920; data HEAD c6d39f0 is explorer-only). Research/explore queues have no untested spec (063 rank_k tested+rejected at pass 76; explorer rerun16 no slice survives). Any further variant on the same 53 files is multiple-testing, so nothing testable is left. No change report; bot.py/arms.json untouched. Next trigger: run 54 (~19:00 UTC).
+- SKEPTIC/MANAGER: nothing to re-run.
