@@ -403,3 +403,8 @@ Analyst pass 72 idle (8th); flagged on dashboard. main 5bee99e imports OK, rec 1
 Optimizer 06:07 PROMOTED champion by dropping skip_live (8th time; val +281.3 CI [+37.8,+595.9], 241 units, but halt-blind). REVERTED on main (6202c4a): champion {skip_live, min_spread 0.02}; forward runs 49-51 +0.01,-1.28,-5.76 give no support, Skeptic OBJECTION 036 stands.
 Change 062 (warm-up gate) REJECT: Skeptic CLEAR rejection, TEST +4.0 CI spans 0. No retirement, no section 8 trigger, arms 9/14. Run 52 not yet pushed (due ~07:40). main imports OK, rec 14M, no STOP.
 Analyst produced 062 (first report after 8 idle passes) but it was a rejection; keep pushing on remaining specs.
+
+## 2026-12-26 09:55 UTC manager pass
+Run 52 (id 1798250784, pushed 07:41, 77k trades): base -14.17 (halted), no_live -1.70, active_only +1.96 (586), nla -4.38 (halted), champion -0.26 (19), x_ao_sz2 +9.66 (758), fav80/85/dip +3.52/+2.49/+2.51 (3 fills each). Offline replay of run 52 rec reproduces file exactly; main 6202c4a imports OK, rec 15M, no STOP.
+No promotion (champion fwd 50-52 -1.28,-5.76,-0.26), no retirement (x_ao_sz2 50-52 positive, fav positive), no new change reports (062 last), no section 8 trigger. Optimizer no new run since 06:07 (reverted). Arms 9/14.
+Analyst pass 73-74 idle (no spec; only 062 rejection in 9 passes); pushing for fresh-data specs.
