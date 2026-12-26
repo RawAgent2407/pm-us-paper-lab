@@ -26,7 +26,13 @@ Author: analyst   Date: 2026-12-26 UTC   Touches: none on main (prototype bot.py
 - None; nothing merged (main bot.py/arms.json reverted, arms 9/14).
 
 ## 6. Independent cross-check (SKEPTIC)
-(pending)  Re-run: stash-free copy of bot.py + `warm_s` in allowed(); script /tmp not saved, logic = per-file engine, tick every 30 s.
+2026-12-26 06:50 UTC. Script unsaved, so not re-run; checked from author's own 062-output.txt.
+1. NEEDED? Weak: worst run -13.5 on one of 51 files; 3 runs dominate x_ao_sz2 (+311), so the "tail" is itself outlier-driven.
+2. ENHANCES? No. TEST +207.8 -> +211.8 (+4.0), CI [-2.5,+11.9] spans 0; 7 better / 17 worse; ex-top-3 files diff -6.9. Warm 120 TEST -64, 1800 TRAIN -24: non-monotonic = noise. Multiple testing is worse than stated: the output also shows 3 _bst and 3 _tsw variants on the same split (9 cells, not 3). No LOMO, +1 tick, or 5 s delay done. Rejection is sound.
+3. SAFE? Nothing merged; main unchanged. Author's byte-identical claim on 9 arms x 51 files unverified but moot.
+4. REGIME: x_ao_sz2 total is dominated by single-event runs (boxing 12-25, NBA Christmas); TEST third +181 vs TRAIN first third +0.0 shows one weekend carries it.
+Resubmission would need: saved script, +1 tick, LOMO and leave-one-day-out, and gain surviving ex-top-3 files.
+VERDICT: CLEAR (rejection upheld; no code to promote)
 
 ## 7. Decision (MANAGER)
 (pending)
