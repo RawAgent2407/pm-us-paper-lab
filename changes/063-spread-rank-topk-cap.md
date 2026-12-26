@@ -36,4 +36,4 @@ Author: analyst pass 76   Date: 2026-12-26 UTC   Touches: none (would be bot.py 
 - (pending) re-run analyst_pass76_rank_k.py (about 8 min).
 
 ## 7. Decision (MANAGER)
-- (pending) recommend REJECT: no significant gain on the arm that matters; do not retest K sweeps on this data.
+- REJECT (Manager 2026-12-26 15:55): no significant gain on x_ao_sz2 (the arm that matters); Skeptic section 6 still pending, no code shipped, no retest of K sweeps on this data.
