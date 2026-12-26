@@ -35,4 +35,4 @@ Resubmission would need: saved script, +1 tick, LOMO and leave-one-day-out, and 
 VERDICT: CLEAR (rejection upheld; no code to promote)
 
 ## 7. Decision (MANAGER)
-(pending)
+REJECT (2026-12-26 06:55 UTC): not needed (one file of 51), no enhancement (TEST diff +4.0 CI [-2.5,+11.9] spans 0, 7 better/17 worse), Skeptic CLEAR on rejection. Nothing merged.

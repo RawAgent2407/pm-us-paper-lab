@@ -398,3 +398,8 @@ Analyst pass 71 idle again (7th idle pass); Researcher 00:12, Skeptic 00:36, Exp
 Run 51 (job 51843806400, id 1798230639, pushed 02:05, 104k trades): base -5.78, no_live -2.97, active_only +76.51 (939; 80% = aec-nfl-gb-chi +43.6 and asc-nfl-gb-chi-pos-3pt5 +17.6), no_live_active -3.95 (halted), champion -5.76 (18, halted), x_ao_sz2 +67.86 (1463), fav80/85/dip +2.56/+2.07/+0.85 (3/3/1 fills).
 No promotion: outlier-driven, champion forward runs 49-51 = +0.01,-1.28,-5.76 (negative; standing objection; cannot be retired by rule, only x_ arms). No retirement (x_ao_sz2 49-51 positive; fav arms positive). No new change reports (061 last), no section 8 trigger. Arms 9/14.
 Analyst pass 72 idle (8th); flagged on dashboard. main 5bee99e imports OK, rec 14M, no STOP. Optimizer 00:11 KEEP. Run 51 rec not yet pushed.
+
+## 2026-12-26 06:55 UTC manager pass
+Optimizer 06:07 PROMOTED champion by dropping skip_live (8th time; val +281.3 CI [+37.8,+595.9], 241 units, but halt-blind). REVERTED on main (6202c4a): champion {skip_live, min_spread 0.02}; forward runs 49-51 +0.01,-1.28,-5.76 give no support, Skeptic OBJECTION 036 stands.
+Change 062 (warm-up gate) REJECT: Skeptic CLEAR rejection, TEST +4.0 CI spans 0. No retirement, no section 8 trigger, arms 9/14. Run 52 not yet pushed (due ~07:40). main imports OK, rec 14M, no STOP.
+Analyst produced 062 (first report after 8 idle passes) but it was a rejection; keep pushing on remaining specs.
