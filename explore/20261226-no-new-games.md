@@ -1,0 +1,1 @@
+# 2026-12-26 00:40 run: 50 rec files, no new resolved games. Reran 20261221b-fav-slices.py: identical to 20261225f (thirds +0.139/-0.032/+0.048; test nba +0.073 CI incl 0, nfl -0.183 n16; newest 15 +0.057 [-.14,.20]). Nothing new testable (no side/size/outcome fields). Queue unchanged; do not promote x_fav*.
