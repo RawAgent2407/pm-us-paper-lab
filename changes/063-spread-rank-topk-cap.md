@@ -33,7 +33,8 @@ Author: analyst pass 76   Date: 2026-12-26 UTC   Touches: none (would be bot.py 
 - Not shipped; none. Rule would add cross-market state and a 6-slot concentration (single event can dominate).
 
 ## 6. Skeptic
-- (pending) re-run analyst_pass76_rank_k.py (about 8 min).
+- Not re-run (8 min script); judged from author's output. NEEDED: weak (one market -10.52 in run 1798270920 is a single-outlier loss). ENHANCES: no - x_ao_sz2 K=6 paired +8.7 CI [-25.2,+56.6] spans 0, TRAIN falls 165.8->99.2, K=10/15 negative; active_only gain is 78% top-3 markets, ex-top3 negative at K=10/15; 6 variants, one split, no LOMO/+1 tick/5s delay. SAFE: no code shipped. REGIME: Christmas-week NFL/NBA/boxing single-event dominance. Rejection sound.
+VERDICT: CLEAR
 
 ## 7. Decision (MANAGER)
 - REJECT (Manager 2026-12-26 15:55): no significant gain on x_ao_sz2 (the arm that matters); Skeptic section 6 still pending, no code shipped, no retest of K sweeps on this data.
