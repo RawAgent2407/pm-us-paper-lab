@@ -417,3 +417,7 @@ Analyst pass 75 idle again (queue specs already tested; retests = multiple-testi
 Optimizer 14:57 PROMOTED champion dropping skip_live (9th time; val +286.2 CI [+45.7,+610.9], 247 units, halt-blind). REVERTED on main (9d67f97): Skeptic OBJECTION 036 stands; champion fwd runs 51-53 -5.76,-0.26,-1.87.
 Run 53 (id 1798270920): base -14.53 (halted), no_live -3.34, active_only -10.52 (halted, one market), nla -2.24, champion -1.87 (10), x_ao_sz2 -5.46 (83, halted), fav80/85/dip -4.35/-4.35/-4.32 (1 fill each). No retirement: x_ao_sz2 51-53 +67.86,+9.66,-5.46 > -3; fav arms 51-53 positive sums.
 Change 063 (rank_k) REJECT, no code. No section 8 trigger. Arms 9/14. main imports OK, rec 15M, no STOP. Analyst pass 76 only produced a rejection.
+
+## 2026-12-26 18:55 UTC manager pass
+No change: no new result since run 53 (run 54 due ~19:00-20:00), optimizer no entry since 14:57 (reverted). Change 063 Skeptic CLEAR rejection -> REJECT confirmed (K=6 CI spans 0). No promotion/retirement/section 8 trigger. Arms 9/14.
+main 9d67f97 imports OK, champion {skip_live, min_spread 0.02}, rec 15M, no STOP. Analyst pass 77 idle (no new data); Researcher pass 39 pushed.
