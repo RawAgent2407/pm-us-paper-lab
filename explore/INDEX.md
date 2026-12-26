@@ -1,4 +1,5 @@
 # Explore index (newest first)
+(2026-12-26 20:40 run: 54 rec files, no new resolved games; 20261226f-no-new-games.md identical to rerun16, queue unchanged.)
 (2026-12-26 16:40 run: 53 rec files; 20261226e-fav-rerun16.md identical verdict to rerun15, no slice survives; queue unchanged.)
 (2026-12-26 12:40 run: 52 rec files, no new data; 20261226d-no-new-games.md identical result, queue unchanged.)
 (2026-12-26 08:40 run: 52 rec files; 20261226c-fav-rerun15.md test fav edge +0.022 n41 [-.09,.12], no slice survives; queue unchanged.)
