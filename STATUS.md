@@ -1,13 +1,14 @@
-# Optimizer status (2026-12-26 06:07 UTC)
+# Optimizer status (2026-12-26 14:57 UTC)
 
 PAPER ONLY. Champion params: `{'min_spread': 0.02}`
 
-Latest decision: PROMOTE: best of 20 one-step variants = {'min_spread': 0.02}; train gain +128.369, validation gain +281.259 90% CI [+37.846, +595.898] over 241 units (need CI>0 and >=100 units).
+Latest decision: PROMOTE: best of 20 one-step variants = {'min_spread': 0.02}; train gain +126.247, validation gain +286.189 90% CI [+45.737, +610.884] over 247 units (need CI>0 and >=100 units).
 
-Promotions so far: 10 of 35 checks.
+Promotions so far: 11 of 36 checks.
 
 | time | decision | champion | val gain | val CI | units |
 |---|---|---|---|---|---|
+| 2026-12-26 14:57 UTC | PROMOTE | `{'min_spread': 0.02}` | 286.189 | [45.737, 610.884] | 247 |
 | 2026-12-26 06:07 UTC | PROMOTE | `{'min_spread': 0.02}` | 281.259 | [37.846, 595.898] | 241 |
 | 2026-12-26 00:11 UTC | KEEP | `{'skip_live': True, 'min_spread': 0.02}` | 224.236 | [-6.253, 524.135] | 218 |
 | 2026-12-25 18:47 UTC | KEEP | `{'skip_live': True, 'min_spread': 0.02}` | 217.978 | [-12.953, 532.148] | 226 |
@@ -22,4 +23,3 @@ Promotions so far: 10 of 35 checks.
 | 2026-12-22 19:26 UTC | PROMOTE | `{'min_spread': 0.02}` | 227.81 | [14.026, 542.212] | 220 |
 | 2026-12-22 11:44 UTC | PROMOTE | `{'min_spread': 0.02}` | 228.274 | [18.723, 545.436] | 212 |
 | 2026-12-22 02:12 UTC | PROMOTE | `{'min_spread': 0.02}` | 99.819 | [16.187, 180.898] | 197 |
-| 2026-12-21 17:58 UTC | PROMOTE | `{'min_spread': 0.02}` | 100.808 | [21.228, 181.535] | 183 |
