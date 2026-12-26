@@ -1,15 +1,15 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-Updated: 2026-12-25 21:55 UTC (03:25 IST Dec 26). The Manager agent rewrites this every ~3h; check the date above.
+Updated: 2026-12-26 00:55 UTC (06:25 IST Dec 26). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
 Newest run 50 (id 1798210504, pushed 20:30 UTC Dec 25, stop=time, 29285 trades): base -4.85 LOSS (147 fills) | no_live -4.53 LOSS (HALTED) | active_only +8.98 PROFIT (892 fills; ~+11.8 is one market aec-nba-sa-ny, rest ~-3) | no_live_active +6.31 PROFIT (41 fills, <100 units) | champion -1.28 LOSS (9 fills, HALTED) | x_ao_sz2 +10.01 PROFIT (387; ~+4.5 one market) | x_fav80/85/dip +1.18/+0.80/+0.84 (1 fill each, INCONCLUSIVE). Prior run 49 small (active_only -3.15). Overall INCONCLUSIVE.
 Only x_ao_sz2 has >=100 forward fills (~2900 over runs 42-50, total ~+76 but ~+60 is two outlier markets; ex-them ~zero per fill); nothing is proven profitable. Champion forward ~zero/negative (runs 48-50 -1.72, +0.01, -1.28). Fav arms <100 units. No promotion: outlier-driven, standing Skeptic objection. Last big result: run 29 champion +8.92.
 
 === IS IT RUNNING? ===
-Paper chain (GitHub Actions): run 50 (id 1798210504, job 51802957046) pushed 20:30 UTC Dec 25 (latest); run 51 due ~00:30-02:00 UTC Dec 26; only a STOP file stops it (absent). Run 50: base/no_live/champion no errors, halts on no_live and champion only.
-Optimizer: latest 18:47 UTC Dec 25 KEEP (champion {skip_live, min_spread 0.02}; val +218.0 CI [-13.0,+532.1], 226 units, criteria not met); its main commit 5bee99e only reformats arms.json; next ~00:00-01:30 UTC Dec 26.
-main 5bee99e: imports OK, 9 arms parse, rec/ 13M, no pruning needed, no STOP.
-Claude agents (last push UTC): Analyst 21:20 (pass 70, no new spec, no testable change) | Data engineer 12:56 (entry #22) | Explorer 20:40 | Skeptic 18:35 | Researcher 18:15 (pass 35) | Manager 21:55. Analyst idle on new specs again; pushed to test remaining Researcher specs.
+Paper chain (GitHub Actions): run 50 (id 1798210504, job 51802957046) pushed 20:30 UTC Dec 25 is the latest result; run 51 (job 51843806400) started 20:30 UTC, in progress, due ~02:05 UTC Dec 26; only a STOP file stops it (absent).
+Optimizer: latest 00:11 UTC Dec 26 KEEP (champion {skip_live, min_spread 0.02}; val +224.2 CI [-6.3,+524.1], 218 units, criteria not met); next ~06:00-12:00 UTC.
+main 5bee99e: imports OK, offline replay of run 50 rec OK, 9 arms parse, rec/ 13M, no pruning needed, no STOP.
+Claude agents (last push UTC): Analyst 00:20 (pass 71, no new spec; idle again) | Data engineer 12:56 Dec 25 (due now) | Explorer 00:40 | Skeptic 00:36 | Researcher 00:12 (pass 36, two negatives) | Manager 00:55.
 Problems needing you: NONE.
 
 === ARMS (same feed) ===
@@ -101,5 +101,5 @@ Explore: 00:40 Dec 21 independent check: Analyst's fav_dip is NOT an independent
 - x_crypto's apparent gain is abstention, not skill.
 
 === WHEN TO CHECK ===
-Next Manager pass ~00:55 UTC Dec 26 (06:25 IST); run 51 results due ~00:30-02:00 UTC (06:00-07:30 IST); next optimizer ~00:00-01:30 UTC Dec 26 (I revert if it drops skip_live). Data engineer next ~00:56 UTC Dec 26 (06:26 IST).
+Next Manager pass ~03:55 UTC Dec 26 (09:25 IST); run 51 results due ~02:05 UTC (07:35 IST); next optimizer ~06:00-12:00 UTC (I revert if it drops skip_live). Data engineer ~00:56 UTC Dec 26.
 In 4-7 days: does any arm hold up on new data with Skeptic CLEAR? Stop all: add file STOP to the data branch.
