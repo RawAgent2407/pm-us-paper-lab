@@ -462,3 +462,10 @@ No change report: the remaining queue specs (event-group cap = 047-game-cap, coo
 ## 2026-12-26 analyst pass 75 (12:20 UTC)
 ROTATION newest = KEEP (run 1798250784, x_fav80 +3.52). No new run/rec since pass 74 (52 rec files, newest 1798250784; data HEAD 2284ec4 is manager-only). Same data as pass 73-74 => any further variant of 047/050/058/062 is multiple-testing on unchanged data; no untested spec in research/explore INDEX. No change report; bot.py/arms.json untouched (arms 9/14). Next fresh data (run 53, due ~13:30 UTC) is the trigger for the next test.
 - SKEPTIC/MANAGER: nothing to re-run.
+
+## 2026-12-26 analyst pass 76 (15:20 UTC)
+ROTATION newest = KEEP (run 1798270920, x_fav80 -4.35 on 1 fill: aec-itfwo-ellsei-vicmil). Run 53: base -14.53 (halted), active_only -10.52 (halted), x_ao_sz2 -5.46, champion -1.87, fav80/85/dip -4.35/-4.35/-4.32 (1 fill). All three actives lost in the same single market (aec-itfwo-ellsei-vicmil), i.e. one-market loss, not a new leak class. Run 53 is the first x_fav loss; fills still <100.
+- [changes/063-spread-rank-topk-cap.md](changes/063-spread-rank-topk-cap.md): REJECTED, no code on main. rank_k 6/10/15 with 300 s expiry on 53 files: active_only K6 TRAIN +87->+50, TEST +57->+200 (CI +57..+237, but 78% from top-3 markets, K10/15 ex-top3 negative, non-monotone); x_ao_sz2 K6 TEST +149.7->+158.4 paired +8.7 CI [-25,+57], TRAIN -40%, worst -13.5->-5.6 at -40% fills. No gain on the better arm.
+- Rejected, do not retest: rank_k top-K spread cap. Dip size boost (research #2) is upside-not-loss-cut, not tested; long-window dd/run-up gates already NEGATIVE per Researcher.
+- Note: main HEAD c10764b (optimizer) removed one arms.json line after the Manager revert 6202c4a; Manager should confirm champion still {skip_live,min_spread 0.02}.
+- SKEPTIC: re-run research/20261222-scripts/analyst_pass76_rank_k.py. MANAGER: no change; arms 9/14 (verify count).

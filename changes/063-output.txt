@@ -1,0 +1,22 @@
+active_only 0 TRAIN 87.1 TEST 57.1 worstTEST -20.2 fills 18340
+active_only 6 TRAIN 50.0 TEST 200.5 worstTEST -17.7 fills 11573
+   TEST paired diff 143.3 CI90 [57.1,236.9] better/worse 22/5
+   TEST ex-top3 markets 43.9 (top3 156.5)
+active_only 10 TRAIN 96.5 TEST 124.2 worstTEST -22.2 fills 15436
+   TEST paired diff 67.1 CI90 [10.2,137.6] better/worse 15/10
+   TEST ex-top3 markets -13.1 (top3 137.3)
+active_only 15 TRAIN 69.2 TEST 133.4 worstTEST -21.9 fills 18527
+   TEST paired diff 76.3 CI90 [22.0,145.5] better/worse 12/5
+   TEST ex-top3 markets -14.8 (top3 148.2)
+x_ao_sz2 0 TRAIN 165.8 TEST 149.7 worstTEST -13.5 fills 18247
+x_ao_sz2 6 TRAIN 99.2 TEST 158.4 worstTEST -5.6 fills 10372
+   TEST paired diff 8.7 CI90 [-25.2,56.6] better/worse 14/12
+   TEST ex-top3 markets 47.6 (top3 110.8)
+x_ao_sz2 10 TRAIN 150.4 TEST 139.6 worstTEST -11.0 fills 14744
+   TEST paired diff -10.1 CI90 [-34.4,5.8] better/worse 17/7
+   TEST ex-top3 markets 44.3 (top3 95.4)
+x_ao_sz2 15 TRAIN 185.0 TEST 130.6 worstTEST -11.4 fills 16746
+   TEST paired diff -19.1 CI90 [-60.7,5.1] better/worse 9/6
+   TEST ex-top3 markets 35.1 (top3 95.5)
+
+[exited with code 0]
