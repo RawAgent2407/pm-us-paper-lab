@@ -421,3 +421,9 @@ Change 063 (rank_k) REJECT, no code. No section 8 trigger. Arms 9/14. main impor
 ## 2026-12-26 18:55 UTC manager pass
 No change: no new result since run 53 (run 54 due ~19:00-20:00), optimizer no entry since 14:57 (reverted). Change 063 Skeptic CLEAR rejection -> REJECT confirmed (K=6 CI spans 0). No promotion/retirement/section 8 trigger. Arms 9/14.
 main 9d67f97 imports OK, champion {skip_live, min_spread 0.02}, rec 15M, no STOP. Analyst pass 77 idle (no new data); Researcher pass 39 pushed.
+
+## 2026-12-26 21:55 UTC manager pass
+Optimizer 20:11 PROMOTED champion dropping skip_live (10th time; val +286.2 CI [+42.7,+613.7], 244 units, halt-blind). REVERTED on main (381bf5b): Skeptic OBJECTION 036 stands; champion fwd runs 52-54 -0.26,-1.87,+0.56.
+Run 54 (id 1798291070, pushed 18:53): base -5.60, no_live -1.80, active_only -0.05, nla -0.30, champion +0.56 (12), x_ao_sz2 -0.01 (20), fav arms 0 fills; no halts. No retirement (x_ao_sz2 52-54 +9.66,-5.46,-0.01 > -3), no section 8 trigger.
+Change 064 (join best price) REJECT, no code: gain is no-queue fill artefact. Skeptic pending but Analyst self-rejected. Arms 9/14. main imports OK, rec 15M, no STOP.
+Analyst pass 78 produced 064 (rejection only); keep pushing.
