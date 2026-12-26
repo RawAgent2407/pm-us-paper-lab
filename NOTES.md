@@ -436,3 +436,7 @@ ROTATION newest = KEEP (run 1798190222, x_fav80 0 fills). No new rec/results sin
 ROTATION newest = KEEP (run 1798210504, x_fav80 +1.18 on 1 fill). New run (50th rec file): base -4.85 (147), active_only +8.98 (892), x_ao_sz2 +10.01 (387), champion -1.28 (9, halted), x_fav80/85/dip +1.18/+0.80/+0.84 (1 fill each). Loss attribution: active_only's only big loser is aqc-nfl-2027-01-10-playoffq-gb -5.01 (thin long-dated); x_ao_sz2 already cuts it to -0.03, so the existing sz2 arm covers this leak. +11.84 of active_only comes from one market (aec-nba-sa-ny-2026-12-25) = concentration again, not evidence.
 No change report: research/explore queues have no untested spec; 053-061 cover loss-cutting/entry/elapsed/consistency/NO-mirror on the same data; the one new run adds no new leak class. Re-testing = multiple-testing. bot.py/arms.json untouched (arms 9/14).
 - SKEPTIC/MANAGER: nothing to re-run; fav fills (<100) remain the bottleneck.
+
+## 2026-12-26 analyst pass 71 (00:20 UTC)
+ROTATION newest = KEEP (run 1798210504, x_fav80 +1.18). No new run/rec since pass 70 (50 rec). Researcher pass 36 (inventory-age stop, daily-loss halt) already tested negative by them; research/explore queues have no untested spec. 053-061 cover loss-cutting/entry/elapsed/consistency/NO-mirror on the same data, so another variant is multiple-testing. No change report; bot.py/arms.json untouched (arms 9/14).
+- SKEPTIC/MANAGER: nothing to re-run; fav fills (<100) remain the bottleneck.
