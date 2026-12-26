@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T07:41:37Z",
+ "updated": "2026-12-26T13:17:15Z",
  "paper_only": true,
  "runs": [
   {
@@ -12275,6 +12275,217 @@
       [
        "asc-nfl-lar-sea-2026-12-25-pos-3pt5",
        -0.533
+      ]
+     ],
+     "params": {
+      "spread_size_pow": 2,
+      "spread_size_drop": 1,
+      "spread_size_s0": 0.05,
+      "min_recent_trades": 3
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1798270920,
+   "tag": "ci-51916947992",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 5276,
+   "arms": {
+    "base": {
+     "pnl": -14.5252,
+     "fees": 3.1741,
+     "fills": 209,
+     "volume": 791.51,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 136,
+     "top_markets": [
+      [
+       "aec-itfwo-ellsei-vicmil-2026-12-26",
+       -10.004
+      ],
+      [
+       "enwc-uspres-nom-rep-2028-johmce",
+       -0.818
+      ],
+      [
+       "aachc-nfl-wins-2027-01-10-lar-9pt5wins",
+       -0.68
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -3.342,
+     "fees": 1.8546,
+     "fills": 31,
+     "volume": 57.69,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 49,
+     "top_markets": [
+      [
+       "tec-nba-mvp-2027-05-17-w-lukdon",
+       -1.333
+      ],
+      [
+       "tec-nfl-opoy-2027-02-11-w-jahgib",
+       -0.383
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-josall",
+       -0.328
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": -10.5204,
+     "fees": 0.1729,
+     "fills": 169,
+     "volume": 712.01,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 2,
+     "top_markets": [
+      [
+       "aec-itfwo-ellsei-vicmil-2026-12-26",
+       -10.52
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": -2.2434,
+     "fees": 0.3644,
+     "fills": 14,
+     "volume": 49.35,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 11,
+     "top_markets": [
+      [
+       "tec-nba-mvp-2027-05-17-w-lukdon",
+       -1.333
+      ],
+      [
+       "tec-nfl-oroy-2027-02-11-w-fermen",
+       -0.84
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-bropur",
+       -0.21
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": -1.8721,
+     "fees": 0.7545,
+     "fills": 10,
+     "volume": 22.99,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 14,
+     "top_markets": [
+      [
+       "tec-nfl-oroy-2027-02-11-w-fermen",
+       -1.792
+      ],
+      [
+       "aimrc-code1-2026-12-31-openai",
+       -0.141
+      ],
+      [
+       "aimrc-company1-2026-12-31-openai",
+       0.069
+      ]
+     ],
+     "params": {
+      "min_spread": 0.02,
+      "skip_live": true
+     }
+    },
+    "x_fav80": {
+     "pnl": -4.3455,
+     "fees": 0.0449,
+     "fills": 1,
+     "volume": 5.0,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [
+      [
+       "aec-itfwo-ellsei-vicmil-2026-12-26",
+       -4.346
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav"
+     }
+    },
+    "x_fav85": {
+     "pnl": -4.3455,
+     "fees": 0.0449,
+     "fills": 1,
+     "volume": 5.0,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [
+      [
+       "aec-itfwo-ellsei-vicmil-2026-12-26",
+       -4.346
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.85
+     }
+    },
+    "x_fav_dip": {
+     "pnl": -4.3206,
+     "fees": 0.0476,
+     "fills": 1,
+     "volume": 5.0,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [
+      [
+       "aec-itfwo-ellsei-vicmil-2026-12-26",
+       -4.321
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "dip_pk": 0.85
+     }
+    },
+    "x_ao_sz2": {
+     "pnl": -5.4643,
+     "fees": 0.0,
+     "fills": 83,
+     "volume": 169.44,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 2,
+     "top_markets": [
+      [
+       "aec-itfwo-ellsei-vicmil-2026-12-26",
+       -5.464
       ]
      ],
      "params": {
