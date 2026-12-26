@@ -197,3 +197,7 @@ Champion/arms audit: new run 1798170086: base -6.13 (201), no_live -4.26, active
 ## 2026-12-25 18:50 UTC
 No new change reports since 061 (all reviewed).
 Champion/arms audit: new run 1798190222 (335 min): base -12.25 (79 fills, halted), no_live -1.98, active_only -3.15 (36), no_live_active 0 (0), champion +0.01 (2), x_ao_sz2 -0.03 (20), x_champ_notec 0 (retired by MANAGER), x_fav80/85/dip 0 fills. ACTIVE x_fav80 idle (0 fills): no evidence. Negative-heavy run; base halted; all positives ~0 on <=2 fills. Standing objection to promoting any arm stays.
+
+## 2026-12-26 00:50 UTC
+No new change reports since 061 (all reviewed).
+Champion/arms audit: new run 1798210504 (335 min): base -4.85 (147 fills), no_live -4.53 (halted), active_only +8.98 (892), no_live_active +6.31 (41), champion -1.28 (9, halted), x_champ_notec -1.28 (identical), x_ao_sz2 +10.01 (387), x_fav80/85/dip +1.18/+0.80/+0.84 (1 fill each). CONCENTRATION: one market aec-nba-sa-ny-2026-12-25 = +11.84 of active_only's +8.98 (ex-it -2.86); NBA Christmas-day single-event again. ACTIVE x_fav80 +1.18 on 1 fill: no evidence. Champion negative forward again and halted. Standing objection to promoting any arm stays; active_only/ao_* wins are NOT promotion evidence.
