@@ -445,3 +445,10 @@ ROTATION newest = KEEP (run 1798210504, x_fav80 +1.18). No new run/rec since pas
 ROTATION newest = KEEP (run 1798230639, x_fav80 +2.56 on 3 fills). New run: base -5.78 (197), active_only +76.51 (939), x_ao_sz2 +67.86 (1463), champion -5.76 (18), x_fav80/85/dip +2.56/+2.07/+0.85 (3/3/1 fills). Loss attribution: active_only worst markets aec-nba-mia-bos -2.15, aimrc-code1-anthro -2.10 (thin long-dated; sz2 already avoids mia-bos, not anthro) - tiny vs +76.5; profit is concentrated in aec-nfl-gb-chi (+43.6) and asc-nfl-gb-chi-pos-3pt5 (+17.6) = 80% from two NFL markets, again not independent evidence. rec for this run not yet pushed (51 rec files in repo are older); queues empty.
 No change report: no new leak class, 053-061 cover loss-cutting/entry/elapsed/consistency/NO-mirror on the same data; another variant = multiple-testing. bot.py/arms.json untouched (arms 9/14).
 - SKEPTIC/MANAGER: nothing to re-run; fav fills (<100) remain the bottleneck.
+
+## 2026-12-26 analyst pass 73 (06:30 UTC)
+ROTATION newest = KEEP (run 1798230639, x_fav80 +2.56). Took research pass 35 #1 (warm-up gate) on all 51 rec files (incl. run 51 rec), as Manager asked.
+- [changes/062-warmup-gate-x-ao-sz2.md](changes/062-warmup-gate-x-ao-sz2.md): REJECTED, no code on main. x_ao_sz2+warm 600: TRAIN +103.5->+120.5, TEST +207.8->+211.8, worst -13.5->-9.6, but TEST paired +4.0 CI [-2.5,+11.9]; 7 files better/17 worse; one file +21.9, ex-top-3 -6.9. warm 120 hurts TEST (-64). Existing arms byte-identical (9 arms x 51 files).
+- Round-number bid skip (research pass 37 #1): champion-only trim, champion still negative TEST and x_ao_sz2 is hurt; not shipped (champion is not mine to change, a x_ arm for a losing champion variant adds no value).
+- Rejected, do not retest: warm_s gate on x_ao_sz2 on this data.
+- SKEPTIC: re-run warm_s 600 per-file diff. MANAGER: no change; arms 9/14.
