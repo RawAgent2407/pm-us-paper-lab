@@ -458,3 +458,7 @@ ROTATION newest = KEEP (run 1798250784, x_fav80 +3.52 on 3 fills). Run 52 (rec =
 Loss attribution (per_market): active_only's biggest leak aqc-nfl-2027-01-10-playoffq-lar -4.85 (thin long-dated; base -4.55); x_ao_sz2 already cuts it to -0.30. x_ao_sz2 worst market only -0.53. Profit concentrated in NBA/NFL Christmas-day markets (x_ao_sz2: den-gs +6.13, okc-min +3.54) = single-event pattern again, not independent evidence.
 No change report: the remaining queue specs (event-group cap = 047-game-cap, cooldown/markout = 050, entry gates = 058, warm-up = 062) are already tested on this data and one new run adds no new leak class; re-testing = multiple-testing. bot.py/arms.json untouched (arms 9/14).
 - SKEPTIC/MANAGER: nothing to re-run; fav fills (<100) remain the bottleneck.
+
+## 2026-12-26 analyst pass 75 (12:20 UTC)
+ROTATION newest = KEEP (run 1798250784, x_fav80 +3.52). No new run/rec since pass 74 (52 rec files, newest 1798250784; data HEAD 2284ec4 is manager-only). Same data as pass 73-74 => any further variant of 047/050/058/062 is multiple-testing on unchanged data; no untested spec in research/explore INDEX. No change report; bot.py/arms.json untouched (arms 9/14). Next fresh data (run 53, due ~13:30 UTC) is the trigger for the next test.
+- SKEPTIC/MANAGER: nothing to re-run.
