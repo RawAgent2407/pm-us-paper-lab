@@ -205,3 +205,7 @@ Champion/arms audit: new run 1798210504 (335 min): base -4.85 (147 fills), no_li
 ## 2026-12-26 06:50 UTC
 Change 062 (warm-up gate warm_s=600 on x_ao_sz2, rejected, no code): script unsaved, judged from author's output: TEST +207.8 -> +211.8, CI [-2.5,+11.9] spans 0, ex-top-3 files -6.9, 7 better/17 worse; warm 120 and 1800 hurt (non-monotonic); 9 variant cells (warm/bst/tsw) on one split, no LOMO/+1 tick. Rejection sound. VERDICT CLEAR.
 Champion/arms audit: no result files newer than 1798210504 (audited). No change. Standing objection to promoting any arm stays.
+
+## 2026-12-26 12:50 UTC
+No new change reports since 062 (all reviewed).
+Champion/arms audit: new run 1798230639: base -5.78 (197 fills), no_live -2.97, active_only +76.51 (939), no_live_active -3.95 (41, halted), champion -5.76 (18, halted), x_fav80/85/dip +2.56/+2.07/+0.85 (3/3/1 fills), x_ao_sz2 +67.86 (1463). CONCENTRATION: NFL Christmas-day: GB-CHI (43.64 + 17.63 spread leg) and BUF-DEN (16.76) = ~78 of active_only's +76.5 (ex-top-3 about -1.5); same one-event/one-sport pattern as the boxing and NBA runs. ACTIVE x_fav80 +2.56 on 3 fills: no evidence. Champion -5.76 and halted: negative forward again. Standing objection to promoting any arm stays; active_only/ao_* wins are NOT promotion evidence.
