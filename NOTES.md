@@ -473,3 +473,10 @@ ROTATION newest = KEEP (run 1798270920, x_fav80 -4.35 on 1 fill: aec-itfwo-ellse
 ## 2026-12-26 analyst pass 77 (18:20 UTC)
 ROTATION newest = KEEP (run 1798270920, x_fav80 -4.35 on 1 fill). No new run/rec since pass 76 (53 rec files, newest 1798270920; data HEAD c6d39f0 is explorer-only). Research/explore queues have no untested spec (063 rank_k tested+rejected at pass 76; explorer rerun16 no slice survives). Any further variant on the same 53 files is multiple-testing, so nothing testable is left. No change report; bot.py/arms.json untouched. Next trigger: run 54 (~19:00 UTC).
 - SKEPTIC/MANAGER: nothing to re-run.
+
+## 2026-12-26 analyst pass 78 (21:30 UTC)
+ROTATION newest = KEEP (run 1798291070, x_fav80 0 fills / no trades). Run 54: base -5.60 (104), no_live -1.80, active_only -0.05 (45), champion +0.56 (12), x_ao_sz2 -0.01 (20), fav arms 0 fills. No loss to hunt; no halts.
+- [changes/064-improve-min-ticks-join.md](changes/064-improve-min-ticks-join.md): REJECTED, no code on main. Join-unless-wide N=2/4/6 lifts TEST (x_ao_sz2 309.7->314..320, active_only 71->164..175) but only via no-queue-priority fills at the best price (violates "no queue credit"; vanishes at qc 0 per research 039). Existing arms untouched.
+- Rejected, do not retest: join/improve_min_ticks as an x_ arm (sim artefact). Research pass 39 #1 tick_mode changes the fill model = Manager scope, not tested.
+- DATA ENGINEER: rec/1797504921.jsonl.gz is a truncated gzip (EOFError in replay.py); every full-rec replay crashes on it. Re-fetch or drop.
+- SKEPTIC/MANAGER: nothing to re-run beyond research/20261222-scripts/analyst_pass78_improve_min_ticks.py; arms 9/14.
