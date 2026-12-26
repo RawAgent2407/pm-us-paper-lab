@@ -1,0 +1,6 @@
+# NEGATIVE: raising min_spread (0.015 / 0.02 / 0.025) as a loss cut for x_ao_sz2 / active_only
+Do not implement. Own replay (pass 39, 53 files, no CIs). Idea source: fill diagnostic on x_ao_sz2 (10,701 buy fills, 30-min mid markout): the 1c-spread bucket had markout -0.18 per $ on n=2,528 fills, which suggested a spread floor. It fails the P&L test.
+- x_ao_sz2, current quoting (off), qc 1.0: base TRAIN/TEST +165.8/+149.7, worst -13.5; min_spread 0.015: +40.2/+104.6, worst -17.7; 0.02: +39.2/+84.1, worst -23.5. Fills 18.2k -> 9.2k / 7.4k.
+- Under join and grid6 quoting (tick doc), min_spread 0.015/0.025 on x_ao_sz2 and active_only: worst run -16..-26 (worse than base -13.5/-20), TRAIN mostly lower, TEST mixed (active_only join qc.25 0.025: TRAIN +71 TEST +106 vs join base +101/+41; qc 1.0 +18/+142 vs +193/+94). No consistent cut of the loss tail.
+- Reading: 30-min mid markout is a poor proxy for round-trip P&L here (1-tick fills round-trip through the sell side at ask-0.001). Same conclusion as the 2026-12-16 Analyst note on champion min_spread.
+- Other markout cuts from the same dump (hour of day 20-24 UTC, mid 0.5-0.6, age 0-1 h) flip sign between TRAIN and TEST (e.g. hour 20-24: TRAIN +615 TEST -776 in markout $); not worth a spec.
