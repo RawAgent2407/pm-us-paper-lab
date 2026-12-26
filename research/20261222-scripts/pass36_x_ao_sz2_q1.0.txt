@@ -1,0 +1,7 @@
+x_ao_sz2      qc 1.0 {}                 TRAIN  +103.5 TEST  +140.0 thirds -3.6/+181.8/+65.3 worst -13.5 fills 15942 fees 10.5
+x_ao_sz2      qc 1.0 {'_age': 3600}     TRAIN   +89.2 TEST  +127.6 thirds -17.3/+177.0/+57.1 worst -13.5 fills 16300 fees 7.8
+x_ao_sz2      qc 1.0 {'_age': 7200}     TRAIN  +103.3 TEST  +137.3 thirds -3.7/+180.3/+63.9 worst -13.5 fills 15970 fees 9.4
+x_ao_sz2      qc 1.0 {'_age': 14400}    TRAIN  +103.4 TEST  +140.0 thirds -3.7/+181.8/+65.3 worst -13.5 fills 15949 fees 10.5
+x_ao_sz2      qc 1.0 {'_age': 3600, '_gap': 1} TRAIN   +91.7 TEST  +127.8 thirds -14.8/+177.0/+57.2 worst -13.5 fills 16272 fees 7.8
+x_ao_sz2      qc 1.0 {'_age': 7200, '_gap': 1} TRAIN  +103.3 TEST  +137.4 thirds -3.7/+180.3/+64.1 worst -13.5 fills 15956 fees 9.4
+x_ao_sz2      qc 1.0 {'_age': 14400, '_gap': 1} TRAIN  +103.4 TEST  +140.0 thirds -3.7/+181.8/+65.3 worst -13.5 fills 15948 fees 10.5

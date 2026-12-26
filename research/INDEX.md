@@ -1,4 +1,9 @@
 # Research index (newest first)
+## 2026-12-26 pass 36 (priority queue). Focus: loss cuts for x_ao_sz2/champion via inventory-age exit and halt level - BOTH NEGATIVE
+Web: one search (Bartlett & O'Hara Kalshi; Angelini/De Angelis/Singleton, Int. J. Forecasting 2022, Betfair in-play mispricing larger after surprise goals - snippet only, no Polymarket US). Numbers are my own replay (48 rec files, qc 1.0/.25, no CIs). Scripts research/20261222-scripts/pass36*_proto.py.
+1. 20261226-negative-inventory-age-timestop.md - NEGATIVE: forced exit after 1h/2h/4h hurts champion (TEST -4 -> -25..-5) and x_ao_sz2 (-12 at 1h); worst run unchanged. Do not implement.
+2. 20261226-negative-tighter-daily-loss-halt.md - NEGATIVE/diagnostic: halt 1-3 cuts x_ao_sz2 TEST +140 -> +35..45; risk limit, no change proposed. Optional Analyst diagnostic: post-halt P&L.
+No new positive spec this pass: honest. Remaining open items stay as listed below (pass 35 #1 warm-up gate first).
 ## 2026-12-25 pass 35 (priority queue; higher = first). Focus: run-start/warm-up gate and flow-toxicity filters (new levers); loss cut for x_ao_sz2/champion
 Web: one search; found Bartlett & O'Hara (Kalshi, Stanford Law 2026), arXiv 2606.04217 (Polymarket on-chain VPIN), IMDEA Polymarket opening liquidity - abstracts/snippets only, none PM-US. Numbers are my own replay (48 rec files, qc 1.0/.25, 10 variants x4 arms on same files = selection risk, no CIs). Scripts research/20261222-scripts/pass35_proto.py.
 1. 20261225-warmup-age-gate.md - warm_s {600,1800}: x_ao_sz2 worst run -13.5 -> -9.6 (qc1), -12.9 -> -12.0 (qc .25), P&L flat/up; champion TEST -2.8 -> +6.5 at 1800. CAVEAT: equals "skip first W s of each run"; run diagnostic of first-30-min P&L first. active_only unstable, ignore.

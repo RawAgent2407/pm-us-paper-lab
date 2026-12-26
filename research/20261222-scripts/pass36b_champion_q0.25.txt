@@ -1,0 +1,5 @@
+champion      qc 0.25 {}                 TRAIN   +12.6 TEST    -4.0 thirds +9.2/+5.1/-5.7 worst -8.2 fills 966 fees 17.9
+champion      qc 0.25 {'max_daily_loss_usd': 3.0} TRAIN   +10.1 TEST   -14.6 thirds +7.7/-4.1/-8.1 worst -8.2 fills 824 fees 16.1
+champion      qc 0.25 {'max_daily_loss_usd': 2.0} TRAIN   +10.1 TEST   -13.3 thirds +7.7/-2.8/-8.1 worst -8.2 fills 815 fees 15.8
+champion      qc 0.25 {'max_daily_loss_usd': 1.0} TRAIN    -0.1 TEST   -13.9 thirds -1.8/-5.5/-6.8 worst -8.2 fills 725 fees 14.4
+champion      qc 0.25 {'max_daily_loss_usd': 7.0} TRAIN    +9.4 TEST    -4.3 thirds +6.0/+6.3/-7.2 worst -11.4 fills 1001 fees 18.3

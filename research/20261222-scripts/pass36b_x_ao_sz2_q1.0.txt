@@ -1,0 +1,5 @@
+x_ao_sz2      qc 1.0 {}                 TRAIN  +103.5 TEST  +140.0 thirds -3.6/+181.8/+65.3 worst -13.5 fills 15942 fees 10.5
+x_ao_sz2      qc 1.0 {'max_daily_loss_usd': 3.0} TRAIN   +72.3 TEST   +44.7 thirds -12.2/+72.1/+57.1 worst -13.7 fills 9248 fees 9.0
+x_ao_sz2      qc 1.0 {'max_daily_loss_usd': 2.0} TRAIN   +82.1 TEST   +35.4 thirds -2.4/+63.1/+56.8 worst -10.5 fills 8677 fees 8.3
+x_ao_sz2      qc 1.0 {'max_daily_loss_usd': 1.0} TRAIN   +65.1 TEST   +46.1 thirds -0.6/+50.8/+61.0 worst -10.5 fills 7134 fees 7.7
+x_ao_sz2      qc 1.0 {'max_daily_loss_usd': 7.0} TRAIN  +124.7 TEST  +141.3 thirds +17.6/+181.8/+66.6 worst -13.5 fills 16607 fees 10.6
