@@ -1,4 +1,9 @@
 # Research index (newest first)
+## 2026-12-26 pass 37 (priority queue). Focus: new levers hours-to-event cap, slug-token gate, round-number bid skip (champion/x_ao_sz2/active_only)
+Web: one search (round-number clustering: arXiv 2610.34787 preprint, Bloomfield/Chin/Craig 2025, arXiv 1307.5440; snippets only, equities/FX, nothing for Polymarket US). Numbers are my own replay (51 rec files, qc 1.0/.25, no CIs, ~3 variants per lever on same files = selection risk). Scripts research/20261222-scripts/pass37*_proto.py + outputs.
+1. 20261226-round-number-bid-skip.md - skip_round_c 5: champion qc1 +25/-10 -> +38/-3, worst -10.1 -> -7.3, fills -17%; qc .25 same direction; HURTS x_ao_sz2 (TEST 208 -> 160). Champion-only trim, LOW-MEDIUM.
+2. 20261226-negative-horizon-cap-and-slug-tokens.md - NEGATIVE: max_lead_hours cuts x_ao_sz2 P&L ~15% and kills champion; slug-token skip inert. Do not implement.
+No positive spec for x_ao_sz2 loss tail this pass: honest. Order: pass 35 #1 warm-up gate diagnostic, then #1 here.
 ## 2026-12-26 pass 36 (priority queue). Focus: loss cuts for x_ao_sz2/champion via inventory-age exit and halt level - BOTH NEGATIVE
 Web: one search (Bartlett & O'Hara Kalshi; Angelini/De Angelis/Singleton, Int. J. Forecasting 2022, Betfair in-play mispricing larger after surprise goals - snippet only, no Polymarket US). Numbers are my own replay (48 rec files, qc 1.0/.25, no CIs). Scripts research/20261222-scripts/pass36*_proto.py.
 1. 20261226-negative-inventory-age-timestop.md - NEGATIVE: forced exit after 1h/2h/4h hurts champion (TEST -4 -> -25..-5) and x_ao_sz2 (-12 at 1h); worst run unchanged. Do not implement.

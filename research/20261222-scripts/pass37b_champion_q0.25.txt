@@ -1,0 +1,4 @@
+champion      qc 0.25 {}                 TRAIN   +12.6 TEST    -8.4 thirds +9.0/+5.4/-10.1 worst -8.2 fills 992 fees 19.2
+champion      qc 0.25 {'_round': 5}      TRAIN   +20.2 TEST    -5.6 thirds +16.0/+5.2/-6.7 worst -7.0 fills 838 fees 16.1
+champion      qc 0.25 {'_round': 10}     TRAIN    +7.9 TEST    -5.5 thirds +4.3/+5.1/-7.0 worst -8.2 fills 903 fees 17.5
+champion      qc 0.25 {'_round': 25}     TRAIN   +17.2 TEST    -5.9 thirds +13.4/+7.7/-9.7 worst -7.1 fills 956 fees 18.4

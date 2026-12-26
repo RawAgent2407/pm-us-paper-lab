@@ -1,0 +1,7 @@
+champion      qc 1.0 {}                 TRAIN   +25.3 TEST    -9.7 thirds +16.5/+16.6/-17.6 worst -10.1 fills 829 fees 21.4
+champion      qc 1.0 {'_maxlead': 48}   TRAIN    +0.0 TEST    +0.8 thirds +0.0/+0.0/+0.8 worst +0.0 fills 22 fees 0.0
+champion      qc 1.0 {'_maxlead': 96}   TRAIN    +0.0 TEST    +0.8 thirds +0.0/+0.0/+0.8 worst +0.0 fills 22 fees 0.0
+champion      qc 1.0 {'_maxlead': 168}  TRAIN    +0.0 TEST    -9.4 thirds +0.0/+0.0/-9.4 worst -6.0 fills 71 fees 1.5
+champion      qc 1.0 {'_round': 5}      TRAIN   +38.4 TEST    -3.4 thirds +27.8/+18.0/-10.8 worst -7.3 fills 687 fees 18.3
+champion      qc 1.0 {'_round': 10}     TRAIN   +19.5 TEST    -5.0 thirds +10.7/+18.4/-14.6 worst -10.1 fills 751 fees 20.2
+champion      qc 1.0 {'_tok': ['tie', 'series', 'playoffq', 'pricerange', 'mvp']} TRAIN   +26.1 TEST    -7.0 thirds +17.6/+18.6/-17.1 worst -10.1 fills 835 fees 19.7

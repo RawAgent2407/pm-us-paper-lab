@@ -1,0 +1,4 @@
+no_live_active qc 1.0 {}                 TRAIN   -12.8 TEST   -21.0 thirds -12.9/-7.1/-13.8 worst -10.0 fills 2060 fees 30.8
+no_live_active qc 1.0 {'_round': 5}      TRAIN   -15.1 TEST   -19.3 thirds -16.9/-8.1/-9.4 worst -7.5 fills 1811 fees 28.5
+no_live_active qc 1.0 {'_round': 10}     TRAIN   -24.4 TEST   -17.7 thirds -25.9/-1.9/-14.2 worst -10.0 fills 1963 fees 29.5
+no_live_active qc 1.0 {'_round': 25}     TRAIN    -9.2 TEST   -17.4 thirds -9.8/-5.0/-11.7 worst -7.5 fills 1990 fees 29.9
