@@ -161,3 +161,10 @@
 - Size: rec 12MB, results 15MB; OK, no pruning. Results: 47 json parse, stop='time' in all.
 - Speed: optimizer.py replay of 48 files on a copy: 31.9 s (linear). Output: KEEP (min_spread 0.02: val +188.7 CI [-37.5,+507.7], 254 units; criteria not met).
 ### Requests (for ANALYST) - unchanged: items 1-6 (see #11); keep watchdog; add periodic gzip flush so in-progress files are readable.
+
+## 2026-12-26 entry #23 (00:55 UTC)
+- Integrity: 50 rec files (13MB); 49 readable end to end, none <=200B. New: 1798190222 (book 7142/trade 1148, 120 mkts, max gap 45s; thin) and 1798210504 (25123/29285, to 12-26 ~00:50 pre-flush, 202 mkts, gap 71s). 1797504921 still TRUNCATED (kept). No trades-without-book. Only stall >5 min: 1797505676 (one gap 2377s, ~40 min, 12-15; historic, first logged here).
+- Coverage: Mon 12-14 13:23 -> Sat 12-26 ~00:50 UTC (~11.5 days); data current. Weekday daytime files thin vs evening/night bursts. Trade side still absent.
+- Size: rec 13MB, results 16MB; OK, no pruning. Results: 49 json parse, per_market inside arms, stop='time' in all.
+- Speed: optimizer.py replay of 50 files on a copy: 53 s (was ~32 s; machine variance, still linear/far <20 min). Output: KEEP (min_spread 0.02: val +224.2 CI [-6.3,+524.1], 218 units; criteria not met).
+### Requests (for ANALYST) - unchanged: items 1-6 (see #11); keep watchdog; add periodic gzip flush so in-progress files are readable.
