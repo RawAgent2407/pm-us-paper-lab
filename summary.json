@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:53:03Z",
+ "updated": "2026-12-27T00:28:36Z",
  "paper_only": true,
  "runs": [
   {
@@ -12698,6 +12698,257 @@
       [
        "tec-nfl-mvp-2027-02-11-w-josall",
        0.012
+      ]
+     ],
+     "params": {
+      "spread_size_pow": 2,
+      "spread_size_drop": 1,
+      "spread_size_s0": 0.05,
+      "min_recent_trades": 3
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1798311205,
+   "tag": "ci-51992881914",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 51372,
+   "arms": {
+    "base": {
+     "pnl": -31.3605,
+     "fees": 8.0024,
+     "fills": 573,
+     "volume": 1496.19,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 135,
+     "top_markets": [
+      [
+       "aec-cfb-vir-nw-2026-12-26",
+       -15.087
+      ],
+      [
+       "asc-cfb-vir-nw-2026-12-26-pos-1pt5",
+       -4.411
+      ],
+      [
+       "tec-nfl-afcnorth-2027-01-10-w-pit",
+       -2.471
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -1.9072,
+     "fees": 2.2057,
+     "fills": 45,
+     "volume": 97.44,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 47,
+     "top_markets": [
+      [
+       "rdc-usfed-fomc-2027-01-27-nochng",
+       -0.351
+      ],
+      [
+       "opdc-trump-resig-2027-12-31",
+       -0.328
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-josall",
+       0.304
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": -16.2188,
+     "fees": 0.025,
+     "fills": 467,
+     "volume": 1280.77,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 7,
+     "top_markets": [
+      [
+       "aec-cfb-vir-nw-2026-12-26",
+       -14.638
+      ],
+      [
+       "asc-cfb-vir-nw-2026-12-26-pos-1pt5",
+       -4.411
+      ],
+      [
+       "atc-epl-hul-liv-2026-12-26-liv",
+       2.082
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": -0.9075,
+     "fees": 1.1208,
+     "fills": 33,
+     "volume": 45.04,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 11,
+     "top_markets": [
+      [
+       "tec-nba-champ-2027-06-18-w-sas",
+       -0.457
+      ],
+      [
+       "tec-nba-eastconf-2027-05-19-w-mia",
+       -0.351
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-josall",
+       0.304
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": -0.3749,
+     "fees": 0.3293,
+     "fills": 9,
+     "volume": 6.05,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 19,
+     "top_markets": [
+      [
+       "tec-nba-eastconf-2027-05-19-w-mia",
+       -0.351
+      ],
+      [
+       "tec-nfl-coty-2027-02-11-w-kylsha",
+       -0.025
+      ],
+      [
+       "tec-nfl-opoy-2027-02-11-w-jaxsmi",
+       0.001
+      ]
+     ],
+     "params": {
+      "min_spread": 0.02,
+      "skip_live": true
+     }
+    },
+    "x_fav80": {
+     "pnl": 4.4883,
+     "fees": 0.0,
+     "fills": 4,
+     "volume": 20.0,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 4,
+     "top_markets": [
+      [
+       "aec-nba-por-was-2026-12-26-v2#NO",
+       1.181
+      ],
+      [
+       "aec-cfb-jmad-pitt-2026-12-26",
+       1.181
+      ],
+      [
+       "aec-nfl-cin-ind-2026-12-26-v2",
+       1.092
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav"
+     }
+    },
+    "x_fav85": {
+     "pnl": 3.2104,
+     "fees": 0.0,
+     "fills": 4,
+     "volume": 20.0,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 4,
+     "top_markets": [
+      [
+       "aec-nfl-cin-ind-2026-12-26-v2",
+       0.83
+      ],
+      [
+       "aec-cfb-jmad-pitt-2026-12-26",
+       0.83
+      ],
+      [
+       "aec-nba-por-was-2026-12-26-v2#NO",
+       0.785
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.85
+     }
+    },
+    "x_fav_dip": {
+     "pnl": 3.4068,
+     "fees": 0.0,
+     "fills": 4,
+     "volume": 20.0,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 4,
+     "top_markets": [
+      [
+       "aec-nfl-cin-ind-2026-12-26-v2",
+       0.863
+      ],
+      [
+       "aec-cfb-jmad-pitt-2026-12-26",
+       0.863
+      ],
+      [
+       "aec-nba-por-was-2026-12-26-v2#NO",
+       0.85
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "dip_pk": 0.85
+     }
+    },
+    "x_ao_sz2": {
+     "pnl": -5.0266,
+     "fees": 0.5835,
+     "fills": 535,
+     "volume": 476.41,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 32,
+     "top_markets": [
+      [
+       "asc-cfb-vir-nw-2026-12-26-pos-1pt5",
+       -7.218
+      ],
+      [
+       "aec-cfb-vir-nw-2026-12-26",
+       4.663
+      ],
+      [
+       "atc-epl-hul-liv-2026-12-26-liv",
+       -1.73
       ]
      ],
      "params": {
