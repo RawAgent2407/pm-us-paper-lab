@@ -1,4 +1,10 @@
 # Research index (newest first)
+## 2026-12-27 pass 43 (priority queue). Focus: activity gate as fee/loss trim for winners (no-code) + first forward read of pass-42 asklow
+Web: 1 search (quote widening/adverse selection near resolution; snippets: NBER Kalshi f243677, arXiv 2606.04217, 2604.24366, Hasbrouck-Sterns settlement-window paper; depth thins near resolution, single-event markets worst; nothing Polymarket US live-sports, nothing new that rec/ can test). Own replay, 58 files, qc 1.0/.25, same-file selection risk. Scripts research/20261222-scripts/pass43_*.py.
+1. 20261227-min-recent-trades-raise-xao.md - x_ao_nl300_mrt6 (min_recent_trades 6, arms.json only): qc1 +119 paired CI [+22,+263], fees -24%; qc .25 +48 [-10,+126]; worst run NOT cut, last third carries. MEDIUM.
+2. 20261227-asklow-forward-read-runs57-58.md - pass-42 asklow300 on 2 unseen files: all 6 cells + (+0.15..+2.2), n tiny. Implement as forward arm (still pass 42 #1).
+3. 20261227-champion-activity-fee-trim.md - champion + mrt10: fees 22 -> 4.2, TEST -23 -> +4, CI spans 0. LOW-MEDIUM.
+Honest: no new tail cut beyond pass 42 #1; these are fee/volume trims. Run 58 x_ao_newlow300 -1.81 vs active_only -1.97 (no harm, no proof).
 ## 2026-12-27 pass 42 (priority queue). Focus: ask-side price structure as loss cut for the winners (active_only / x_ao_newlow300); stabilised-dip gate; per-sport split
 Web: 1 search (mean reversion after in-game drops; nothing direct for MM P&L; Bartlett & O'Hara Kalshi, Angelini et al. Betfair in-play, arXiv 2606.04217 Polymarket flow autocorrelation = momentum, all snippets, none Polymarket US). Numbers are my own replay (56 rec files, qc 1.0/.25, paired per-file bootstrap, same files for all variants = selection risk). Scripts research/20261222-scripts/pass42*.py + pass42_*.txt.
 1. 20261227-ask-fresh-low-buy-skip.md - asklow_win_s 300 (BUY blocked while ASK is at its 300 s low): x_ao_newlow300 qc1 +108 paired CI [+24,+199], qc .25 +79 [+21,+138], worst -20.5 -> -9.6 / -14.0 -> -10.3, thirds all +; active_only +165 [+63,+275]; champion tail -10.1 -> -7.6. W900 weaker. HIGH, cheapest, forward arm.
