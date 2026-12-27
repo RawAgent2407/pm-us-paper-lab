@@ -1,3 +1,4 @@
+(2026-12-27 16:40 run: 57 rec files, no new data; 20261227e-no-new-games.md identical to rerun19, queue unchanged.)
 (2026-12-27 12:40 run: 57 rec files, no new resolved games; 20261227d-fav-rerun19.md identical to rerun18, no slice survives; queue unchanged.)
 # Explore index (newest first)
 (2026-12-27 08:40 run: 56 rec files, 97 resolved games; 20261227c-fav-rerun18.md fav test +0.054 n43 [-.05,.15], no slice survives; queue unchanged.)
