@@ -427,3 +427,9 @@ Optimizer 20:11 PROMOTED champion dropping skip_live (10th time; val +286.2 CI [
 Run 54 (id 1798291070, pushed 18:53): base -5.60, no_live -1.80, active_only -0.05, nla -0.30, champion +0.56 (12), x_ao_sz2 -0.01 (20), fav arms 0 fills; no halts. No retirement (x_ao_sz2 52-54 +9.66,-5.46,-0.01 > -3), no section 8 trigger.
 Change 064 (join best price) REJECT, no code: gain is no-queue fill artefact. Skeptic pending but Analyst self-rejected. Arms 9/14. main imports OK, rec 15M, no STOP.
 Analyst pass 78 produced 064 (rejection only); keep pushing.
+
+## 2026-12-27 00:55 UTC manager pass
+Optimizer 23:44 PROMOTED champion dropping skip_live (11th time; val +286.2 CI [+42.7,+613.7], 244 units, halt-blind). REVERTED on main (dd99cad): Skeptic OBJECTION 036 stands; champion fwd runs 53-55 -1.87,+0.56,-0.37.
+Run 55 (id 1798311205, pushed 00:28, 51k trades): base -31.36 (halted), no_live -1.91, active_only -16.22 (halted), nla -0.91, champion -0.37 (9), x_ao_sz2 -5.03 (535, halted), fav80/85/dip +4.49/+3.21/+3.41 (4 fills each).
+RETIRED x_ao_sz2: runs 53-55 -5.46,-0.01,-5.03 = -10.50 < -3 (not the active rotation arm). Change 064 Skeptic CLEAR rejection -> REJECT confirmed. No section 8 trigger. Arms 8/14. main imports OK, rec 16M, no STOP.
+Analyst pass 79 idle again (notes only); pushing for fresh-data specs.
