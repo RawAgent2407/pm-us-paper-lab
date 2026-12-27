@@ -221,3 +221,7 @@ Champion/arms audit: new runs. 1798291070: base -5.60 (104), no_live -1.80, acti
 ## 2026-12-27 06:50 UTC
 Change 065 (newlow_win_s=300 BUY skip, arm x_ao_newlow300): REPRODUCED exactly: active_only +115.54 -> +200.69 on 56 files (TRAIN +19.8, TEST +65.3, CI [+25.7,+147.2], ex-top-3 +41.7, leave-one-file-out min +69.2, up/down 32/22). Fill stress: queue credit 0.25 +57.7; credit 0 +54.7 (TRAIN -15.3); +1 tick +46.1 (TRAIN -1.5). Helps in every model but active_only itself is -268/-299 in strict models, so no arm earns promotion. 4 cells one split, no day-out. VERDICT CLEAR for forward-test only.
 Champion/arms audit: new run 1798331337 (335 min): base -2.95 (314), no_live -3.89, active_only -14.49 (590, halted), no_live_active -2.39, champion -3.03 (250), x_fav80/85/dip +3.44/+2.37/+2.64 (3 fills each), x_ao_sz2 -8.03 (431, halted). ACTIVE x_fav80 +3.44 on 3 fills: no evidence (not independently concentration-checked). Champion negative forward again (-3.03 on 250 fills). Standing objection to promoting any arm stays; active_only/ao_* wins are NOT promotion evidence.
+
+## 2026-12-27 12:50 UTC
+No new change reports since 065 (all reviewed).
+Champion/arms audit: new run 1798351485: base -5.69 (96 fills), no_live -2.08, active_only -2.17 (30), no_live_active -0.59 (21), champion -2.41 (19), x_fav80/85/dip 0 fills. ACTIVE x_fav80 idle (0 fills): no evidence. Champion negative forward again. Quiet run, no halts. Standing objection to promoting any arm stays; active_only/ao_* wins are NOT promotion evidence.
