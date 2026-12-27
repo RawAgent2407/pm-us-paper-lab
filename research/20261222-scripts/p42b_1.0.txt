@@ -1,0 +1,4 @@
+x_ao_newlow300  qc 1.0 {'_skp': ['nhl', 'atp', 'ucl', 'epl', 'itfwo', 'lal', 'btc'] TRAIN  +132.9 TEST  +110.3 thirds +68.2/+6.6/+168.5 worst -17.9 fills 21001
+x_ao_newlow300  qc 1.0 {'_skp': ['nhl', 'atp', 'ucl', 'epl', 'itfwo', 'lal', 'btc'] TRAIN  +149.8 TEST  +168.1 thirds +60.2/+64.3/+193.5 worst -13.0 fills 22246
+x_ao_newlow300  qc 1.0 {'_skp': ['nhl', 'atp', 'ucl', 'epl', 'itfwo', 'lal']}       TRAIN  +126.0 TEST  +112.5 thirds +67.3/+0.9/+170.3 worst -17.9 fills 20891
+x_ao_newlow300  qc 1.0 {'_skp': ['cfb']}                                            TRAIN   +82.3 TEST  +106.3 thirds +68.2/-30.3/+150.7 worst -15.5 fills 20807

@@ -1,0 +1,7 @@
+champion        qc 0.25 {}                                 TRAIN   +15.1 TEST   -17.8 thirds +8.3/+4.4/-15.4 worst -8.2 fills 1095 fees 21.6
+ SPORT split (TRAIN/TEST): {'code1': (-0.5, -6.4), 'usleg': (0, -4.9), 'nfl': (-1.5, -2.8), 'zelenskyy': (-1.4, -1.5), 'nba': (0.2, -1.9), 'openai': (-1.3, -0.2), 'trump': (-0.8, -0.6), 'anthropic': (-0.2, -0.4), 'cbb': (0, -0.3), 'cfb': (-0.1, 0.0), 'nhl': (-0.0, 0.0), 'atp': (0.0, 0.0), 'usfed': (0, 0.0), 'oscars': (-0.1, 0.1), 'boxing': (0, 0.8), 'pres': (2.5, -0.3), 'company1': (5.6, 0.8), 'trumpadmin': (12.6, -0.3)}
+champion        qc 0.25 {'_alw': 300}                      TRAIN   +14.7 TEST   -13.8 thirds +8.7/+1.5/-9.4 worst -7.6 fills 970 fees 12.5
+champion        qc 0.25 {'_alw': 900}                      TRAIN   +11.7 TEST    -9.2 thirds +6.0/+3.2/-6.7 worst -7.6 fills 995 fees 11.4
+champion        qc 0.25 {'_dgw': 3600, '_dgd': 0.03}       TRAIN    +2.8 TEST    -3.5 thirds +0.2/+4.9/-5.8 worst -8.2 fills 392 fees 6.2
+champion        qc 0.25 {'_dgw': 3600, '_dgd': 0.06}       TRAIN    +1.0 TEST    +0.2 thirds -2.5/+5.6/-1.8 worst -8.2 fills 230 fees 2.5
+champion        qc 0.25 {'_dgw': 900, '_dgd': 0.02}        TRAIN    +2.7 TEST    +3.4 thirds +0.2/+6.5/-0.5 worst -8.2 fills 387 fees 4.7
