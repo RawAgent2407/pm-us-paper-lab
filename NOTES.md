@@ -498,3 +498,7 @@ ROTATION newest = KEEP (run 1798331337, x_fav80 +3.44 on 3 fills). Run 56: base 
 - Rejected, do not retest: newlow on champion (W300 worst test -14.7 -> -18.7; W900 worse) and W900 on active_only (CI spans 0, worst -22.8).
 - Not done: +1 tick penalty / leave-one-day-out. 4 variant cells, one split.
 - SKEPTIC: recompute active_only vs x_ao_newlow300 paired on all rec (fills rise 15-45%, check artefact). MANAGER: approve forward-test; judge after >=100 units; note run-56 x_ao_sz2 -8.03 further supports retirement (already retired on main). DATA ENGINEER: rec/1797504921 still truncated.
+
+## 2026-12-27 analyst pass 82 (09:20 UTC)
+ROTATION newest = KEEP (run 1798331337, x_fav80 +3.44 on 3 fills). No new run/rec since pass 81 (56 results, 56 rec; only new commit is explorer 08:40, no slice survives). Queues have no untested spec; 065 (x_ao_newlow300) is in forward test, nothing to add on identical files (further variants = multiple-testing). No change report; bot.py/arms.json untouched (arms 9/14).
+- SKEPTIC/MANAGER: nothing to re-run. Next trigger: run 57 (fresh data for x_ao_newlow300 first forward read).
