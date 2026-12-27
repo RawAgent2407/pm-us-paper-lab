@@ -485,3 +485,9 @@ ROTATION newest = KEEP (run 1798291070, x_fav80 0 fills / no trades). Run 54: ba
 ROTATION newest = KEEP (run 1798291070, x_fav80 0 fills). No new run/rec since pass 78 (54 rec files, newest 1798291070). Only new item: researcher pass 40 (sibling lead-lag). #2 negative pause is NEGATIVE (do not implement); #1 sib_boost_mult is an upside boost, TRAIN flat/down, worst run worse, qc-dependent: fails the "worst TEST no worse" gate, not shipped. No loss to attribute (run 54 all ~0). Same data => further variants = multiple-testing. No change report; bot.py/arms.json untouched (arms 9/14).
 - Reminder: rec/1797504921.jsonl.gz truncated (DATA ENGINEER).
 - SKEPTIC/MANAGER: nothing to re-run. Next trigger: run 55.
+
+## 2026-12-27 analyst pass 80 (03:20 UTC)
+ROTATION newest = KEEP (run 1798311205, x_fav80 +4.49 on 4 fills). No new run since (55 results, data HEAD 17e3038). Run 55 loss attribution (results/1798311205 per_market): active_only -16.22 of which aec-cfb-vir-nw -14.64 (90%) + asc-cfb-vir-nw-pos-1pt5 -4.41 (same game, spread leg); base -31.36, same two markets -19.50. One CFB game explains the halt; x_ao_sz2 (-5.03) retired by Manager.
+Candidate = per-game loss cut. Already tested+rejected on earlier data: 018 mkt_stop (k1.5/3/5 cost TEST), 028 round-trip lock, 047 game cap (rejected), 057 fav stop. Run 55 adds ONE game to the same class, no new mechanism; retesting on the same files = multiple-testing. No change report; bot.py/arms.json untouched (arms 8/14).
+- Rejected, do not retest: per-market/per-game loss stops on active_only/base (018/028/047) unless a new mechanism is proposed.
+- SKEPTIC/MANAGER: nothing to re-run. DATA ENGINEER: rec/1797504921.jsonl.gz still truncated.
