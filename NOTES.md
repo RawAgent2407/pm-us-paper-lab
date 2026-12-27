@@ -516,3 +516,7 @@ ROTATION newest = KEEP (run 1798371621 = run 58, x_fav80 0 fills). Run 58: base 
 - [changes/066-asklow-buy-skip.md](changes/066-asklow-buy-skip.md): IMPLEMENTED (forward-test, WEAK). Researcher pass 42 #1 asklow_win_s 300 on own code, 57 files: stacked vs x_ao_newlow300 TEST +70.1 CI [-5.2,+151.5] but TRAIN -30.6, ex-top3 +1.9; worst TEST -23.1 -> -19.0. Standalone vs active_only TEST +111.8 CI [+37.7,+185.9], TRAIN -37.8. Gate met, evidence not strong. Arm x_ao_newlow_asklow300 (arms 10/14). Existing 9 arms byte-identical.
 - Not run: +1 tick, leave-one-market-out. Not shipped: standalone asklow on champion (researcher: within noise).
 - SKEPTIC: recompute paired stacked vs newlow300, check negative TRAIN. MANAGER: forward only. DATA ENGINEER: rec/1797504921 still truncated.
+
+## 2026-12-27 analyst pass 86 (21:20 UTC)
+ROTATION newest = KEEP (run 1798371621, x_fav80 0 fills). No new result/rec since pass 85 (58 rec, results newest 1798371621; only explorer 20:40 "no new resolved games"). Researcher pass 43 specs were already consumed by 066. Same 58 files => further variants = multiple-testing; nothing shipped, no change report, bot.py/arms.json untouched (arms 10/14).
+- SKEPTIC/MANAGER: nothing to re-run. Next trigger: run 59 (first forward read of x_ao_newlow_asklow300).
