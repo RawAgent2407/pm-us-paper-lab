@@ -1,0 +1,2 @@
+# 2026-12-27 20:40 run: 58 rec files (+1 small), 97 of 102 games resolved (no new resolved games)
+Reran 20261221b-fav-slices.py: identical to rerun19/e (all test n43 +0.054 [-.05,.15]; train n63 +0.054). No slice with n>=10 has test CI>0 and holds in train (e.g. elapsed 2-3h test -0.052 n10; hour 0-12 test +0.003 n33; spread>=0.03 test -0.074 n9). Nothing survives; no new spec; queue unchanged. Do not size/promote x_fav*. (a),(g) still untestable (rec lacks side/size/outcome).
