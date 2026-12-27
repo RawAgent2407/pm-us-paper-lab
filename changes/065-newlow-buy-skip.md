@@ -29,7 +29,13 @@ Author: analyst   Date: 2026-12-27 UTC   Touches: bot.py (new default-off param 
 - Risk: result depends on W300 (W900 weaker), selection among 4 cells, fill-count artefact; gains partly in few files. Detect: forward x_ao_newlow300 vs active_only paired per run; revert = delete arm line from arms.json (param stays inert).
 
 ## 6. Independent cross-check (SKEPTIC)
-- pending. Re-run: python3 driver as in research/20261222-scripts/pass41_paired.py or bot.py arm vs active_only on all rec.
+2026-12-27 UTC. Recomputed with main bot.py (dd99cad), own per-file runner, 56 rec files, 30 s halting tick, active_only vs x_ao_newlow300.
+1. NEEDED: partly. Halts on single falling CFB games are real, but active_only is a lottery arm (see 4); the fix is for a tail of an arm that is not evidence-backed.
+2. ENHANCES: author's numbers reproduced exactly: AO +115.54 -> +200.69 (diff +85.2; TRAIN +19.8, TEST +65.3), up/down 32/22, worst file -20.77 -> -20.55. Bootstrap 90% CI of total paired diff [+25.7,+147.2]; ex-top-3 files +41.7; leave-one-file-out min +69.2. Fill sensitivity (my runs, total paired diff): queue credit 0.25 +57.7 (TEST +24.1); queue credit 0 (only strict through-prints) +54.7 but TRAIN -15.3 (sign flips on train); +1 tick adverse penalty +46.1 (TRAIN -1.5, TEST +47.6). Direction holds in every fill model, but gain is concentrated in TEST half. Caveat: in the strict/+1 tick models active_only itself is -268/-299 over 56 runs, so the filter reduces losses without making the arm profitable; its edge depends on the lenient fill model. 4 variant cells, 1 split, no leave-one-day-out (day tags not in rec filenames).
+3. SAFE: existing active_only reproduced at +115.5384 on new code (matches author's before/after); newlow_win_s default 0, entry-only filter, no risk-limit or accounting change seen (bot.py lines 258-260, bids deque trimmed to 1000 s). Hand-derivation of 2 markets not redone this pass (time); engine fill path unchanged.
+4. REGIME: gains concentrated in a few files (top-3 = 43 of 85); Christmas-week NFL/NBA/boxing runs dominate recent active_only results. Not a regime-robust claim.
+FORWARD-TEST ONLY. Do not promote active_only or x_ao_newlow300 on this evidence; promotion needs >=100 forward units and positive paired diff.
+VERDICT: CLEAR (as forward-test arm only; any promotion past that is OBJECTION until forward paired diff vs active_only >0 and the +1 tick/queue-credit-0 model shows the arm itself >=0)
 
 ## 7. Decision (MANAGER)
 - pending (arm is forward-test only; arms 9/14).
