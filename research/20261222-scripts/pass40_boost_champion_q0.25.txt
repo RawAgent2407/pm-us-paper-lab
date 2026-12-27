@@ -1,0 +1,5 @@
+champion      qc 0.25 {}                                           TRAIN   +71.9 TEST   +19.9 thirds -10.2/+48.3/+53.7 worst -17.2 fills 6304 fees 24.6
+champion      qc 0.25 {'_sbx': 0.02, '_sbw': 60, '_sbp': 120, '_sbm': 1.5} TRAIN   +97.4 TEST    +6.0 thirds -2.3/+61.6/+44.1 worst -18.2 fills 7274 fees 24.7
+champion      qc 0.25 {'_sbx': 0.02, '_sbw': 60, '_sbp': 120, '_sbm': 2.0} TRAIN   +95.5 TEST   +32.2 thirds +4.7/+72.0/+51.1 worst -19.0 fills 5743 fees 25.5
+champion      qc 0.25 {'_sbx': 0.04, '_sbw': 60, '_sbp': 300, '_sbm': 2.0} TRAIN   +93.0 TEST   +34.5 thirds +10.9/+55.2/+61.4 worst -19.2 fills 5829 fees 25.1
+champion      qc 0.25 {'_sbx': 0.02, '_sbw': 120, '_sbp': 300, '_sbm': 1.5} TRAIN  +103.5 TEST    +7.9 thirds -2.3/+70.6/+43.0 worst -18.2 fills 7238 fees 24.5

@@ -1,0 +1,5 @@
+active_only   qc 1.0 {}                                           TRAIN   +86.9 TEST   +57.3 thirds +46.6/-17.6/+115.2 worst -20.2 fills 18384 fees 37.5
+active_only   qc 1.0 {'_sbx': 0.02, '_sbw': 60, '_sbp': 120, '_sbm': 1.5} TRAIN   +85.4 TEST  +111.5 thirds +55.2/-29.8/+171.5 worst -21.3 fills 18317 fees 36.3
+active_only   qc 1.0 {'_sbx': 0.02, '_sbw': 60, '_sbp': 120, '_sbm': 2.0} TRAIN  +105.6 TEST  +128.8 thirds +76.1/-12.9/+171.2 worst -26.5 fills 18023 fees 36.8
+active_only   qc 1.0 {'_sbx': 0.04, '_sbw': 60, '_sbp': 300, '_sbm': 2.0} TRAIN   +96.1 TEST   +99.4 thirds +67.1/-33.0/+161.5 worst -25.6 fills 17139 fees 36.6
+active_only   qc 1.0 {'_sbx': 0.02, '_sbw': 120, '_sbp': 300, '_sbm': 1.5} TRAIN  +114.6 TEST   +88.3 thirds +79.0/-27.1/+151.0 worst -21.3 fills 19081 fees 37.5
