@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T11:39:59Z",
+ "updated": "2026-12-27T17:15:39Z",
  "paper_only": true,
  "runs": [
   {
@@ -13388,6 +13388,216 @@
       "max_daily_loss_usd": 15.0,
       "mode": "fav",
       "dip_pk": 0.85
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1798371621,
+   "tag": "ci-52102982585",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 6010,
+   "arms": {
+    "base": {
+     "pnl": -10.2838,
+     "fees": 5.1564,
+     "fills": 131,
+     "volume": 220.09,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 139,
+     "top_markets": [
+      [
+       "astatc-nfl-rectds-2027-01-10-chrola-6pt5tds",
+       -4.644
+      ],
+      [
+       "astatc-nfl-rectds-2027-01-10-amobro-9pt5tds",
+       -0.871
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-josall",
+       0.738
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -3.3507,
+     "fees": 2.1675,
+     "fills": 52,
+     "volume": 91.56,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 51,
+     "top_markets": [
+      [
+       "rdc-usfed-fomc-2027-01-27-nochng",
+       -1.37
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-josall",
+       0.738
+      ],
+      [
+       "aimc-anthropic-claude-6-2027-03-31",
+       -0.658
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": -1.9718,
+     "fees": 1.6988,
+     "fills": 24,
+     "volume": 39.51,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 24,
+     "top_markets": [
+      [
+       "rdc-usfed-fomc-2027-01-27-nochng",
+       -1.28
+      ],
+      [
+       "apdc-nvda-board-departure-2027-06-30",
+       -0.42
+      ],
+      [
+       "apdc-jenhua-nvda-ceo-again-2027-03-31",
+       -0.321
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": -1.8733,
+     "fees": 0.774,
+     "fills": 21,
+     "volume": 14.24,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 15,
+     "top_markets": [
+      [
+       "rdc-usfed-fomc-2027-01-27-nochng",
+       -1.28
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-josall",
+       -0.342
+      ],
+      [
+       "tec-nba-champ-2027-06-18-w-bos",
+       -0.225
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": -0.7418,
+     "fees": 0.4929,
+     "fills": 8,
+     "volume": 9.6,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 22,
+     "top_markets": [
+      [
+       "aimc-anthropic-claude-6-2027-03-31",
+       -0.658
+      ],
+      [
+       "tec-nba-champ-2027-06-18-w-sas",
+       -0.083
+      ],
+      [
+       "tec-nfl-opoy-2027-02-11-w-jaxsmi",
+       -0.0
+      ]
+     ],
+     "params": {
+      "min_spread": 0.02,
+      "skip_live": true
+     }
+    },
+    "x_fav80": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav"
+     }
+    },
+    "x_fav85": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.85
+     }
+    },
+    "x_fav_dip": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "dip_pk": 0.85
+     }
+    },
+    "x_ao_newlow300": {
+     "pnl": -1.805,
+     "fees": 1.3869,
+     "fills": 22,
+     "volume": 34.08,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 24,
+     "top_markets": [
+      [
+       "rdc-usfed-fomc-2027-01-27-nochng",
+       -1.278
+      ],
+      [
+       "aqc-nfl-2027-01-10-playoffq-cle",
+       -0.345
+      ],
+      [
+       "aachc-epl-2027-05-30-relegation-ful",
+       0.28
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3,
+      "newlow_win_s": 300
      }
     }
    }
