@@ -16,4 +16,5 @@ Author: analyst   Date: 2026-12-26 21:30 UTC   Touches: none (prototype by monke
 ## 4. Alternatives
 - Do nothing (chosen): keeps the conservative penny-improve model. Ship join arm: rewards the sim artefact and would show fake forward gains in paper (same fill model), misleading promotion decisions.
 ## 5. Risks/rollback: none, no code.
-## 6. Skeptic: pending.   ## 7. Manager: pending.   ## 8. n/a
+## 6. Skeptic: NEEDED: no loss to cut (author concedes worst TEST -3.1). ENHANCES: not re-run (monkeypatch script, join order fills on any at-price print with no queue = sim artefact; author's own pass-39 note says gain vanishes at queue credit 0, active_only -205); 3 variants one split, no LOMO/+1 tick/5s delay. Cross-check: author's 'run 54' figures match results/1798291070 (active_only -0.05, ao_sz2 -0.01, champion +0.56, x_fav80 0). SAFE: no code on main. REGIME: n/a. Rejection sound; do not resubmit without queue-position model. VERDICT: CLEAR
+## 7. Manager: pending.   ## 8. n/a
