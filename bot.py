@@ -29,6 +29,7 @@ BASE = dict(                    # per-arm defaults; arms.json overrides any of t
     live_lead_hours=2.0,
     min_recent_trades=0,        # require this many real trades in the last window_min minutes (0 = off)
     window_min=30,
+    asklow_win_s=0,             # mm: no BUY while the ask is <= its lowest over the last this-many seconds (0 = off; changes/066)
     newlow_win_s=0,             # mm: no BUY while the bid is <= its lowest over the last this-many seconds (0 = off; changes/065)
     skip_cats=[],               # never buy in these market categories (see category()): sports, crypto, culture, other
     only_cats=[],               # if set, buy only in these categories
@@ -162,6 +163,7 @@ class Engine:
         s.ft = {n: collections.defaultdict(collections.deque) for n in s.cfg}      # fill times per arm/market
         s.pend = {h: collections.deque() for h in MARKOUT_H}                      # fills waiting for their markout
         s.mk = {n: {} for n in s.cfg}                                             # arm -> (h, cat) -> [value $, qty]
+        s.asks = collections.defaultdict(collections.deque)                       # slug -> (t, ask), last 1000 s (asklow_win_s)
         s.bids = collections.defaultdict(collections.deque)                       # slug -> (t, bid), last 1000 s (newlow_win_s)
         s.mids = collections.defaultdict(collections.deque)                       # slug -> (t, mid), last 3h
         s.pk = {}                                                                 # fav dip: in-game peak mid per side key
@@ -258,11 +260,16 @@ class Engine:
             if ok and c["newlow_win_s"] > 0:
                 lo = min((v for t, v in s.bids[sn.slug] if t >= now - c["newlow_win_s"]), default=None)
                 if lo is not None and sn.bid <= lo: ok = False
+            if ok and c["asklow_win_s"] > 0:
+                lo = min((v for t, v in s.asks[sn.slug] if t >= now - c["asklow_win_s"]), default=None)
+                if lo is not None and sn.ask <= lo: ok = False
             orders = strategy(c, sn, b.pos, b.exposure(), ok)
             if any(o.side == "BUY_LONG" for o in orders): s.quoted[n].add(sn.slug)
             b.requote(sn.slug, orders)
         bq = s.bids[sn.slug]; bq.append((now, sn.bid))
         while bq and bq[0][0] < now - 1000: bq.popleft()
+        aq = s.asks[sn.slug]; aq.append((now, sn.ask))
+        while aq and aq[0][0] < now - 1000: aq.popleft()
     def trade(s, slug, price, qty, now):
         s.now = now; s._mark(now); s.trades += 1; dq = s.tr[slug]; dq.append(now)
         while dq and dq[0] < now - 3600: dq.popleft()

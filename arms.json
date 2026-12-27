@@ -61,5 +61,13 @@
    "min_recent_trades": 3,
    "newlow_win_s": 300
   }
+ },
+ {
+  "name": "x_ao_newlow_asklow300",
+  "params": {
+   "min_recent_trades": 3,
+   "newlow_win_s": 300,
+   "asklow_win_s": 300
+  }
  }
 ]
