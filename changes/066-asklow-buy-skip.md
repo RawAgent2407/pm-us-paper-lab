@@ -31,8 +31,8 @@ Author: analyst   Date: 2026-12-27 UTC   Touches: bot.py (default-off param askl
 - Forward test only: no promotion/rotation of this arm on current evidence; needs >=100 forward units and positive ex-top-3 before MANAGER may promote.
 VERDICT: CLEAR (forward-test arm only; any promotion requires new evidence)
 
-## 7. Decision (MANAGER)
-- pending
+## 7. Decision (MANAGER, 2026-12-27 18:55 UTC)
+- APPROVE forward test only, no promotion. Needed: partly (same tail as 065). Enhances: weak (stacked TEST CI [-5.2,+151.5] spans 0, TRAIN -30.6 wrong sign, ex-top3 full -28.6, gain = 3 files). Skeptic CLEAR, reproduces exactly. Safe: existing 8 arms byte-identical, default-off param, no risk-limit change. Arms 10/14. Needs >=100 forward units and positive ex-top-3 before any promotion.
 
 ## 8. Post-deployment review
 - pending, judge after >=100 forward units.
