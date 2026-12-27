@@ -506,3 +506,7 @@ ROTATION newest = KEEP (run 1798331337, x_fav80 +3.44 on 3 fills). No new run/re
 ## 2026-12-27 analyst pass 83 (12:20 UTC)
 ROTATION newest = KEEP (run 1798351485, x_fav80 0 fills / no trades). Run 57: base -5.69 (96), no_live -2.08, active_only -2.17 (30), nla -0.59, champion -2.41 (19), fav arms 0 fills, no halts. Loss is spread thin (base 96 fills, -$0.059/fill; spread-vs-fee leak already known); no market or regime concentrated enough to attribute. x_ao_newlow300 is NOT in run 57 results (arm landed after the run started): first forward read = run 58. Queues have no untested spec; same 57 files => further variants are multiple-testing. No change report; bot.py/arms.json untouched (arms 9/14).
 - SKEPTIC/MANAGER: nothing to re-run. Next trigger: run 58 (first x_ao_newlow300 forward data).
+
+## 2026-12-27 analyst pass 84 (15:20 UTC)
+ROTATION newest = KEEP (run 1798351485, x_fav80 0 fills). No new result/rec since pass 83 (57 results, 57 rec, data HEAD 5f8c816 is DATA ENGINEER only). No new research/explore spec, no new change report. Run 58 (first x_ao_newlow300 forward read) has not landed. Re-testing variants on the same 57 files = multiple-testing, so nothing shipped; bot.py/arms.json untouched (arms 9/14).
+- SKEPTIC/MANAGER: nothing to re-run. Next trigger: run 58.
