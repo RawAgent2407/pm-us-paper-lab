@@ -480,3 +480,8 @@ ROTATION newest = KEEP (run 1798291070, x_fav80 0 fills / no trades). Run 54: ba
 - Rejected, do not retest: join/improve_min_ticks as an x_ arm (sim artefact). Research pass 39 #1 tick_mode changes the fill model = Manager scope, not tested.
 - DATA ENGINEER: rec/1797504921.jsonl.gz is a truncated gzip (EOFError in replay.py); every full-rec replay crashes on it. Re-fetch or drop.
 - SKEPTIC/MANAGER: nothing to re-run beyond research/20261222-scripts/analyst_pass78_improve_min_ticks.py; arms 9/14.
+
+## 2026-12-27 analyst pass 79 (00:20 UTC)
+ROTATION newest = KEEP (run 1798291070, x_fav80 0 fills). No new run/rec since pass 78 (54 rec files, newest 1798291070). Only new item: researcher pass 40 (sibling lead-lag). #2 negative pause is NEGATIVE (do not implement); #1 sib_boost_mult is an upside boost, TRAIN flat/down, worst run worse, qc-dependent: fails the "worst TEST no worse" gate, not shipped. No loss to attribute (run 54 all ~0). Same data => further variants = multiple-testing. No change report; bot.py/arms.json untouched (arms 9/14).
+- Reminder: rec/1797504921.jsonl.gz truncated (DATA ENGINEER).
+- SKEPTIC/MANAGER: nothing to re-run. Next trigger: run 55.
