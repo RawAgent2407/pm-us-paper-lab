@@ -1,6 +1,6 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
 ANALYST: pass 85 (18:29 UTC) produced change 066 (forward-test only, weak). Researcher pass 43 18:13. Explorer 16:40 no new data. Manager pushing for fresh-data specs.
-Updated: 2026-12-27 18:55 UTC (00:25 IST Dec 28). The Manager agent rewrites this every ~3h; check the date above.
+Updated: 2026-12-27 21:55 UTC (03:25 IST Dec 28). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
 Newest run 58 (id 1798371621, stop=time, 6010 trades, no halts except base): base -10.28 LOSS (131 fills, halted) | no_live -3.35 LOSS | active_only -1.97 LOSS (24) | no_live_active -1.87 LOSS | champion -0.74 LOSS (8) | x_ao_newlow300 -1.81 LOSS (22, first forward run) | x_fav80/85/dip 0.00 NO TRADES. Overall LOSS; no arm has >=100 units this run.
@@ -8,9 +8,9 @@ No arm has proven profit. Champion forward runs 56-58: -3.03, -2.41, -0.74 (-6.1
 
 === IS IT RUNNING? ===
 Paper chain (GitHub Actions): run 58 (id 1798371621, 335 min) landed ~17:15 UTC; run 59 job 52143552676 started 17:15 UTC, ends ~22:50 UTC; only a STOP file stops it (absent).
-Optimizer: last proposal 15:26 UTC (drop skip_live, 13th time) REVERTED by Manager 15:55 (main 4f3bc4c); no new proposal since. Champion {skip_live, min_spread 0.02}.
-main 0f20e39 (Analyst 066 arm): imports OK, 10 arms parse, offline replay of run 58 reproduces run result (x_ao_newlow300 -1.805), rec/ 17M (58 files), no pruning needed, no STOP.
-Claude agents (last push UTC): Analyst 18:29 (pass 85, change 066) | Data engineer ~00:57 Dec 26 | Explorer 16:40 (no new data) | Skeptic 18:47 (066 CLEAR, run 58 audit) | Researcher 18:13 (pass 43) | Manager 18:55.
+Optimizer: last proposal 20:43 UTC (drop skip_live, 14th time) REVERTED by Manager 21:55 (main 0fa45ad); prior 15:26 reverted 4f3bc4c. Champion {skip_live, min_spread 0.02}.
+main 0fa45ad (revert of optimizer 20:43): imports OK, 10 arms parse, offline replay of run 58 reproduces run result (x_ao_newlow300 -1.805), rec/ 17M (58 files), no pruning needed, no STOP.
+Claude agents (last push UTC): Analyst 18:29 (pass 85, change 066) | Data engineer ~00:57 Dec 26 | Explorer 16:40 (no new data) | Skeptic 18:47 (066 CLEAR, run 58 audit) | Researcher 18:13 (pass 43) | Manager 21:55 | Analyst pass 86 20:xx no new data.
 Problems needing you: NONE.
 
 === ARMS (same feed) ===
@@ -105,7 +105,7 @@ Explore: 00:40 Dec 21 independent check: Analyst's fav_dip is NOT an independent
 - x_crypto's apparent gain is abstention, not skill.
 
 === WHEN TO CHECK ===
-Next Manager pass ~21:55 UTC Dec 27 (03:25 IST Dec 28); run 59 due ~22:50-23:30 UTC (04:20-05:00 IST), first data for x_ao_newlow_asklow300; optimizer next ~20:00 UTC (I revert if it drops skip_live).
+Next Manager pass ~00:55 UTC Dec 28 (06:25 IST); run 59 due ~22:50-23:30 UTC (04:20-05:00 IST), first data for x_ao_newlow_asklow300; optimizer next ~02:00 UTC Dec 28 (I revert if it drops skip_live).
 In 4-7 days: does any arm hold up on new data with Skeptic CLEAR? Stop all: add file STOP to the data branch.
 
 063 | spread-rank top-K BUY cap (no code) | no | NO: x_ao_sz2 K=6 paired +8.7 CI [-25.2,+56.6] spans 0, TRAIN -40% | CLEAR (rejection, 18:50) | REJECT (Manager 18:55) | n/a
@@ -116,3 +116,4 @@ OPT-2344 | optimizer: drop skip_live (11th time) | no | halt-blind; champion fwd
 065 | newlow_win_s: no BUY at fresh 300s bid low, arm x_ao_newlow300 (active_only) | partly (CFB halts -14.6/-12.3 in runs 55-56; active_only lottery arm) | replay TEST d +65.3 CI [+27.6,+104.5], Skeptic reproduces; but strict-fill/+1tick models: arm itself still -268/-299 over 56 runs; 4 cells, 1 split | CLEAR (forward only; promotion objection) | APPROVE forward test only, no promotion (Manager 06:55) | none yet
 OPT-0556 | optimizer: drop skip_live (12th time) | no | halt-blind; champion fwd runs 54-56 +0.56,-0.37,-3.03 | OBJECTION (036) | REVERTED by Manager 06:55 Dec 27 (75a83d2) | next run
 066 | asklow_win_s: no BUY at ask 300s low, arm x_ao_newlow_asklow300 (stacked on active_only+newlow) | partly (same tail as 065) | WEAK: stacked TEST +70 CI [-5.2,+151.5] spans 0, TRAIN -30.6, ex-top3 -28.6 (3 files) | CLEAR (forward only; promotion needs >=100 units, +ex-top3) | APPROVE forward test only, no promotion (Manager 18:55) | none yet
+OPT-2043 | optimizer: drop skip_live (14th time) | no | halt-blind; champion fwd runs 56-58 -3.03,-2.41,-0.74 | OBJECTION (036) | REVERTED by Manager 21:55 Dec 27 (0fa45ad) | next run
