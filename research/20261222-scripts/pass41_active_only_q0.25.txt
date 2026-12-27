@@ -1,0 +1,6 @@
+active_only   qc 0.25 {}                                 TRAIN   +34.0 TEST   +18.9 thirds +16.0/-31.2/+68.2 worst -21.7 fills 25396 fees 39.6
+active_only   qc 0.25 {'_nlw': 300}                      TRAIN   +67.6 TEST   +43.0 thirds +34.1/+0.3/+76.2 worst -14.0 fills 24322 fees 31.2
+active_only   qc 0.25 {'_nlw': 900}                      TRAIN   +37.3 TEST   +33.9 thirds +4.9/-2.6/+68.9 worst -22.1 fills 22950 fees 31.8
+active_only   qc 0.25 {'_nlw': 900, '_nlt': 0.005}       TRAIN   +30.1 TEST   +16.5 thirds +9.6/-14.5/+51.4 worst -21.3 fills 22278 fees 32.0
+active_only   qc 0.25 {'_pm': 0.5}                       TRAIN   +17.9 TEST   +19.5 thirds -6.0/-18.4/+61.8 worst -17.7 fills 26427 fees 31.5
+active_only   qc 0.25 {'_pm': 0.25}                      TRAIN   +29.3 TEST   +12.0 thirds -3.1/-7.9/+52.3 worst -26.2 fills 26733 fees 25.9

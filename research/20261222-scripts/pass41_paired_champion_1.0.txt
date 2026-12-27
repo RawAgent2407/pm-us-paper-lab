@@ -1,0 +1,1 @@
+champion qc1.0 nlw300 n=56 base +159.0 var +180.2 diff +21.2 files+ 33 files- 21 boot95 [-88.8,+125.6] top3 diff share 2.14 worst base -18.2 var -18.7

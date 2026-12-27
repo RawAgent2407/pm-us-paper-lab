@@ -1,0 +1,1 @@
+active_only qc1.0 nlw300 n=56 base +115.5 var +200.7 diff +85.2 files+ 32 files- 22 boot95 [+17.0,+158.5] top3 diff share 0.51 worst base -20.8 var -20.5

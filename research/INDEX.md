@@ -1,4 +1,9 @@
 # Research index (newest first)
+## 2026-12-27 pass 41 (priority queue). Focus: price-structure entry filter (fresh-low skip) after the run-55 CFB single-game loss; one NEGATIVE
+Web: 1 search (adverse selection / live sports MM: only Bartlett & O'Hara Kalshi, arXiv 2606.04217 Polymarket liquidity; nothing on stale quotes in live games, nothing Polymarket US). Numbers are my own replay (56 rec files, qc 1.0/.25, paired per-file bootstrap, 6 variants x 3 arms on same files = selection risk). x_ao_sz2 is retired so not tested. Scripts research/20261222-scripts/pass41_*.py.
+1. 20261227-fresh-low-buy-skip.md - newlow_win_s {300,900}: skip BUY while bid is at its W-s low. active_only qc1 +85 paired (CI [+17,+158]), champion +21..+64 (CI spans 0); fills +15-45% (path-effect risk); worst run NOT cut. MEDIUM, forward-test arm.
+2. 20261227-negative-probation-sizing.md - NEGATIVE: 0.5x/0.25x size until first SELL fill; sign flips across qc, worst run not cut.
+Honest: no tested tail cut for winners; the only lever with a consistent sign lifts P&L, not the worst run.
 ## 2026-12-27 pass 40 (priority queue). Focus: cross-market (sibling) lead-lag, the last untested pass-19 spec; BOTH results unconvincing
 Web: 1 search (Betfair in-play over/under-reaction, arXiv 2108.00821, Angelini et al.; snippets only, nothing on cross-book lag or Polymarket US). Numbers are my own replay (53 rec files, qc 1.0/.25, no CIs). Scripts research/20261222-scripts/pass40_*.py.
 1. 20261227-sibling-move-buy-boost.md - sib_boost_mult {1.5,2} after sibling move >=.02: TEST up (x_ao_sz2 150->162, champion 52->105) but TRAIN flat/down, worst run worse, qc-dependent. LOW, forward-test arm at most.

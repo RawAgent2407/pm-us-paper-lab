@@ -1,0 +1,3 @@
+# NEGATIVE: probation sizing (BUY qty x m until the market has had one SELL fill)
+Pass 41, 2026-12-27. Idea: cap per-game loss without a stop by buying 0.5x/0.25x until a market completes one round trip. Own replay, same 56 files/qc/script as 20261227-fresh-low-buy-skip.md (`_pm` in pass41_proto.py).
+Result: champion m.5 qc1 156/58 vs base 122/37 (but qc.25 94/11 vs 72/-9, worst -23 vs -18); m.25 qc1 83/77, qc.25 68/42, worst -17.8/-20.0. active_only m.5 qc1 87/13 (base 85/31), qc.25 18/20 (base 34/19); m.25 qc1 118/88 but qc.25 29/12 and worst -26 vs -22. Sign flips across qc and quarter-size; worst run not reliably cut. Verdict: noise, do not implement.
