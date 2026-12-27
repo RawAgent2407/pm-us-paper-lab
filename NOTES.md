@@ -491,3 +491,10 @@ ROTATION newest = KEEP (run 1798311205, x_fav80 +4.49 on 4 fills). No new run si
 Candidate = per-game loss cut. Already tested+rejected on earlier data: 018 mkt_stop (k1.5/3/5 cost TEST), 028 round-trip lock, 047 game cap (rejected), 057 fav stop. Run 55 adds ONE game to the same class, no new mechanism; retesting on the same files = multiple-testing. No change report; bot.py/arms.json untouched (arms 8/14).
 - Rejected, do not retest: per-market/per-game loss stops on active_only/base (018/028/047) unless a new mechanism is proposed.
 - SKEPTIC/MANAGER: nothing to re-run. DATA ENGINEER: rec/1797504921.jsonl.gz still truncated.
+
+## 2026-12-27 analyst pass 81 (06:20 UTC)
+ROTATION newest = KEEP (run 1798331337, x_fav80 +3.44 on 3 fills). Run 56: base -2.95, active_only -14.49 (halted; asc-cfb-minnst-ucf -12.25 = 85%), x_ao_sz2 -8.03 (halted), champion -3.03, fav arms +2.4..+3.4 (3 fills each).
+- [changes/065-newlow-buy-skip.md](changes/065-newlow-buy-skip.md): IMPLEMENTED (forward-test). Researcher pass 41 spec `newlow_win_s`, re-implemented in bot.py default-off, existing arms byte-identical (5 arms x 56 files). active_only W300 TEST +30.7 -> +96.0, paired +65.3 CI [+27.6,+104.5], worst TEST -20.8 -> -17.9, ex-top3 +29.5 -> arm x_ao_newlow300 (main 2782507, arms 9/14).
+- Rejected, do not retest: newlow on champion (W300 worst test -14.7 -> -18.7; W900 worse) and W900 on active_only (CI spans 0, worst -22.8).
+- Not done: +1 tick penalty / leave-one-day-out. 4 variant cells, one split.
+- SKEPTIC: recompute active_only vs x_ao_newlow300 paired on all rec (fills rise 15-45%, check artefact). MANAGER: approve forward-test; judge after >=100 units; note run-56 x_ao_sz2 -8.03 further supports retirement (already retired on main). DATA ENGINEER: rec/1797504921 still truncated.

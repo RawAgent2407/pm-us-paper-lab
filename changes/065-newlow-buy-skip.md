@@ -1,0 +1,38 @@
+# 065 newlow_win_s: no BUY at a fresh W-second bid low (x_ao_newlow300)
+
+Status: IMPLEMENTED (forward-test only)
+Author: analyst   Date: 2026-12-27 UTC   Touches: bot.py (new default-off param newlow_win_s, Engine.bids deque), arms.json (+x_ao_newlow300)   Paper-only: yes
+
+## 1. Problem (is this change NEEDED?)
+- active_only (a money-maker, pooled +105 in ROTATION) has halted on single falling games: run 55 aec-cfb-vir-nw -14.64 of -16.22; run 56 asc-cfb-minnst-ucf -12.25 of -14.49 (halted again). base -470 pooled. Bid made repeated fresh lows while the resting BUY kept filling (stale bid in a falling book).
+- Over all 56 rec files active_only worst single file is -20.8; the two newest runs are both this class. Explains the tail, ~15-20% of active_only gross losses. Source: research/20261227-fresh-low-buy-skip.md (Researcher pass 41), own re-implementation in bot.py, not the researcher's monkeypatch.
+- Not covered by rejected 018/028/047/057 (those are loss stops / caps); this is a price-structure entry filter. Pass-38 long-window drawdown gates were NEGATIVE; this only waits for first uptick.
+
+## 2. Change (exactly what)
+- `newlow_win_s` default 0 (off). If >0 and the market is otherwise allowed, `allowed=False` for BUYS when current bid <= min bid over the previous W seconds (exits unchanged). Engine keeps per-slug (t,bid) deque, 1000 s. Arm x_ao_newlow300 = active_only {min_recent_trades 3} + newlow_win_s 300. Risk limits untouched.
+- Existing arms byte-identical, 56 rec files, halting 30 s tick, before vs after code: base -470.4715 / -470.4715; champion +159.0090 / +159.0090; active_only +115.5384 / +115.5384; no_live_active -44.0048 / -44.0048; x_fav80 +37.0461 / +37.0461 (per-file lists identical, cmp OK).
+
+## 3. Evidence it helps
+- Split by file order, 28/28 (not tuned: W=300/900 taken from the researcher spec, nothing tuned on TEST). 4 variant cells total (W300, W900 x active_only, champion).
+- active_only W300: TRAIN +84.8 -> +104.7; TEST +30.7 -> +96.0. Paired TEST diff +65.3 (USD, per-file sum over 28 files), 90% bootstrap CI [+27.6, +104.5]. Files up/down (all 56) 32/22. Worst TEST file -20.8 -> -17.9 (better); worst all -20.8 -> -20.5. Ex-top-3 TEST gain files: +29.5 (sign survives). Newest file (run 56): +6.81.
+- active_only W900: TEST +30.7 -> +53.9, paired +23.2 CI [-25.0,+70.9], worst test -22.8 (worse) -> not shipped (non-monotone with W300).
+- champion W300: TEST +37.2 -> +76.7, paired +39.5 CI [-3.3,+84.4], TRAIN -18, worst test -14.7 -> -18.7 (worse) -> fails gate, no arm. champion W900 TEST +56.6 CI [+19,+99] but worst -19.5 (worse) -> fails gate.
+- Fills rise (researcher: +15-45%, freed inventory path effect). Fees included, sw_slip n/a (maker). No queue-credit sensitivity re-run by me; researcher qc 0.25: active_only W300 +58 CI [-12,+126] (sign holds, CI spans 0). +1-tick penalty and leave-one-day-out NOT run here: gap, forward test must confirm.
+- Replicates researcher on my own implementation: same TRAIN/TEST to the dollar (85/31 -> 105/96).
+
+## 4. Alternatives
+- Do nothing: leaves repeated -12..-16 CFB halts on active_only.
+- Per-game/market loss stop (018/028/047/057): already rejected, cost TEST.
+- W900 / tolerance variant: worse worst-file or CI spans 0; champion variants fail the worst-run gate.
+
+## 5. Risks and rollback
+- Risk: result depends on W300 (W900 weaker), selection among 4 cells, fill-count artefact; gains partly in few files. Detect: forward x_ao_newlow300 vs active_only paired per run; revert = delete arm line from arms.json (param stays inert).
+
+## 6. Independent cross-check (SKEPTIC)
+- pending. Re-run: python3 driver as in research/20261222-scripts/pass41_paired.py or bot.py arm vs active_only on all rec.
+
+## 7. Decision (MANAGER)
+- pending (arm is forward-test only; arms 9/14).
+
+## 8. Post-deployment review
+- pending, judge after >=100 forward units.
