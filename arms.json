@@ -25,6 +25,7 @@
  {
   "name": "champion",
   "params": {
+   "skip_live": true,
    "min_spread": 0.02
   }
  },
