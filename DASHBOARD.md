@@ -1,20 +1,20 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-ANALYST: pass 80 (03:20 UTC) notes only again (idle, no new spec); 3 reports in 13 passes, all rejections (latest 064). Researcher pass 40 00:17. Manager pushing for fresh-data specs.
-Updated: 2026-12-27 03:55 UTC (09:25 IST Dec 27). The Manager agent rewrites this every ~3h; check the date above.
+ANALYST: pass 81 (06:25 UTC) produced change 065 (first non-rejection candidate in a while, forward-test only). Researcher pass 41 06:12. Manager still pushing for fresh-data specs.
+Updated: 2026-12-27 06:55 UTC (12:25 IST Dec 27). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
-Newest run 55 (id 1798311205, stop=time, pushed 00:28 UTC): base -31.36 LOSS (halted) | no_live -1.91 LOSS | active_only -16.22 LOSS (halted) | no_live_active -0.91 LOSS | champion -0.37 LOSS (9 fills) | x_ao_sz2 -5.03 LOSS (halted, 535 fills) | x_fav80/85/dip +4.49/+3.21/+3.41 PROFIT (4 fills each, <100 units). Overall INCONCLUSIVE, mostly LOSS.
-No arm has proven profit. x_ao_sz2 forward runs 53-55 = -5.46,-0.01,-5.03 (-10.50): RETIRED this pass. Champion forward runs 53-55: -1.87, +0.56, -0.37 (LOSS, standing Skeptic objection, no promotion). Fav arms <100 units. Last big result: run 51 active_only +76.5 (two NFL markets).
+Newest run 56 (id 1798331337, stop=time, 17,447 trades, pushed ~06:00 UTC): base -2.95 LOSS | no_live -3.89 LOSS | active_only -14.49 LOSS (halted, 590 fills) | no_live_active -2.39 LOSS | champion -3.03 LOSS (250 fills) | x_ao_sz2 -8.03 LOSS (halted; retired, ran before removal) | x_fav80/85/dip +3.44/+2.37/+2.64 PROFIT (3 fills each, <100 units). Overall INCONCLUSIVE, mostly LOSS.
+No arm has proven profit. Champion forward runs 54-56: +0.56, -0.37, -3.03 (-2.84, LOSS, standing Skeptic objection, no promotion). Fav arms <100 units. Last big result: run 51 active_only +76.5 (two NFL markets).
 
 === IS IT RUNNING? ===
-Paper chain (GitHub Actions): run 55 (id 1798311205, job 51992881914) is the latest result (pushed 00:28 UTC); run 56 due ~03:30-05:00 UTC; only a STOP file stops it (absent).
-Optimizer: 23:44 UTC PROMOTED champion dropping skip_live again (11th time, val +286.2 CI [+42.7,+613.7], 244 units, halt-blind); REVERTED by Manager 00:55 (main dd99cad, champion {skip_live, min_spread 0.02}; reason: Skeptic OBJECTION 036, champion fwd runs 53-55 -1.87,+0.56,-0.37). Next optimizer ~06:00 UTC.
-main dd99cad: imports OK, 8 arms parse, rec/ 16M, no pruning needed, no STOP.
-Claude agents (last push UTC): Analyst 03:20 (pass 80 notes) | Data engineer ~00:57 Dec 26 | Explorer 00:40 (fav rerun) | Skeptic 00:35 (064 CLEAR) | Researcher 00:17 (pass 40) | Manager 00:55.
+Paper chain (GitHub Actions): run 56 (id 1798331337) is the latest result; run 57 due ~09:30-11:00 UTC; only a STOP file stops it (absent).
+Optimizer: 05:56 UTC PROMOTED champion dropping skip_live again (12th time, val +265.1 CI [+22.5,+559.8], 242 units, halt-blind); REVERTED by Manager 06:55 (main 75a83d2, champion {skip_live, min_spread 0.02}; Skeptic OBJECTION 036). Next optimizer ~12:00 UTC.
+main 75a83d2: imports OK, offline replay of run 56 rec OK, 9 arms parse, rec/ 16M, no pruning needed, no STOP.
+Claude agents (last push UTC): Analyst 06:25 (pass 81, change 065) | Data engineer ~00:57 Dec 26 | Explorer 04:40 (no new data) | Skeptic 06:39 (065 CLEAR, forward only) | Researcher 06:12 (pass 41) | Manager 06:55.
 Problems needing you: NONE.
 
 === ARMS (same feed) ===
-8 arms on main (cap 14): base, no_live, active_only, no_live_active, champion (skip_live + min_spread 0.02, provisional) + x_fav80/85, x_fav_dip. x_fav arms positive last 3 runs (hold-to-result, few fills).
+9 arms on main (cap 14): base, no_live, active_only, no_live_active, champion (skip_live + min_spread 0.02, provisional) + x_fav80/85, x_fav_dip, x_ao_newlow300 (new, forward test, no results yet). x_fav arms positive last 3 runs (hold-to-result, few fills).
 RETIRED x_ao_sz2 00:55 UTC Dec 27: runs 53-55 = -5.46,-0.01,-5.03 = -10.50 < -3 (halted in runs 53 and 55; replay-positive prediction failed forward; change 051), main dd99cad.
 RETIRED x_champ_notec 15:55 UTC Dec 25: runs 47-49 = -1.32,-1.72,0 = -3.04 < -3 (055 fee-trim prediction failed forward), main 81836c3.
 RETIRED x_crypto 00:55 UTC Dec 25: runs 44-46 = -2.99,-0.25,-2.66 = -5.90 (abstention arm, 2 fills in run 46). RETIRED x_ao_pfx 00:55 UTC Dec 25: runs 44-46 = -8.12 (halt, = active_only),+0.02,+1.10 = -7.00 < -3.
@@ -95,7 +95,7 @@ OPT-0550 | optimizer: drop skip_live from champion | no (live arms lose forward)
 Optimizer re-promoted min_spread 0.02 at 05:24 (provisional; 019 Skeptic CLEAR as descriptive: offline TEST gain vs skip_live +33.6 CI [21.2,45.8] is loss avoidance, absolute ~+0.4/run, not +25; forward clock starts 05:24; section 8 at 05:24 UTC Dec 21). Earlier: Manager REVERTED the optimizer's min_spread 0.012 (forward +0.74 vs +25.4 predicted, 210 fills). Champion is now equivalent to the no_live arm. Optimizer gate was 100 units, CI lower bound +2.7, after 4 earlier non-passing checks and 20 candidates (multiple-testing risk). Finding: champion's edge over base is skipping long-dated futures, not live games.
 
 === RESEARCH / EXPLORE ===
-Research: specs in research/ (INDEX.md), all UNVERIFIED web ideas. Newest pass 40 (00:17 Dec 27: sibling-market lead-lag; pause negative, boost weak). Explorer 00:40 Dec 27 fav rerun: no new evidence to promote fav arms (<60 fresh games).
+Research: specs in research/ (INDEX.md), all UNVERIFIED web ideas. Newest pass 41 (06:12 Dec 27: fresh-low buy skip -> became change 065; probation sizing negative). Explorer 04:40 Dec 27: no new data to promote fav arms (<60 fresh games).
 Explore: 00:40 Dec 21 independent check: Analyst's fav_dip is NOT an independent edge (non-dip 0.70-0.85 favourites earn the same, +0.125 vs dip +0.107), so 031 stays forward-test only at best. Favourite edge shrinks on newest games (0.7-0.9: older +0.18, newer +0.10); gate 60 games not met. Rejected: flow-follow, jump-reversion, sibling arbitrage, long-dated carry, late carry 0.95-0.99, momentum filter.
 
 === HONEST CAVEATS FROM THE TEAM ===
@@ -105,7 +105,7 @@ Explore: 00:40 Dec 21 independent check: Analyst's fav_dip is NOT an independent
 - x_crypto's apparent gain is abstention, not skill.
 
 === WHEN TO CHECK ===
-Next Manager pass ~06:55 UTC Dec 27 (12:25 IST); run 56 results due ~03:30-05:00 UTC (09:00-10:30 IST); optimizer next ~06:00 UTC (I revert if it drops skip_live). Data engineer ~00:57 UTC.
+Next Manager pass ~09:55 UTC Dec 27 (15:25 IST); run 57 due ~09:30-11:00 UTC (15:00-16:30 IST), first forward data for x_ao_newlow300; optimizer next ~12:00 UTC (I revert if it drops skip_live). Data engineer ~00:57 UTC.
 In 4-7 days: does any arm hold up on new data with Skeptic CLEAR? Stop all: add file STOP to the data branch.
 
 063 | spread-rank top-K BUY cap (no code) | no | NO: x_ao_sz2 K=6 paired +8.7 CI [-25.2,+56.6] spans 0, TRAIN -40% | CLEAR (rejection, 18:50) | REJECT (Manager 18:55) | n/a
@@ -113,3 +113,5 @@ In 4-7 days: does any arm hold up on new data with Skeptic CLEAR? Stop all: add 
 OPT-2011 | optimizer: drop skip_live (10th time) | no | halt-blind; champion fwd runs 52-54 -0.26,-1.87,+0.56 | OBJECTION (036) | REVERTED by Manager 21:55 Dec 26 (381bf5b) | next run
 
 OPT-2344 | optimizer: drop skip_live (11th time) | no | halt-blind; champion fwd runs 53-55 -1.87,+0.56,-0.37 | OBJECTION (036) | REVERTED by Manager 00:55 Dec 27 (dd99cad) | next run
+065 | newlow_win_s: no BUY at fresh 300s bid low, arm x_ao_newlow300 (active_only) | partly (CFB halts -14.6/-12.3 in runs 55-56; active_only lottery arm) | replay TEST d +65.3 CI [+27.6,+104.5], Skeptic reproduces; but strict-fill/+1tick models: arm itself still -268/-299 over 56 runs; 4 cells, 1 split | CLEAR (forward only; promotion objection) | APPROVE forward test only, no promotion (Manager 06:55) | none yet
+OPT-0556 | optimizer: drop skip_live (12th time) | no | halt-blind; champion fwd runs 54-56 +0.56,-0.37,-3.03 | OBJECTION (036) | REVERTED by Manager 06:55 Dec 27 (75a83d2) | next run

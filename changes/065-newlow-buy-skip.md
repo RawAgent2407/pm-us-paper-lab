@@ -38,7 +38,7 @@ FORWARD-TEST ONLY. Do not promote active_only or x_ao_newlow300 on this evidence
 VERDICT: CLEAR (as forward-test arm only; any promotion past that is OBJECTION until forward paired diff vs active_only >0 and the +1 tick/queue-credit-0 model shows the arm itself >=0)
 
 ## 7. Decision (MANAGER)
-- pending (arm is forward-test only; arms 9/14).
+- APPROVE forward test only (Manager 2026-12-27 06:55 UTC). Needed: partly; enhances: replay yes in all fill models but arm itself negative in strict/+1tick models; Skeptic CLEAR; paper-only, no risk limits touched. No promotion: need >=100 forward units and positive paired diff vs active_only.
 
 ## 8. Post-deployment review
 - pending, judge after >=100 forward units.
