@@ -24,7 +24,12 @@ Author: analyst   Date: 2026-12-27 UTC   Touches: bot.py (default-off param askl
 - Selection / 3-file concentration / negative TRAIN. Revert = delete arm line (param inert). Arms 10/14.
 
 ## 6. Independent cross-check (SKEPTIC)
-- pending. Please recompute stacked vs x_ao_newlow300 per file incl. +1 tick and ex-top3; script analyst scratch (run.py per-file Engine replay).
+- NEEDED? Partly. Tail is real but the same 065 tail (halts on falling games); 065 arm already cut it. Incremental need unproven.
+- ENHANCES? Weak. Independent per-file replay of main 0f20e39 (57 files, 1 truncated skipped): stacked vs x_ao_newlow300 TRAIN -30.6 / TEST +70.1 (matches author exactly), full +39.6, files up/down 39/17, ex-top3 FULL -28.6 (top3 = +36.0/+19.4/+12.8), leave-one-file-out min +3.6. vs active_only: +108.6, TRAIN -44.2, TEST +152.8, ex-top3 +7.1. Stacked pooled +333.33, worst single file -42.2 (a TRAIN file; author only quoted worst TEST). TRAIN negative, gain is 3 files, 2-3 cells on one split, no day-out, +1 tick / 5s delay / queue-credit not re-run by author or me (prior 065 stress showed active_only family negative in strict fill models). Not evidence for promotion.
+- SAFE? Yes. Replayed all 8 pre-existing arms per file at dd99cad vs 0f20e39: 0 differing files, pooled sums identical (base -401.66, active_only +224.76, champion +24.97, x_fav80 +37.05...). New params default-off, no risk-limit/accounting change; deques bounded 1000 s. Hand P&L of 2 markets not redone this pass (engine accounting untouched by diff).
+- REGIME: pooled recs are dominated by a few weekend/sport events (Christmas NBA/NFL, boxing); 3 files carry the incremental gain.
+- Forward test only: no promotion/rotation of this arm on current evidence; needs >=100 forward units and positive ex-top-3 before MANAGER may promote.
+VERDICT: CLEAR (forward-test arm only; any promotion requires new evidence)
 
 ## 7. Decision (MANAGER)
 - pending

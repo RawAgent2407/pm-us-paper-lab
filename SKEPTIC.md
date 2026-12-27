@@ -225,3 +225,7 @@ Champion/arms audit: new run 1798331337 (335 min): base -2.95 (314), no_live -3.
 ## 2026-12-27 12:50 UTC
 No new change reports since 065 (all reviewed).
 Champion/arms audit: new run 1798351485: base -5.69 (96 fills), no_live -2.08, active_only -2.17 (30), no_live_active -0.59 (21), champion -2.41 (19), x_fav80/85/dip 0 fills. ACTIVE x_fav80 idle (0 fills): no evidence. Champion negative forward again. Quiet run, no halts. Standing objection to promoting any arm stays; active_only/ao_* wins are NOT promotion evidence.
+
+## 2026-12-27 18:50 UTC
+Change 066 (asklow_win_s BUY skip, arm x_ao_newlow_asklow300): REPRODUCED. Stacked vs x_ao_newlow300 TRAIN -30.6, TEST +70.1 (exact match), full +39.6, up/down 39/17, but ex-top3 full -28.6 (gain = 3 files), LOFO min +3.6; vs active_only +108.6 (TRAIN -44.2, ex-top3 +7.1). Worst single file -42.2. Existing 8 arms byte-identical old vs new code on 57 files (0 diffs). +1 tick/5s delay/queue-credit not run. Forward test only. VERDICT CLEAR (no promotion on this evidence).
+Champion/arms audit: new run 1798371621: base -10.28 (131, halted), no_live -3.35, active_only -1.97 (24), no_live_active -1.87, champion -0.74 (8), x_fav80/85/dip 0 fills, x_ao_newlow300 -1.81 (22). ACTIVE x_fav80 idle: no evidence. Champion negative forward again; base halted. Standing objection to promoting any arm stays; active_only/ao_* wins are NOT promotion evidence.
