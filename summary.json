@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T15:38:02Z",
+ "updated": "2026-12-28T21:13:44Z",
  "paper_only": true,
  "runs": [
   {
@@ -14538,6 +14538,217 @@
       [
        "tec-nfl-oroy-2027-02-11-w-cartat",
        -0.142
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3,
+      "asklow_win_s": 300,
+      "newlow_win_s": 300
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1798472306,
+   "tag": "ci-52327889849",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 2091,
+   "arms": {
+    "base": {
+     "pnl": -9.9684,
+     "fees": 5.26,
+     "fills": 153,
+     "volume": 248.14,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 139,
+     "top_markets": [
+      [
+       "astatc-nfl-rectds-2027-01-10-amobro-9pt5tds",
+       -1.457
+      ],
+      [
+       "aimrc-company1-2026-12-31-google",
+       -1.074
+      ],
+      [
+       "tec-nfl-afcwest-2027-01-10-w-kc",
+       -0.91
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -3.9508,
+     "fees": 1.8225,
+     "fills": 63,
+     "volume": 134.9,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 49,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-google",
+       -1.074
+      ],
+      [
+       "aimc-anthropic-claude-6-2027-03-31",
+       -0.768
+      ],
+      [
+       "tec-nfl-oroy-2027-02-11-w-fermen",
+       -0.707
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": -0.5957,
+     "fees": 1.2133,
+     "fills": 82,
+     "volume": 82.28,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 26,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-google",
+       0.392
+      ],
+      [
+       "apdc-nvda-board-departure-2027-06-30",
+       0.336
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-josall",
+       -0.284
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": -0.4963,
+     "fees": 0.7064,
+     "fills": 45,
+     "volume": 77.24,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 13,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-google",
+       0.392
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-josall",
+       -0.284
+      ],
+      [
+       "tec-nfl-opoy-2027-02-11-w-jahgib",
+       -0.183
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": -4.1767,
+     "fees": 1.3023,
+     "fills": 29,
+     "volume": 39.84,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 23,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-google",
+       -1.504
+      ],
+      [
+       "aimc-anthropic-claude-6-2027-03-31",
+       -1.37
+      ],
+      [
+       "tec-nfl-coty-2027-02-11-w-johhar",
+       -0.639
+      ]
+     ],
+     "params": {
+      "min_spread": 0.02,
+      "skip_live": true
+     }
+    },
+    "x_fav80": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav"
+     }
+    },
+    "x_fav85": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.85
+     }
+    },
+    "x_fav_dip": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "dip_pk": 0.85
+     }
+    },
+    "x_ao_newlow_asklow300": {
+     "pnl": -0.0018,
+     "fees": 0.6378,
+     "fills": 78,
+     "volume": 74.03,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 30,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-google",
+       0.392
+      ],
+      [
+       "apdc-nvda-board-departure-2027-06-30",
+       0.336
+      ],
+      [
+       "aachc-nfl-wins-2027-01-10-ari-4pt5wins",
+       -0.248
       ]
      ],
      "params": {
