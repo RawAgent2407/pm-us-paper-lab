@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T04:26:43Z",
+ "updated": "2026-12-28T10:02:25Z",
  "paper_only": true,
  "runs": [
   {
@@ -14106,6 +14106,227 @@
       [
        "aec-nfl-sf-kc-2026-12-27-v2",
        -1.495
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3,
+      "asklow_win_s": 300,
+      "newlow_win_s": 300
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1798432027,
+   "tag": "ci-52224191062",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 10919,
+   "arms": {
+    "base": {
+     "pnl": -29.6645,
+     "fees": 5.0211,
+     "fills": 295,
+     "volume": 755.96,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 138,
+     "top_markets": [
+      [
+       "tsc-nfl-jax-dal-2026-12-27-total-56pt5",
+       -14.931
+      ],
+      [
+       "tsc-nfl-jax-dal-2026-12-27-total-55pt5",
+       -11.206
+      ],
+      [
+       "aec-nfl-jax-dal-2026-12-27-v2",
+       8.326
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -2.1997,
+     "fees": 1.5322,
+     "fills": 51,
+     "volume": 105.26,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 47,
+     "top_markets": [
+      [
+       "tec-nfl-coty-2027-02-11-w-johhar",
+       -1.338
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-josall",
+       0.546
+      ],
+      [
+       "tec-nfl-opoy-2027-02-11-w-jahgib",
+       -0.383
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": -15.6051,
+     "fees": 0.0785,
+     "fills": 324,
+     "volume": 1017.84,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 6,
+     "top_markets": [
+      [
+       "tsc-nfl-jax-dal-2026-12-27-total-56pt5",
+       -16.948
+      ],
+      [
+       "tsc-nfl-jax-dal-2026-12-27-total-55pt5",
+       -15.734
+      ],
+      [
+       "aec-nfl-jax-dal-2026-12-27-v2",
+       13.674
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": -2.6012,
+     "fees": 1.2101,
+     "fills": 36,
+     "volume": 42.28,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 8,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-google",
+       -2.255
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-josall",
+       -0.313
+      ],
+      [
+       "tec-nfl-cbpoty-2027-02-11-w-patmah",
+       -0.029
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": -0.0073,
+     "fees": 0.4143,
+     "fills": 17,
+     "volume": 26.85,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 23,
+     "top_markets": [
+      [
+       "tec-nfl-cbpoty-2027-02-11-w-patmah",
+       -0.357
+      ],
+      [
+       "aimrc-company1-2026-12-31-openai",
+       0.215
+      ],
+      [
+       "tec-nfl-opoy-2027-02-11-w-jaxsmi",
+       0.117
+      ]
+     ],
+     "params": {
+      "min_spread": 0.02,
+      "skip_live": true
+     }
+    },
+    "x_fav80": {
+     "pnl": 1.1434,
+     "fees": 0.0,
+     "fills": 1,
+     "volume": 5.0,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [
+      [
+       "aec-nfl-jax-dal-2026-12-27-v2",
+       1.143
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav"
+     }
+    },
+    "x_fav85": {
+     "pnl": 0.4918,
+     "fees": 0.0,
+     "fills": 1,
+     "volume": 5.0,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [
+      [
+       "aec-nfl-jax-dal-2026-12-27-v2",
+       0.492
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.85
+     }
+    },
+    "x_fav_dip": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "dip_pk": 0.85
+     }
+    },
+    "x_ao_newlow_asklow300": {
+     "pnl": -2.6364,
+     "fees": 0.6762,
+     "fills": 350,
+     "volume": 1068.2,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 44,
+     "top_markets": [
+      [
+       "aec-nfl-jax-dal-2026-12-27-v2",
+       13.665
+      ],
+      [
+       "tsc-nfl-jax-dal-2026-12-27-total-55pt5",
+       -10.618
+      ],
+      [
+       "tsc-nfl-jax-dal-2026-12-27-total-56pt5",
+       -6.018
       ]
      ],
      "params": {
