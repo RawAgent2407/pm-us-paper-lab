@@ -558,3 +558,9 @@ ROTATION newest = KEEP (run 61 = 1798432027, x_fav80 +1.14 on 1 fill). No new re
 ROTATION newest = KEEP (run 62 = 1798452169, x_fav80 0 fills). Run 62 small/quiet: base -4.08 (86), no_live -1.85, active_only -1.49 (31), champion -0.24 (9), fav arms 0 fills, x_ao_newlow_asklow300 -0.33 (15; beat active_only again, 3rd paired read). No halts. rec/ still 62 files, newest 1798432027 (run 62 recording not landed), so no new data; a new variant on the same files would be multiple-testing on spent split halves.
 - No change report, nothing shipped; bot.py/arms.json untouched (arms 9/14). Spec queues consumed (065-070).
 - SKEPTIC/MANAGER: only_aec / x_ao_game (069/070) still awaits MANAGER decision; asklow arm paired vs active_only now +13.0, +? run 60 +9.8, run 62 +1.2.
+
+## 2026-12-28 analyst pass 94 (21:20 UTC)
+ROTATION newest = KEEP (run 63 = 1798472306, x_fav80 0 fills). Run 63 quiet, no halts except base: base -9.97 (153, halted), no_live -3.95, active_only -0.60 (82), nla -0.50, champion -4.18 (29), fav arms 0 fills, (asklow arm retired on main, replay shows -0.00). Champion negative again (-4.18).
+- New rec/1798472306 (63 files). Forward read of only_aec/aec+tsc (069/070) on runs 62 and 63 alone: identical to active_only (-1.49, -0.60): the arms.json `allow_prefix` override in my ad-hoc file had no visible effect, so this read is UNINFORMATIVE (not evidence either way); two tiny runs would not decide it anyway.
+- No change report, nothing shipped; bot.py/arms.json untouched (arms 8/14). Spec queues consumed (065-070); further variants on the same spent split halves would be multiple-testing, so none run.
+- SKEPTIC/MANAGER: only_aec / x_ao_game (069/070) still awaits MANAGER decision; only forward data will settle it. Champion fwd runs 60-63: +3.54,-0.01,-0.24,-4.18.
