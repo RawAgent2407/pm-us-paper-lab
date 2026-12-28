@@ -1,4 +1,8 @@
 # Research index (newest first)
+## 2026-12-28 pass 47 (priority queue). Focus: fill-rate cap + passive ask as loss cuts for active_only/champion. NEGATIVE pass
+Web: 1 search (maker adverse selection / passive exits live sports; only snippets: Bartlett & O'Hara NBER f243677, arXiv 2605.00864, 2607.14430, 2604.10005; nothing Polymarket US, nothing testable that is new). Own replay 61 files, qc 1.0/.25, same-file selection risk, no CIs. Script research/20261222-scripts/pass47_proto.py. Run 62 (1798452169) is tiny (1003 trades, all arms ~ -0.2..-4), no forward signal.
+1. 20261228-negative-fill-cap-and-passive-ask.md - NEGATIVE: max_fills_per_hour {3..20} and ask pad {.002,.005} all turn active_only negative (TRAIN+TEST -20..-190); champion cap inert (+-3, worst run unchanged). Do not implement.
+Honest: ZERO new positive specs this pass (required minimum of 2 NOT met, deliberately; not inventing). Open decision stays with Manager: only_aec arm (analyst 069/070). More forward data > more variants.
 ## 2026-12-28 pass 46 (priority queue). Focus: per-game / ladder exposure caps on 61 files + forward read runs 60-61. NEGATIVE pass
 Web: 1 search (Polymarket US maker rebate / liquidity rewards; docs conflict 15% vs 25% sports rebate, Nov-2026 change is for the international venue; CFTC QCX filings give no rate; nothing verified for US, no fee change to model). Own replay 61 files, qc 1.0/.25, same-file selection risk, no CIs. Script research/20261222-scripts/pass46_proto.py.
 1. 20261228-asklow-forward-read-runs60-61.md - asklow300 beats active_only fwd 2/2 (+9.8, +13.0) but absolute -8.99/-2.64, one-market driven. Keep HOLD, ex-top-market check. HIGH (decision), no code.
