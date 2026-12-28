@@ -43,6 +43,7 @@ Data used 2026-12-16: 8 rec files (2nd pass; min-spread replicated on new file) 
 (2026-12-21 16:40 run: 32 rec files, 62 resolved games. 20261221e-fav-rerun2.md: identical result, test -0.017 [-.15,.11], newest third -0.038 n19; no new family, queue unchanged.)
 (2026-12-21 20:40 run: 32 rec files, no new data; 20261221f-no-new-data.md identical rerun, queue unchanged.)
 ## Ranked queue (higher = first)
+NEW 2026-12-28: 20261228-ao-prefix-filter.md - active_only quote only prefixes aec/tsc: non-game prefixes lose both halves (n131/98 mkts, test CI<0). RANK #1 for ANALYST (arms-only, `quote_prefix_allow`); winners side outlier-driven, not proven. Fav rerun unchanged (test +0.041 n45 CI incl 0).
 (2026-12-20 20:40 run #2: 28 rec files, no new resolved games. NEW 20261220e-late-carry.md: buying 0.95-0.99 in-game REJECTED (test ~0, tail risk). Queue unchanged: #1 x_fav70.)
 (2026-12-21 08:40 run: 30 rec files, NO new data. NEW 20261221c-nongame-calibration.md: spreads/totals/props calibration REJECTED (n<=26 mkts, CIs incl 0; futures resolution selection-biased); longshot-fade == fav trade. Queue unchanged.)
 (2026-12-20 20:40 pass: 27 rec files, new file tiny, no new resolved games; 20261220b rerun identical. NEW 20261220c-fav-momentum.md: prior-10min momentum filter on favourite entries REJECTED (test +0.00, n16). Queue unchanged: #1 x_fav70.)
