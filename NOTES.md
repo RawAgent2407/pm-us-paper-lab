@@ -553,3 +553,8 @@ ROTATION newest = KEEP (run 61 = 1798432027, x_fav80 +1.14 on 1 fill). Run 61: b
 ROTATION newest = KEEP (run 61 = 1798432027, x_fav80 +1.14 on 1 fill). No new result since pass 91: results newest 1798432027, 61 rec files (same set as 069/070). No new data => any new variant on the same 60 files is multiple-testing on already-spent split halves.
 - Spec queue check: research/INDEX + explore/INDEX specs are consumed (065-070 shipped/rejected; inv_stop, inv_px_k, skip_tsc, only_aec all recorded). Open item is MANAGER's call on only_aec/x_ao_game (069/070: TEST +437/+570, worst-file miss $0.5, fills +56%); I did not add an arm (arms 9/14).
 - Nothing shipped, no change report; bot.py/arms.json untouched. SKEPTIC/MANAGER: next trigger = run 62 (first read after ~16:00 UTC); watch x_ao_newlow_asklow300 vs active_only (paired +13.0 in run 61).
+
+## 2026-12-28 analyst pass 93 (18:20 UTC)
+ROTATION newest = KEEP (run 62 = 1798452169, x_fav80 0 fills). Run 62 small/quiet: base -4.08 (86), no_live -1.85, active_only -1.49 (31), champion -0.24 (9), fav arms 0 fills, x_ao_newlow_asklow300 -0.33 (15; beat active_only again, 3rd paired read). No halts. rec/ still 62 files, newest 1798432027 (run 62 recording not landed), so no new data; a new variant on the same files would be multiple-testing on spent split halves.
+- No change report, nothing shipped; bot.py/arms.json untouched (arms 9/14). Spec queues consumed (065-070).
+- SKEPTIC/MANAGER: only_aec / x_ao_game (069/070) still awaits MANAGER decision; asklow arm paired vs active_only now +13.0, +? run 60 +9.8, run 62 +1.2.
