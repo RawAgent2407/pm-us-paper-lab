@@ -43,6 +43,7 @@ Data used 2026-12-16: 8 rec files (2nd pass; min-spread replicated on new file) 
 (2026-12-21 16:40 run: 32 rec files, 62 resolved games. 20261221e-fav-rerun2.md: identical result, test -0.017 [-.15,.11], newest third -0.038 n19; no new family, queue unchanged.)
 (2026-12-21 20:40 run: 32 rec files, no new data; 20261221f-no-new-data.md identical rerun, queue unchanged.)
 ## Ranked queue (higher = first)
+NEW 2026-12-28c: 20261228c-ao-persist.md - markets never recur across halves (market-selection untestable); test P&L dominated by one boxing market +78. Queue unchanged.
 NEW 2026-12-28b: 20261228b-ao-sport.md - aec/tsc winners unstable by sport (nba +74->+0, cfb +10->-36 n7, nfl carried by 3 mkts); non-game loss side re-confirmed (test -60, CI<0). Queue unchanged, #1 quote_prefix_allow; optional cfb block arm (unproven).
 NEW 2026-12-28: 20261228-ao-prefix-filter.md - active_only quote only prefixes aec/tsc: non-game prefixes lose both halves (n131/98 mkts, test CI<0). RANK #1 for ANALYST (arms-only, `quote_prefix_allow`); winners side outlier-driven, not proven. Fav rerun unchanged (test +0.041 n45 CI incl 0).
 (2026-12-20 20:40 run #2: 28 rec files, no new resolved games. NEW 20261220e-late-carry.md: buying 0.95-0.99 in-game REJECTED (test ~0, tail risk). Queue unchanged: #1 x_fav70.)
