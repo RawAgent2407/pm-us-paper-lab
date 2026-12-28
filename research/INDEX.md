@@ -1,4 +1,9 @@
 # Research index (newest first)
+## 2026-12-28 pass 46 (priority queue). Focus: per-game / ladder exposure caps on 61 files + forward read runs 60-61. NEGATIVE pass
+Web: 1 search (Polymarket US maker rebate / liquidity rewards; docs conflict 15% vs 25% sports rebate, Nov-2026 change is for the international venue; CFTC QCX filings give no rate; nothing verified for US, no fee change to model). Own replay 61 files, qc 1.0/.25, same-file selection risk, no CIs. Script research/20261222-scripts/pass46_proto.py.
+1. 20261228-asklow-forward-read-runs60-61.md - asklow300 beats active_only fwd 2/2 (+9.8, +13.0) but absolute -8.99/-2.64, one-market driven. Keep HOLD, ex-top-market check. HIGH (decision), no code.
+2. 20261228-negative-game-cap-and-ladder-cap-61files.md - NEGATIVE: game cap hurts asklow arm in every cell, inert on champion, non-monotone on ao; ladder cap `_gl` inconsistent (ao TEST +16->+31 qc1 but TRAIN/TEST flip at qc .25; asklow flat). LOW.
+Honest: NO new positive tested loss cut for active_only/x_fav*; the bid/ask-only lever space remains exhausted. Fewer than 2 new positive specs this pass, deliberately (not inventing). Forward data > variants.
 ## 2026-12-28 pass 45 (priority queue). Focus: Avellaneda-Stoikov PRICE skew + maker unwind + sweep freeze (own replay, 60 files, qc 1.0/.25, same-file selection risk, no CIs)
 Web: 1 search (A-S inventory skew; snippets: NYU Avellaneda-Stoikov, arXiv 2510.15205 prediction-market skew, 2508.20225; theory only, nothing Polymarket US). Scripts research/20261222-scripts/pass45_proto.py.
 1. 20261228-inventory-price-skew-champion.md - inv_px_k {0.5,1,2}: BUY price -= k*min(1,held_usd/max_pos)*spread. champion worst run -10.1 -> -3.3 (qc1) / -8.2 -> -2.3 (qc .25), TEST -23 -> -9; active_only qc-dependent (worse at .25), x_ao_newlow_asklow300 worse (halves). CHAMPION ONLY, MEDIUM, trims loss not alpha.

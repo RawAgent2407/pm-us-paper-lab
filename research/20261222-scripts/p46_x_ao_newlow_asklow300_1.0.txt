@@ -1,0 +1,5 @@
+x_ao_newlow_asklow300  qc 1.0 {}                     TRAIN  +149.9 TEST  +137.1 thirds +81.9/+40.0/+165.0 worst -9.6 fills 22813 fees 25.1
+x_ao_newlow_asklow300  qc 1.0 {'_gc': 5}             TRAIN  +104.1 TEST   +92.4 thirds +63.7/+12.4/+120.4 worst -12.7 fills 24859 fees 26.7
+x_ao_newlow_asklow300  qc 1.0 {'_gc': 7.5}           TRAIN  +131.8 TEST   +78.7 thirds +79.5/+26.4/+104.6 worst -15.7 fills 25156 fees 26.1
+x_ao_newlow_asklow300  qc 1.0 {'_gc': 10}            TRAIN  +155.1 TEST  +142.5 thirds +81.6/+50.3/+165.8 worst -14.6 fills 25907 fees 25.9
+x_ao_newlow_asklow300  qc 1.0 {'_gl': 1}             TRAIN  +133.6 TEST  +138.3 thirds +79.8/+17.9/+174.2 worst -17.5 fills 23209 fees 25.3

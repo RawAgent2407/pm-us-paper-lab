@@ -1,0 +1,6 @@
+champion               qc 1.0 {}                     TRAIN   +31.0 TEST   -23.5 thirds +17.7/+11.4/-21.6 worst -10.1 fills 1052 fees 27.2
+champion               qc 1.0 {'_gc': 5}             TRAIN   +31.0 TEST   -23.6 thirds +17.7/+11.4/-21.7 worst -10.1 fills 1051 fees 27.1
+champion               qc 1.0 {'_gc': 7.5}           TRAIN   +31.0 TEST   -23.6 thirds +17.7/+11.4/-21.7 worst -10.1 fills 1051 fees 27.1
+champion               qc 1.0 {'_gc': 10}            TRAIN   +31.0 TEST   -23.5 thirds +17.7/+11.4/-21.6 worst -10.1 fills 1052 fees 27.2
+champion               qc 1.0 {'_gl': 1}             TRAIN   +31.0 TEST   -23.5 thirds +17.7/+11.4/-21.6 worst -10.1 fills 1052 fees 27.2
+champion               qc 1.0 {'_gl': 1, '_gc': 10}  TRAIN   +31.0 TEST   -23.5 thirds +17.7/+11.4/-21.6 worst -10.1 fills 1052 fees 27.2
