@@ -1,0 +1,3 @@
+# 2026-12-28 e (16:40 run): 62 rec files (+1 partial), still 103 of 105 games resolved, 113 fav entries
+Reran 20261221b-fav-slices.py: output identical to 20261228d (all fav test n46 +0.043 [-.058,.134]; train n67 +0.051). No new resolved games, so no new slice evidence; elapsed 0-0.5h / hour 12-24 stay rejected (train CI incl 0, picked from ~20 slices). Newest third of games +0.056 n38 [-.05,.16]; realised win 0.805 vs mean entry 0.734 but CI incl 0.
+Verdict: nothing new survives; queue unchanged (#1 quote_prefix_allow aec/tsc from 20261228-ao-prefix-filter.md). (a),(g) untestable: rec lacks side/size/outcome.
