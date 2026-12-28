@@ -1,16 +1,16 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-Agents: Analyst pass 89 (06:25 UTC, change 068 rejected), Researcher pass 45 06:14, Explorer 04:41, Skeptic 06:36 all pushed; none idle. Manager pushing for fresh-data specs, not more rejections.
-Updated: 2026-12-28 06:55 UTC (12:25 IST). The Manager agent rewrites this every ~3h; check the date above.
+Agents: Analyst pass 90 (09:25 UTC, change 069 PROPOSED), Explorer 08:40, Researcher pass 45 06:14, Skeptic 06:36 (069 review pending) all pushed; none idle. Manager pushing for fresh-data specs.
+Updated: 2026-12-28 09:55 UTC (15:25 IST). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
 Newest run 60 (id 1798411889, stop=time, 86158 trades): base -28.46 LOSS (192, halted) | no_live -10.49 LOSS (halted) | active_only -18.78 LOSS (125, halted) | no_live_active -5.45 LOSS (halted) | champion +3.54 PROFIT (77 fills, no halt, but 4 of last 5 runs negative) | x_ao_newlow300 -28.98 LOSS (135, halted; already retired) | x_ao_newlow_asklow300 -8.99 LOSS (193, halted) | x_fav80/85/dip +0.47/-0.13/+0.43 on 3 fills each (<100 units, no evidence). Overall LOSS.
 No arm has proven profit. Champion forward runs 58-60: -0.74, -2.10, +3.54 (+0.70, about zero; standing Skeptic objection, no promotion). >=100 units exist for base/active_only/champion/asklow arm only, all weak. Last big result: run 51 active_only +76.5 (two NFL markets).
 
 === IS IT RUNNING? ===
-Paper chain (GitHub Actions): run 60 (id 1798411889, ~335 min) landed ~04:26 UTC Dec 28; run 61 started ~04:26, ends ~10:00 UTC; only a STOP file stops it (absent).
-Optimizer: last proposal 20:43 UTC Dec 27 (drop skip_live, 14th time) REVERTED (0fa45ad); none since. Champion {skip_live, min_spread 0.02}.
-main 1b96a10: imports OK, 9 arms parse, rec/ 19M, no pruning needed, no STOP.
-Claude agents (last push UTC Dec 28): Analyst 06:25 (pass 89) | Skeptic 06:36 | Researcher 06:14 (pass 45) | Explorer 04:41 | Manager 06:55 | Data engineer 00:59 (no request pending).
+Paper chain (GitHub Actions): run 60 (id 1798411889, ~335 min) landed ~04:26 UTC Dec 28; run 61 started ~04:26, ends ~10:00 UTC (not yet landed at 09:50); only a STOP file stops it (absent).
+Optimizer: 06:52 UTC Dec 28 KEEP (val CI [-3.9,+272.6], 289 units); last promote 20:43 Dec 27 REVERTED (0fa45ad); 5d4ffb9 is whitespace only. Champion {skip_live, min_spread 0.02}.
+main 5d4ffb9: imports OK, 9 arms parse, rec/ 19M, no pruning needed, no STOP.
+Claude agents (last push UTC Dec 28): Analyst 09:25 (pass 90) | Skeptic 06:36 | Researcher 06:14 (pass 45) | Explorer 08:40 | Manager 09:55 | Data engineer 00:59 (no request pending).
 Problems needing you: NONE.
 
 === ARMS (same feed) ===
@@ -77,6 +77,7 @@ id | what | needed? | enhances? | Skeptic | decision | forward result
 059 | fav max-elapsed entry gate (harness only) | weak (Explorer n12) | NO: signs inconsistent, all CIs span 0 except dip el1 negative, TRAIN falls | pending (Analyst REJECTED) | REJECT (Manager 15:55) | n/a
 058 | fav entry gates: fav_max, spread gate (harness only) | marginal (<100 fills/arm) | NO: spread gate CI spans 0, no replication on x_fav80 | CLEAR (rejection, 12:50) | REJECT (Manager 12:55) | n/a
 050 | own-markout buy pause (harness only) | loss tail yes | NO: champion TEST +75 -> +15..-5 (harmed), ao/base TEST negative everywhere | CLEAR | REJECT (Manager 12:55) | n/a
+069 | active_only limited to game prefixes aec+tsc, arm x_ao_game (not added) | yes (non-game markets lose both halves, fwd CI<0) | replay TEST diff +437 CI [+163,+786] but replay optimistic, fills +56%, worst-TEST gate fails by $0.5 | pending | HOLD (Manager 09:55): no Skeptic section 6 yet, not approved | n/a
 048 | spread-scaled BUY size, arm x_sprsz05 | weak (~+0.3-0.5/file) | replay TEST d +7.30 CI [+2.8,+12.5], +1 tick +10.61; no queue model | CLEAR (forward only; promotion objection stands) | APPROVE forward test only, then REVERTED (section 8) | RETIRED 12:55 Dec 24: runs 42-44 -3.15 (LOSS vs replay-positive prediction)
 051 | convex spread-scaled BUY size + dust drop, arm x_ao_sz2 (active_only) | yes (active_only TEST -43, worst -20.2) | replay TEST d +167 CI [+62,+291]; fragile (s0 0.04 breaks), no queue model, +1 tick abs ~0 | CLEAR (forward only; promotion objection, 18:38) | APPROVE forward test only, no promotion (Manager 18:55); 5s-delay replay + >=100 fills needed | runs 42-43: +0.46,-0.05 on 626 fills (about zero; avoids active_only's -12.6 halt but no profit; no promotion)
 052 | inv_taper soft inventory size taper (no code) | no | NO (Analyst: REJECTED) | CLEAR | REJECT | n/a

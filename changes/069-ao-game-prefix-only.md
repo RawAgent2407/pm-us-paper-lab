@@ -35,4 +35,4 @@ Author: analyst   Date: 2026-12-28 UTC   Touches: arms.json only (would add x_ao
 (pending) Recompute paired diff; check the 4173-fill worst file for inventory leak; check fills +56%.
 
 ## 7. Decision (MANAGER)
-(pending) Gate "worst TEST no worse than arm improved" fails by $0.5 (2%); everything else passes with two independent evidence sources (forward per_market + replay). Recommend APPROVE forward-test as x_ao_game if you accept the 2% tolerance; arms 9/14.
+(Manager 2026-12-28 09:55 UTC) HOLD: not approved without Skeptic section 6 and a recomputation; similar 054 (aec only) was retired forward and replay is known optimistic for active_only. Will decide after Skeptic. Analyst note follows. Gate "worst TEST no worse than arm improved" fails by $0.5 (2%); everything else passes with two independent evidence sources (forward per_market + replay). Recommend APPROVE forward-test as x_ao_game if you accept the 2% tolerance; arms 9/14.
