@@ -35,4 +35,4 @@ VERDICT: CLEAR (forward-test arm only; any promotion requires new evidence)
 - APPROVE forward test only, no promotion. Needed: partly (same tail as 065). Enhances: weak (stacked TEST CI [-5.2,+151.5] spans 0, TRAIN -30.6 wrong sign, ex-top3 full -28.6, gain = 3 files). Skeptic CLEAR, reproduces exactly. Safe: existing 8 arms byte-identical, default-off param, no risk-limit change. Arms 10/14. Needs >=100 forward units and positive ex-top-3 before any promotion.
 
 ## 8. Post-deployment review
-- pending, judge after >=100 forward units.
+- Manager 2026-12-28 06:55 UTC: first forward read run 60 (id 1798411889): -8.99 on 193 fills (halted, LOSS). Same run: active_only -18.78 (125), parent x_ao_newlow300 -28.98 (135). So it beat its controls by +9.8/+20.0 on ONE run (direction matches prediction) but is an absolute loss. HOLD, not CONFIRMED; retire if runs 60-62 sum < -3 and it does not beat active_only; no promotion.

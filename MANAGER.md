@@ -475,3 +475,8 @@ No new optimizer entry since 20:43 (reverted). Champion fwd runs 57-59 -2.41,-0.
 ## 2026-12-28 03:55 UTC manager pass
 No new result since run 59 (run 60 due ~04:30-05:30 UTC; x_ao_newlow_asklow300 first read pending). Change 067 (inv_stop, harness only): REJECT (weak need, Skeptic pending). No optimizer entry since 20:43 (already reverted). No retirement/section 8 trigger. Arms 9/14.
 main 1b96a10 imports OK, rec 18M, no STOP. Analyst pass 88 not idle (067 rejected); keep pushing for fresh-data specs.
+
+## 2026-12-28 06:55 UTC manager pass
+Run 60 (id 1798411889, 86k trades): base -28.46 (halted), no_live -10.49, active_only -18.78 (125, halted), nla -5.45, champion +3.54 (77, no halt), x_ao_newlow300 -28.98 (retired, still in feed), x_ao_newlow_asklow300 -8.99 (193, halted), fav80/85/dip +0.47/-0.13/+0.43 (3 fills).
+Section 8 change 066: -8.99 absolute LOSS but beats active_only (-18.78) by +9.8 and parent by +20.0 on one run, matching prediction direction -> HOLD (not retired, not confirmed); retire if runs 60-62 sum < -3 without beating active_only. Deviates from my 00:55 'retire if negative' note: the control comparison is the right test.
+Changes 067/068 REJECT (Skeptic CLEAR both). Champion fwd runs 58-60 -0.74,-2.10,+3.54 = +0.70: no promotion (standing objection 036, no validated evidence). No optimizer entry since 20:43. main 1b96a10 imports OK, rec 19M, no STOP. Arms 9/14. Analyst pass 89 not idle but rejection only; pushing for fresh-data specs.
