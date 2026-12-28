@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T10:02:25Z",
+ "updated": "2026-12-28T15:38:02Z",
  "paper_only": true,
  "runs": [
   {
@@ -14327,6 +14327,217 @@
       [
        "tsc-nfl-jax-dal-2026-12-27-total-56pt5",
        -6.018
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3,
+      "asklow_win_s": 300,
+      "newlow_win_s": 300
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1798452169,
+   "tag": "ci-52271738361",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 1003,
+   "arms": {
+    "base": {
+     "pnl": -4.0829,
+     "fees": 3.185,
+     "fills": 86,
+     "volume": 151.5,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 138,
+     "top_markets": [
+      [
+       "enwc-uspres-nom-rep-2028-johmce",
+       -0.355
+      ],
+      [
+       "tec-nfl-champ-2027-02-14-w-bufbil",
+       -0.291
+      ],
+      [
+       "tec-cfb-champ-2027-01-25-w-nd",
+       -0.288
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -1.8488,
+     "fees": 1.5404,
+     "fills": 64,
+     "volume": 127.87,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 49,
+     "top_markets": [
+      [
+       "rdc-usfed-fomc-2027-01-27-nochng",
+       -0.327
+      ],
+      [
+       "tec-cfb-champ-2027-01-25-w-nd",
+       -0.288
+      ],
+      [
+       "tec-nfl-oroy-2027-02-11-w-fermen",
+       -0.284
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": -1.4921,
+     "fees": 1.2239,
+     "fills": 31,
+     "volume": 50.79,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 16,
+     "top_markets": [
+      [
+       "tec-nfl-oroy-2027-02-11-w-fermen",
+       -0.569
+      ],
+      [
+       "tec-nfl-cbpoty-2027-02-11-w-patmah",
+       -0.403
+      ],
+      [
+       "rdc-usfed-fomc-2027-01-27-nochng",
+       -0.327
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": -1.4911,
+     "fees": 1.2229,
+     "fills": 29,
+     "volume": 50.76,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 10,
+     "top_markets": [
+      [
+       "tec-nfl-oroy-2027-02-11-w-fermen",
+       -0.569
+      ],
+      [
+       "tec-nfl-cbpoty-2027-02-11-w-patmah",
+       -0.403
+      ],
+      [
+       "rdc-usfed-fomc-2027-01-27-nochng",
+       -0.327
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": -0.2407,
+     "fees": 0.422,
+     "fills": 9,
+     "volume": 26.28,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 20,
+     "top_markets": [
+      [
+       "aimrc-company1-2026-12-31-google",
+       -0.461
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-bropur",
+       0.196
+      ],
+      [
+       "aimrc-company1-2026-12-31-openai",
+       0.116
+      ]
+     ],
+     "params": {
+      "min_spread": 0.02,
+      "skip_live": true
+     }
+    },
+    "x_fav80": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav"
+     }
+    },
+    "x_fav85": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.85
+     }
+    },
+    "x_fav_dip": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "dip_pk": 0.85
+     }
+    },
+    "x_ao_newlow_asklow300": {
+     "pnl": -0.3289,
+     "fees": 0.3797,
+     "fills": 15,
+     "volume": 33.05,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 23,
+     "top_markets": [
+      [
+       "tec-nfl-oroy-2027-02-11-w-fermen",
+       -0.284
+      ],
+      [
+       "aimrc-company1-2026-12-31-openai",
+       0.148
+      ],
+      [
+       "tec-nfl-oroy-2027-02-11-w-cartat",
+       -0.142
       ]
      ],
      "params": {
