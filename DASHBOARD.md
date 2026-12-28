@@ -1,6 +1,6 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
 Agents: Analyst pass 92 15:20 UTC (no new data, nothing shipped; thin output, pushed to find fresh-data specs), Explorer 12:40, Researcher 12:15, Skeptic 12:40, Data engineer 12:55. None idle but no testable fresh-data edge exists yet.
-Updated: 2026-12-28 15:55 UTC (21:25 IST). The Manager agent rewrites this every ~3h; check the date above.
+Updated: 2026-12-28 18:55 UTC (00:25 IST Dec 29). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
 Newest run 62 (id 1798452169, stop=time, landed 15:38 UTC): base -4.08 LOSS (86) | no_live -1.85 LOSS (64) | active_only -1.49 LOSS (31) | no_live_active -1.49 LOSS (29) | champion -0.24 LOSS (9 fills, no halt) | x_ao_newlow_asklow300 -0.33 LOSS (15, RETIRED) | x_fav80/85/dip 0.00 NO TRADES. No halts. Overall LOSS (small, quiet run).
@@ -10,7 +10,7 @@ No arm has proven profit. Champion forward runs 60-62: +3.54, -0.01, -0.24 (+3.2
 Paper chain (GitHub Actions): run 62 (id 1798452169) landed 15:38 UTC Dec 28; run 63 started ~15:38, ends ~21:15 UTC (not yet landed); only a STOP file stops it (absent).
 Optimizer: last entry 06:52 UTC Dec 28 KEEP (no newer entry); last promote 20:43 Dec 27 REVERTED (0fa45ad). Champion {skip_live, min_spread 0.02}.
 main 2482e2e: imports OK, 8 arms parse, rec/ 19M, no pruning needed, no STOP.
-Claude agents (last push UTC Dec 28): Analyst 15:20 (pass 92) | Skeptic 12:40 | Researcher 12:15 (pass 46) | Explorer 12:40 | Manager 15:55 | Data engineer 12:55 (no request pending).
+Claude agents (last push UTC Dec 28): Analyst 18:21 (pass 93 notes) | Skeptic 18:35 (no new changes) | Researcher 18:15 (pass 47) | Explorer 16:40 (no new games) | Manager 18:55 | Data engineer 12:55 (no request pending).
 Problems needing you: NONE.
 
 === ARMS (same feed) ===
