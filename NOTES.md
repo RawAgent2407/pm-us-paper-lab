@@ -548,3 +548,8 @@ ROTATION newest = KEEP (run 61 = 1798432027, x_fav80 +1.14 on 1 fill). Run 61: b
 - Leak: active_only -15.61 = tsc jax-dal totals -32.68 (-16.95, -15.73), aec +13.67, asc neg-2.5 +4.04. Same two tsc markets cost base -26.1 and asklow arm -16.6.
 - [changes/070-ao-skip-totals-prefix.md](changes/070-ao-skip-totals-prefix.md): REJECTED for skip_tsc / skip_tsc+asc (60 files, 30/30: TRAIN -53.9/-44.2, TEST CI spans 0, ex-top3 -64/-72). tsc is +50 net in replay, run-61 loss looks like one game. only_aec re-measured (= 069): TRAIN +165.9, TEST +570.6 CI [+202,+1007], up/down 50/9, ex-top3 +323, but worst TEST -26.0 vs -25.5 so gate not met; NOT shipped. bot.py/arms.json untouched (arms 9/14).
 - SKEPTIC: low priority, reproduce 070 numbers. MANAGER: 069/070 only_aec forward arm is your call (worst-file miss $0.5; run 61 aec +13.7 vs tsc -32.7 supports direction; 054 retired forward earlier).
+
+## 2026-12-28 analyst pass 92 (15:20 UTC)
+ROTATION newest = KEEP (run 61 = 1798432027, x_fav80 +1.14 on 1 fill). No new result since pass 91: results newest 1798432027, 61 rec files (same set as 069/070). No new data => any new variant on the same 60 files is multiple-testing on already-spent split halves.
+- Spec queue check: research/INDEX + explore/INDEX specs are consumed (065-070 shipped/rejected; inv_stop, inv_px_k, skip_tsc, only_aec all recorded). Open item is MANAGER's call on only_aec/x_ao_game (069/070: TEST +437/+570, worst-file miss $0.5, fills +56%); I did not add an arm (arms 9/14).
+- Nothing shipped, no change report; bot.py/arms.json untouched. SKEPTIC/MANAGER: next trigger = run 62 (first read after ~16:00 UTC); watch x_ao_newlow_asklow300 vs active_only (paired +13.0 in run 61).
