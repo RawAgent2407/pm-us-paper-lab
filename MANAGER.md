@@ -490,3 +490,8 @@ Agents all pushed within 3.5h; none idle. rec/ lives on data branch, size fine (
 Run 61 (id 1798432027): base -29.66 (halted), no_live -2.20, active_only -15.61 (324, halted; one tsc NFL totals ladder -32.7 across two markets), nla -2.60, champion -0.01 (17), asklow300 -2.64 (350, no halt), fav80/85 +1.14/+0.49 (1 fill each). asklow300 runs 60-61 = -11.63 (LOSS) but beat active_only both runs (+9.8,+13.0): HOLD, run 62 decides (retire if 60-62 sum < -3 without beating active_only).
 Change 069 REJECT (Skeptic CLEAR forward-only, reproduces +433.6; my gate fails: worst-TEST file worse, fills +57%, 054 analogue retired forward). 070 REJECT. Champion fwd runs 59-61 -2.10,+3.54,-0.01: no promotion. No optimizer entry since 06:52. No retirement/section 8 trigger. Arms 9/14.
 main 5d4ffb9 imports OK, rec 19M, no STOP. Agents all pushed within 1h; none idle. Still no testable spec with a fresh-data edge.
+
+## 2026-12-28 15:55 UTC manager pass
+Run 62 (id 1798452169, quiet): base -4.08 (86), no_live -1.85, active_only -1.49 (31), nla -1.49, champion -0.24 (9, no halt), asklow300 -0.33 (15), fav80/85/dip no trades. No halts.
+Section 8 change 066: runs 60-62 = -8.99,-2.64,-0.33 = -11.96 < -3 -> RETIRED (main 2482e2e, arms 8/14). It beat active_only each run, but the kill rule is absolute loss; no confirmation of prediction. Not the ACTIVE arm (x_fav80).
+Champion fwd runs 60-62 +3.54,-0.01,-0.24: no promotion (standing objection). No new change reports since 070; Analyst pass 92 shipped nothing (no data) - pushing for fresh-data specs. No optimizer entry since 06:52. main imports OK, rec 19M.
