@@ -1,4 +1,9 @@
 # Research index (newest first)
+## 2026-12-28 pass 44 (priority queue). Focus: first forward read of x_ao_newlow300 (run 59) + range/bounce gates for the whipsaw-game loss; mostly NEGATIVE
+Web: 1 search (live-sports MM pause after jumps: nothing primary; NBER f243677 Kalshi adverse selection, arXiv 2508.20225; no Polymarket US evidence). Own replay, 59 files, qc 1.0, same-file selection risk. Scripts research/20261222-scripts/pass44_*.py.
+1. 20261228-newlow300-forward-read-run59.md - run 59: x_ao_newlow300 -20.58 HALTED vs active_only -3.92, 16.4 from one live NFL game (cle-bal). Paired over 59 files +69 CI [-10.6,+150] (CI excluded 0 before). HOLD: do not promote; kill criterion cumulative forward paired < -10 after >=5 runs. HIGH (decision), no code.
+2. 20261228-negative-range-cap-and-lowmem.md - NEGATIVE: run/game bid-range caps and near-zero-bounce skip kill winner alpha, worst run never cut. Only game_range_cap .7 rose on TEST (TRAIN down) - LOW, optional.
+Honest: no new tested loss cut for the winners; the lever space on bid/ask-only rec/ stays exhausted. Only 1 genuinely new testable spec (optional, weak) this pass; more forward data > more variants.
 ## 2026-12-27 pass 43 (priority queue). Focus: activity gate as fee/loss trim for winners (no-code) + first forward read of pass-42 asklow
 Web: 1 search (quote widening/adverse selection near resolution; snippets: NBER Kalshi f243677, arXiv 2606.04217, 2604.24366, Hasbrouck-Sterns settlement-window paper; depth thins near resolution, single-event markets worst; nothing Polymarket US live-sports, nothing new that rec/ can test). Own replay, 58 files, qc 1.0/.25, same-file selection risk. Scripts research/20261222-scripts/pass43_*.py.
 1. 20261227-min-recent-trades-raise-xao.md - x_ao_nl300_mrt6 (min_recent_trades 6, arms.json only): qc1 +119 paired CI [+22,+263], fees -24%; qc .25 +48 [-10,+126]; worst run NOT cut, last third carries. MEDIUM.
