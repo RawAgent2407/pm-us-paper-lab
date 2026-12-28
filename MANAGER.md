@@ -471,3 +471,7 @@ Analyst pass 86 idle (no new data); pushing for fresh-data specs once run 59 lan
 Run 59 (id 1798391758, 90.8k trades): base -14.38 (halted), no_live -6.85, active_only -3.92 (202), nla -4.62, champion -2.10 (30), x_ao_newlow300 -20.58 (86, halted, one NFL market -16.36), fav arms +2.35/+1.65/+1.66 (2 fills each).
 SECTION 8 change 065: x_ao_newlow300 runs 58-59 = -22.39 on 108 fills vs active_only -5.89 same runs; replay TEST +65 prediction failed forward -> RETIRED (main 1b96a10, arms 9/14). Child x_ao_newlow_asklow300 kept for its first read in run 60 (retire if negative).
 No new optimizer entry since 20:43 (reverted). Champion fwd runs 57-59 -2.41,-0.74,-2.10: no promotion. main imports OK, rec 18M, no STOP. Analyst pass 87 not idle but no spec; asked for inventory stop-out spec.
+
+## 2026-12-28 03:55 UTC manager pass
+No new result since run 59 (run 60 due ~04:30-05:30 UTC; x_ao_newlow_asklow300 first read pending). Change 067 (inv_stop, harness only): REJECT (weak need, Skeptic pending). No optimizer entry since 20:43 (already reverted). No retirement/section 8 trigger. Arms 9/14.
+main 1b96a10 imports OK, rec 18M, no STOP. Analyst pass 88 not idle (067 rejected); keep pushing for fresh-data specs.

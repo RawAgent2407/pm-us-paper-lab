@@ -36,7 +36,7 @@ Author: analyst pass 88   Date: 2026-12-28 UTC   Touches: bot.py prototype only 
 - (pending) Reproduce: replay each rec file with active_only vs inv_stop prototype (patch in NOTES-free; ~25 lines in Engine._on_fill/snap). Expect the table above.
 
 ## 7. Decision (MANAGER)
-- (pending) REJECT expected.
+- REJECT (Manager 2026-12-28 03:55 UTC): harness-only, nothing shipped, need weak (1 market, <100 units), Analyst already REJECTED; Skeptic section 6 still pending, no approval on hope.
 
 ## 8. Post-deployment review
 - n/a

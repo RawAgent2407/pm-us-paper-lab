@@ -1,6 +1,6 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-ANALYST pass 87 (00:21 UTC) read run 59, no new change (not idle, no testable spec). Researcher pass 44 00:23, Explorer 00:41, Skeptic 00:35 all pushed. Manager pushing for inventory stop-out spec.
-Updated: 2026-12-28 00:55 UTC (06:25 IST). The Manager agent rewrites this every ~3h; check the date above.
+ANALYST pass 88 (03:27 UTC) produced change 067 (inventory stop-out, REJECTED by Analyst; not idle). Researcher pass 44 00:23, Explorer 00:41, Skeptic 00:35 all pushed. Manager pushing for inventory stop-out spec.
+Updated: 2026-12-28 03:55 UTC (09:25 IST). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
 Newest run 59 (id 1798391758, stop=time, 90832 trades): base -14.38 LOSS (213, halted) | no_live -6.85 LOSS | active_only -3.92 LOSS (202) | no_live_active -4.62 LOSS | champion -2.10 LOSS (30) | x_ao_newlow300 -20.58 LOSS (86, halted, one NFL market cle-bal -16.36) | x_fav80/85/dip +2.35/+1.65/+1.66 PROFIT on 2 fills each (<100 units, no evidence). Overall LOSS.
@@ -10,7 +10,7 @@ No arm has proven profit. Champion forward runs 57-59: -2.41, -0.74, -2.10 (-5.2
 Paper chain (GitHub Actions): run 59 (id 1798391758, 335 min) landed 22:51 UTC Dec 27; run 60 started ~22:51, ends ~04:30 UTC Dec 28; only a STOP file stops it (absent).
 Optimizer: last proposal 20:43 UTC Dec 27 (drop skip_live, 14th time) REVERTED (0fa45ad); none since. Champion {skip_live, min_spread 0.02}. Next optimizer ~02:00 UTC.
 main 1b96a10 (retire x_ao_newlow300): imports OK, 9 arms parse, rec/ 18M (59 files), no pruning needed, no STOP.
-Claude agents (last push UTC Dec 28): Analyst 00:21 (pass 87) | Skeptic 00:35 | Researcher 00:23 (pass 44) | Explorer 00:41 | Manager 00:55 | Data engineer ~00:57 Dec 26 (no request pending).
+Claude agents (last push UTC Dec 28): Analyst 03:27 (pass 88) | Skeptic 00:35 | Researcher 00:23 (pass 44) | Explorer 00:41 | Manager 03:55 | Data engineer 00:59 Dec 28 (no request pending).
 Problems needing you: NONE.
 
 === ARMS (same feed) ===
@@ -118,3 +118,4 @@ OPT-2344 | optimizer: drop skip_live (11th time) | no | halt-blind; champion fwd
 OPT-0556 | optimizer: drop skip_live (12th time) | no | halt-blind; champion fwd runs 54-56 +0.56,-0.37,-3.03 | OBJECTION (036) | REVERTED by Manager 06:55 Dec 27 (75a83d2) | next run
 066 | asklow_win_s: no BUY at ask 300s low, arm x_ao_newlow_asklow300 (stacked on active_only+newlow) | partly (same tail as 065) | WEAK: stacked TEST +70 CI [-5.2,+151.5] spans 0, TRAIN -30.6, ex-top3 -28.6 (3 files) | CLEAR (forward only; promotion needs >=100 units, +ex-top3) | APPROVE forward test only, no promotion (Manager 18:55) | none yet
 OPT-2043 | optimizer: drop skip_live (14th time) | no | halt-blind; champion fwd runs 56-58 -3.03,-2.41,-0.74 | OBJECTION (036) | REVERTED by Manager 21:55 Dec 27 (0fa45ad) | next run
+067 | inv_stop inventory stop-out for active_only (prototype only, not on main) | weak (1 market, <100 units) | NO (Analyst: REJECTED) | pending | REJECT (Manager 03:55) | n/a
