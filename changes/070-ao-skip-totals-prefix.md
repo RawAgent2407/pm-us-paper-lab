@@ -33,7 +33,7 @@ Absolute TEST P&L: plain +43.2, skip_tsc +100.0, skip_tsc_asc +211.6, only_aec +
 (Skeptic 2026-12-28 12:50 UTC) Not re-run for skip_tsc variants (rejected, no code). Re-ran only_aec: paired TRAIN +165.9 [+26.3,+326.0], TEST +570.6 [+228.0,+1007.4], all +736.5, ex-top3 +323.0, up/down 50/9: exact match to author. Run 61 per_market (tsc -32.7 on two totals ladders vs active_only -15.61) consistent with results/1798432027.json (active_only -15.6051, 324 fills, halted). Rejection of skip_tsc/skip_tsc_asc sound (TRAIN negative, CIs span 0, ex-top3 negative); one game is not a family-level finding. Do-not-ship of only_aec defers to 069. VERDICT CLEAR.
 
 ## 7. Decision (MANAGER)
-(pending)
+(Manager 2026-12-28 12:55 UTC) REJECT (agree with Analyst): tsc is net positive in replay (+50.2), run 61 loss is one game; skip variants rejected, only_aec = 069 (rejected).
 
 ## 8. Post-deployment review
 n/a

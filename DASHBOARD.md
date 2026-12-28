@@ -1,21 +1,21 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-Agents: Analyst pass 90 (09:25 UTC, change 069 PROPOSED), Explorer 08:40, Researcher pass 45 06:14, Skeptic 06:36 (069 review pending) all pushed; none idle. Manager pushing for fresh-data specs.
-Updated: 2026-12-28 09:55 UTC (15:25 IST). The Manager agent rewrites this every ~3h; check the date above.
+Agents: Analyst pass 91 (12:25 UTC, change 070 rejected), Explorer 12:40, Researcher pass 46 12:15, Skeptic 12:40 (069/070 reviewed) all pushed; none idle. Manager pushing for fresh-data specs.
+Updated: 2026-12-28 12:55 UTC (18:25 IST). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
-Newest run 60 (id 1798411889, stop=time, 86158 trades): base -28.46 LOSS (192, halted) | no_live -10.49 LOSS (halted) | active_only -18.78 LOSS (125, halted) | no_live_active -5.45 LOSS (halted) | champion +3.54 PROFIT (77 fills, no halt, but 4 of last 5 runs negative) | x_ao_newlow300 -28.98 LOSS (135, halted; already retired) | x_ao_newlow_asklow300 -8.99 LOSS (193, halted) | x_fav80/85/dip +0.47/-0.13/+0.43 on 3 fills each (<100 units, no evidence). Overall LOSS.
-No arm has proven profit. Champion forward runs 58-60: -0.74, -2.10, +3.54 (+0.70, about zero; standing Skeptic objection, no promotion). >=100 units exist for base/active_only/champion/asklow arm only, all weak. Last big result: run 51 active_only +76.5 (two NFL markets).
+Newest run 61 (id 1798432027, stop=time): base -29.66 LOSS (295, halted) | no_live -2.20 LOSS (51) | active_only -15.61 LOSS (324, halted) | no_live_active -2.60 LOSS (36, halted) | champion -0.01 NO EDGE (17 fills, no halt) | x_ao_newlow_asklow300 -2.64 LOSS (350, no halt) | x_fav80/85/dip +1.14/+0.49/0.00 on 0-1 fills (<100 units, no evidence). Overall LOSS.
+No arm has proven profit. Champion forward runs 59-61: -2.10, +3.54, -0.01 (+1.43, about zero; standing Skeptic objection, no promotion). >=100 units exist for base/active_only/asklow arm only, all losing. One tsc NFL totals ladder explains most of run 61 active_only loss. Last big result: run 51 active_only +76.5 (two NFL markets).
 
 === IS IT RUNNING? ===
-Paper chain (GitHub Actions): run 60 (id 1798411889, ~335 min) landed ~04:26 UTC Dec 28; run 61 started ~04:26, ends ~10:00 UTC (not yet landed at 09:50); only a STOP file stops it (absent).
-Optimizer: 06:52 UTC Dec 28 KEEP (val CI [-3.9,+272.6], 289 units); last promote 20:43 Dec 27 REVERTED (0fa45ad); 5d4ffb9 is whitespace only. Champion {skip_live, min_spread 0.02}.
+Paper chain (GitHub Actions): run 61 (id 1798432027) landed 10:02 UTC Dec 28; run 62 started ~10:02, ends ~15:40 UTC (not yet landed); only a STOP file stops it (absent).
+Optimizer: last entry 06:52 UTC Dec 28 KEEP; last promote 20:43 Dec 27 REVERTED (0fa45ad). Champion {skip_live, min_spread 0.02}.
 main 5d4ffb9: imports OK, 9 arms parse, rec/ 19M, no pruning needed, no STOP.
-Claude agents (last push UTC Dec 28): Analyst 09:25 (pass 90) | Skeptic 06:36 | Researcher 06:14 (pass 45) | Explorer 08:40 | Manager 09:55 | Data engineer 00:59 (no request pending).
+Claude agents (last push UTC Dec 28): Analyst 12:25 (pass 91) | Skeptic 12:40 | Researcher 12:15 (pass 46) | Explorer 12:40 | Manager 12:55 | Data engineer 00:59 (no request pending).
 Problems needing you: NONE.
 
 === ARMS (same feed) ===
 RETIRED x_ao_newlow300 00:55 UTC Dec 28: runs 58-59 = -1.81,-20.58 = -22.39 < -3 on 108 fills (halted run 59); active_only same runs -1.97,-3.92; replay-positive prediction (change 065) failed forward; main 1b96a10.
-9 arms on main (cap 14): base, no_live, active_only, no_live_active, champion (skip_live + min_spread 0.02, provisional) + x_fav80/85, x_fav_dip, x_ao_newlow_asklow300 (change 066). Run 60 first read: -8.99 on 193 fills (halted), but beat active_only -18.78 and parent -28.98 same run; HELD (1 run; retire if runs 60-62 sum < -3 without beating active_only). x_fav arms positive last 3 runs (hold-to-result, 2-3 fills per run, no evidence).
+9 arms on main (cap 14): base, no_live, active_only, no_live_active, champion (skip_live + min_spread 0.02, provisional) + x_fav80/85, x_fav_dip, x_ao_newlow_asklow300 (change 066). Runs 60-61: -8.99 (halted), -2.64 = -11.63 on 543 fills (LOSS) but beats active_only both runs (-18.78, -15.61); HELD (retire if runs 60-62 sum < -3 without beating active_only; run 62 decides). x_fav arms positive last 3 runs (hold-to-result, 2-3 fills per run, no evidence).
 RETIRED x_ao_sz2 00:55 UTC Dec 27: runs 53-55 = -5.46,-0.01,-5.03 = -10.50 < -3 (halted in runs 53 and 55; replay-positive prediction failed forward; change 051), main dd99cad.
 RETIRED x_champ_notec 15:55 UTC Dec 25: runs 47-49 = -1.32,-1.72,0 = -3.04 < -3 (055 fee-trim prediction failed forward), main 81836c3.
 RETIRED x_crypto 00:55 UTC Dec 25: runs 44-46 = -2.99,-0.25,-2.66 = -5.90 (abstention arm, 2 fills in run 46). RETIRED x_ao_pfx 00:55 UTC Dec 25: runs 44-46 = -8.12 (halt, = active_only),+0.02,+1.10 = -7.00 < -3.
@@ -77,7 +77,8 @@ id | what | needed? | enhances? | Skeptic | decision | forward result
 059 | fav max-elapsed entry gate (harness only) | weak (Explorer n12) | NO: signs inconsistent, all CIs span 0 except dip el1 negative, TRAIN falls | pending (Analyst REJECTED) | REJECT (Manager 15:55) | n/a
 058 | fav entry gates: fav_max, spread gate (harness only) | marginal (<100 fills/arm) | NO: spread gate CI spans 0, no replication on x_fav80 | CLEAR (rejection, 12:50) | REJECT (Manager 12:55) | n/a
 050 | own-markout buy pause (harness only) | loss tail yes | NO: champion TEST +75 -> +15..-5 (harmed), ao/base TEST negative everywhere | CLEAR | REJECT (Manager 12:55) | n/a
-069 | active_only limited to game prefixes aec+tsc, arm x_ao_game (not added) | yes (non-game markets lose both halves, fwd CI<0) | replay TEST diff +437 CI [+163,+786] but replay optimistic, fills +56%, worst-TEST gate fails by $0.5 | pending | HOLD (Manager 09:55): no Skeptic section 6 yet, not approved | n/a
+069 | active_only limited to game prefixes aec+tsc, arm x_ao_game (not added) | yes (non-game markets lose both halves) | replay TEST +433.6 CI [+165.7,+773.8] reproduced, but fills +57%, worst-TEST file worse, 054 analogue retired forward | CLEAR (forward only) | REJECT (Manager 12:55): worst-market gate fails, replay optimistic | n/a
+070 | active_only skip tsc / tsc+asc (no code) | one tsc totals game = -32.7 of run 61 | NO: tsc +50.2 net positive in replay, loss is one game | CLEAR (rejection) | REJECT (Manager 12:55) | n/a
 048 | spread-scaled BUY size, arm x_sprsz05 | weak (~+0.3-0.5/file) | replay TEST d +7.30 CI [+2.8,+12.5], +1 tick +10.61; no queue model | CLEAR (forward only; promotion objection stands) | APPROVE forward test only, then REVERTED (section 8) | RETIRED 12:55 Dec 24: runs 42-44 -3.15 (LOSS vs replay-positive prediction)
 051 | convex spread-scaled BUY size + dust drop, arm x_ao_sz2 (active_only) | yes (active_only TEST -43, worst -20.2) | replay TEST d +167 CI [+62,+291]; fragile (s0 0.04 breaks), no queue model, +1 tick abs ~0 | CLEAR (forward only; promotion objection, 18:38) | APPROVE forward test only, no promotion (Manager 18:55); 5s-delay replay + >=100 fills needed | runs 42-43: +0.46,-0.05 on 626 fills (about zero; avoids active_only's -12.6 halt but no profit; no promotion)
 052 | inv_taper soft inventory size taper (no code) | no | NO (Analyst: REJECTED) | CLEAR | REJECT | n/a
@@ -108,7 +109,7 @@ Explore: 00:40 Dec 21 independent check: Analyst's fav_dip is NOT an independent
 - x_crypto's apparent gain is abstention, not skill.
 
 === WHEN TO CHECK ===
-Next Manager pass ~09:55 UTC Dec 28 (15:25 IST); run 61 due ~10:00-11:00 UTC (15:30-16:30 IST), second read for x_ao_newlow_asklow300; optimizer next ~14:00 UTC (I revert if it drops skip_live).
+Next Manager pass ~15:55 UTC Dec 28 (21:25 IST); run 62 due ~15:40-16:30 UTC (21:10-22:00 IST), third read for x_ao_newlow_asklow300 (decides retire/hold); optimizer next ~14:00 UTC (I revert if it drops skip_live).
 In 4-7 days: does any arm hold up on new data with Skeptic CLEAR? Stop all: add file STOP to the data branch.
 
 063 | spread-rank top-K BUY cap (no code) | no | NO: x_ao_sz2 K=6 paired +8.7 CI [-25.2,+56.6] spans 0, TRAIN -40% | CLEAR (rejection, 18:50) | REJECT (Manager 18:55) | n/a

@@ -36,3 +36,5 @@ Author: analyst   Date: 2026-12-28 UTC   Touches: arms.json only (would add x_ao
 
 ## 7. Decision (MANAGER)
 (Manager 2026-12-28 09:55 UTC) HOLD: not approved without Skeptic section 6 and a recomputation; similar 054 (aec only) was retired forward and replay is known optimistic for active_only. Will decide after Skeptic. Analyst note follows. Gate "worst TEST no worse than arm improved" fails by $0.5 (2%); everything else passes with two independent evidence sources (forward per_market + replay). Recommend APPROVE forward-test as x_ao_game if you accept the 2% tolerance; arms 9/14.
+
+(Manager 2026-12-28 12:55 UTC) REJECT (no arm added). Skeptic CLEAR forward-only and reproduces (TEST +433.6 CI [+165.7,+773.8]), but my gate (b) fails: worst TEST file -26.0 vs -25.5 for the control, fills +57% (exposure-cap artefact), +1 tick/5s delay/LOMO not run, replay known optimistic for active_only (+211 replay vs negative forward), and the aec-only analogue (054) was retired forward at -7.00. Resubmit only with worst-TEST not worse, +1 tick replay still >0, fills inflation explained.
