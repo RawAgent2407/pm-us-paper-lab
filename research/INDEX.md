@@ -1,4 +1,9 @@
 # Research index (newest first)
+## 2026-12-28 pass 45 (priority queue). Focus: Avellaneda-Stoikov PRICE skew + maker unwind + sweep freeze (own replay, 60 files, qc 1.0/.25, same-file selection risk, no CIs)
+Web: 1 search (A-S inventory skew; snippets: NYU Avellaneda-Stoikov, arXiv 2510.15205 prediction-market skew, 2508.20225; theory only, nothing Polymarket US). Scripts research/20261222-scripts/pass45_proto.py.
+1. 20261228-inventory-price-skew-champion.md - inv_px_k {0.5,1,2}: BUY price -= k*min(1,held_usd/max_pos)*spread. champion worst run -10.1 -> -3.3 (qc1) / -8.2 -> -2.3 (qc .25), TEST -23 -> -9; active_only qc-dependent (worse at .25), x_ao_newlow_asklow300 worse (halves). CHAMPION ONLY, MEDIUM, trims loss not alpha.
+2. 20261228-negative-ask-aggression-and-sweep-freeze.md - NEGATIVE: ask-aggression when holding (all cells -85..-180 on active_only) and freeze after through-bid sweeps (active_only +83 -> -170). Do not implement.
+Honest: NO tested loss cut for active_only / x_ao_* this pass (skew hurts them); only one positive spec, champion-only. Forward data > variants.
 ## 2026-12-28 pass 44 (priority queue). Focus: first forward read of x_ao_newlow300 (run 59) + range/bounce gates for the whipsaw-game loss; mostly NEGATIVE
 Web: 1 search (live-sports MM pause after jumps: nothing primary; NBER f243677 Kalshi adverse selection, arXiv 2508.20225; no Polymarket US evidence). Own replay, 59 files, qc 1.0, same-file selection risk. Scripts research/20261222-scripts/pass44_*.py.
 1. 20261228-newlow300-forward-read-run59.md - run 59: x_ao_newlow300 -20.58 HALTED vs active_only -3.92, 16.4 from one live NFL game (cle-bal). Paired over 59 files +69 CI [-10.6,+150] (CI excluded 0 before). HOLD: do not promote; kill criterion cumulative forward paired < -10 after >=5 runs. HIGH (decision), no code.
