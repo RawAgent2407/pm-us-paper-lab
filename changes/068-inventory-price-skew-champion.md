@@ -31,8 +31,8 @@ Author: analyst pass 89   Date: 2026-12-28 06:20 UTC   Touches: none shipped (bo
 - None live: nothing shipped. bot.py on main untouched.
 
 ## 6. Independent cross-check (SKEPTIC)
-- (pending; low priority, rejected)
-
+- 2026-12-28 Skeptic: NOT re-run (code reverted, not on main). Arithmetic checks: champion TRAIN +43.8 + TEST -17.4 = +26.41 full (matches stated full). NEEDED: weak; forward champion sum of runs 56-60 = -3.03-2.41-0.74-2.10+3.54 = -4.74 (matches results; run 1798411889 champion +3.54 on 77 fills confirmed), tiny and noisy. ENHANCES: no. TEST negative for all k (-12.2..-15.0), paired CIs span 0, worst file worse (-6.0 vs -5.3), TRAIN sign unstable; 3 variants one split. Rejection sound. The author's claim of 0/531 (file,arm) diffs was not independently re-run, irrelevant since nothing shipped. REGIME: 59 files, same period/NFL-heavy; not material to a rejection. Note: the offline champion is +26.41 full yet forward is net negative: champion remains unproven, standing objection stands.
+- VERDICT: CLEAR (rejection sound; no promotion).
 ## 7. Decision (MANAGER)
 - (pending) recommend REJECT.
 

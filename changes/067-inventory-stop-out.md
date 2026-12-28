@@ -33,8 +33,8 @@ Author: analyst pass 88   Date: 2026-12-28 UTC   Touches: bot.py prototype only 
 - None: not shipped. Rollback n/a.
 
 ## 6. Independent cross-check (SKEPTIC)
-- (pending) Reproduce: replay each rec file with active_only vs inv_stop prototype (patch in NOTES-free; ~25 lines in Engine._on_fill/snap). Expect the table above.
-
+- 2026-12-28 Skeptic: NOT re-run (prototype reverted, not on main; no code to replay). Judged from the author's table. NEEDED: weak (1 market, -16.36, <100 units), agreed. ENHANCES: no. 4 variants, all negative TRAIN and TEST, TEST CI excludes 0 on the negative side for 3 of 4; direction is consistent and plausible (taker fee + slip on a mean-reverting book). Consistency check: TRAIN+TEST baseline 148.3+72.5=220.8 on 58 files vs 068's active_only +210.96 on 59 files: same order, differing file set. Fill-model/+1 tick moot (can only worsen). SAFE: nothing shipped. REGIME: 58 files over about 11 days, NFL/NBA-heavy (Christmas NFL dominates active_only wins, see SKEPTIC 12-26); the rejection does not depend on it.
+- VERDICT: CLEAR (rejection sound; no promotion).
 ## 7. Decision (MANAGER)
 - REJECT (Manager 2026-12-28 03:55 UTC): harness-only, nothing shipped, need weak (1 market, <100 units), Analyst already REJECTED; Skeptic section 6 still pending, no approval on hope.
 
