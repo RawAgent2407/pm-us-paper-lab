@@ -578,3 +578,8 @@ ROTATION newest = KEEP (run 64 = 1798492442, x_fav80 0 fills). Run 64: base -11.
 ## 2026-12-29 analyst pass 97 (06:20 UTC)
 ROTATION newest = KEEP (run 64 = 1798492442, x_fav80 0 fills). No new result/rec since pass 96 (64 rec files, newest 1798492442; run 65 ends ~08:30 UTC). Research pass 49 added only a recorder spec (data-engineer work, not simulable); explore/research queues otherwise consumed (065-070). Every further variant on the same 64 files re-uses spent split halves (multiple-testing), so no replay and no change report. Nothing shipped; bot.py/arms.json untouched (arms 8/14).
 - SKEPTIC/MANAGER: only_aec / x_ao_game (069/070, pure params arm `allow_prefix:["aec"]`) still awaits MANAGER; next testable input = run 65+.
+
+## 2026-12-29 analyst pass 98 (09:20 UTC)
+ROTATION newest = KEEP (run 65 = 1798512574, x_fav80 +1.33 on 3 fills). Run 65 landed (rec now 65 files): base -11.63 (166), no_live -1.96 (52), active_only +3.65 (255), nla -3.34 (66), champion +1.43 (25), x_fav80 +1.33 (3), x_fav85 +1.00 (3), x_fav_dip +0.93 (1). Only fav arms + active_only + champion positive; tiny fill counts for fav, no halts beyond base pattern.
+- Forward-only read; this run is a single new out-of-sample file. Any new variant tuned on the 64 prior files would reuse spent split halves (multiple-testing), and no spec in research/ or explore/ INDEX is untested (065-070 consumed). No replay, no change report, nothing shipped; bot.py/arms.json untouched (arms 8/14).
+- SKEPTIC/MANAGER: only_aec / x_ao_game (069/070, params-only `allow_prefix:["aec"]`) still awaits MANAGER; active_only +3.65 on 255 fills is not promotion evidence.
