@@ -1,0 +1,2 @@
+# 2026-12-29 (04:40 run): 64 rec files (+1, 88KB), 104/106 games resolved (+1), 113 fav entries
+Reran 20261221b-fav-slices.py: all fav train n67 +0.051 [-.03,.125]; test n46 +0.043 [-.058,.134], identical to prior rerun. Only elapsed 0-0.5h test CI>0 (n13) but its train CI includes 0 -> rejected again (multiple comparisons). Below trigger (>=3 new resolved games or >=5 new rec files); queue unchanged (#1 quote_prefix_allow aec/tsc; x_fav* unproven, no promotion/sizing).
