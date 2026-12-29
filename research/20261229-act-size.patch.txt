@@ -1,0 +1,65 @@
+--- bot.py	2026-12-29 04:40:40.579660626 +0000
++++ /tmp/claude-0/-home-user-pm-us-paper-lab/445e4415-6649-559e-be9e-03dbaab77130/scratchpad/p/bot.py	2026-12-29 12:18:18.906917383 +0000
+@@ -37,6 +37,7 @@
+     allow_prefix=[],            # if set, buy only in markets whose slug's first token is listed (e.g. aec); exits unchanged (changes/054)
+     max_fills_per_hour=0,       # per market: stop buying after this many fills in the last hour (0 = off)
+     live_max_age_hours=0,       # skip_live fix: event time older than this many hours = long-dated future, not live (0 = old rule)
++    carry_exit=0, act_n0=0, act_drop=1,
+     mode="mm",                  # "mm" = market making; "swing" = taker entries on moves; "fav" = buy the in-game favorite, hold to the result
+     sw_lookback_min=30,         # swing: compare mid now vs mid this many minutes ago
+     sw_move=0.03,               # swing: entry when mid moved >= this (momentum: up; fade: down)
+@@ -102,6 +103,9 @@
+                 q = int(q * min(1.0, (s.ask - s.bid) / cfg["spread_size_s0"]) ** cfg.get("spread_size_pow", 1))
+                 if q < 1: q = 0 if cfg.get("spread_size_drop", 0) else 1
+             else: q = max(1, int(q * min(1.0, (s.ask - s.bid) / cfg["spread_size_s0"])))
++        if cfg.get('_act') is not None:
++            q = int(q * cfg['_act'])
++            if q < 1: q = 0 if cfg.get('act_drop') else 1
+         if q > 0: out.append(Order(s.slug, "BUY_LONG", bp, q))
+     if held > 0: out.append(Order(s.slug, "SELL_LONG", ap, held))
+     return out
+@@ -120,7 +124,9 @@
+                 q = min(o.qty, s.pos.get(o.slug, 0))
+                 if q > 0: s._fill(o, q)
+                 s.rest.remove(o)
+-    def on_trade(s, slug, price, qty):                # a print at/through our price (we are priced inside the book)
++    def on_trade(s, slug, price, qty):
++        # a print at/through our price (we are priced inside the book)
+         for o in list(s.rest):
+             if o.slug != slug or qty <= 0: continue
+             if o.side == "BUY_LONG" and price <= o.price: take = min(o.qty, qty)
+@@ -166,7 +172,7 @@
+         s.asks = collections.defaultdict(collections.deque)                       # slug -> (t, ask), last 1000 s (asklow_win_s)
+         s.bids = collections.defaultdict(collections.deque)                       # slug -> (t, bid), last 1000 s (newlow_win_s)
+         s.mids = collections.defaultdict(collections.deque)                       # slug -> (t, mid), last 3h
+-        s.pk = {}                                                                 # fav dip: in-game peak mid per side key
++        s.carry = {}; s.pk = {}                                                                 # fav dip: in-game peak mid per side key
+         s.sw = {n: {} for n in s.cfg}; s.swcd = {n: {} for n in s.cfg}            # swing: open trade / cooldown per market
+         for n, b in s.b.items():
+             if log: b.log = (lambda _n=n, **k: log(arm=_n, **k))
+@@ -237,6 +243,12 @@
+             ev = s.meta.get(slug)
+             if ev and now >= ev - cfg["live_lead_hours"] * 3600 and \
+                not (cfg["live_max_age_hours"] > 0 and now > ev + cfg["live_max_age_hours"] * 3600): return False
++        if cfg.get("carry_exit") and n is not None:
++            ev = s.meta.get(slug)
++            if ev and now >= ev:
++                lat = s.carry.setdefault(n, {})
++                if slug not in lat: lat[slug] = s.b[n].pos.get(slug, 0) > 0
++                if lat[slug]: return False
+         if cfg["min_recent_trades"] > 0:
+             cut = now - cfg["window_min"] * 60
+             if sum(1 for t in s.tr[slug] if t >= cut) < cfg["min_recent_trades"]: return False
+@@ -263,7 +275,11 @@
+             if ok and c["asklow_win_s"] > 0:
+                 lo = min((v for t, v in s.asks[sn.slug] if t >= now - c["asklow_win_s"]), default=None)
+                 if lo is not None and sn.ask <= lo: ok = False
+-            orders = strategy(c, sn, b.pos, b.exposure(), ok)
++            cc = c
++            if ok and c.get('act_n0'):
++                cut = now - c['window_min'] * 60
++                cc = dict(c, _act=min(1.0, sum(1 for t in s.tr[sn.slug] if t >= cut) / c['act_n0']))
++            orders = strategy(cc, sn, b.pos, b.exposure(), ok)
+             if any(o.side == "BUY_LONG" for o in orders): s.quoted[n].add(sn.slug)
+             b.requote(sn.slug, orders)
+         bq = s.bids[sn.slug]; bq.append((now, sn.bid))
