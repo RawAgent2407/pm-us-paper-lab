@@ -1,4 +1,10 @@
 # Research index (newest first)
+## 2026-12-29 pass 50. TESTED prototype pass (own replay, 65 rec files, fresh Engine per file, qc 1 and .25, paired bootstrap over files)
+Web: 2 searches (genesis-window paper on new Polymarket markets; US fee schedule re-check): nothing primary for Polymarket US, fee flag unchanged (unverified).
+1. 20261229-activity-scaled-size.md - act_n0 {30,60,120}: BUY qty *= min(1, prints_30min/act_n0), dust dropped. active_only paired +146..+272 (qc1, CI excl 0) / +152..+177 (qc .25, CI excl 0), monotone in n0, thirds +; champion+mrt3+act30 worst run -10.1 -> -3.2. CAVEAT: small-clip control (below) explains the qc .25 gain; worst run of ao NOT cut. MEDIUM-HIGH, ~8 lines, forward arm x_ao_act60.
+2. 20261229-ao-small-clip-control.md - arms.json only order_usd 1.5 on active_only: qc1 -6 (no gain), qc .25 +175 [+43,+298]. Validity control, shows ao at full clip is not robust to qc .25. LOW-MEDIUM.
+3. 20261229-negative-carry-exit-and-market-age.md - NEGATIVE: pre-start carry-exit inert (1-3 runs change), market-age gate has no early-life toxicity (new game markets are where ao wins). Do not implement.
+Honest: gains are replay-only, n0 chosen on the same 65 files (all values reported), no live confirmation; ao worst run still -20..-23.
 ## 2026-12-29 pass 49. DATA-request pass; no new replayable spec (deliberate)
 Web: 1 search (stale quotes/latency on Polymarket US). Third-party guides only (unverified): sports status feed wss://sports-api.polymarket.com/ws; US rejects new/replace orders not processed in 5 s under latency. Run 64 is only +1 quiet file (rec 64), so any new variant on spent halves = multiple-testing.
 1. 20261229-record-sports-status-feed.md - record score/status feed next to rec/ so `score_pause_s` can be tested later. MEDIUM, recorder only, verify endpoint first.
