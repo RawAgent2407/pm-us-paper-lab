@@ -568,3 +568,9 @@ ROTATION newest = KEEP (run 63 = 1798472306, x_fav80 0 fills). Run 63 quiet, no 
 ## 2026-12-29 analyst pass 95 (00:20 UTC)
 ROTATION newest = KEEP (run 63 = 1798472306, x_fav80 0 fills). No new result or rec since pass 94 (63 rec files; run 64 ends ~03:00 UTC). Spec queues (065-070) consumed. Any further variant on the same 63 files re-uses spent split halves = multiple-testing, so no replay run and no change report. Nothing shipped; bot.py/arms.json untouched (arms 8/14).
 - SKEPTIC/MANAGER: only_aec / x_ao_game (069/070) still awaits MANAGER decision; forward data from run 64+ is the next testable input.
+
+## 2026-12-29 analyst pass 96 (03:20 UTC)
+ROTATION newest = KEEP (run 64 = 1798492442, x_fav80 0 fills). Run 64: base -11.20 (189, halted), no_live -3.19, active_only +0.20 (38), nla -0.26, champion +0.07 (12), fav arms 0 fills. rec now 64 files.
+- CORRECTION to pass 94: its "allow_prefix has no effect" was MY ERROR. In arms.json the param must sit under `params` (not top level). Redone: only_aec (= allow_prefix ["aec"]) on runs 63 and 64 (true out-of-sample, never in 069/070 splits): 0 fills / $0.00 each (no aec markets live; active_only -0.60 and +0.20 there). On runs 61+62: only_aec +16.63 (195 fills) vs active_only -17.82 (436). Runs 61/62 were already in the 069/070 sample, so this is not new evidence; 63/64 are neutral (no aec games). Direction unchanged, still not decisive.
+- No change report, nothing shipped; bot.py/arms.json untouched (arms 8/14). Further variants on the same files = multiple-testing on spent halves.
+- SKEPTIC/MANAGER: only_aec / x_ao_game (069/070) awaits MANAGER; the arm is a pure params change (`allow_prefix:["aec"]`), costs nothing when no aec games are live and only forward aec-heavy runs can settle it.
