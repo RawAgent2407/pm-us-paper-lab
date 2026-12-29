@@ -1,4 +1,8 @@
 # Research index (newest first)
+## 2026-12-29 pass 48. NO-DATA pass, NO new spec (deliberate)
+Web: 1 search (in-play stale quotes / score-update lag for PM market makers): nothing primary; only Bartlett & O'Hara NBER f243677 (Kalshi adverse selection, single-name markets), arXiv 2605.00864 (Polymarket sports combinatorial inefficiency, final minutes), arXiv 2607.14430 (Kalshi price vs implied prob near expiry). Same snippets as passes 43-47; nothing Polymarket US, nothing rec/ (bid/ask/trade only, no score feed) can test.
+No new results since run 63 (rec 63 files vs 61 in pass 47): only +2 tiny quiet runs; any new variant on the same spent halves = multiple-testing. Required minimum of 2 new specs NOT met, on purpose; not inventing.
+Open items unchanged: Manager decision on only_aec (069/070); champion fwd runs 60-63 +3.54,-0.01,-0.24,-4.18 (no edge visible). If a score/clock feed is ever recorded, stale-quote pull on score jumps is the first thing to test.
 ## 2026-12-28 pass 47 (priority queue). Focus: fill-rate cap + passive ask as loss cuts for active_only/champion. NEGATIVE pass
 Web: 1 search (maker adverse selection / passive exits live sports; only snippets: Bartlett & O'Hara NBER f243677, arXiv 2605.00864, 2607.14430, 2604.10005; nothing Polymarket US, nothing testable that is new). Own replay 61 files, qc 1.0/.25, same-file selection risk, no CIs. Script research/20261222-scripts/pass47_proto.py. Run 62 (1798452169) is tiny (1003 trades, all arms ~ -0.2..-4), no forward signal.
 1. 20261228-negative-fill-cap-and-passive-ask.md - NEGATIVE: max_fills_per_hour {3..20} and ask pad {.002,.005} all turn active_only negative (TRAIN+TEST -20..-190); champion cap inert (+-3, worst run unchanged). Do not implement.
