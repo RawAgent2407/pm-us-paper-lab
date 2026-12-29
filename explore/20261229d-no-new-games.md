@@ -1,0 +1,2 @@
+# 2026-12-29 d (12:40 run): 65 rec files, unchanged since 08:40 run (newest rec identical)
+Reran 20261221b-fav-slices.py: identical to 20261229c (fav test n47 +0.045 [-.046,.133]; thirds +0.125/-0.017/+0.056; only elapsed 0-0.5h and UTC 12-24 test CI>0, train CI incl 0, rejected as multiple-comparison picks). No new data => no new testable hypothesis; (a),(g) still untestable (rec lacks side/size/outcome). Queue unchanged (#1 quote_prefix_allow aec/tsc; no x_fav* promotion/sizing).
