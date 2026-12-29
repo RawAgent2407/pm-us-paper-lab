@@ -1,4 +1,8 @@
 # Research index (newest first)
+## 2026-12-29 pass 49. DATA-request pass; no new replayable spec (deliberate)
+Web: 1 search (stale quotes/latency on Polymarket US). Third-party guides only (unverified): sports status feed wss://sports-api.polymarket.com/ws; US rejects new/replace orders not processed in 5 s under latency. Run 64 is only +1 quiet file (rec 64), so any new variant on spent halves = multiple-testing.
+1. 20261229-record-sports-status-feed.md - record score/status feed next to rec/ so `score_pause_s` can be tested later. MEDIUM, recorder only, verify endpoint first.
+Honest: required minimum of 2 new specs NOT met, on purpose; no tested loss cut for active_only / x_fav*. Open: Manager on only_aec; inv_px_k champion arm still needs forward judging.
 ## 2026-12-29 pass 48. NO-DATA pass, NO new spec (deliberate)
 Web: 1 search (in-play stale quotes / score-update lag for PM market makers): nothing primary; only Bartlett & O'Hara NBER f243677 (Kalshi adverse selection, single-name markets), arXiv 2605.00864 (Polymarket sports combinatorial inefficiency, final minutes), arXiv 2607.14430 (Kalshi price vs implied prob near expiry). Same snippets as passes 43-47; nothing Polymarket US, nothing rec/ (bid/ask/trade only, no score feed) can test.
 No new results since run 63 (rec 63 files vs 61 in pass 47): only +2 tiny quiet runs; any new variant on the same spent halves = multiple-testing. Required minimum of 2 new specs NOT met, on purpose; not inventing.
