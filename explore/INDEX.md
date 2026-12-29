@@ -1,4 +1,5 @@
 (2026-12-28 20:40 run: 62 rec files, no new data; 20261228f-no-new-games.md identical, queue unchanged.)
+(2026-12-29 20:40 run: 67 rec files, no new resolved games; 20261229f-no-new-games.md identical to rerun21, queue unchanged.)
 (2026-12-29 16:40 run: 66 rec files, no new resolved games; 20261229e-no-new-games.md identical to rerun21, queue unchanged.)
 (2026-12-29 12:40 run: 65 rec files, no new data; 20261229d-no-new-games.md identical to 20261229c, queue unchanged.)
 (2026-12-29 08:40 run: 65 rec files, 107/109 games (+3); 20261229c-fav-rerun21.md test +0.045 n47 [-.05,.13], no slice survives; queue unchanged.)

@@ -1,0 +1,2 @@
+# 2026-12-29 f (20:40 run): 67 rec files, no new resolved games (107/109)
+Reran 20261221b-fav-slices.py: identical to 20261229c/d/e (fav test n47 +0.045 [-.046,.133]; train +0.054 n68). Elapsed 0-0.5h test CI>0 (n13) but train CI incl 0 -> rejected as multiple-comparison pick. (a),(g) untestable (rec lacks side/size/outcome). Queue unchanged (#1 quote_prefix_allow aec/tsc; no x_fav* promotion/sizing).
