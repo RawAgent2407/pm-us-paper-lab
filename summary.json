@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:24:51Z",
+ "updated": "2026-12-29T14:00:26Z",
  "paper_only": true,
  "runs": [
   {
@@ -15148,6 +15148,189 @@
        0.931
       ]
      ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "dip_pk": 0.85
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1798532713,
+   "tag": "ci-52481290594",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 891,
+   "arms": {
+    "base": {
+     "pnl": -4.2527,
+     "fees": 3.9425,
+     "fills": 79,
+     "volume": 128.35,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 140,
+     "top_markets": [
+      [
+       "tec-nfl-champ-2027-02-14-w-chibea",
+       -0.355
+      ],
+      [
+       "tec-nba-champ-2027-06-18-w-sas",
+       0.342
+      ],
+      [
+       "tec-nba-champ-2027-06-18-w-bos",
+       -0.316
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -0.8002,
+     "fees": 1.4806,
+     "fills": 55,
+     "volume": 90.87,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 49,
+     "top_markets": [
+      [
+       "tec-nfl-mvp-2027-02-11-w-jaxsmi",
+       0.392
+      ],
+      [
+       "tec-nba-champ-2027-06-18-w-sas",
+       0.342
+      ],
+      [
+       "tec-nba-champ-2027-06-18-w-bos",
+       -0.316
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": -0.5277,
+     "fees": 0.5709,
+     "fills": 30,
+     "volume": 40.72,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 21,
+     "top_markets": [
+      [
+       "tec-nfl-opoy-2027-02-11-w-jahgib",
+       -0.777
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-jaxsmi",
+       0.392
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-bropur",
+       -0.116
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": -0.4294,
+     "fees": 0.465,
+     "fills": 19,
+     "volume": 34.15,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 10,
+     "top_markets": [
+      [
+       "tec-nfl-opoy-2027-02-11-w-jahgib",
+       -0.777
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-jaxsmi",
+       0.392
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-bropur",
+       -0.116
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": -0.3582,
+     "fees": 0.5137,
+     "fills": 5,
+     "volume": 13.3,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 15,
+     "top_markets": [
+      [
+       "tec-nfl-dpoy-2027-02-11-w-frewar",
+       -0.197
+      ],
+      [
+       "tec-nba-champ-2027-06-18-w-sas",
+       -0.089
+      ],
+      [
+       "ipcc-openai-2027-06-30",
+       -0.072
+      ]
+     ],
+     "params": {
+      "min_spread": 0.02,
+      "skip_live": true
+     }
+    },
+    "x_fav80": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav"
+     }
+    },
+    "x_fav85": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.85
+     }
+    },
+    "x_fav_dip": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
      "params": {
       "max_daily_loss_usd": 15.0,
       "mode": "fav",
