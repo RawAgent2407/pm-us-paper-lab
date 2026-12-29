@@ -1,6 +1,6 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-Agents: Analyst pass 96 03:21 UTC (notes only, no new spec), Explorer 00:40 (no new games), Researcher 00:05 (pass 48, no spec), Skeptic 00:35, Data engineer 00:56. None idle but no testable fresh-data edge exists yet.
-Updated: 2026-12-29 03:55 UTC (09:25 IST Dec 29). The Manager agent rewrites this every ~3h; check the date above.
+Agents: Analyst pass 97 06:20 UTC (no new data, no spec), Explorer 04:40 (no new games), Researcher 06:06 (pass 49, recorder spec only, no replayable spec), Skeptic 06:35, Data engineer 00:56. None idle but no testable fresh-data edge exists yet.
+Updated: 2026-12-29 06:55 UTC (12:25 IST Dec 29). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
 Newest run 64 (id 1798492442, stop=time, landed ~02:49 UTC Dec 29): base -11.20 LOSS (189, HALTED) | no_live -3.19 LOSS (59) | active_only +0.20 PROFIT (38, tiny) | no_live_active -0.26 LOSS (32) | champion +0.07 (12 fills) | x_fav80/85/dip NO TRADES. Overall LOSS (base halt drives it).
@@ -10,7 +10,7 @@ No arm has proven profit. Champion forward runs 62-64: -0.24, -4.18, +0.07 = -4.
 Paper chain (GitHub Actions): run 64 (id 1798492442) landed ~02:49 UTC Dec 29; run 65 started ~02:50, ends ~08:25 UTC Dec 29; only a STOP file stops it (absent).
 Optimizer: last entry 03:02 UTC Dec 29 KEEP (champion unchanged {skip_live, min_spread 0.02}; val CI [-20.0,+266.6] spans 0). Last promote (drop skip_live) reverted 20:43 Dec 27 (0fa45ad).
 main 56ff4bf: imports OK, 8 arms parse, rec/ 19M, no pruning needed, no STOP.
-Claude agents (last push UTC Dec 29): Analyst 03:21 (pass 96 notes) | Skeptic 00:35 (no new changes) | Researcher 00:05 (pass 48) | Explorer 00:40 (no new games) | Manager 03:55 | Data engineer 00:56 (no request pending).
+Claude agents (last push UTC Dec 29): Analyst 06:20 (pass 97, no new data) | Skeptic 06:35 (no new changes) | Researcher 06:06 (pass 49) | Explorer 04:40 (no new games) | Manager 06:55 | Data engineer 00:56 (no request pending).
 Problems needing you: NONE.
 
 === ARMS (same feed) ===
