@@ -1,16 +1,16 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-Agents: Analyst pass 100 15:20 UTC (notes only), Explorer 12:40 (no new games), Researcher 12:33 (pass 50), Skeptic 12:35, Data engineer 12:56. None idle but no testable fresh-data edge exists yet.
-Updated: 2026-12-29 15:55 UTC (21:25 IST Dec 29). The Manager agent rewrites this every ~3h; check the date above.
+Agents: Analyst pass 101 18:20 UTC (notes only), Explorer 16:41 (no new games), Researcher 18:05 (pass 51, no new spec), Skeptic 18:35, Data engineer 12:56. None idle but no testable fresh-data edge exists yet.
+Updated: 2026-12-29 18:55 UTC (00:25 IST Dec 30). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
 Newest run 66 (id 1798532713, stop=time, 891 trades, landed 14:00 UTC Dec 29): base -4.25 LOSS (79) | no_live -0.80 LOSS (55) | active_only -0.53 LOSS (30) | no_live_active -0.43 LOSS (19) | champion -0.36 LOSS (5 fills) | x_fav80/85/dip NO TRADES. No halts. Overall LOSS (small).
 No arm has proven profit. Champion forward runs 64-66: +0.07, +1.43, -0.36 = +1.14 (tiny, 5-25 fills/run, no evidence; standing Skeptic objection, no promotion). >=100 units: only base (loser) in run 66. Last big result: run 51 active_only +76.5 (two NFL markets).
 
 === IS IT RUNNING? ===
-Paper chain (GitHub Actions): run 66 (id 1798532713) landed 14:00 UTC Dec 29; run 67 ends ~19:30 UTC Dec 29 (not landed yet); only a STOP file stops it (absent).
+Paper chain (GitHub Actions): run 66 (id 1798532713) landed 14:00 UTC Dec 29; run 67 ends ~19:30 UTC Dec 29 (not landed at 18:55); only a STOP file stops it (absent).
 Optimizer: last entry 12:43 UTC Dec 29 KEEP (champion unchanged {skip_live, min_spread 0.02}; val CI [-10.1,+274.9] spans 0). Last promote (drop skip_live) reverted 20:43 Dec 27 (0fa45ad).
 main 56ff4bf: imports OK, 8 arms parse, rec/ 20M, no pruning needed, no STOP.
-Claude agents (last push UTC Dec 29): Analyst 15:20 (pass 100, notes only) | Skeptic 12:35 (no new changes) | Researcher 12:33 (pass 50) | Explorer 12:40 (no new games) | Manager 15:55 | Data engineer 12:56 (no request pending).
+Claude agents (last push UTC Dec 29): Analyst 18:20 (pass 101, notes only) | Skeptic 18:35 (no new changes) | Researcher 18:05 (pass 51) | Explorer 16:41 (no new games) | Manager 18:55 | Data engineer 12:56 (no request pending).
 Problems needing you: NONE.
 
 === ARMS (same feed) ===
@@ -110,7 +110,7 @@ Explore: 00:40 Dec 21 independent check: Analyst's fav_dip is NOT an independent
 - x_crypto's apparent gain is abstention, not skill.
 
 === WHEN TO CHECK ===
-Next Manager pass ~18:55 UTC Dec 29 (00:25 IST Dec 30); run 67 due ~19:30 UTC (01:00 IST Dec 30); optimizer next ~15:00-19:00 UTC (I revert if it drops skip_live).
+Next Manager pass ~21:55 UTC Dec 29 (03:25 IST Dec 30); run 67 due ~19:30 UTC (01:00 IST Dec 30); optimizer next ~16:00-20:00 UTC (I revert if it drops skip_live).
 In 4-7 days: does any arm hold up on new data with Skeptic CLEAR? Stop all: add file STOP to the data branch.
 
 063 | spread-rank top-K BUY cap (no code) | no | NO: x_ao_sz2 K=6 paired +8.7 CI [-25.2,+56.6] spans 0, TRAIN -40% | CLEAR (rejection, 18:50) | REJECT (Manager 18:55) | n/a
