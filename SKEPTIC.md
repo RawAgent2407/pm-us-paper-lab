@@ -255,3 +255,7 @@ Champion/arms audit: new run 1798472306 (335 min): base -9.97 (153), no_live -3.
 ## 2026-12-29 06:50 UTC
 No new change reports since 070 (all reviewed).
 Champion/arms audit: new run 1798492442 (335 min): base -11.20 (189, halted), no_live -3.19 (59), active_only +0.20 (38), no_live_active -0.26 (32), champion +0.07 (12), x_fav80/85/dip 0 fills (x_ao arms absent from this run). ACTIVE x_fav80 idle (0 fills): no evidence. Champion flat (+0.07), active_only +0.20 on 38 fills is noise. Standing objection to promoting any arm stays; active_only/ao_* wins are NOT promotion evidence.
+
+## 2026-12-29 12:50 UTC
+No new change reports since 070 (all reviewed).
+Champion/arms audit: new run 1798512574 (335 min): base -11.63 (166, halted), no_live -1.96 (52), active_only +3.65 (255 fills, halted despite positive P&L: loss-tail halt still firing), no_live_active -3.34 (66, halted), champion +1.43 (25), x_fav80/85/dip +1.33/+1.00/+0.93 (3/3/1 fills). ACTIVE x_fav80 +1.33 on 3 fills: no evidence. Champion positive this run but sign flips run to run: not promotion evidence. Standing objection to promoting any arm stays; active_only/ao_* wins are NOT promotion evidence.
