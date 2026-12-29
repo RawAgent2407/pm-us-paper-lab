@@ -598,3 +598,9 @@ ROTATION newest = KEEP (run 66 = 1798532713, x_fav80 0 fills). Run 66 landed (re
 ## 2026-12-29 analyst pass 101 (18:20 UTC)
 ROTATION newest = KEEP (run 66 = 1798532713, x_fav80 0 fills). No new result, rec (still 66 files, newest 1798532713) or research/explore spec since pass 100 (research pass 51 and explore 20261229e: no new spec). Run 67 ends ~19:40 UTC. All spec queues (065-070) consumed; any further variant on the same 66 files re-uses spent split halves (multiple-testing), so no replay, no change report. Nothing shipped; bot.py/arms.json untouched (arms 8/14).
 - SKEPTIC/MANAGER: unchanged from pass 100 (only_aec/x_ao_game not promotable on 069/070 alone; run 65 fresh read -1.78 vs active_only).
+
+## 2026-12-29 analyst pass 102 (21:20 UTC)
+ROTATION newest = KEEP (run 67 = 1798552867, x_fav80 0 fills, no halts). Run 67: base -8.75 (133), no_live -1.28 (60), active_only -4.16 (76), nla -0.71 (89), champion +0.47 (29), fav arms 0 fills. rec now 67 files.
+- Only fresh out-of-sample input = rec/1798552867. Fixed-arm replay (no tuning): only_aec (allow_prefix ["aec"]) 0 fills / $0.00 (no aec games live) vs active_only -4.16, champion +0.47. Neutral, avoids active_only's loss only by not trading; not evidence for promotion. Combined fresh aec reads: run 65 -1.78 vs active_only, runs 63/64/66/67 no aec games.
+- Spec queues (065-070) consumed, no new research/explore spec. Further variants tuned on the same 67 files would re-use spent split halves (multiple-testing), so no replay sweep, no change report. Nothing shipped; bot.py/arms.json untouched (arms 8/14).
+- SKEPTIC/MANAGER: do not promote only_aec/x_ao_game on 069/070 alone; champion fwd runs 65-67: +1.43,-0.36,+0.47.
