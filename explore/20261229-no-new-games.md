@@ -1,0 +1,2 @@
+# 2026-12-29 (00:40 run): 63 rec files (+1 small, 80KB), no new resolved games (103/105, 113 fav entries)
+Reran 20261221b-fav-slices.py: all fav train n67 +0.051 [-.03,.125]; test n46 +0.043 [-.058,.134], byte-identical to rerun20. Slice mining again would only add multiple-comparison noise on the same 46 test games. Nothing new survives; queue unchanged (#1 quote_prefix_allow aec/tsc; x_fav* unproven, no promotion/sizing). Trigger for next real pass: >=3 new resolved games or >=5 new rec files.
