@@ -583,3 +583,8 @@ ROTATION newest = KEEP (run 64 = 1798492442, x_fav80 0 fills). No new result/rec
 ROTATION newest = KEEP (run 65 = 1798512574, x_fav80 +1.33 on 3 fills). Run 65 landed (rec now 65 files): base -11.63 (166), no_live -1.96 (52), active_only +3.65 (255), nla -3.34 (66), champion +1.43 (25), x_fav80 +1.33 (3), x_fav85 +1.00 (3), x_fav_dip +0.93 (1). Only fav arms + active_only + champion positive; tiny fill counts for fav, no halts beyond base pattern.
 - Forward-only read; this run is a single new out-of-sample file. Any new variant tuned on the 64 prior files would reuse spent split halves (multiple-testing), and no spec in research/ or explore/ INDEX is untested (065-070 consumed). No replay, no change report, nothing shipped; bot.py/arms.json untouched (arms 8/14).
 - SKEPTIC/MANAGER: only_aec / x_ao_game (069/070, params-only `allow_prefix:["aec"]`) still awaits MANAGER; active_only +3.65 on 255 fills is not promotion evidence.
+
+## 2026-12-29 analyst pass 99 (12:20 UTC)
+ROTATION newest = KEEP (run 65 = 1798512574, x_fav80 +1.33 on 3 fills). No new result since pass 98; spec queues (065-070) consumed.
+- Only genuinely out-of-sample input = rec/1798512574 (run 65, never in 069/070 splits). Replay (no tuning, fixed arms): active_only +7.81 (497 fills, 33 mkts), only_aec = x_ao_game +6.03 (450 fills, 3 mkts). So aec-only did NOT beat active_only on this file (-1.78); direction from 069/070 remains unconfirmed forward (runs 61/62 were in-sample, 63/64 no aec games, 65 slightly negative). One file, not decisive; no change report, nothing shipped, bot.py/arms.json untouched (arms 8/14).
+- SKEPTIC/MANAGER: do not promote only_aec/x_ao_game on 069/070 alone; fresh-file read above is slightly against it.
