@@ -39,7 +39,7 @@ Forward-test only; promotion needs forward paired P&L vs active_only/champion po
 VERDICT: CLEAR (forward-test only; any promotion/adoption beyond the two forward arms is OBJECTED to until the forward gate above is met, and +1 tick/5s-delay replay is run)
 
 ## 7. Decision (MANAGER)
-(pending)
+2026-12-30 07:00 UTC: APPROVE forward test only. (a) needed: partly (champion TEST tail, ao worst file -20); (b) enhances: replay paired TEST CI>0 for both arms, worst TEST file not worse, but TRAIN CIs span 0, 70% of ao gain one day, +1 tick/5s delay not run; (c) Skeptic CLEAR, reproduces exactly; (d) paper-only, no risk limits touched, existing arms byte-identical. No promotion; prior replay-positive ao arms (051,054,065,066) failed forward. Kill: cumulative paired < -10 or x_ arm last 3 runs < -$3.
 
 ## 8. Post-deployment review
 (pending: judge per research/20261230-forward-judging-protocol.md)
