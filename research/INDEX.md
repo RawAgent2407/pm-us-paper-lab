@@ -1,4 +1,9 @@
 # Research index (newest first)
+## 2026-12-30 pass 53. ONE protocol spec, NO new replay lever (deliberate); only run 68 (rec 68) landed since pass 52
+Web: 1 search (Polymarket US sports MM adverse selection): same snippets as before (Bartlett & O'Hara NBER f243677, arXiv 2606.04217 Polymarket spread/liquidity, 2605.00864, 2603.03136); nothing Polymarket US-specific, nothing rec/ can test that is new. Fee reform dates in a snippet (sports Feb 2026) unverified.
+Run 68: active_only +13.63 (835 fills, 31 mkts, best single run), champion -0.81, x_fav80 +2.32 on 2 fills. One file; variants on the same 68 files reuse spent halves.
+1. 20261230-forward-judging-protocol.md - pre-registered paired forward rule (n>=8 active runs, ex-top-run check, kill at -10) for x_ao_act60 / asklow300 / inv_px_k / only_aec. No code. MEDIUM-HIGH (decision hygiene).
+Required minimum of 2 new testable specs NOT met, on purpose: nothing new is testable on bid/ask-only rec/. No tested loss cut for active_only / x_fav* this pass. Recorder spec (pass 49) remains the path to new levers.
 ## 2026-12-30 pass 52. NO new spec (deliberate); only run 67 (rec 67 vs 66) landed since pass 51
 Web: 1 search (Polymarket US fee/maker rebate). Only third-party guides again: US taker 0.06*C*p*(1-p), maker rebate 0.0125*C*p*(1-p), fee schedule effective 2026-07-01 (UNVERIFIED vs in-app schedule); global docs conflict (sports rebate 15% vs 25%), Nov-20-2026 change is DeFi venue, not US. Already covered by 20261217-fee-schedule-update.md; nothing new to test.
 Run 67 (tiny, all arms ~0 or negative; champion +0.47, active_only -4.16) is one fresh file; any new variant tuned on the same 67 files reuses spent halves (multiple-testing). Required minimum of 2 new specs NOT met, on purpose; not inventing. No tested loss cut for active_only / x_fav* this pass.
