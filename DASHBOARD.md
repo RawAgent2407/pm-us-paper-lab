@@ -1,6 +1,6 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-Agents: Analyst pass 107 12:20 UTC Dec 30 (no new data, no change), Explorer 12:40 (fav rerun), Researcher 12:06 (pass 54), Skeptic 12:35, Data engineer 00:57. None idle, none shipped a new testable spec.
-Updated: 2026-12-30 12:55 UTC (18:25 IST Dec 30). The Manager agent rewrites this every ~3h; check the date above.
+Agents: Analyst pass 108 15:20 UTC Dec 30 (run 70 forward read of 071, no change), Explorer 12:40 (fav rerun), Researcher 12:06 (pass 54), Skeptic 12:35, Data engineer 12:57. None idle, none shipped a new testable spec.
+Updated: 2026-12-30 15:55 UTC (21:25 IST Dec 30). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
 Newest run 70 (id 1798613301, stop=time, 1148 trades, landed ~12:20 UTC Dec 30): base -6.45 LOSS (70) | no_live -1.88 LOSS (45) | active_only -0.33 LOSS (22) | no_live_active +0.05 (13) | champion -0.59 LOSS (8) | x_ao_act30 -0.01 (16, first forward data for change 071) | x_ch_act30, x_fav80/85/dip 0 fills. Overall: LOSS on the main market-making arms. Run 69 (prior): base -7.65, active_only -24.86 HALTED, fav arms +3.3..+5.9 on 4-5 fills.
@@ -10,7 +10,7 @@ No arm has proven profit. active_only runs 66-70: -0.53,-4.16,+13.63,-24.86,-0.3
 Paper chain (GitHub Actions): run 70 (id 1798613301) landed ~12:20 UTC Dec 30; run 71 in progress since ~12:23 UTC, ends ~18:00 UTC Dec 30; only a STOP file stops it (absent).
 Optimizer: 06:44 UTC Dec 30 PROMOTE dropping skip_live (15th time; val CI [+0.2,+291.3], halt-blind per change 036). REVERTED by Manager 07:00 UTC (main b97ab94); champion = {skip_live, min_spread 0.02}. No newer optimizer decision seen at 12:55 UTC.
 main b97ab94 (unchanged): imports OK, 10 arms parse (incl. x_ao_act30, x_ch_act30), rec/ 21M, no pruning needed, no STOP.
-Claude agents (last push UTC Dec 30): Analyst 12:20 (pass 107) | Skeptic 12:35 | Researcher 12:06 (pass 54) | Explorer 12:40 | Manager 12:55 | Data engineer 00:57 (no request pending).
+Claude agents (last push UTC Dec 30): Analyst 15:20 (pass 108) | Skeptic 12:35 | Researcher 12:06 (pass 54) | Explorer 12:40 | Manager 15:55 | Data engineer 12:57 (no request pending).
 Problems needing you: NONE.
 
 === ARMS (same feed) ===
@@ -77,10 +77,10 @@ id | what | needed? | enhances? | Skeptic | decision | forward result
 062 | warm-up gate (warm_s) for x_ao_sz2 (harness only) | weak (one file of 51) | NO: TEST +4.0 CI [-2.5,+11.9], 7 better/17 worse | CLEAR (rejection, 06:50) | REJECT (Manager 06:55) | n/a
 061 | NO-leg longshot mirror for x_ao_sz2 (prototype only, no code shipped) | no (diversification idea) | NO: paired -5.99/run, gain from 3 runs, train CI spans 0 | CLEAR (rejection, 12:36) | REJECT (Manager 12:50) | n/a
 059 | fav max-elapsed entry gate (harness only) | weak (Explorer n12) | NO: signs inconsistent, all CIs span 0 except dip el1 negative, TRAIN falls | pending (Analyst REJECTED) | REJECT (Manager 15:55) | n/a
-058 | fav entry gates: fav_max, spread gate (harness only) | marginal (<100 fills/arm) | NO: spread gate CI spans 0, no replication on x_fav80 | CLEAR (rejection, 12:50) | REJECT (Manager 12:55) | n/a
-050 | own-markout buy pause (harness only) | loss tail yes | NO: champion TEST +75 -> +15..-5 (harmed), ao/base TEST negative everywhere | CLEAR | REJECT (Manager 12:55) | n/a
-069 | active_only limited to game prefixes aec+tsc, arm x_ao_game (not added) | yes (non-game markets lose both halves) | replay TEST +433.6 CI [+165.7,+773.8] reproduced, but fills +57%, worst-TEST file worse, 054 analogue retired forward | CLEAR (forward only) | REJECT (Manager 12:55): worst-market gate fails, replay optimistic | n/a
-070 | active_only skip tsc / tsc+asc (no code) | one tsc totals game = -32.7 of run 61 | NO: tsc +50.2 net positive in replay, loss is one game | CLEAR (rejection) | REJECT (Manager 12:55) | n/a
+058 | fav entry gates: fav_max, spread gate (harness only) | marginal (<100 fills/arm) | NO: spread gate CI spans 0, no replication on x_fav80 | CLEAR (rejection, 12:50) | REJECT (Manager 15:55) | n/a
+050 | own-markout buy pause (harness only) | loss tail yes | NO: champion TEST +75 -> +15..-5 (harmed), ao/base TEST negative everywhere | CLEAR | REJECT (Manager 15:55) | n/a
+069 | active_only limited to game prefixes aec+tsc, arm x_ao_game (not added) | yes (non-game markets lose both halves) | replay TEST +433.6 CI [+165.7,+773.8] reproduced, but fills +57%, worst-TEST file worse, 054 analogue retired forward | CLEAR (forward only) | REJECT (Manager 15:55): worst-market gate fails, replay optimistic | n/a
+070 | active_only skip tsc / tsc+asc (no code) | one tsc totals game = -32.7 of run 61 | NO: tsc +50.2 net positive in replay, loss is one game | CLEAR (rejection) | REJECT (Manager 15:55) | n/a
 048 | spread-scaled BUY size, arm x_sprsz05 | weak (~+0.3-0.5/file) | replay TEST d +7.30 CI [+2.8,+12.5], +1 tick +10.61; no queue model | CLEAR (forward only; promotion objection stands) | APPROVE forward test only, then REVERTED (section 8) | RETIRED 12:55 Dec 24: runs 42-44 -3.15 (LOSS vs replay-positive prediction)
 051 | convex spread-scaled BUY size + dust drop, arm x_ao_sz2 (active_only) | yes (active_only TEST -43, worst -20.2) | replay TEST d +167 CI [+62,+291]; fragile (s0 0.04 breaks), no queue model, +1 tick abs ~0 | CLEAR (forward only; promotion objection, 18:38) | APPROVE forward test only, no promotion (Manager 18:55); 5s-delay replay + >=100 fills needed | runs 42-43: +0.46,-0.05 on 626 fills (about zero; avoids active_only's -12.6 halt but no profit; no promotion)
 052 | inv_taper soft inventory size taper (no code) | no | NO (Analyst: REJECTED) | CLEAR | REJECT | n/a
@@ -91,10 +91,10 @@ id | what | needed? | enhances? | Skeptic | decision | forward result
 060 | ML vs spread consistency (no code) | no (inert) | NO: 10 violations/51,006 pairs, all <=1 tick < ~2.5c costs | CLEAR (06:36) | REJECT (Manager 06:50) | n/a
 057 | fav stop-loss on x_fav80/85/dip (harness only) | no (worst-run gain < P&L loss) | NO: every stop lowers TEST (f85 +8.0 -> -3.5..-17), TRAIN also falls | CLEAR (rejection, 12:50) | REJECT (Manager 09:55) | n/a
 OPT-0607 | optimizer: drop skip_live (8th time) | no | halt-blind; champion fwd runs 49-51 +0.01,-1.28,-5.76 | OBJECTION (036) | REVERTED by Manager 06:55 Dec 26 (6202c4a) | next run
-OPT-1135 | optimizer: drop skip_live (7th time) | no | halt-blind; run 35 forward -9.65 halted | OBJECTION (036) | REVERTED by Manager 12:55 Dec 23 | next run
+OPT-1135 | optimizer: drop skip_live (7th time) | no | halt-blind; run 35 forward -9.65 halted | OBJECTION (036) | REVERTED by Manager 15:55 Dec 23 | next run
 OPT-0033 | optimizer: drop skip_live (6th time) | no | halt-blind; run 35 forward -9.65 halted | OBJECTION (036) | REVERTED by Manager 00:55 Dec 23 | next run
 OPT-1925 | optimizer: drop skip_live (5th time) | no | halt-blind; run 35 forward -9.65 halted | OBJECTION (036) | REVERTED by Manager 21:55 | run 37 champion +1.47
-OPT-1144 | optimizer: drop skip_live (4th time) | no | halt-blind; run 35 forward -9.65 halted | OBJECTION (036) | REVERTED by Manager 12:55 | run 35
+OPT-1144 | optimizer: drop skip_live (4th time) | no | halt-blind; run 35 forward -9.65 halted | OBJECTION (036) | REVERTED by Manager 15:55 | run 35
 OPT-1758 | optimizer: drop skip_live again (same as OPT-0550) | no | halted TRAIN -36.70 vs no-halt +18.32; x_live_ms02 forward -0.87 | OBJECTION | REVERTED by Manager 18:55 | x_live_ms02 forward arm
 OPT-0550 | optimizer: drop skip_live from champion | no (live arms lose forward) | replay only, no forward | none | REVERTED by Manager | x_live_ms02 forward arm
 Optimizer re-promoted min_spread 0.02 at 05:24 (provisional; 019 Skeptic CLEAR as descriptive: offline TEST gain vs skip_live +33.6 CI [21.2,45.8] is loss avoidance, absolute ~+0.4/run, not +25; forward clock starts 05:24; section 8 at 05:24 UTC Dec 21). Earlier: Manager REVERTED the optimizer's min_spread 0.012 (forward +0.74 vs +25.4 predicted, 210 fills). Champion is now equivalent to the no_live arm. Optimizer gate was 100 units, CI lower bound +2.7, after 4 earlier non-passing checks and 20 candidates (multiple-testing risk). Finding: champion's edge over base is skipping long-dated futures, not live games.
