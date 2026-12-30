@@ -54,5 +54,21 @@
    "dip_lo": 0.7,
    "dip_hi": 0.85
   }
+ },
+ {
+  "name": "x_ao_act30",
+  "params": {
+   "min_recent_trades": 3,
+   "act_n0": 30
+  }
+ },
+ {
+  "name": "x_ch_act30",
+  "params": {
+   "skip_live": true,
+   "min_spread": 0.02,
+   "min_recent_trades": 3,
+   "act_n0": 30
+  }
  }
 ]

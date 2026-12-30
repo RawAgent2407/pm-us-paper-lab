@@ -36,6 +36,7 @@ BASE = dict(                    # per-arm defaults; arms.json overrides any of t
     skip_prefix=[],             # if set, never buy in markets whose slug's first token is listed (e.g. tec); exits unchanged (changes/055)
     allow_prefix=[],            # if set, buy only in markets whose slug's first token is listed (e.g. aec); exits unchanged (changes/054)
     max_fills_per_hour=0,       # per market: stop buying after this many fills in the last hour (0 = off)
+    act_n0=0, act_drop=1,       # mm: BUY qty *= min(1, prints_in_window/act_n0), dust dropped when act_drop (0 = off; changes/071)
     live_max_age_hours=0,       # skip_live fix: event time older than this many hours = long-dated future, not live (0 = old rule)
     mode="mm",                  # "mm" = market making; "swing" = taker entries on moves; "fav" = buy the in-game favorite, hold to the result
     sw_lookback_min=30,         # swing: compare mid now vs mid this many minutes ago
@@ -102,6 +103,9 @@ def strategy(cfg, s: Snap, pos: dict, expo: float, allowed: bool) -> list:
                 q = int(q * min(1.0, (s.ask - s.bid) / cfg["spread_size_s0"]) ** cfg.get("spread_size_pow", 1))
                 if q < 1: q = 0 if cfg.get("spread_size_drop", 0) else 1
             else: q = max(1, int(q * min(1.0, (s.ask - s.bid) / cfg["spread_size_s0"])))
+        if cfg.get("_act") is not None:
+            q = int(q * cfg["_act"])
+            if q < 1: q = 0 if cfg.get("act_drop") else 1
         if q > 0: out.append(Order(s.slug, "BUY_LONG", bp, q))
     if held > 0: out.append(Order(s.slug, "SELL_LONG", ap, held))
     return out
@@ -263,7 +267,11 @@ class Engine:
             if ok and c["asklow_win_s"] > 0:
                 lo = min((v for t, v in s.asks[sn.slug] if t >= now - c["asklow_win_s"]), default=None)
                 if lo is not None and sn.ask <= lo: ok = False
-            orders = strategy(c, sn, b.pos, b.exposure(), ok)
+            cc = c
+            if ok and c.get("act_n0"):
+                cut = now - c["window_min"] * 60
+                cc = dict(c, _act=min(1.0, sum(1 for t in s.tr[sn.slug] if t >= cut) / c["act_n0"]))
+            orders = strategy(cc, sn, b.pos, b.exposure(), ok)
             if any(o.side == "BUY_LONG" for o in orders): s.quoted[n].add(sn.slug)
             b.requote(sn.slug, orders)
         bq = s.bids[sn.slug]; bq.append((now, sn.bid))
