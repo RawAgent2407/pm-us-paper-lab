@@ -1,20 +1,20 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-Agents: Analyst pass 106 09:21 UTC Dec 30 (notes, no new change), Explorer 08:41 (fav rerun23), Researcher 06:06 (pass 53), Skeptic 06:46, Data engineer 00:57. None idle, none shipped a new testable spec.
-Updated: 2026-12-30 09:55 UTC (15:25 IST Dec 30). The Manager agent rewrites this every ~3h; check the date above.
+Agents: Analyst pass 107 12:20 UTC Dec 30 (no new data, no change), Explorer 12:40 (fav rerun), Researcher 12:06 (pass 54), Skeptic 12:35, Data engineer 00:57. None idle, none shipped a new testable spec.
+Updated: 2026-12-30 12:55 UTC (18:25 IST Dec 30). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
-Newest run 69 (id 1798593155, stop=time, 54349 trades, landed ~06:48 UTC Dec 30): base -7.65 LOSS (126) | no_live -3.37 LOSS (58) | active_only -24.86 LOSS (93 fills, HALTED) | no_live_active +0.46 PROFIT (48) | champion +0.02 (6) | x_fav80 +5.87 / x_fav85 +4.12 / x_fav_dip +3.34 PROFIT (4-5 fills each). Overall: loss on the main market-making arms.
-No arm has proven profit. active_only runs 65-69: +3.65,-0.53,-4.16,+13.63,-24.86 = -12.27 (LOSS, one halt): the run-68 +13.63 was not evidence. Champion fwd runs 67-69: +0.47,-0.81,+0.02 = -0.32 (5-29 fills; standing Skeptic objection, no promotion). Fav arms rest on 2-5 fills per run (small sample). >=100 units: base (loser), active_only (loser over 5 runs).
+Newest run 70 (id 1798613301, stop=time, 1148 trades, landed ~12:20 UTC Dec 30): base -6.45 LOSS (70) | no_live -1.88 LOSS (45) | active_only -0.33 LOSS (22) | no_live_active +0.05 (13) | champion -0.59 LOSS (8) | x_ao_act30 -0.01 (16, first forward data for change 071) | x_ch_act30, x_fav80/85/dip 0 fills. Overall: LOSS on the main market-making arms. Run 69 (prior): base -7.65, active_only -24.86 HALTED, fav arms +3.3..+5.9 on 4-5 fills.
+No arm has proven profit. active_only runs 66-70: -0.53,-4.16,+13.63,-24.86,-0.33 = -16.25 (LOSS). Champion fwd runs 68-70: -0.81,+0.02,-0.59 = -1.38 (6-14 fills; standing Skeptic objection, no promotion). Fav arms rest on 0-5 fills per run (small sample). >=100 units: base (loser), active_only (loser over 5 runs).
 
 === IS IT RUNNING? ===
-Paper chain (GitHub Actions): run 69 (id 1798593155) landed ~06:48 UTC Dec 30; run 70 in progress since 06:48 UTC, ends ~12:20 UTC Dec 30; only a STOP file stops it (absent).
-Optimizer: 06:44 UTC Dec 30 PROMOTE dropping skip_live (15th time; val CI [+0.2,+291.3], halt-blind per change 036). REVERTED by Manager 07:00 UTC (main b97ab94); champion = {skip_live, min_spread 0.02}.
-main b97ab94: imports OK, 10 arms parse (incl. x_ao_act30, x_ch_act30 from change 071), rec/ 20M, no pruning needed, no STOP.
-Claude agents (last push UTC Dec 30): Analyst 06:28 (pass 105) | Skeptic 06:46 | Researcher 06:06 (pass 53) | Explorer 04:40 | Manager 07:00 | Data engineer 00:57 (no request pending).
+Paper chain (GitHub Actions): run 70 (id 1798613301) landed ~12:20 UTC Dec 30; run 71 in progress since ~12:23 UTC, ends ~18:00 UTC Dec 30; only a STOP file stops it (absent).
+Optimizer: 06:44 UTC Dec 30 PROMOTE dropping skip_live (15th time; val CI [+0.2,+291.3], halt-blind per change 036). REVERTED by Manager 07:00 UTC (main b97ab94); champion = {skip_live, min_spread 0.02}. No newer optimizer decision seen at 12:55 UTC.
+main b97ab94 (unchanged): imports OK, 10 arms parse (incl. x_ao_act30, x_ch_act30), rec/ 21M, no pruning needed, no STOP.
+Claude agents (last push UTC Dec 30): Analyst 12:20 (pass 107) | Skeptic 12:35 | Researcher 12:06 (pass 54) | Explorer 12:40 | Manager 12:55 | Data engineer 00:57 (no request pending).
 Problems needing you: NONE.
 
 === ARMS (same feed) ===
-10 arms on main (cap 14): base, no_live, active_only, no_live_active, champion + x_fav80/85/dip + NEW x_ao_act30, x_ch_act30 (change 071, forward test only, first result in run 70/71). No retirement this pass (x_fav arms last 3 runs positive; no x_ arm below -3).
+10 arms on main (cap 14): base, no_live, active_only, no_live_active, champion + x_fav80/85/dip + NEW x_ao_act30, x_ch_act30 (change 071, forward test only, first result in run 70/71). No retirement this pass (x_fav arms last 3 runs positive; no x_ arm below -3). Run 70: x_ao_act30 -0.01 on 16 fills (active_only -0.33): 1 run, no verdict.
 RETIRED x_ao_newlow_asklow300 15:55 UTC Dec 28: runs 60-62 = -8.99,-2.64,-0.33 = -11.96 < -3 (~560 fills); beat active_only each run but kill rule is absolute loss; change 066 section 8: NOT confirmed, retired; main 2482e2e.
 RETIRED x_ao_newlow300 00:55 UTC Dec 28: runs 58-59 = -1.81,-20.58 = -22.39 < -3 on 108 fills (halted run 59); active_only same runs -1.97,-3.92; replay-positive prediction (change 065) failed forward; main 1b96a10.
 9 arms on main (cap 14): base, no_live, active_only, no_live_active, champion (skip_live + min_spread 0.02, provisional) + x_fav80/85, x_fav_dip, x_ao_newlow_asklow300 (change 066). Runs 60-61: -8.99 (halted), -2.64 = -11.63 on 543 fills (LOSS) but beats active_only both runs (-18.78, -15.61); HELD (retire if runs 60-62 sum < -3 without beating active_only; run 62 decides). x_fav arms positive last 3 runs (hold-to-result, 2-3 fills per run, no evidence).
@@ -114,7 +114,7 @@ Explore: 00:40 Dec 21 independent check: Analyst's fav_dip is NOT an independent
 - x_crypto's apparent gain is abstention, not skill.
 
 === WHEN TO CHECK ===
-Next Manager pass ~10:00 UTC Dec 30 (15:30 IST); run 70 due ~12:20 UTC Dec 30 (17:50 IST); optimizer next ~12:00-18:00 UTC (I revert if it drops skip_live).
+Next Manager pass ~16:00 UTC Dec 30 (21:30 IST); run 71 due ~18:00 UTC Dec 30 (23:30 IST); optimizer next ~12:00-18:00 UTC (I revert if it drops skip_live).
 In 4-7 days: does any arm hold up on new data with Skeptic CLEAR? Stop all: add file STOP to the data branch.
 
 063 | spread-rank top-K BUY cap (no code) | no | NO: x_ao_sz2 K=6 paired +8.7 CI [-25.2,+56.6] spans 0, TRAIN -40% | CLEAR (rejection, 18:50) | REJECT (Manager 18:55) | n/a
