@@ -457,18 +457,26 @@
    "pnl": 0.0,
    "fills": 0,
    "action": "KEEP (no trades)"
+  },
+  {
+   "run_id": 1798633451,
+   "t": "2026-12-30 17:59 UTC",
+   "active": "x_fav80",
+   "pnl": 0.0,
+   "fills": 0,
+   "action": "KEEP (no trades)"
   }
  ],
  "pooled": {
   "x_ao_sz2": 135.754,
   "x_ao_pfx": 69.919,
-  "active_only": 48.472,
+  "active_only": 50.473,
   "x_fav80": 31.41,
   "x_fav85": 27.575,
   "x_fav_dip": 19.925,
   "x_fav90": 2.663,
-  "x_ch_act30": 0,
-  "x_ao_act30": -0.015,
+  "x_ch_act30": 0.217,
+  "x_ao_act30": -0.526,
   "x_boring": -1.935,
   "x_depth03": -3.039,
   "x_swing_fade": -3.359,
@@ -483,12 +491,12 @@
   "x_live_ms02": -13.138,
   "x_crypto": -20.852,
   "x_band": -45.807,
-  "champion": -47.029,
+  "champion": -48.081,
   "x_no_sports": -48.938,
   "x_ao_newlow300": -51.366,
-  "no_live_active": -60.904,
-  "no_live": -207.413,
-  "base": -628.594
+  "no_live_active": -60.577,
+  "no_live": -212.249,
+  "base": -637.993
  },
- "updated": "2026-12-30 12:23 UTC"
+ "updated": "2026-12-30 17:59 UTC"
 }
