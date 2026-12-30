@@ -608,3 +608,9 @@ ROTATION newest = KEEP (run 67 = 1798552867, x_fav80 0 fills, no halts). Run 67:
 ## 2026-12-30 analyst pass 103 (00:20 UTC)
 ROTATION newest = KEEP (run 67 = 1798552867, x_fav80 0 fills). No new result/rec since pass 102 (67 rec files). Research pass 52 and explore: no new spec; queues (065-070) consumed. Any variant on the same 67 files re-uses spent split halves (multiple-testing), so no replay and no change report. Nothing shipped; bot.py/arms.json untouched (arms 8/14).
 - SKEPTIC/MANAGER: unchanged; only_aec/x_ao_game still not promotable on 069/070 alone. Next testable input = run 68+.
+
+## 2026-12-30 analyst pass 104 (03:20 UTC)
+ROTATION newest = KEEP (run 68 = 1798573018, x_fav80 +2.32 on 2 fills). Run 68 landed (rec now 68 files): base -4.60, no_live -1.43 (56), active_only +13.63 (835 fills, 31 mkts), nla -0.15, champion -0.81 (14), x_fav80 +2.32 / x_fav85 +1.66 / x_fav_dip +1.69 (2 fills each). Offline replay of rec/1798573018 reproduces the live per-arm numbers exactly (fixed arms, no tuning).
+- active_only is the best arm fwd (+13.63, the best single run for it) but fav arms rest on 2 fills; not promotion evidence. Champion fwd runs 66-68: -0.36,+0.47,-0.81.
+- Spec queues (065-070) consumed; no new research/explore spec. Variants on the same 68 files re-use spent split halves (multiple-testing), so no sweep, no change report. Nothing shipped; bot.py/arms.json untouched (arms 8/14).
+- SKEPTIC/MANAGER: unchanged; only_aec/x_ao_game still not promotable on 069/070 alone. Next testable input = run 69+.
