@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:48:02Z",
+ "updated": "2026-12-30T12:23:32Z",
  "paper_only": true,
  "runs": [
   {
@@ -15950,6 +15950,231 @@
       "max_daily_loss_usd": 15.0,
       "mode": "fav",
       "dip_pk": 0.85
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1798613301,
+   "tag": "ci-52697587094",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 1148,
+   "arms": {
+    "base": {
+     "pnl": -6.4526,
+     "fees": 4.3157,
+     "fills": 70,
+     "volume": 123.59,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 144,
+     "top_markets": [
+      [
+       "cpc-btc-pricerange-yr-12-31-2026-52500",
+       -1.042
+      ],
+      [
+       "tec-epl-title-2027-05-30-w-mnc",
+       -0.818
+      ],
+      [
+       "tec-ucl-final-2026-06-05-w-ars",
+       -0.351
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -1.8812,
+     "fees": 1.8592,
+     "fills": 45,
+     "volume": 67.91,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 47,
+     "top_markets": [
+      [
+       "opdc-trump-resig-2027-12-31",
+       -0.328
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-josall",
+       -0.325
+      ],
+      [
+       "tec-cfb-champ-2027-01-25-w-nd",
+       -0.288
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": -0.3341,
+     "fees": 0.6071,
+     "fills": 22,
+     "volume": 26.25,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 24,
+     "top_markets": [
+      [
+       "apdc-jenhua-nvda-ceo-again-2027-03-31",
+       -0.321
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-jaxsmi",
+       0.304
+      ],
+      [
+       "tec-nba-champ-2027-06-18-w-bos",
+       -0.114
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": 0.0455,
+     "fees": 0.3124,
+     "fills": 13,
+     "volume": 21.12,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 13,
+     "top_markets": [
+      [
+       "tec-nfl-mvp-2027-02-11-w-jaxsmi",
+       0.304
+      ],
+      [
+       "tec-nba-champ-2027-06-18-w-bos",
+       -0.114
+      ],
+      [
+       "tec-nfl-oroy-2027-02-11-w-cartat",
+       -0.08
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": -0.594,
+     "fees": 0.5201,
+     "fills": 8,
+     "volume": 13.52,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 35,
+     "top_markets": [
+      [
+       "tec-lal-title-2027-05-30-w-rma",
+       -0.256
+      ],
+      [
+       "tec-nfl-opoy-2027-02-11-w-jahgib",
+       -0.212
+      ],
+      [
+       "tec-nfl-oroy-2027-02-11-w-cartat",
+       -0.08
+      ]
+     ],
+     "params": {
+      "min_spread": 0.02
+     }
+    },
+    "x_fav80": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav"
+     }
+    },
+    "x_fav85": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.85
+     }
+    },
+    "x_fav_dip": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "dip_pk": 0.85
+     }
+    },
+    "x_ao_act30": {
+     "pnl": -0.0149,
+     "fees": 0.1239,
+     "fills": 16,
+     "volume": 8.13,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 19,
+     "top_markets": [
+      [
+       "tec-nfl-mvp-2027-02-11-w-jaxsmi",
+       0.176
+      ],
+      [
+       "apdc-jenhua-nvda-ceo-again-2027-03-31",
+       -0.103
+      ],
+      [
+       "astatc-nfl-rectds-2027-01-10-marhar-6pt5tds",
+       -0.059
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3,
+      "act_n0": 30
+     }
+    },
+    "x_ch_act30": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 8,
+     "top_markets": [],
+     "params": {
+      "min_spread": 0.02,
+      "skip_live": true,
+      "min_recent_trades": 3,
+      "act_n0": 30
      }
     }
    }
