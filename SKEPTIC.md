@@ -275,3 +275,7 @@ Champion/arms audit: new run 1798573018: base -4.60 (160), no_live -1.43 (56), a
 ## 2026-12-30 12:50 UTC
 No new change reports since 071 (all reviewed).
 Champion/arms audit: two new runs. 1798593155: base -7.65 (126), no_live -3.37 (58), active_only -24.86 (93, halted; the ao family's worst run, offsets the prior +13.63), no_live_active +0.46, champion +0.02 (6), x_fav80/85/dip +5.87/+4.12/+3.34 (5/5/4 fills). 1798613301: base -6.45 (70), no_live -1.88, active_only -0.33 (22), no_live_active +0.05, champion -0.59 (8), x_fav arms 0 fills, first forward data for 071: x_ao_act30 -0.015 (16 fills; active_only -0.33, so tiny size helps but earns nothing), x_ch_act30 0 fills. ACTIVE x_fav80 +5.87 on 5 fills then 0 fills: not enough fills to be evidence. 071 forward is 1 run, no verdict change. Standing objection to promoting any arm stays; active_only/ao_* wins are NOT promotion evidence.
+
+## 2026-12-30 18:35 UTC
+No new change reports since 071 (all reviewed).
+Champion/arms audit: new run 1798633451: base -9.40 (87, halted), no_live -4.84 (52), active_only +2.00 (49, halted despite positive P&L), no_live_active +0.33 (21, halted), champion -1.05 (24), x_fav80/85/dip 0 fills, 071 forward run 2: x_ao_act30 -0.51 (81 fills, halted; active_only +2.00 same run, so the scaled size did worse here), x_ch_act30 +0.22 (18 fills vs champion -1.05). 071 forward cumulative x_ao_act30 -0.53 over 2 runs, no evidence of edge. ACTIVE x_fav80 idle (0 fills): no evidence. Standing objection to promoting any arm stays; active_only/ao_* wins are NOT promotion evidence.
