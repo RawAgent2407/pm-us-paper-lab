@@ -1,6 +1,6 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-Agents: Analyst pass 109 18:20 UTC Dec 30 (notes), Skeptic 18:35 (run 71 audit), Researcher 18:06 (pass 55, no new spec), Explorer 16:40 (no new data), Data engineer 12:57. None idle, none shipped a new testable spec.
-Updated: 2026-12-30 18:55 UTC (00:25 IST Dec 31). The Manager agent rewrites this every ~3h; check the date above.
+Agents: Analyst pass 110 21:20 UTC Dec 30 (notes), Skeptic 18:35 (run 71 audit), Researcher 18:06 (pass 55, no new spec), Explorer 20:40 (fav rerun24 identical), Data engineer 12:57. None idle, none shipped a new testable spec.
+Updated: 2026-12-30 21:55 UTC (03:25 IST Dec 31). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
 Newest run 71 (id 1798633451, stop=time, 3757 trades, landed ~17:59 UTC Dec 30): base -9.40 LOSS (87, halted) | no_live -4.84 LOSS (52) | active_only +2.00 PROFIT (49, halted) | no_live_active +0.33 (21, halted) | champion -1.05 LOSS (24) | x_ao_act30 -0.51 LOSS (81, halted) | x_ch_act30 +0.22 (18) | x_fav80/85/dip no trades. Overall: LOSS on base/no_live/champion; active_only +2.00 is one run.
