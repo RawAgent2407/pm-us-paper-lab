@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:36:20Z",
+ "updated": "2026-12-30T01:12:13Z",
  "paper_only": true,
  "runs": [
   {
@@ -15514,6 +15514,216 @@
      "halted": false,
      "quoted_markets": 0,
      "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "dip_pk": 0.85
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1798573018,
+   "tag": "ci-52598048087",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 34629,
+   "arms": {
+    "base": {
+     "pnl": -4.6002,
+     "fees": 5.7468,
+     "fills": 160,
+     "volume": 372.05,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 143,
+     "top_markets": [
+      [
+       "aec-cfb-ecar-sc-2026-12-29",
+       1.182
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-jaxsmi",
+       0.882
+      ],
+      [
+       "apdc-nvda-board-departure-2027-06-30",
+       -0.388
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -1.4267,
+     "fees": 2.2345,
+     "fills": 56,
+     "volume": 132.54,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 49,
+     "top_markets": [
+      [
+       "tec-nfl-mvp-2027-02-11-w-jaxsmi",
+       0.882
+      ],
+      [
+       "tec-nba-champ-2027-06-18-w-bos",
+       -0.328
+      ],
+      [
+       "tec-nba-eastconf-2027-05-19-w-phi",
+       -0.313
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": 13.631,
+     "fees": 0.7683,
+     "fills": 835,
+     "volume": 2399.53,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 31,
+     "top_markets": [
+      [
+       "aec-cfb-ecar-sc-2026-12-29",
+       11.336
+      ],
+      [
+       "aec-cfb-okst-clmsn-2026-12-29",
+       2.951
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-jaxsmi",
+       0.834
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": -0.1495,
+     "fees": 0.5475,
+     "fills": 72,
+     "volume": 132.44,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 17,
+     "top_markets": [
+      [
+       "tec-nfl-mvp-2027-02-11-w-jaxsmi",
+       0.416
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-josall",
+       -0.302
+      ],
+      [
+       "ewc-pres-arg-2027-10-24-javmil",
+       -0.14
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": -0.8056,
+     "fees": 0.6895,
+     "fills": 14,
+     "volume": 22.01,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 25,
+     "top_markets": [
+      [
+       "tec-nfl-opoy-2027-02-11-w-jahgib",
+       -0.308
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-josall",
+       -0.304
+      ],
+      [
+       "ewc-pres-arg-2027-10-24-javmil",
+       -0.14
+      ]
+     ],
+     "params": {
+      "min_spread": 0.02,
+      "skip_live": true
+     }
+    },
+    "x_fav80": {
+     "pnl": 2.3239,
+     "fees": 0.0,
+     "fills": 2,
+     "volume": 10.0,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 2,
+     "top_markets": [
+      [
+       "aec-cfb-ecar-sc-2026-12-29#NO",
+       1.181
+      ],
+      [
+       "aec-cfb-okst-clmsn-2026-12-29",
+       1.143
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav"
+     }
+    },
+    "x_fav85": {
+     "pnl": 1.6605,
+     "fees": 0.0,
+     "fills": 2,
+     "volume": 10.0,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 2,
+     "top_markets": [
+      [
+       "aec-cfb-okst-clmsn-2026-12-29",
+       0.83
+      ],
+      [
+       "aec-cfb-ecar-sc-2026-12-29#NO",
+       0.83
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav",
+      "fav_th": 0.85
+     }
+    },
+    "x_fav_dip": {
+     "pnl": 1.6935,
+     "fees": 0.0,
+     "fills": 2,
+     "volume": 10.0,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 2,
+     "top_markets": [
+      [
+       "aec-cfb-ecar-sc-2026-12-29#NO",
+       0.863
+      ],
+      [
+       "aec-cfb-okst-clmsn-2026-12-29",
+       0.83
+      ]
+     ],
      "params": {
       "max_daily_loss_usd": 15.0,
       "mode": "fav",
