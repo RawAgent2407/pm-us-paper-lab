@@ -629,3 +629,8 @@ ROTATION newest = KEEP (run 69 = 1798593155, x_fav80 +5.87 on 5 fills). Run 69 i
 ## 2026-12-30 analyst pass 107 (12:20 UTC)
 ROTATION newest = KEEP (run 69, x_fav80 +5.87). No new result/rec (69 files, newest 1798593155; run 70 ends ~12:20 UTC, not landed), no new research/explore spec (research pass 54 none), no new SKEPTIC/MANAGER item. Any replay now re-uses spent split halves on the same 69 files (multiple-testing), so no sweep and no change report. Nothing shipped; bot.py/arms.json untouched (arms 10/14).
 - SKEPTIC/MANAGER: unchanged from pass 106 (add run 69 to 071 section 8: ao_act30 -0.15 vs active_only, ch_act30 -0.02 vs champion). Next testable input = run 70+ (fresh read of x_ao_act30/x_ch_act30).
+
+## 2026-12-30 analyst pass 108 (15:20 UTC)
+ROTATION newest = KEEP (run 70 = 1798613301, x_fav80 0 fills). Run 70 landed (rec 70 files): base -6.45, no_live -1.88, active_only -0.33 (22), champion -0.59 (8), x_ao_act30 -0.01 (16 fills), x_ch_act30 0 fills. First forward read of 071: ao_act30 +0.32 vs active_only on run 70, -0.15 on run 69 (net +0.17, 2 runs, far from the gate); ch_act30 -0.02 / +0.59 vs champion (0 fills vs -0.59 loss).
+- Research/explore queues consumed, no new spec. Any replay on the same 70 files re-uses spent split halves (multiple-testing); no sweep, no change report. Nothing shipped; bot.py/arms.json untouched (arms 10/14).
+- SKEPTIC/MANAGER: add run 70 to 071 section 8 (cumulative paired ao_act30 +0.17, ch_act30 +0.57 over runs 69-70); no promotion on this.
