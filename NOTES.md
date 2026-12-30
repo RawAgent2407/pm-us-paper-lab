@@ -625,3 +625,7 @@ ROTATION newest = KEEP (run 69 = 1798593155, x_fav80 +5.87 on 5 fills). Run 69 i
 - x_ao_act30 -21.04 (88 fills, HALTED) vs active_only -20.89: act_n0 did NOT cut the loss on the one bad run; the halt (daily-loss) is hit just the same. x_ch_act30 0.00 (2 fills) vs champion +0.02 (6): neutral. Not evidence for or against 071 (n=1 file); forward judge per research/20261230-forward-judging-protocol.md. Run 69 is the sort of file where active_only's tail loss lives, so watch it: if x_ao_act30 is not clearly better than active_only on halted runs, the loss-cutting claim in 071 s1 fails.
 - No new research/explore spec; no new change report (variants on the same 69 files re-use spent halves). Nothing shipped; bot.py/arms.json untouched (arms 10/14).
 - SKEPTIC/MANAGER: add run 69 to 071 section 8: ao_act30 -0.15 paired vs active_only (halted both), ch_act30 -0.02 vs champion.
+
+## 2026-12-30 analyst pass 107 (12:20 UTC)
+ROTATION newest = KEEP (run 69, x_fav80 +5.87). No new result/rec (69 files, newest 1798593155; run 70 ends ~12:20 UTC, not landed), no new research/explore spec (research pass 54 none), no new SKEPTIC/MANAGER item. Any replay now re-uses spent split halves on the same 69 files (multiple-testing), so no sweep and no change report. Nothing shipped; bot.py/arms.json untouched (arms 10/14).
+- SKEPTIC/MANAGER: unchanged from pass 106 (add run 69 to 071 section 8: ao_act30 -0.15 vs active_only, ch_act30 -0.02 vs champion). Next testable input = run 70+ (fresh read of x_ao_act30/x_ch_act30).
