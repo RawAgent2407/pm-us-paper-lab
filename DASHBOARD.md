@@ -1,13 +1,13 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-Agents: Analyst pass 105 06:28 UTC Dec 30 (change 071, new forward arms), Explorer 04:40 (no new games), Researcher 06:06 (pass 53), Skeptic 06:46 (071 CLEAR forward-only), Data engineer 00:57. None idle.
-Updated: 2026-12-30 07:00 UTC (12:30 IST Dec 30). The Manager agent rewrites this every ~3h; check the date above.
+Agents: Analyst pass 106 09:21 UTC Dec 30 (notes, no new change), Explorer 08:41 (fav rerun23), Researcher 06:06 (pass 53), Skeptic 06:46, Data engineer 00:57. None idle, none shipped a new testable spec.
+Updated: 2026-12-30 09:55 UTC (15:25 IST Dec 30). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
 Newest run 69 (id 1798593155, stop=time, 54349 trades, landed ~06:48 UTC Dec 30): base -7.65 LOSS (126) | no_live -3.37 LOSS (58) | active_only -24.86 LOSS (93 fills, HALTED) | no_live_active +0.46 PROFIT (48) | champion +0.02 (6) | x_fav80 +5.87 / x_fav85 +4.12 / x_fav_dip +3.34 PROFIT (4-5 fills each). Overall: loss on the main market-making arms.
 No arm has proven profit. active_only runs 65-69: +3.65,-0.53,-4.16,+13.63,-24.86 = -12.27 (LOSS, one halt): the run-68 +13.63 was not evidence. Champion fwd runs 67-69: +0.47,-0.81,+0.02 = -0.32 (5-29 fills; standing Skeptic objection, no promotion). Fav arms rest on 2-5 fills per run (small sample). >=100 units: base (loser), active_only (loser over 5 runs).
 
 === IS IT RUNNING? ===
-Paper chain (GitHub Actions): run 69 (id 1798593155) landed ~06:48 UTC Dec 30; run 70 ends ~12:20 UTC Dec 30 (not landed yet); only a STOP file stops it (absent).
+Paper chain (GitHub Actions): run 69 (id 1798593155) landed ~06:48 UTC Dec 30; run 70 in progress since 06:48 UTC, ends ~12:20 UTC Dec 30; only a STOP file stops it (absent).
 Optimizer: 06:44 UTC Dec 30 PROMOTE dropping skip_live (15th time; val CI [+0.2,+291.3], halt-blind per change 036). REVERTED by Manager 07:00 UTC (main b97ab94); champion = {skip_live, min_spread 0.02}.
 main b97ab94: imports OK, 10 arms parse (incl. x_ao_act30, x_ch_act30 from change 071), rec/ 20M, no pruning needed, no STOP.
 Claude agents (last push UTC Dec 30): Analyst 06:28 (pass 105) | Skeptic 06:46 | Researcher 06:06 (pass 53) | Explorer 04:40 | Manager 07:00 | Data engineer 00:57 (no request pending).
