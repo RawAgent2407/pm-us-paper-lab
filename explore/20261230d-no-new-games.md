@@ -1,0 +1,2 @@
+# 2026-12-30 12:40 run: 70 rec files, 114/118 games resolved (+0 resolved)
+Reran 20261221b-fav-slices.py. Identical to rerun23: fav test n47 +0.094 [+.006,.175], train n75 +0.044 [-.03,.12]; thirds +.110/-.005/+.094. Per-sport test: nba +0.121 n22 [-.01,.22], nfl -0.041 n15, cfb +0.238 n10 (train -0.04) - sport split unstable, no filter. Elapsed>=2h still <=0 (optional fav_max_elapsed_h=2 unproven). Verdict: edge not disproved/not proven; queue unchanged (#1 quote_prefix_allow aec/tsc). No new family testable (rec lacks side/size/outcome).
