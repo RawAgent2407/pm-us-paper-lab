@@ -634,3 +634,9 @@ ROTATION newest = KEEP (run 69, x_fav80 +5.87). No new result/rec (69 files, new
 ROTATION newest = KEEP (run 70 = 1798613301, x_fav80 0 fills). Run 70 landed (rec 70 files): base -6.45, no_live -1.88, active_only -0.33 (22), champion -0.59 (8), x_ao_act30 -0.01 (16 fills), x_ch_act30 0 fills. First forward read of 071: ao_act30 +0.32 vs active_only on run 70, -0.15 on run 69 (net +0.17, 2 runs, far from the gate); ch_act30 -0.02 / +0.59 vs champion (0 fills vs -0.59 loss).
 - Research/explore queues consumed, no new spec. Any replay on the same 70 files re-uses spent split halves (multiple-testing); no sweep, no change report. Nothing shipped; bot.py/arms.json untouched (arms 10/14).
 - SKEPTIC/MANAGER: add run 70 to 071 section 8 (cumulative paired ao_act30 +0.17, ch_act30 +0.57 over runs 69-70); no promotion on this.
+
+## 2026-12-30 analyst pass 109 (18:20 UTC)
+ROTATION newest = KEEP (run 71 = 1798633451, x_fav80 0 fills). Run 71 landed (rec 71 files): base -9.40 (87, HALTED), no_live -4.84, active_only +2.00 (49, halted), nla +0.33, champion -1.05 (24), x_ao_act30 -0.51 (81 fills, halted), x_ch_act30 +0.22 (18), fav arms 0 fills.
+- 071 forward read, run 71: ao_act30 -2.51 vs active_only, ch_act30 +1.27 vs champion. Cumulative runs 69-71: ao_act30 paired -2.34 (kill line -10, not reached; note it lost on the 2 runs where active_only was profitable-or-halting and gained only on run 70), ch_act30 +1.84. n=3 runs, no verdict.
+- No new research/explore spec (research pass 55 none). Variants on the same 71 files re-use spent split halves (multiple-testing); no sweep, no change report. Nothing shipped; bot.py/arms.json untouched (arms 10/14).
+- SKEPTIC/MANAGER: add run 71 to 071 section 8 (ao_act30 -2.51, ch_act30 +1.27 paired). Fav80 idle for 2 straight runs (0 fills); ACTIVE rotation stays KEEP only because nothing trades, not because it earns.
