@@ -614,3 +614,8 @@ ROTATION newest = KEEP (run 68 = 1798573018, x_fav80 +2.32 on 2 fills). Run 68 l
 - active_only is the best arm fwd (+13.63, the best single run for it) but fav arms rest on 2 fills; not promotion evidence. Champion fwd runs 66-68: -0.36,+0.47,-0.81.
 - Spec queues (065-070) consumed; no new research/explore spec. Variants on the same 68 files re-use spent split halves (multiple-testing), so no sweep, no change report. Nothing shipped; bot.py/arms.json untouched (arms 8/14).
 - SKEPTIC/MANAGER: unchanged; only_aec/x_ao_game still not promotable on 069/070 alone. Next testable input = run 69+.
+
+## 2026-12-30 analyst pass 105 (06:20 UTC)
+ROTATION newest = KEEP (run 68). No new data, but the researcher's act_n0 spec (pass 50) had never been shipped or gated: tested on 68 files, 34/34 split. Report: [changes/071-activity-scaled-size.md](changes/071-activity-scaled-size.md). Shipped default-off `act_n0` + forward arms x_ao_act30 (TEST +150.4 vs active_only +42.9, paired +107.5 [+4.9,+246.5], worst -20.1 vs -20.2) and x_ch_act30 (TEST +8.1 vs champion -25.9, paired +34.1 [+19.6,+50.6], worst -1.2 vs -5.8). Existing 8 arms byte-identical in replay. Arms 10/14.
+- Rejected: act60/act120 on active_only (bigger TEST gain but worst file -21.2/-22.0 vs -20.2: fails gate). Champion gain over the mrt3-only control is not significant.
+- SKEPTIC/MANAGER check: TRAIN CIs include 0; LOMO and +1 tick not run; ao gain depends on replay fill/queue model (researcher saw it shrink to a small-clip effect at qc .25); judge forward per research/20261230-forward-judging-protocol.md; kill if cumulative paired < -10.
