@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:46:14Z",
+ "updated": "2026-12-31T16:22:04Z",
  "paper_only": true,
  "runs": [
   {
@@ -17129,6 +17129,151 @@
       "skip_live": true,
       "min_recent_trades": 3,
       "act_n0": 30
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1798714005,
+   "tag": "ci-52950600347",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 1402,
+   "arms": {
+    "base": {
+     "pnl": -6.0249,
+     "fees": 2.743,
+     "fills": 108,
+     "volume": 152.68,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 140,
+     "top_markets": [
+      [
+       "cpc-btc-pricerange-yr-12-31-2026-47500",
+       -1.552
+      ],
+      [
+       "rdc-usfed-fomc-2027-01-27-nochng",
+       -1.201
+      ],
+      [
+       "apdc-nvda-board-departure-2027-06-30",
+       -0.435
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -1.9058,
+     "fees": 0.9214,
+     "fills": 51,
+     "volume": 79.65,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 48,
+     "top_markets": [
+      [
+       "rdc-usfed-fomc-2027-01-27-nochng",
+       -1.201
+      ],
+      [
+       "tec-cfb-champ-2027-01-25-w-utah",
+       -0.351
+      ],
+      [
+       "tec-cfb-champ-2027-01-25-w-uga",
+       -0.184
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": -8.7563,
+     "fees": 0.7879,
+     "fills": 110,
+     "volume": 197.35,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 19,
+     "top_markets": [
+      [
+       "cpc-btc-pricerange-yr-12-31-2026-52500",
+       -7.494
+      ],
+      [
+       "cpc-btc-pricerange-yr-12-31-2026-47500",
+       -1.682
+      ],
+      [
+       "enwc-uspres-nom-rep-2028-rondes",
+       0.392
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": 0.1882,
+     "fees": 0.959,
+     "fills": 79,
+     "volume": 120.93,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 10,
+     "top_markets": [
+      [
+       "rdc-usfed-fomc-2027-01-27-nochng",
+       -0.818
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-jaxsmi",
+       0.792
+      ],
+      [
+       "aec-cfb-iowa-nd-2027-01-01",
+       0.335
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": -0.0001,
+     "fees": 0.0002,
+     "fills": 1,
+     "volume": 0.0,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 15,
+     "top_markets": [
+      [
+       "tec-nfl-dpoy-2027-02-11-w-jefsim",
+       -0.0
+      ]
+     ],
+     "params": {
+      "min_spread": 0.02,
+      "skip_live": true
+     }
+    },
+    "x_fav80": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav"
      }
     }
    }

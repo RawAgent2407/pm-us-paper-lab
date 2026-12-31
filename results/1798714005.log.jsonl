@@ -1,0 +1,1025 @@
+{"event": "start", "n_markets": 400, "arms": [{"name": "base", "params": {}}, {"name": "no_live", "params": {"skip_live": true}}, {"name": "active_only", "params": {"min_recent_trades": 3}}, {"name": "no_live_active", "params": {"skip_live": true, "min_recent_trades": 3}}, {"name": "champion", "params": {"skip_live": true, "min_spread": 0.02}}, {"name": "x_fav80", "params": {"mode": "fav", "fav_th": 0.8, "max_daily_loss_usd": 15.0}}], "minutes": 335.0, "t": 1798714006.2125018}
+{"event": "tick", "updates": 290, "trades": 0, "equity": {"base": 0.0, "no_live": 0.0, "active_only": 0.0, "no_live_active": 0.0, "champion": 0.0, "x_fav80": 0.0}, "t": 1798714036.5673616}
+{"event": "tick", "updates": 296, "trades": 0, "equity": {"base": 0.0, "no_live": 0.0, "active_only": 0.0, "no_live_active": 0.0, "champion": 0.0, "x_fav80": 0.0}, "t": 1798714066.570642}
+{"event": "tick", "updates": 298, "trades": 0, "equity": {"base": 0.0, "no_live": 0.0, "active_only": 0.0, "no_live_active": 0.0, "champion": 0.0, "x_fav80": 0.0}, "t": 1798714096.5716777}
+{"event": "tick", "updates": 301, "trades": 9, "equity": {"base": 0.0, "no_live": 0.0, "active_only": 0.0, "no_live_active": 0.0, "champion": 0.0, "x_fav80": 0.0}, "t": 1798714126.5727656}
+{"event": "tick", "updates": 304, "trades": 9, "equity": {"base": 0.0, "no_live": 0.0, "active_only": 0.0, "no_live_active": 0.0, "champion": 0.0, "x_fav80": 0.0}, "t": 1798714156.5733767}
+{"event": "tick", "updates": 309, "trades": 10, "equity": {"base": 0.0, "no_live": 0.0, "active_only": 0.0, "no_live_active": 0.0, "champion": 0.0, "x_fav80": 0.0}, "t": 1798714186.5740945}
+{"event": "tick", "updates": 309, "trades": 11, "equity": {"base": 0.0, "no_live": 0.0, "active_only": 0.0, "no_live_active": 0.0, "champion": 0.0, "x_fav80": 0.0}, "t": 1798714216.5746987}
+{"event": "tick", "updates": 311, "trades": 11, "equity": {"base": 0.0, "no_live": 0.0, "active_only": 0.0, "no_live_active": 0.0, "champion": 0.0, "x_fav80": 0.0}, "t": 1798714246.575695}
+{"event": "tick", "updates": 312, "trades": 11, "equity": {"base": 0.0, "no_live": 0.0, "active_only": 0.0, "no_live_active": 0.0, "champion": 0.0, "x_fav80": 0.0}, "t": 1798714276.5768812}
+{"event": "tick", "updates": 319, "trades": 11, "equity": {"base": 0.0, "no_live": 0.0, "active_only": 0.0, "no_live_active": 0.0, "champion": 0.0, "x_fav80": 0.0}, "t": 1798714306.577882}
+{"event": "tick", "updates": 321, "trades": 11, "equity": {"base": 0.0, "no_live": 0.0, "active_only": 0.0, "no_live_active": 0.0, "champion": 0.0, "x_fav80": 0.0}, "t": 1798714336.5785882}
+{"event": "tick", "updates": 325, "trades": 11, "equity": {"base": 0.0, "no_live": 0.0, "active_only": 0.0, "no_live_active": 0.0, "champion": 0.0, "x_fav80": 0.0}, "t": 1798714366.5798059}
+{"event": "tick", "updates": 328, "trades": 14, "equity": {"base": 0.0, "no_live": 0.0, "active_only": 0.0, "no_live_active": 0.0, "champion": 0.0, "x_fav80": 0.0}, "t": 1798714396.5806894}
+{"event": "tick", "updates": 336, "trades": 14, "equity": {"base": 0.0, "no_live": 0.0, "active_only": 0.0, "no_live_active": 0.0, "champion": 0.0, "x_fav80": 0.0}, "t": 1798714426.5821402}
+{"event": "tick", "updates": 337, "trades": 19, "equity": {"base": 0.0, "no_live": 0.0, "active_only": 0.0, "no_live_active": 0.0, "champion": 0.0, "x_fav80": 0.0}, "t": 1798714456.5831225}
+{"event": "tick", "updates": 341, "trades": 19, "equity": {"base": 0.0, "no_live": 0.0, "active_only": 0.0, "no_live_active": 0.0, "champion": 0.0, "x_fav80": 0.0}, "t": 1798714486.5844855}
+{"event": "tick", "updates": 347, "trades": 20, "equity": {"base": 0.0, "no_live": 0.0, "active_only": 0.0, "no_live_active": 0.0, "champion": 0.0, "x_fav80": 0.0}, "t": 1798714516.5852156}
+{"event": "tick", "updates": 350, "trades": 22, "equity": {"base": 0.0, "no_live": 0.0, "active_only": 0.0, "no_live_active": 0.0, "champion": 0.0, "x_fav80": 0.0}, "t": 1798714546.5860355}
+{"event": "tick", "updates": 351, "trades": 24, "equity": {"base": 0.0, "no_live": 0.0, "active_only": 0.0, "no_live_active": 0.0, "champion": 0.0, "x_fav80": 0.0}, "t": 1798714576.5866406}
+{"arm": "base", "event": "fill", "slug": "tec-nba-roy-2027-06-18-w-ajdyb", "side": "BUY_LONG", "qty": 0.04, "price": 0.181, "t": 1798714597.9705691}
+{"arm": "base", "event": "fill", "slug": "tec-nba-roy-2027-06-18-w-cameboo", "side": "BUY_LONG", "qty": 0.1, "price": 0.101, "t": 1798714601.9102302}
+{"event": "tick", "updates": 355, "trades": 26, "equity": {"base": -0.0001, "no_live": 0.0, "active_only": 0.0, "no_live_active": 0.0, "champion": 0.0, "x_fav80": 0.0}, "t": 1798714606.587903}
+{"event": "tick", "updates": 355, "trades": 26, "equity": {"base": -0.0001, "no_live": 0.0, "active_only": 0.0, "no_live_active": 0.0, "champion": 0.0, "x_fav80": 0.0}, "t": 1798714636.5887032}
+{"event": "tick", "updates": 357, "trades": 27, "equity": {"base": -0.0001, "no_live": 0.0, "active_only": 0.0, "no_live_active": 0.0, "champion": 0.0, "x_fav80": 0.0}, "t": 1798714666.590439}
+{"event": "tick", "updates": 358, "trades": 27, "equity": {"base": -0.0001, "no_live": 0.0, "active_only": 0.0, "no_live_active": 0.0, "champion": 0.0, "x_fav80": 0.0}, "t": 1798714696.591342}
+{"event": "tick", "updates": 360, "trades": 27, "equity": {"base": -0.0001, "no_live": 0.0, "active_only": 0.0, "no_live_active": 0.0, "champion": 0.0, "x_fav80": 0.0}, "t": 1798714726.592198}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "BUY_LONG", "qty": 35, "price": 0.141, "t": 1798714738.7283556}
+{"arm": "no_live", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "BUY_LONG", "qty": 35, "price": 0.141, "t": 1798714738.7285216}
+{"arm": "active_only", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "BUY_LONG", "qty": 35, "price": 0.141, "t": 1798714738.7285717}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "BUY_LONG", "qty": 35, "price": 0.141, "t": 1798714738.7286005}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 0.01, "price": 0.139, "t": 1798714738.784604}
+{"arm": "no_live", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 0.01, "price": 0.139, "t": 1798714738.784647}
+{"arm": "active_only", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 0.01, "price": 0.139, "t": 1798714738.7846618}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 0.01, "price": 0.139, "t": 1798714738.7846744}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "BUY_LONG", "qty": 0.99, "price": 0.131, "t": 1798714751.8800907}
+{"arm": "no_live", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "BUY_LONG", "qty": 0.99, "price": 0.131, "t": 1798714751.8801336}
+{"arm": "active_only", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "BUY_LONG", "qty": 0.99, "price": 0.131, "t": 1798714751.880148}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "BUY_LONG", "qty": 0.99, "price": 0.131, "t": 1798714751.8801594}
+{"event": "tick", "updates": 364, "trades": 32, "equity": {"base": -0.386, "no_live": -0.3859, "active_only": -0.3859, "no_live_active": -0.3859, "champion": 0.0, "x_fav80": 0.0}, "t": 1798714756.5932477}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "BUY_LONG", "qty": 2.0, "price": 0.131, "t": 1798714764.2012525}
+{"arm": "no_live", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "BUY_LONG", "qty": 2.0, "price": 0.131, "t": 1798714764.2013001}
+{"arm": "active_only", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "BUY_LONG", "qty": 2.0, "price": 0.131, "t": 1798714764.2013137}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "BUY_LONG", "qty": 2.0, "price": 0.131, "t": 1798714764.201326}
+{"arm": "base", "event": "fill", "slug": "aqc-cfb-cfp-2027-01-25-finalq-nd", "side": "BUY_LONG", "qty": 0.02, "price": 0.541, "t": 1798714768.1549735}
+{"event": "tick", "updates": 365, "trades": 36, "equity": {"base": -0.3881, "no_live": -0.3879, "active_only": -0.3879, "no_live_active": -0.3879, "champion": 0.0, "x_fav80": 0.0}, "t": 1798714786.5944574}
+{"event": "tick", "updates": 365, "trades": 36, "equity": {"base": -0.3881, "no_live": -0.3879, "active_only": -0.3879, "no_live_active": -0.3879, "champion": 0.0, "x_fav80": 0.0}, "t": 1798714816.5950487}
+{"arm": "base", "event": "fill", "slug": "aqc-cfb-cfp-2027-01-25-finalq-nd", "side": "BUY_LONG", "qty": 0.01, "price": 0.541, "t": 1798714826.95104}
+{"event": "tick", "updates": 370, "trades": 41, "equity": {"base": -0.3881, "no_live": -0.3879, "active_only": -0.3879, "no_live_active": -0.3879, "champion": 0.0, "x_fav80": 0.0}, "t": 1798714846.5961049}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-oroy-2027-02-11-w-fermen", "side": "BUY_LONG", "qty": 0.01, "price": 0.181, "t": 1798714850.3023748}
+{"arm": "no_live", "event": "fill", "slug": "tec-nfl-oroy-2027-02-11-w-fermen", "side": "BUY_LONG", "qty": 0.01, "price": 0.181, "t": 1798714850.3024535}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-oroy-2027-02-11-w-fermen", "side": "BUY_LONG", "qty": 1.73, "price": 0.181, "t": 1798714850.3025067}
+{"arm": "no_live", "event": "fill", "slug": "tec-nfl-oroy-2027-02-11-w-fermen", "side": "BUY_LONG", "qty": 1.73, "price": 0.181, "t": 1798714850.302523}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-oroy-2027-02-11-w-fermen", "side": "BUY_LONG", "qty": 0.26, "price": 0.181, "t": 1798714850.3025572}
+{"arm": "no_live", "event": "fill", "slug": "tec-nfl-oroy-2027-02-11-w-fermen", "side": "BUY_LONG", "qty": 0.26, "price": 0.181, "t": 1798714850.3025706}
+{"event": "tick", "updates": 372, "trades": 45, "equity": {"base": -0.3901, "no_live": -0.3899, "active_only": -0.3879, "no_live_active": -0.3879, "champion": 0.0, "x_fav80": 0.0}, "t": 1798714876.5971804}
+{"arm": "base", "event": "fill", "slug": "tec-nba-champ-2027-06-18-w-sas", "side": "BUY_LONG", "qty": 1.0, "price": 0.261, "t": 1798714892.2613747}
+{"arm": "no_live", "event": "fill", "slug": "tec-nba-champ-2027-06-18-w-sas", "side": "BUY_LONG", "qty": 1.0, "price": 0.261, "t": 1798714892.261465}
+{"event": "tick", "updates": 377, "trades": 46, "equity": {"base": -0.3907, "no_live": -0.3909, "active_only": -0.3879, "no_live_active": -0.3879, "champion": 0.0, "x_fav80": 0.0}, "t": 1798714906.5977721}
+{"event": "tick", "updates": 378, "trades": 46, "equity": {"base": -0.3907, "no_live": -0.3909, "active_only": -0.3879, "no_live_active": -0.3879, "champion": 0.0, "x_fav80": 0.0}, "t": 1798714936.598477}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-oroy-2027-02-11-w-fermen", "side": "BUY_LONG", "qty": 24.999999999999996, "price": 0.181, "t": 1798714950.7369914}
+{"arm": "no_live", "event": "fill", "slug": "tec-nfl-oroy-2027-02-11-w-fermen", "side": "BUY_LONG", "qty": 24.999999999999996, "price": 0.181, "t": 1798714950.737101}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-oroy-2027-02-11-w-fermen", "side": "SELL_LONG", "qty": 1.98, "price": 0.179, "t": 1798714950.7638068}
+{"arm": "no_live", "event": "fill", "slug": "tec-nfl-oroy-2027-02-11-w-fermen", "side": "SELL_LONG", "qty": 1.98, "price": 0.179, "t": 1798714950.7638328}
+{"event": "tick", "updates": 379, "trades": 47, "equity": {"base": -0.6678, "no_live": -0.6681, "active_only": -0.3879, "no_live_active": -0.3879, "champion": 0.0, "x_fav80": 0.0}, "t": 1798714966.599682}
+{"event": "tick", "updates": 379, "trades": 48, "equity": {"base": -0.6678, "no_live": -0.6681, "active_only": -0.3879, "no_live_active": -0.3879, "champion": 0.0, "x_fav80": 0.0}, "t": 1798714996.600508}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-oroy-2027-02-11-w-fermen", "side": "BUY_LONG", "qty": 1.02, "price": 0.171, "t": 1798715011.1609778}
+{"arm": "no_live", "event": "fill", "slug": "tec-nfl-oroy-2027-02-11-w-fermen", "side": "BUY_LONG", "qty": 1.02, "price": 0.171, "t": 1798715011.1610222}
+{"arm": "active_only", "event": "fill", "slug": "tec-nfl-oroy-2027-02-11-w-fermen", "side": "BUY_LONG", "qty": 1.02, "price": 0.171, "t": 1798715011.161039}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-oroy-2027-02-11-w-fermen", "side": "BUY_LONG", "qty": 1.02, "price": 0.171, "t": 1798715011.161053}
+{"event": "tick", "updates": 384, "trades": 49, "equity": {"base": -0.6689, "no_live": -0.6691, "active_only": -0.3889, "no_live_active": -0.3889, "champion": 0.0, "x_fav80": 0.0}, "t": 1798715026.6015515}
+{"event": "tick", "updates": 387, "trades": 49, "equity": {"base": -0.6689, "no_live": -0.6691, "active_only": -0.3889, "no_live_active": -0.3889, "champion": 0.0, "x_fav80": 0.0}, "t": 1798715056.6020977}
+{"event": "tick", "updates": 387, "trades": 49, "equity": {"base": -0.6689, "no_live": -0.6691, "active_only": -0.3889, "no_live_active": -0.3889, "champion": 0.0, "x_fav80": 0.0}, "t": 1798715086.6033547}
+{"event": "tick", "updates": 389, "trades": 49, "equity": {"base": -0.6689, "no_live": -0.6691, "active_only": -0.3889, "no_live_active": -0.3889, "champion": 0.0, "x_fav80": 0.0}, "t": 1798715116.6037533}
+{"event": "tick", "updates": 390, "trades": 49, "equity": {"base": -0.6689, "no_live": -0.6691, "active_only": -0.3889, "no_live_active": -0.3889, "champion": 0.0, "x_fav80": 0.0}, "t": 1798715146.6048758}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 2.43, "price": 0.139, "t": 1798715153.2116342}
+{"arm": "no_live", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 2.43, "price": 0.139, "t": 1798715153.2116816}
+{"arm": "active_only", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 2.43, "price": 0.139, "t": 1798715153.2116961}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 2.43, "price": 0.139, "t": 1798715153.2117078}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 0.01, "price": 0.139, "t": 1798715153.211753}
+{"arm": "no_live", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 0.01, "price": 0.139, "t": 1798715153.2117662}
+{"arm": "active_only", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 0.01, "price": 0.139, "t": 1798715153.2117755}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 0.01, "price": 0.139, "t": 1798715153.2117844}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 5.46, "price": 0.139, "t": 1798715153.2118163}
+{"arm": "no_live", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 5.46, "price": 0.139, "t": 1798715153.2118275}
+{"arm": "active_only", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 5.46, "price": 0.139, "t": 1798715153.2118363}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 5.46, "price": 0.139, "t": 1798715153.2118452}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 30.080000000000005, "price": 0.139, "t": 1798715153.2274725}
+{"arm": "no_live", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 30.080000000000005, "price": 0.139, "t": 1798715153.2275543}
+{"arm": "active_only", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 30.080000000000005, "price": 0.139, "t": 1798715153.2275825}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 30.080000000000005, "price": 0.139, "t": 1798715153.227595}
+{"event": "tick", "updates": 392, "trades": 53, "equity": {"base": -0.327, "no_live": -0.3273, "active_only": -0.0471, "no_live_active": -0.0471, "champion": 0.0, "x_fav80": 0.0}, "t": 1798715176.6056619}
+{"event": "tick", "updates": 392, "trades": 55, "equity": {"base": -0.327, "no_live": -0.3273, "active_only": -0.0471, "no_live_active": -0.0471, "champion": 0.0, "x_fav80": 0.0}, "t": 1798715206.6066995}
+{"event": "tick", "updates": 392, "trades": 55, "equity": {"base": -0.327, "no_live": -0.3273, "active_only": -0.0471, "no_live_active": -0.0471, "champion": 0.0, "x_fav80": 0.0}, "t": 1798715236.6076128}
+{"arm": "base", "event": "fill", "slug": "aqc-cfb-cfp-2027-01-25-finalq-nd", "side": "BUY_LONG", "qty": 0.01, "price": 0.541, "t": 1798715249.864626}
+{"event": "tick", "updates": 392, "trades": 56, "equity": {"base": -0.3271, "no_live": -0.3273, "active_only": -0.0471, "no_live_active": -0.0471, "champion": 0.0, "x_fav80": 0.0}, "t": 1798715266.608952}
+{"event": "tick", "updates": 392, "trades": 56, "equity": {"base": -0.3271, "no_live": -0.3273, "active_only": -0.0471, "no_live_active": -0.0471, "champion": 0.0, "x_fav80": 0.0}, "t": 1798715296.6095395}
+{"event": "tick", "updates": 392, "trades": 57, "equity": {"base": -0.3271, "no_live": -0.3273, "active_only": -0.0471, "no_live_active": -0.0471, "champion": 0.0, "x_fav80": 0.0}, "t": 1798715326.610961}
+{"event": "tick", "updates": 393, "trades": 58, "equity": {"base": -0.3271, "no_live": -0.3273, "active_only": -0.0471, "no_live_active": -0.0471, "champion": 0.0, "x_fav80": 0.0}, "t": 1798715356.6129506}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "BUY_LONG", "qty": 13.07, "price": 0.131, "t": 1798715361.143355}
+{"arm": "no_live", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "BUY_LONG", "qty": 13.07, "price": 0.131, "t": 1798715361.1434062}
+{"arm": "active_only", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "BUY_LONG", "qty": 13.07, "price": 0.131, "t": 1798715361.143445}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "BUY_LONG", "qty": 13.07, "price": 0.131, "t": 1798715361.1434586}
+{"event": "tick", "updates": 394, "trades": 60, "equity": {"base": -0.3401, "no_live": -0.3403, "active_only": -0.0602, "no_live_active": -0.0602, "champion": 0.0, "x_fav80": 0.0}, "t": 1798715386.6141403}
+{"event": "tick", "updates": 394, "trades": 60, "equity": {"base": -0.3401, "no_live": -0.3403, "active_only": -0.0602, "no_live_active": -0.0602, "champion": 0.0, "x_fav80": 0.0}, "t": 1798715416.6157076}
+{"event": "tick", "updates": 404, "trades": 60, "equity": {"base": -0.3401, "no_live": -0.3403, "active_only": -0.0602, "no_live_active": -0.0602, "champion": 0.0, "x_fav80": 0.0}, "t": 1798715446.616985}
+{"event": "tick", "updates": 429, "trades": 60, "equity": {"base": -0.3401, "no_live": -0.3403, "active_only": -0.0602, "no_live_active": -0.0602, "champion": 0.0, "x_fav80": 0.0}, "t": 1798715476.6181104}
+{"event": "tick", "updates": 430, "trades": 60, "equity": {"base": -0.3401, "no_live": -0.3403, "active_only": -0.0602, "no_live_active": -0.0602, "champion": 0.0, "x_fav80": 0.0}, "t": 1798715506.6195471}
+{"event": "tick", "updates": 459, "trades": 60, "equity": {"base": -0.3401, "no_live": -0.3403, "active_only": -0.0602, "no_live_active": -0.0602, "champion": 0.0, "x_fav80": 0.0}, "t": 1798715536.6207247}
+{"event": "tick", "updates": 481, "trades": 61, "equity": {"base": -0.3401, "no_live": -0.3403, "active_only": -0.0602, "no_live_active": -0.0602, "champion": 0.0, "x_fav80": 0.0}, "t": 1798715566.6215718}
+{"event": "tick", "updates": 485, "trades": 61, "equity": {"base": -0.3401, "no_live": -0.3403, "active_only": -0.0602, "no_live_active": -0.0602, "champion": 0.0, "x_fav80": 0.0}, "t": 1798715596.6227074}
+{"event": "tick", "updates": 486, "trades": 61, "equity": {"base": -0.3401, "no_live": -0.3403, "active_only": -0.0602, "no_live_active": -0.0602, "champion": 0.0, "x_fav80": 0.0}, "t": 1798715626.6236436}
+{"event": "tick", "updates": 486, "trades": 61, "equity": {"base": -0.3401, "no_live": -0.3403, "active_only": -0.0602, "no_live_active": -0.0602, "champion": 0.0, "x_fav80": 0.0}, "t": 1798715656.624856}
+{"event": "tick", "updates": 486, "trades": 64, "equity": {"base": -0.3401, "no_live": -0.3403, "active_only": -0.0602, "no_live_active": -0.0602, "champion": 0.0, "x_fav80": 0.0}, "t": 1798715686.6251884}
+{"event": "tick", "updates": 497, "trades": 64, "equity": {"base": -0.3401, "no_live": -0.3403, "active_only": -0.0602, "no_live_active": -0.0602, "champion": 0.0, "x_fav80": 0.0}, "t": 1798715716.6263058}
+{"event": "tick", "updates": 557, "trades": 64, "equity": {"base": -0.3401, "no_live": -0.3403, "active_only": -0.0602, "no_live_active": -0.0602, "champion": 0.0, "x_fav80": 0.0}, "t": 1798715746.627685}
+{"event": "tick", "updates": 571, "trades": 64, "equity": {"base": -0.3401, "no_live": -0.3403, "active_only": -0.0602, "no_live_active": -0.0602, "champion": 0.0, "x_fav80": 0.0}, "t": 1798715776.628484}
+{"event": "tick", "updates": 576, "trades": 65, "equity": {"base": -0.3401, "no_live": -0.3403, "active_only": -0.0602, "no_live_active": -0.0602, "champion": 0.0, "x_fav80": 0.0}, "t": 1798715806.6295502}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-oroy-2027-02-11-w-fermen", "side": "BUY_LONG", "qty": 2.0, "price": 0.171, "t": 1798715810.841334}
+{"arm": "no_live", "event": "fill", "slug": "tec-nfl-oroy-2027-02-11-w-fermen", "side": "BUY_LONG", "qty": 2.0, "price": 0.171, "t": 1798715810.841383}
+{"arm": "active_only", "event": "fill", "slug": "tec-nfl-oroy-2027-02-11-w-fermen", "side": "BUY_LONG", "qty": 2.0, "price": 0.171, "t": 1798715810.8413987}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-oroy-2027-02-11-w-fermen", "side": "BUY_LONG", "qty": 2.0, "price": 0.171, "t": 1798715810.8414354}
+{"event": "tick", "updates": 578, "trades": 66, "equity": {"base": -0.3421, "no_live": -0.3423, "active_only": -0.0622, "no_live_active": -0.0622, "champion": 0.0, "x_fav80": 0.0}, "t": 1798715836.6313968}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 9.7, "price": 0.139, "t": 1798715837.5370114}
+{"arm": "no_live", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 9.7, "price": 0.139, "t": 1798715837.537058}
+{"arm": "active_only", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 9.7, "price": 0.139, "t": 1798715837.537073}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 9.7, "price": 0.139, "t": 1798715837.5370858}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 3.370000000000001, "price": 0.139, "t": 1798715837.5371318}
+{"arm": "no_live", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 3.370000000000001, "price": 0.139, "t": 1798715837.537187}
+{"arm": "active_only", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 3.370000000000001, "price": 0.139, "t": 1798715837.5372107}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 3.370000000000001, "price": 0.139, "t": 1798715837.5372212}
+{"arm": "base", "event": "fill", "slug": "aqc-cfb-cfp-2027-01-25-finalq-nd", "side": "BUY_LONG", "qty": 0.02, "price": 0.541, "t": 1798715858.9338467}
+{"event": "tick", "updates": 582, "trades": 69, "equity": {"base": -0.2245, "no_live": -0.2247, "active_only": 0.0555, "no_live_active": 0.0555, "champion": 0.0, "x_fav80": 0.0}, "t": 1798715866.632282}
+{"event": "tick", "updates": 598, "trades": 74, "equity": {"base": -0.2245, "no_live": -0.2247, "active_only": 0.0555, "no_live_active": 0.0555, "champion": 0.0, "x_fav80": 0.0}, "t": 1798715896.6336334}
+{"event": "tick", "updates": 634, "trades": 75, "equity": {"base": -0.2245, "no_live": -0.2247, "active_only": 0.0555, "no_live_active": 0.0555, "champion": 0.0, "x_fav80": 0.0}, "t": 1798715926.634569}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-oroy-2027-02-11-w-fermen", "side": "BUY_LONG", "qty": 1.02, "price": 0.171, "t": 1798715946.194896}
+{"arm": "no_live", "event": "fill", "slug": "tec-nfl-oroy-2027-02-11-w-fermen", "side": "BUY_LONG", "qty": 1.02, "price": 0.171, "t": 1798715946.1949525}
+{"arm": "active_only", "event": "fill", "slug": "tec-nfl-oroy-2027-02-11-w-fermen", "side": "BUY_LONG", "qty": 1.02, "price": 0.171, "t": 1798715946.1949704}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-oroy-2027-02-11-w-fermen", "side": "BUY_LONG", "qty": 1.02, "price": 0.171, "t": 1798715946.1949975}
+{"event": "tick", "updates": 652, "trades": 77, "equity": {"base": -0.2255, "no_live": -0.2257, "active_only": 0.0544, "no_live_active": 0.0544, "champion": 0.0, "x_fav80": 0.0}, "t": 1798715956.6361916}
+{"event": "tick", "updates": 652, "trades": 77, "equity": {"base": -0.2255, "no_live": -0.2257, "active_only": 0.0544, "no_live_active": 0.0544, "champion": 0.0, "x_fav80": 0.0}, "t": 1798715986.6373563}
+{"arm": "base", "event": "fill", "slug": "tec-cfb-champ-2027-01-25-w-utah", "side": "BUY_LONG", "qty": 45, "price": 0.111, "t": 1798716009.333559}
+{"arm": "no_live", "event": "fill", "slug": "tec-cfb-champ-2027-01-25-w-utah", "side": "BUY_LONG", "qty": 45, "price": 0.111, "t": 1798716009.3336346}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-champ-2027-02-14-w-saners", "side": "BUY_LONG", "qty": 0.04, "price": 0.281, "t": 1798716015.538236}
+{"event": "tick", "updates": 652, "trades": 87, "equity": {"base": -0.2706, "no_live": -0.2707, "active_only": 0.0544, "no_live_active": 0.0544, "champion": 0.0, "x_fav80": 0.0}, "t": 1798716016.637661}
+{"arm": "base", "event": "fill", "slug": "tec-nba-champ-2027-06-18-w-sas", "side": "BUY_LONG", "qty": 1.0, "price": 0.261, "t": 1798716030.7331922}
+{"arm": "no_live", "event": "fill", "slug": "tec-nba-champ-2027-06-18-w-sas", "side": "BUY_LONG", "qty": 1.0, "price": 0.261, "t": 1798716030.7332485}
+{"arm": "base", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-47500", "side": "BUY_LONG", "qty": 0.01, "price": 0.241, "t": 1798716032.4358966}
+{"arm": "base", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-52500", "side": "BUY_LONG", "qty": 0.01, "price": 0.691, "t": 1798716032.4528441}
+{"arm": "base", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-47500", "side": "BUY_LONG", "qty": 19.99, "price": 0.241, "t": 1798716032.4971988}
+{"event": "tick", "updates": 656, "trades": 91, "equity": {"base": -1.4916, "no_live": -0.2717, "active_only": 0.0544, "no_live_active": 0.0544, "champion": 0.0, "x_fav80": 0.0}, "t": 1798716046.638383}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-oroy-2027-02-11-w-fermen", "side": "SELL_LONG", "qty": 0.02, "price": 0.179, "t": 1798716049.5231173}
+{"arm": "no_live", "event": "fill", "slug": "tec-nfl-oroy-2027-02-11-w-fermen", "side": "SELL_LONG", "qty": 0.02, "price": 0.179, "t": 1798716049.5231688}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-oroy-2027-02-11-w-fermen", "side": "SELL_LONG", "qty": 24.999999999999996, "price": 0.179, "t": 1798716076.6030192}
+{"arm": "no_live", "event": "fill", "slug": "tec-nfl-oroy-2027-02-11-w-fermen", "side": "SELL_LONG", "qty": 24.999999999999996, "price": 0.179, "t": 1798716076.603456}
+{"event": "tick", "updates": 657, "trades": 92, "equity": {"base": -1.226, "no_live": -0.0062, "active_only": 0.0948, "no_live_active": 0.0948, "champion": 0.0, "x_fav80": 0.0}, "t": 1798716076.6394508}
+{"event": "tick", "updates": 658, "trades": 92, "equity": {"base": -1.226, "no_live": -0.0062, "active_only": 0.0948, "no_live_active": 0.0948, "champion": 0.0, "x_fav80": 0.0}, "t": 1798716106.640731}
+{"event": "tick", "updates": 659, "trades": 93, "equity": {"base": -1.226, "no_live": -0.0062, "active_only": 0.0948, "no_live_active": 0.0948, "champion": 0.0, "x_fav80": 0.0}, "t": 1798716136.6416888}
+{"event": "tick", "updates": 662, "trades": 94, "equity": {"base": -1.026, "no_live": -0.0062, "active_only": 0.0948, "no_live_active": 0.0948, "champion": 0.0, "x_fav80": 0.0}, "t": 1798716166.6428459}
+{"event": "tick", "updates": 666, "trades": 94, "equity": {"base": -1.026, "no_live": -0.0062, "active_only": 0.0948, "no_live_active": 0.0948, "champion": 0.0, "x_fav80": 0.0}, "t": 1798716196.6435719}
+{"event": "tick", "updates": 668, "trades": 95, "equity": {"base": -1.026, "no_live": -0.0062, "active_only": 0.0948, "no_live_active": 0.0948, "champion": 0.0, "x_fav80": 0.0}, "t": 1798716226.6441684}
+{"event": "tick", "updates": 669, "trades": 99, "equity": {"base": -1.026, "no_live": -0.0062, "active_only": 0.0948, "no_live_active": 0.0948, "champion": 0.0, "x_fav80": 0.0}, "t": 1798716256.644871}
+{"event": "tick", "updates": 672, "trades": 99, "equity": {"base": -1.0664, "no_live": -0.0466, "active_only": 0.0544, "no_live_active": 0.0544, "champion": 0.0, "x_fav80": 0.0}, "t": 1798716286.6458707}
+{"event": "tick", "updates": 672, "trades": 100, "equity": {"base": -1.0664, "no_live": -0.0466, "active_only": 0.0544, "no_live_active": 0.0544, "champion": 0.0, "x_fav80": 0.0}, "t": 1798716316.6468072}
+{"arm": "base", "event": "fill", "slug": "aqc-cfb-cfp-2027-01-25-finalq-nd", "side": "BUY_LONG", "qty": 0.01, "price": 0.541, "t": 1798716339.8376176}
+{"event": "tick", "updates": 674, "trades": 102, "equity": {"base": -1.0664, "no_live": -0.0466, "active_only": 0.0544, "no_live_active": 0.0544, "champion": 0.0, "x_fav80": 0.0}, "t": 1798716346.6473982}
+{"event": "tick", "updates": 675, "trades": 103, "equity": {"base": -1.0664, "no_live": -0.0466, "active_only": 0.0544, "no_live_active": 0.0544, "champion": 0.0, "x_fav80": 0.0}, "t": 1798716376.648773}
+{"event": "tick", "updates": 679, "trades": 106, "equity": {"base": -1.0664, "no_live": -0.0466, "active_only": 0.0544, "no_live_active": 0.0544, "champion": 0.0, "x_fav80": 0.0}, "t": 1798716406.6496658}
+{"event": "tick", "updates": 682, "trades": 106, "equity": {"base": -1.0664, "no_live": -0.0466, "active_only": 0.0544, "no_live_active": 0.0544, "champion": 0.0, "x_fav80": 0.0}, "t": 1798716436.6506724}
+{"event": "tick", "updates": 682, "trades": 106, "equity": {"base": -1.0664, "no_live": -0.0466, "active_only": 0.0544, "no_live_active": 0.0544, "champion": 0.0, "x_fav80": 0.0}, "t": 1798716466.651239}
+{"event": "tick", "updates": 684, "trades": 106, "equity": {"base": -1.026, "no_live": -0.0062, "active_only": 0.0948, "no_live_active": 0.0948, "champion": 0.0, "x_fav80": 0.0}, "t": 1798716496.6525023}
+{"arm": "base", "event": "fill", "slug": "tec-nba-roy-2027-06-18-w-daracu", "side": "BUY_LONG", "qty": 0.01, "price": 0.441, "t": 1798716512.4902284}
+{"arm": "base", "event": "fill", "slug": "tec-nba-roy-2027-06-18-w-daracu", "side": "BUY_LONG", "qty": 10.99, "price": 0.441, "t": 1798716512.49344}
+{"event": "tick", "updates": 685, "trades": 107, "equity": {"base": -1.147, "no_live": -0.0062, "active_only": 0.0948, "no_live_active": 0.0948, "champion": 0.0, "x_fav80": 0.0}, "t": 1798716526.653328}
+{"arm": "base", "event": "fill", "slug": "tec-nba-roy-2027-06-18-w-daracu", "side": "BUY_LONG", "qty": 1.99, "price": 0.431, "t": 1798716530.0235777}
+{"arm": "base", "event": "fill", "slug": "rdc-usfed-fomc-2027-01-27-nochng", "side": "BUY_LONG", "qty": 45, "price": 0.111, "t": 1798716543.051068}
+{"arm": "no_live", "event": "fill", "slug": "rdc-usfed-fomc-2027-01-27-nochng", "side": "BUY_LONG", "qty": 45, "price": 0.111, "t": 1798716543.05115}
+{"event": "tick", "updates": 687, "trades": 109, "equity": {"base": -1.194, "no_live": -0.0512, "active_only": 0.0948, "no_live_active": 0.0948, "champion": 0.0, "x_fav80": 0.0}, "t": 1798716556.6542814}
+{"event": "tick", "updates": 688, "trades": 110, "equity": {"base": -1.194, "no_live": -0.0512, "active_only": 0.0948, "no_live_active": 0.0948, "champion": 0.0, "x_fav80": 0.0}, "t": 1798716586.6555543}
+{"event": "tick", "updates": 689, "trades": 110, "equity": {"base": -1.194, "no_live": -0.0512, "active_only": 0.0948, "no_live_active": 0.0948, "champion": 0.0, "x_fav80": 0.0}, "t": 1798716616.6560776}
+{"event": "tick", "updates": 690, "trades": 110, "equity": {"base": -1.194, "no_live": -0.0512, "active_only": 0.0948, "no_live_active": 0.0948, "champion": 0.0, "x_fav80": 0.0}, "t": 1798716646.656662}
+{"event": "tick", "updates": 690, "trades": 110, "equity": {"base": -1.194, "no_live": -0.0512, "active_only": 0.0948, "no_live_active": 0.0948, "champion": 0.0, "x_fav80": 0.0}, "t": 1798716676.6576183}
+{"arm": "base", "event": "fill", "slug": "tec-nba-eastconf-2027-05-19-w-bos", "side": "BUY_LONG", "qty": 0.64, "price": 0.301, "t": 1798716680.3508973}
+{"arm": "no_live", "event": "fill", "slug": "tec-nba-eastconf-2027-05-19-w-bos", "side": "BUY_LONG", "qty": 0.64, "price": 0.301, "t": 1798716680.3509674}
+{"event": "tick", "updates": 692, "trades": 111, "equity": {"base": -1.1946, "no_live": -0.0518, "active_only": 0.0948, "no_live_active": 0.0948, "champion": 0.0, "x_fav80": 0.0}, "t": 1798716706.6588037}
+{"event": "tick", "updates": 693, "trades": 111, "equity": {"base": -1.1946, "no_live": -0.0518, "active_only": 0.0948, "no_live_active": 0.0948, "champion": 0.0, "x_fav80": 0.0}, "t": 1798716736.6596227}
+{"event": "tick", "updates": 693, "trades": 111, "equity": {"base": -1.1946, "no_live": -0.0518, "active_only": 0.0948, "no_live_active": 0.0948, "champion": 0.0, "x_fav80": 0.0}, "t": 1798716766.6601925}
+{"event": "tick", "updates": 693, "trades": 111, "equity": {"base": -1.1946, "no_live": -0.0518, "active_only": 0.0948, "no_live_active": 0.0948, "champion": 0.0, "x_fav80": 0.0}, "t": 1798716796.6609135}
+{"event": "tick", "updates": 693, "trades": 111, "equity": {"base": -1.1946, "no_live": -0.0518, "active_only": 0.0948, "no_live_active": 0.0948, "champion": 0.0, "x_fav80": 0.0}, "t": 1798716826.6616695}
+{"event": "tick", "updates": 694, "trades": 111, "equity": {"base": -1.1946, "no_live": -0.0518, "active_only": 0.0948, "no_live_active": 0.0948, "champion": 0.0, "x_fav80": 0.0}, "t": 1798716856.6625743}
+{"event": "tick", "updates": 698, "trades": 112, "equity": {"base": -1.1946, "no_live": -0.0518, "active_only": 0.0948, "no_live_active": 0.0948, "champion": 0.0, "x_fav80": 0.0}, "t": 1798716886.664788}
+{"event": "tick", "updates": 699, "trades": 112, "equity": {"base": -1.1946, "no_live": -0.0518, "active_only": 0.0948, "no_live_active": 0.0948, "champion": 0.0, "x_fav80": 0.0}, "t": 1798716916.6657715}
+{"event": "tick", "updates": 701, "trades": 112, "equity": {"base": -1.1946, "no_live": -0.0518, "active_only": 0.0948, "no_live_active": 0.0948, "champion": 0.0, "x_fav80": 0.0}, "t": 1798716946.6676733}
+{"arm": "base", "event": "fill", "slug": "tec-nba-eastconf-2027-05-19-w-bos", "side": "BUY_LONG", "qty": 1.0, "price": 0.301, "t": 1798716967.9078615}
+{"arm": "no_live", "event": "fill", "slug": "tec-nba-eastconf-2027-05-19-w-bos", "side": "BUY_LONG", "qty": 1.0, "price": 0.301, "t": 1798716967.9079142}
+{"event": "tick", "updates": 701, "trades": 113, "equity": {"base": -1.1956, "no_live": -0.0528, "active_only": 0.0948, "no_live_active": 0.0948, "champion": 0.0, "x_fav80": 0.0}, "t": 1798716976.6686866}
+{"event": "tick", "updates": 704, "trades": 114, "equity": {"base": -1.1956, "no_live": -0.0528, "active_only": 0.0948, "no_live_active": 0.0948, "champion": 0.0, "x_fav80": 0.0}, "t": 1798717006.669778}
+{"event": "tick", "updates": 705, "trades": 114, "equity": {"base": -1.1956, "no_live": -0.0528, "active_only": 0.0948, "no_live_active": 0.0948, "champion": 0.0, "x_fav80": 0.0}, "t": 1798717036.6704757}
+{"event": "tick", "updates": 707, "trades": 117, "equity": {"base": -1.2356, "no_live": -0.0932, "active_only": 0.0544, "no_live_active": 0.0544, "champion": 0.0, "x_fav80": 0.0}, "t": 1798717066.6709502}
+{"event": "tick", "updates": 708, "trades": 118, "equity": {"base": -1.2356, "no_live": -0.0932, "active_only": 0.0544, "no_live_active": 0.0544, "champion": 0.0, "x_fav80": 0.0}, "t": 1798717096.6715508}
+{"event": "tick", "updates": 711, "trades": 120, "equity": {"base": -1.2356, "no_live": -0.0932, "active_only": 0.0544, "no_live_active": 0.0544, "champion": 0.0, "x_fav80": 0.0}, "t": 1798717126.6720684}
+{"event": "tick", "updates": 713, "trades": 120, "equity": {"base": -1.2356, "no_live": -0.0932, "active_only": 0.0544, "no_live_active": 0.0544, "champion": 0.0, "x_fav80": 0.0}, "t": 1798717156.6731439}
+{"event": "tick", "updates": 714, "trades": 121, "equity": {"base": -1.2356, "no_live": -0.0932, "active_only": 0.0544, "no_live_active": 0.0544, "champion": 0.0, "x_fav80": 0.0}, "t": 1798717186.6743824}
+{"event": "tick", "updates": 715, "trades": 122, "equity": {"base": -1.2356, "no_live": -0.0932, "active_only": 0.0544, "no_live_active": 0.0544, "champion": 0.0, "x_fav80": 0.0}, "t": 1798717216.6754985}
+{"event": "tick", "updates": 715, "trades": 125, "equity": {"base": -1.2356, "no_live": -0.0932, "active_only": 0.0544, "no_live_active": 0.0544, "champion": 0.0, "x_fav80": 0.0}, "t": 1798717246.677789}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-bropur", "side": "BUY_LONG", "qty": 0.01, "price": 0.631, "t": 1798717250.640513}
+{"arm": "no_live", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-bropur", "side": "BUY_LONG", "qty": 0.01, "price": 0.631, "t": 1798717250.640568}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-bropur", "side": "BUY_LONG", "qty": 1.9, "price": 0.631, "t": 1798717250.6406128}
+{"arm": "no_live", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-bropur", "side": "BUY_LONG", "qty": 1.9, "price": 0.631, "t": 1798717250.6406276}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-bropur", "side": "BUY_LONG", "qty": 0.01, "price": 0.631, "t": 1798717250.6431956}
+{"arm": "no_live", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-bropur", "side": "BUY_LONG", "qty": 0.01, "price": 0.631, "t": 1798717250.6432176}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-bropur", "side": "BUY_LONG", "qty": 5.08, "price": 0.631, "t": 1798717250.6432524}
+{"arm": "no_live", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-bropur", "side": "BUY_LONG", "qty": 5.08, "price": 0.631, "t": 1798717250.6432705}
+{"event": "tick", "updates": 716, "trades": 129, "equity": {"base": -1.2426, "no_live": -0.1002, "active_only": 0.0544, "no_live_active": 0.0544, "champion": 0.0, "x_fav80": 0.0}, "t": 1798717276.679109}
+{"event": "tick", "updates": 717, "trades": 129, "equity": {"base": -1.2426, "no_live": -0.1002, "active_only": 0.0544, "no_live_active": 0.0544, "champion": 0.0, "x_fav80": 0.0}, "t": 1798717306.6804674}
+{"arm": "base", "event": "fill", "slug": "tec-nhl-champ-2027-06-18-w-edm", "side": "BUY_LONG", "qty": 3.0, "price": 0.101, "t": 1798717333.4643373}
+{"arm": "no_live", "event": "fill", "slug": "tec-nhl-champ-2027-06-18-w-edm", "side": "BUY_LONG", "qty": 3.0, "price": 0.101, "t": 1798717333.4643872}
+{"event": "tick", "updates": 719, "trades": 132, "equity": {"base": -1.2456, "no_live": -0.1032, "active_only": 0.0544, "no_live_active": 0.0544, "champion": 0.0, "x_fav80": 0.0}, "t": 1798717336.6809394}
+{"event": "tick", "updates": 719, "trades": 134, "equity": {"base": -1.2456, "no_live": -0.1032, "active_only": 0.0544, "no_live_active": 0.0544, "champion": 0.0, "x_fav80": 0.0}, "t": 1798717366.68237}
+{"event": "tick", "updates": 722, "trades": 135, "equity": {"base": -1.2456, "no_live": -0.1032, "active_only": 0.0544, "no_live_active": 0.0544, "champion": 0.0, "x_fav80": 0.0}, "t": 1798717396.6832051}
+{"event": "tick", "updates": 722, "trades": 137, "equity": {"base": -1.2456, "no_live": -0.1032, "active_only": 0.0544, "no_live_active": 0.0544, "champion": 0.0, "x_fav80": 0.0}, "t": 1798717426.6841884}
+{"event": "tick", "updates": 723, "trades": 139, "equity": {"base": -1.2456, "no_live": -0.1032, "active_only": 0.0544, "no_live_active": 0.0544, "champion": 0.0, "x_fav80": 0.0}, "t": 1798717456.6864724}
+{"arm": "base", "event": "fill", "slug": "tec-nhl-champ-2027-06-18-w-edm", "side": "BUY_LONG", "qty": 2.0, "price": 0.101, "t": 1798717482.8043096}
+{"arm": "no_live", "event": "fill", "slug": "tec-nhl-champ-2027-06-18-w-edm", "side": "BUY_LONG", "qty": 2.0, "price": 0.101, "t": 1798717482.8043616}
+{"event": "tick", "updates": 724, "trades": 141, "equity": {"base": -1.2477, "no_live": -0.1052, "active_only": 0.0544, "no_live_active": 0.0544, "champion": 0.0, "x_fav80": 0.0}, "t": 1798717486.6872623}
+{"event": "tick", "updates": 742, "trades": 141, "equity": {"base": -1.2477, "no_live": -0.1052, "active_only": 0.0544, "no_live_active": 0.0544, "champion": 0.0, "x_fav80": 0.0}, "t": 1798717516.6878169}
+{"event": "tick", "updates": 749, "trades": 143, "equity": {"base": -1.2477, "no_live": -0.1052, "active_only": 0.0544, "no_live_active": 0.0544, "champion": 0.0, "x_fav80": 0.0}, "t": 1798717546.6887562}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-champ-2027-02-14-w-saners", "side": "BUY_LONG", "qty": 1.0, "price": 0.281, "t": 1798717557.3802218}
+{"event": "tick", "updates": 754, "trades": 145, "equity": {"base": -1.2486, "no_live": -0.1052, "active_only": 0.0544, "no_live_active": 0.0544, "champion": 0.0, "x_fav80": 0.0}, "t": 1798717576.6895933}
+{"event": "tick", "updates": 757, "trades": 146, "equity": {"base": -1.2486, "no_live": -0.1052, "active_only": 0.0544, "no_live_active": 0.0544, "champion": 0.0, "x_fav80": 0.0}, "t": 1798717606.691553}
+{"event": "tick", "updates": 761, "trades": 146, "equity": {"base": -1.2486, "no_live": -0.1052, "active_only": 0.0544, "no_live_active": 0.0544, "champion": 0.0, "x_fav80": 0.0}, "t": 1798717636.6924236}
+{"arm": "no_live", "event": "fill", "slug": "tec-nfl-oroy-2027-02-11-w-fermen", "side": "BUY_LONG", "qty": 1.0, "price": 0.171, "t": 1798717653.6690538}
+{"arm": "active_only", "event": "fill", "slug": "tec-nfl-oroy-2027-02-11-w-fermen", "side": "BUY_LONG", "qty": 1.0, "price": 0.171, "t": 1798717653.6691058}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-oroy-2027-02-11-w-fermen", "side": "BUY_LONG", "qty": 1.0, "price": 0.171, "t": 1798717653.669123}
+{"event": "tick", "updates": 764, "trades": 147, "equity": {"base": -1.2486, "no_live": -0.1062, "active_only": 0.0534, "no_live_active": 0.0534, "champion": 0.0, "x_fav80": 0.0}, "t": 1798717666.6938314}
+{"event": "tick", "updates": 765, "trades": 147, "equity": {"base": -1.2486, "no_live": -0.1062, "active_only": 0.0534, "no_live_active": 0.0534, "champion": 0.0, "x_fav80": 0.0}, "t": 1798717696.6950636}
+{"event": "tick", "updates": 765, "trades": 147, "equity": {"base": -1.2486, "no_live": -0.1062, "active_only": 0.0534, "no_live_active": 0.0534, "champion": 0.0, "x_fav80": 0.0}, "t": 1798717726.6962748}
+{"event": "tick", "updates": 766, "trades": 147, "equity": {"base": -1.2486, "no_live": -0.1062, "active_only": 0.0534, "no_live_active": 0.0534, "champion": 0.0, "x_fav80": 0.0}, "t": 1798717756.6968858}
+{"event": "tick", "updates": 767, "trades": 147, "equity": {"base": -1.2486, "no_live": -0.1062, "active_only": 0.0534, "no_live_active": 0.0534, "champion": 0.0, "x_fav80": 0.0}, "t": 1798717786.6979322}
+{"event": "tick", "updates": 769, "trades": 155, "equity": {"base": -1.2486, "no_live": -0.1062, "active_only": 0.0534, "no_live_active": 0.0534, "champion": 0.0, "x_fav80": 0.0}, "t": 1798717816.6988091}
+{"event": "tick", "updates": 771, "trades": 155, "equity": {"base": -1.2486, "no_live": -0.1062, "active_only": 0.0534, "no_live_active": 0.0534, "champion": 0.0, "x_fav80": 0.0}, "t": 1798717846.699446}
+{"event": "tick", "updates": 771, "trades": 155, "equity": {"base": -1.2486, "no_live": -0.1062, "active_only": 0.0534, "no_live_active": 0.0534, "champion": 0.0, "x_fav80": 0.0}, "t": 1798717876.700451}
+{"event": "tick", "updates": 777, "trades": 159, "equity": {"base": -1.2486, "no_live": -0.1062, "active_only": 0.0534, "no_live_active": 0.0534, "champion": 0.0, "x_fav80": 0.0}, "t": 1798717906.7011094}
+{"event": "tick", "updates": 783, "trades": 161, "equity": {"base": -1.2486, "no_live": -0.1062, "active_only": 0.0534, "no_live_active": 0.0534, "champion": 0.0, "x_fav80": 0.0}, "t": 1798717936.702375}
+{"event": "tick", "updates": 785, "trades": 161, "equity": {"base": -1.2486, "no_live": -0.1062, "active_only": 0.0534, "no_live_active": 0.0534, "champion": 0.0, "x_fav80": 0.0}, "t": 1798717966.704012}
+{"arm": "base", "event": "fill", "slug": "aqc-cfb-cfp-2027-01-25-finalq-nd", "side": "SELL_LONG", "qty": 0.01, "price": 0.549, "t": 1798717978.064959}
+{"arm": "base", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-52500", "side": "BUY_LONG", "qty": 0.01, "price": 0.691, "t": 1798717986.063239}
+{"event": "reconnect", "fails": 0, "t": 1798717996.7136278}
+{"event": "tick", "updates": 787, "trades": 163, "equity": {"base": -1.2494, "no_live": -0.1062, "active_only": 0.0534, "no_live_active": 0.0534, "champion": 0.0, "x_fav80": 0.0}, "t": 1798717997.0589046}
+{"event": "tick", "updates": 796, "trades": 166, "equity": {"base": -1.249, "no_live": -0.1062, "active_only": 0.0534, "no_live_active": 0.0534, "champion": 0.0, "x_fav80": 0.0}, "t": 1798718027.0602078}
+{"event": "tick", "updates": 805, "trades": 168, "equity": {"base": -1.2488, "no_live": -0.1062, "active_only": 0.0534, "no_live_active": 0.0534, "champion": 0.0, "x_fav80": 0.0}, "t": 1798718057.0618536}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-52500", "side": "BUY_LONG", "qty": 0.01, "price": 0.681, "t": 1798718069.983199}
+{"event": "tick", "updates": 813, "trades": 172, "equity": {"base": -1.2488, "no_live": -0.1062, "active_only": 0.0534, "no_live_active": 0.0534, "champion": 0.0, "x_fav80": 0.0}, "t": 1798718087.063009}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-52500", "side": "BUY_LONG", "qty": 0.01, "price": 0.681, "t": 1798718103.5657477}
+{"event": "tick", "updates": 825, "trades": 173, "equity": {"base": -1.2522, "no_live": -0.1062, "active_only": 0.05, "no_live_active": 0.0534, "champion": 0.0, "x_fav80": 0.0}, "t": 1798718117.0645373}
+{"event": "tick", "updates": 856, "trades": 173, "equity": {"base": -1.2492, "no_live": -0.1062, "active_only": 0.053, "no_live_active": 0.0534, "champion": 0.0, "x_fav80": 0.0}, "t": 1798718147.0666606}
+{"event": "tick", "updates": 857, "trades": 174, "equity": {"base": -1.249, "no_live": -0.1062, "active_only": 0.0532, "no_live_active": 0.0534, "champion": 0.0, "x_fav80": 0.0}, "t": 1798718177.0675356}
+{"event": "tick", "updates": 857, "trades": 174, "equity": {"base": -1.249, "no_live": -0.1062, "active_only": 0.0532, "no_live_active": 0.0534, "champion": 0.0, "x_fav80": 0.0}, "t": 1798718207.0699167}
+{"event": "tick", "updates": 858, "trades": 175, "equity": {"base": -1.249, "no_live": -0.1062, "active_only": 0.0532, "no_live_active": 0.0534, "champion": 0.0, "x_fav80": 0.0}, "t": 1798718237.0704336}
+{"arm": "base", "event": "fill", "slug": "tac-oscars-03-14-2027-bestacto-johmal", "side": "BUY_LONG", "qty": 4.44, "price": 0.571, "t": 1798718251.3695006}
+{"arm": "base", "event": "fill", "slug": "tac-oscars-03-14-2027-bestacto-andsco", "side": "BUY_LONG", "qty": 0.41, "price": 0.271, "t": 1798718251.381011}
+{"arm": "base", "event": "fill", "slug": "tac-oscars-03-14-2027-bestacto-andsco", "side": "BUY_LONG", "qty": 4.03, "price": 0.271, "t": 1798718251.3810754}
+{"arm": "base", "event": "fill", "slug": "tac-oscars-03-14-2027-bestacto-johmal", "side": "BUY_LONG", "qty": 2.05, "price": 0.571, "t": 1798718254.7404659}
+{"arm": "base", "event": "fill", "slug": "tac-oscars-03-14-2027-bestacto-johmal", "side": "BUY_LONG", "qty": 1.5099999999999998, "price": 0.571, "t": 1798718257.458608}
+{"event": "tick", "updates": 865, "trades": 187, "equity": {"base": -1.3058, "no_live": -0.1062, "active_only": 0.0532, "no_live_active": 0.0534, "champion": 0.0, "x_fav80": 0.0}, "t": 1798718267.071173}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "BUY_LONG", "qty": 0.01, "price": 0.141, "t": 1798718270.9798403}
+{"arm": "no_live", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "BUY_LONG", "qty": 0.01, "price": 0.141, "t": 1798718270.9798882}
+{"arm": "active_only", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "BUY_LONG", "qty": 0.01, "price": 0.141, "t": 1798718270.9799027}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "BUY_LONG", "qty": 0.01, "price": 0.141, "t": 1798718270.9799156}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "BUY_LONG", "qty": 34.99, "price": 0.141, "t": 1798718271.032001}
+{"arm": "no_live", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "BUY_LONG", "qty": 34.99, "price": 0.141, "t": 1798718271.0321193}
+{"arm": "active_only", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "BUY_LONG", "qty": 34.99, "price": 0.141, "t": 1798718271.032161}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "BUY_LONG", "qty": 34.99, "price": 0.141, "t": 1798718271.0321946}
+{"event": "tick", "updates": 869, "trades": 189, "equity": {"base": -1.6908, "no_live": -0.4912, "active_only": -0.3318, "no_live_active": -0.3316, "champion": 0.0, "x_fav80": 0.0}, "t": 1798718297.0722125}
+{"event": "tick", "updates": 875, "trades": 189, "equity": {"base": -1.6906, "no_live": -0.4912, "active_only": -0.3316, "no_live_active": -0.3316, "champion": 0.0, "x_fav80": 0.0}, "t": 1798718327.074013}
+{"event": "tick", "updates": 875, "trades": 193, "equity": {"base": -1.6906, "no_live": -0.4912, "active_only": -0.3316, "no_live_active": -0.3316, "champion": 0.0, "x_fav80": 0.0}, "t": 1798718357.0745277}
+{"event": "tick", "updates": 875, "trades": 193, "equity": {"base": -1.6906, "no_live": -0.4912, "active_only": -0.3316, "no_live_active": -0.3316, "champion": 0.0, "x_fav80": 0.0}, "t": 1798718387.0754979}
+{"event": "tick", "updates": 875, "trades": 193, "equity": {"base": -1.6906, "no_live": -0.4912, "active_only": -0.3316, "no_live_active": -0.3316, "champion": 0.0, "x_fav80": 0.0}, "t": 1798718417.0758233}
+{"event": "tick", "updates": 878, "trades": 193, "equity": {"base": -1.6906, "no_live": -0.4912, "active_only": -0.3316, "no_live_active": -0.3316, "champion": 0.0, "x_fav80": 0.0}, "t": 1798718447.076598}
+{"event": "tick", "updates": 878, "trades": 193, "equity": {"base": -1.6906, "no_live": -0.4912, "active_only": -0.3316, "no_live_active": -0.3316, "champion": 0.0, "x_fav80": 0.0}, "t": 1798718477.0773995}
+{"event": "tick", "updates": 883, "trades": 194, "equity": {"base": -1.6906, "no_live": -0.4912, "active_only": -0.3316, "no_live_active": -0.3316, "champion": 0.0, "x_fav80": 0.0}, "t": 1798718507.0779655}
+{"event": "tick", "updates": 889, "trades": 194, "equity": {"base": -1.6906, "no_live": -0.4912, "active_only": -0.3316, "no_live_active": -0.3316, "champion": 0.0, "x_fav80": 0.0}, "t": 1798718537.078682}
+{"event": "tick", "updates": 890, "trades": 194, "equity": {"base": -1.6906, "no_live": -0.4912, "active_only": -0.3316, "no_live_active": -0.3316, "champion": 0.0, "x_fav80": 0.0}, "t": 1798718567.0799484}
+{"event": "tick", "updates": 891, "trades": 194, "equity": {"base": -1.6906, "no_live": -0.4912, "active_only": -0.3316, "no_live_active": -0.3316, "champion": 0.0, "x_fav80": 0.0}, "t": 1798718597.0823085}
+{"event": "tick", "updates": 894, "trades": 194, "equity": {"base": -1.6906, "no_live": -0.4912, "active_only": -0.3316, "no_live_active": -0.3316, "champion": 0.0, "x_fav80": 0.0}, "t": 1798718627.0835826}
+{"event": "tick", "updates": 896, "trades": 195, "equity": {"base": -1.6906, "no_live": -0.4912, "active_only": -0.3316, "no_live_active": -0.3316, "champion": 0.0, "x_fav80": 0.0}, "t": 1798718657.0842986}
+{"event": "tick", "updates": 903, "trades": 195, "equity": {"base": -1.6902, "no_live": -0.4912, "active_only": -0.3316, "no_live_active": -0.3316, "champion": 0.0, "x_fav80": 0.0}, "t": 1798718687.0853379}
+{"arm": "base", "event": "fill", "slug": "apdc-nvda-board-departure-2027-06-30", "side": "BUY_LONG", "qty": 9, "price": 0.501, "t": 1798718714.6891441}
+{"event": "tick", "updates": 908, "trades": 198, "equity": {"base": -1.6992, "no_live": -0.4912, "active_only": -0.3316, "no_live_active": -0.3316, "champion": 0.0, "x_fav80": 0.0}, "t": 1798718717.0859277}
+{"event": "tick", "updates": 913, "trades": 198, "equity": {"base": -1.6992, "no_live": -0.4912, "active_only": -0.3316, "no_live_active": -0.3316, "champion": 0.0, "x_fav80": 0.0}, "t": 1798718747.0864916}
+{"event": "tick", "updates": 920, "trades": 199, "equity": {"base": -1.6992, "no_live": -0.4912, "active_only": -0.3316, "no_live_active": -0.3316, "champion": 0.0, "x_fav80": 0.0}, "t": 1798718777.0871167}
+{"event": "tick", "updates": 922, "trades": 202, "equity": {"base": -1.6992, "no_live": -0.4912, "active_only": -0.3316, "no_live_active": -0.3316, "champion": 0.0, "x_fav80": 0.0}, "t": 1798718807.0883908}
+{"event": "tick", "updates": 926, "trades": 202, "equity": {"base": -1.6992, "no_live": -0.4912, "active_only": -0.3316, "no_live_active": -0.3316, "champion": 0.0, "x_fav80": 0.0}, "t": 1798718837.0900881}
+{"event": "tick", "updates": 929, "trades": 204, "equity": {"base": -1.6992, "no_live": -0.4912, "active_only": -0.3316, "no_live_active": -0.3316, "champion": 0.0, "x_fav80": 0.0}, "t": 1798718867.0909402}
+{"event": "tick", "updates": 936, "trades": 204, "equity": {"base": -1.6992, "no_live": -0.4912, "active_only": -0.3316, "no_live_active": -0.3316, "champion": 0.0, "x_fav80": 0.0}, "t": 1798718897.0925968}
+{"event": "tick", "updates": 937, "trades": 204, "equity": {"base": -1.6992, "no_live": -0.4912, "active_only": -0.3316, "no_live_active": -0.3316, "champion": 0.0, "x_fav80": 0.0}, "t": 1798718927.0936615}
+{"event": "tick", "updates": 941, "trades": 204, "equity": {"base": -1.6992, "no_live": -0.4912, "active_only": -0.3316, "no_live_active": -0.3316, "champion": 0.0, "x_fav80": 0.0}, "t": 1798718957.0945547}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 6.57, "price": 0.139, "t": 1798718983.3411343}
+{"arm": "no_live", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 6.57, "price": 0.139, "t": 1798718983.341186}
+{"arm": "active_only", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 6.57, "price": 0.139, "t": 1798718983.341201}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 6.57, "price": 0.139, "t": 1798718983.3412142}
+{"event": "tick", "updates": 945, "trades": 205, "equity": {"base": -1.6401, "no_live": -0.4321, "active_only": -0.2724, "no_live_active": -0.2724, "champion": 0.0, "x_fav80": 0.0}, "t": 1798718987.0966184}
+{"event": "tick", "updates": 946, "trades": 205, "equity": {"base": -1.6401, "no_live": -0.4321, "active_only": -0.2724, "no_live_active": -0.2724, "champion": 0.0, "x_fav80": 0.0}, "t": 1798719017.0985548}
+{"event": "tick", "updates": 950, "trades": 205, "equity": {"base": -1.6401, "no_live": -0.4321, "active_only": -0.2724, "no_live_active": -0.2724, "champion": 0.0, "x_fav80": 0.0}, "t": 1798719047.0997593}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 6.57, "price": 0.139, "t": 1798719061.8546507}
+{"arm": "no_live", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 6.57, "price": 0.139, "t": 1798719061.8547077}
+{"arm": "active_only", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 6.57, "price": 0.139, "t": 1798719061.8547332}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 6.57, "price": 0.139, "t": 1798719061.854749}
+{"event": "tick", "updates": 961, "trades": 206, "equity": {"base": -1.581, "no_live": -0.3729, "active_only": -0.2133, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798719077.1000798}
+{"event": "tick", "updates": 978, "trades": 209, "equity": {"base": -1.581, "no_live": -0.3729, "active_only": -0.2133, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798719107.1009326}
+{"event": "tick", "updates": 982, "trades": 212, "equity": {"base": -1.581, "no_live": -0.3729, "active_only": -0.2133, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798719137.1020007}
+{"event": "tick", "updates": 988, "trades": 212, "equity": {"base": -1.581, "no_live": -0.3729, "active_only": -0.2133, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798719167.1031115}
+{"event": "tick", "updates": 994, "trades": 213, "equity": {"base": -1.581, "no_live": -0.3729, "active_only": -0.2133, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798719197.104112}
+{"event": "tick", "updates": 998, "trades": 214, "equity": {"base": -1.581, "no_live": -0.3729, "active_only": -0.2133, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798719227.104612}
+{"event": "tick", "updates": 1001, "trades": 215, "equity": {"base": -1.581, "no_live": -0.3729, "active_only": -0.2133, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798719257.105229}
+{"event": "tick", "updates": 1015, "trades": 217, "equity": {"base": -1.581, "no_live": -0.3729, "active_only": -0.2133, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798719287.1060715}
+{"event": "tick", "updates": 1018, "trades": 217, "equity": {"base": -1.581, "no_live": -0.3729, "active_only": -0.2133, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798719317.1070573}
+{"event": "tick", "updates": 1028, "trades": 217, "equity": {"base": -1.581, "no_live": -0.3729, "active_only": -0.2133, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798719347.1077693}
+{"event": "tick", "updates": 1031, "trades": 218, "equity": {"base": -1.581, "no_live": -0.3729, "active_only": -0.2133, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798719377.1090918}
+{"event": "tick", "updates": 1036, "trades": 221, "equity": {"base": -1.581, "no_live": -0.3729, "active_only": -0.2133, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798719407.109757}
+{"event": "tick", "updates": 1038, "trades": 221, "equity": {"base": -1.581, "no_live": -0.3729, "active_only": -0.2133, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798719437.1111765}
+{"event": "tick", "updates": 1041, "trades": 222, "equity": {"base": -1.581, "no_live": -0.3729, "active_only": -0.2133, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798719467.111782}
+{"event": "tick", "updates": 1051, "trades": 222, "equity": {"base": -1.581, "no_live": -0.3729, "active_only": -0.2133, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798719497.1125572}
+{"event": "tick", "updates": 1051, "trades": 223, "equity": {"base": -1.581, "no_live": -0.3729, "active_only": -0.2133, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798719527.1135545}
+{"event": "tick", "updates": 1055, "trades": 224, "equity": {"base": -1.581, "no_live": -0.3729, "active_only": -0.2133, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798719557.1141946}
+{"event": "tick", "updates": 1057, "trades": 225, "equity": {"base": -1.581, "no_live": -0.3729, "active_only": -0.2133, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798719587.114673}
+{"event": "tick", "updates": 1058, "trades": 225, "equity": {"base": -1.581, "no_live": -0.3729, "active_only": -0.2133, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798719617.115373}
+{"arm": "base", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-52500", "side": "SELL_LONG", "qty": 0.02, "price": 0.699, "t": 1798719636.189406}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-52500", "side": "SELL_LONG", "qty": 0.02, "price": 0.699, "t": 1798719636.1895115}
+{"event": "tick", "updates": 1062, "trades": 230, "equity": {"base": -1.5806, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798719647.115915}
+{"event": "tick", "updates": 1071, "trades": 231, "equity": {"base": -1.5806, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798719677.116622}
+{"event": "tick", "updates": 1074, "trades": 231, "equity": {"base": -1.5806, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798719707.1181743}
+{"event": "tick", "updates": 1075, "trades": 231, "equity": {"base": -1.5806, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798719737.1188874}
+{"event": "tick", "updates": 1079, "trades": 231, "equity": {"base": -1.5806, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798719767.1197588}
+{"event": "tick", "updates": 1088, "trades": 232, "equity": {"base": -1.5806, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798719797.1207926}
+{"event": "tick", "updates": 1092, "trades": 232, "equity": {"base": -1.5806, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798719827.1216512}
+{"event": "tick", "updates": 1095, "trades": 232, "equity": {"base": -1.5806, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798719857.1221032}
+{"event": "tick", "updates": 1103, "trades": 234, "equity": {"base": -1.5806, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798719887.1240773}
+{"event": "tick", "updates": 1105, "trades": 235, "equity": {"base": -1.5806, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798719917.125407}
+{"event": "tick", "updates": 1112, "trades": 240, "equity": {"base": -1.8506, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798719947.1259253}
+{"event": "tick", "updates": 1116, "trades": 240, "equity": {"base": -1.8506, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798719977.1274486}
+{"event": "tick", "updates": 1120, "trades": 241, "equity": {"base": -1.8506, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798720007.128223}
+{"event": "tick", "updates": 1125, "trades": 241, "equity": {"base": -1.8506, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798720037.1300776}
+{"arm": "base", "event": "fill", "slug": "trc-yr-httst-rnk-glbl-2027-1st", "side": "BUY_LONG", "qty": 1.25, "price": 0.831, "t": 1798720064.4541185}
+{"event": "tick", "updates": 1126, "trades": 245, "equity": {"base": -1.8518, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798720067.1311495}
+{"event": "tick", "updates": 1130, "trades": 245, "equity": {"base": -1.8518, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798720097.1319256}
+{"event": "tick", "updates": 1134, "trades": 245, "equity": {"base": -1.8518, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798720127.1329217}
+{"event": "tick", "updates": 1135, "trades": 246, "equity": {"base": -1.8518, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798720157.134662}
+{"event": "tick", "updates": 1136, "trades": 248, "equity": {"base": -1.8518, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798720187.1352253}
+{"event": "tick", "updates": 1139, "trades": 248, "equity": {"base": -1.8518, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798720217.1359892}
+{"event": "tick", "updates": 1139, "trades": 248, "equity": {"base": -1.8518, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798720247.1367376}
+{"event": "tick", "updates": 1142, "trades": 248, "equity": {"base": -1.8518, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798720277.137942}
+{"event": "tick", "updates": 1146, "trades": 248, "equity": {"base": -1.8518, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798720307.1395178}
+{"event": "tick", "updates": 1147, "trades": 248, "equity": {"base": -1.8518, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798720337.1406503}
+{"event": "tick", "updates": 1148, "trades": 249, "equity": {"base": -1.8518, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798720367.141917}
+{"event": "tick", "updates": 1149, "trades": 249, "equity": {"base": -1.8518, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798720397.142508}
+{"event": "tick", "updates": 1149, "trades": 249, "equity": {"base": -1.8518, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798720427.1430645}
+{"event": "tick", "updates": 1149, "trades": 249, "equity": {"base": -1.8518, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798720457.1435177}
+{"event": "tick", "updates": 1149, "trades": 249, "equity": {"base": -1.8518, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798720487.1438816}
+{"event": "tick", "updates": 1151, "trades": 249, "equity": {"base": -1.8518, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798720517.1448104}
+{"event": "tick", "updates": 1151, "trades": 249, "equity": {"base": -1.8518, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798720547.1458168}
+{"event": "tick", "updates": 1151, "trades": 250, "equity": {"base": -1.8518, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798720577.146752}
+{"event": "tick", "updates": 1151, "trades": 251, "equity": {"base": -1.8518, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798720607.147441}
+{"event": "tick", "updates": 1151, "trades": 251, "equity": {"base": -1.8518, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798720637.1482599}
+{"event": "tick", "updates": 1151, "trades": 251, "equity": {"base": -1.8518, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798720667.150507}
+{"event": "tick", "updates": 1152, "trades": 251, "equity": {"base": -1.8518, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798720697.1512904}
+{"event": "tick", "updates": 1152, "trades": 251, "equity": {"base": -1.8518, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798720727.1521482}
+{"event": "tick", "updates": 1152, "trades": 251, "equity": {"base": -1.8518, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798720757.1526527}
+{"event": "tick", "updates": 1152, "trades": 251, "equity": {"base": -1.8518, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798720787.154676}
+{"event": "tick", "updates": 1152, "trades": 251, "equity": {"base": -1.8518, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798720817.156}
+{"event": "tick", "updates": 1152, "trades": 251, "equity": {"base": -1.8518, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798720847.1569908}
+{"event": "tick", "updates": 1154, "trades": 251, "equity": {"base": -1.8518, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798720877.1573489}
+{"event": "tick", "updates": 1155, "trades": 252, "equity": {"base": -1.8518, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798720907.1584036}
+{"event": "tick", "updates": 1155, "trades": 252, "equity": {"base": -1.8518, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798720937.1589155}
+{"event": "tick", "updates": 1156, "trades": 255, "equity": {"base": -1.8518, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798720967.1598697}
+{"event": "tick", "updates": 1156, "trades": 255, "equity": {"base": -1.8518, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798720997.1611333}
+{"event": "tick", "updates": 1157, "trades": 258, "equity": {"base": -1.8518, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798721027.162279}
+{"event": "tick", "updates": 1157, "trades": 258, "equity": {"base": -1.8518, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798721057.1631727}
+{"event": "tick", "updates": 1159, "trades": 258, "equity": {"base": -1.8518, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798721087.163963}
+{"event": "tick", "updates": 1159, "trades": 260, "equity": {"base": -1.8518, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798721117.1651144}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-champ-2027-02-14-w-saners", "side": "BUY_LONG", "qty": 15.96, "price": 0.281, "t": 1798721139.3378522}
+{"event": "tick", "updates": 1159, "trades": 261, "equity": {"base": -1.8678, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798721147.1657662}
+{"event": "reconnect", "fails": 0, "t": 1798721177.1751552}
+{"event": "tick", "updates": 1159, "trades": 261, "equity": {"base": -1.8678, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798721177.6415055}
+{"event": "tick", "updates": 1159, "trades": 262, "equity": {"base": -1.8678, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798721207.6425605}
+{"event": "tick", "updates": 1161, "trades": 263, "equity": {"base": -1.8678, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798721237.6434536}
+{"event": "tick", "updates": 1161, "trades": 271, "equity": {"base": -1.8678, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798721267.6443954}
+{"event": "tick", "updates": 1161, "trades": 271, "equity": {"base": -1.8678, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798721297.6468563}
+{"event": "tick", "updates": 1161, "trades": 271, "equity": {"base": -1.8678, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798721327.647946}
+{"event": "tick", "updates": 1161, "trades": 271, "equity": {"base": -1.8678, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798721357.649034}
+{"event": "tick", "updates": 1161, "trades": 272, "equity": {"base": -1.8678, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798721387.6507936}
+{"arm": "base", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-47500", "side": "BUY_LONG", "qty": 0.01, "price": 0.191, "t": 1798721390.8125093}
+{"arm": "base", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-47500", "side": "BUY_LONG", "qty": 25.99, "price": 0.191, "t": 1798721390.8675497}
+{"event": "tick", "updates": 1194, "trades": 286, "equity": {"base": -2.8138, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798721417.6516047}
+{"event": "tick", "updates": 1209, "trades": 286, "equity": {"base": -3.2738, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798721447.652937}
+{"event": "tick", "updates": 1218, "trades": 286, "equity": {"base": -2.8138, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798721477.6536365}
+{"event": "tick", "updates": 1219, "trades": 286, "equity": {"base": -2.8138, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798721507.6561055}
+{"event": "tick", "updates": 1219, "trades": 286, "equity": {"base": -2.8138, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798721537.6574392}
+{"event": "tick", "updates": 1220, "trades": 287, "equity": {"base": -2.8138, "no_live": -0.3729, "active_only": -0.2129, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798721567.6585112}
+{"arm": "active_only", "event": "fill", "slug": "aqc-cfb-cfp-2027-01-25-finalq-nd", "side": "BUY_LONG", "qty": 0.93, "price": 0.541, "t": 1798721569.0536726}
+{"arm": "active_only", "event": "fill", "slug": "aqc-cfb-cfp-2027-01-25-finalq-nd", "side": "BUY_LONG", "qty": 8.07, "price": 0.541, "t": 1798721569.0537534}
+{"event": "tick", "updates": 1225, "trades": 290, "equity": {"base": -2.8138, "no_live": -0.3729, "active_only": -0.2219, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798721597.6592772}
+{"event": "tick", "updates": 1225, "trades": 294, "equity": {"base": -2.8138, "no_live": -0.3729, "active_only": -0.2219, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798721627.6603727}
+{"event": "reconnect", "fails": 0, "t": 1798721657.6656563}
+{"event": "tick", "updates": 1225, "trades": 294, "equity": {"base": -2.8138, "no_live": -0.3729, "active_only": -0.2219, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798721658.0456185}
+{"event": "tick", "updates": 1228, "trades": 294, "equity": {"base": -2.8138, "no_live": -0.3729, "active_only": -0.2219, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798721688.0463376}
+{"arm": "base", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-47500", "side": "SELL_LONG", "qty": 0.01, "price": 0.179, "t": 1798721704.3409882}
+{"arm": "base", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-47500", "side": "SELL_LONG", "qty": 45.99, "price": 0.179, "t": 1798721704.4126859}
+{"event": "tick", "updates": 1231, "trades": 296, "equity": {"base": -2.3998, "no_live": -0.3729, "active_only": -0.2219, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798721718.0469856}
+{"event": "tick", "updates": 1236, "trades": 300, "equity": {"base": -2.3998, "no_live": -0.3729, "active_only": -0.2219, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798721748.0480356}
+{"event": "tick", "updates": 1236, "trades": 301, "equity": {"base": -2.3998, "no_live": -0.3729, "active_only": -0.2219, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798721778.0493493}
+{"arm": "base", "event": "fill", "slug": "aqc-cfb-cfp-2027-01-25-finalq-ga", "side": "BUY_LONG", "qty": 0.01, "price": 0.671, "t": 1798721802.837447}
+{"event": "tick", "updates": 1238, "trades": 303, "equity": {"base": -2.3998, "no_live": -0.3729, "active_only": -0.2219, "no_live_active": -0.2133, "champion": 0.0, "x_fav80": 0.0}, "t": 1798721808.0504527}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 21.86, "price": 0.139, "t": 1798721817.3600519}
+{"arm": "no_live", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 21.86, "price": 0.139, "t": 1798721817.3601358}
+{"arm": "active_only", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 21.86, "price": 0.139, "t": 1798721817.3601642}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 21.86, "price": 0.139, "t": 1798721817.3601801}
+{"event": "tick", "updates": 1239, "trades": 304, "equity": {"base": -2.2031, "no_live": -0.1762, "active_only": -0.0252, "no_live_active": -0.0166, "champion": 0.0, "x_fav80": 0.0}, "t": 1798721838.0512924}
+{"event": "tick", "updates": 1239, "trades": 305, "equity": {"base": -2.2031, "no_live": -0.1762, "active_only": -0.0252, "no_live_active": -0.0166, "champion": 0.0, "x_fav80": 0.0}, "t": 1798721868.0529487}
+{"event": "tick", "updates": 1239, "trades": 305, "equity": {"base": -2.2031, "no_live": -0.1762, "active_only": -0.0252, "no_live_active": -0.0166, "champion": 0.0, "x_fav80": 0.0}, "t": 1798721898.0542977}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-josall", "side": "BUY_LONG", "qty": 23, "price": 0.211, "t": 1798721898.8843722}
+{"arm": "no_live", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-josall", "side": "BUY_LONG", "qty": 23, "price": 0.211, "t": 1798721898.8844657}
+{"event": "tick", "updates": 1240, "trades": 306, "equity": {"base": -2.2261, "no_live": -0.1992, "active_only": -0.0252, "no_live_active": -0.0166, "champion": 0.0, "x_fav80": 0.0}, "t": 1798721928.0547676}
+{"arm": "base", "event": "fill", "slug": "atc-nfl-dal-nyg-series-2026-tie", "side": "BUY_LONG", "qty": 0.02, "price": 0.581, "t": 1798721953.0430684}
+{"event": "tick", "updates": 1241, "trades": 309, "equity": {"base": -2.2261, "no_live": -0.1992, "active_only": -0.0252, "no_live_active": -0.0166, "champion": 0.0, "x_fav80": 0.0}, "t": 1798721958.0559864}
+{"arm": "active_only", "event": "fill", "slug": "tec-nfl-champ-2027-02-14-w-bufbil", "side": "BUY_LONG", "qty": 0.01, "price": 0.201, "t": 1798721966.9914854}
+{"arm": "active_only", "event": "fill", "slug": "tec-nfl-champ-2027-02-14-w-bufbil", "side": "BUY_LONG", "qty": 23.99, "price": 0.201, "t": 1798721966.997847}
+{"event": "tick", "updates": 1241, "trades": 311, "equity": {"base": -2.2261, "no_live": -0.1992, "active_only": -0.0492, "no_live_active": -0.0166, "champion": 0.0, "x_fav80": 0.0}, "t": 1798721988.0580225}
+{"event": "tick", "updates": 1246, "trades": 331, "equity": {"base": -2.2261, "no_live": -0.1992, "active_only": -0.0492, "no_live_active": -0.0166, "champion": 0.0, "x_fav80": 0.0}, "t": 1798722018.0593572}
+{"arm": "base", "event": "fill", "slug": "apdc-jenhua-nvda-ceo-again-2027-12-31", "side": "BUY_LONG", "qty": 0.14, "price": 0.391, "t": 1798722022.722009}
+{"event": "tick", "updates": 1246, "trades": 332, "equity": {"base": -2.2262, "no_live": -0.1992, "active_only": -0.0492, "no_live_active": -0.0166, "champion": 0.0, "x_fav80": 0.0}, "t": 1798722048.0609047}
+{"event": "tick", "updates": 1254, "trades": 334, "equity": {"base": -2.2262, "no_live": -0.1992, "active_only": -0.0492, "no_live_active": -0.0166, "champion": 0.0, "x_fav80": 0.0}, "t": 1798722078.063243}
+{"event": "tick", "updates": 1255, "trades": 334, "equity": {"base": -2.2262, "no_live": -0.1992, "active_only": -0.0492, "no_live_active": -0.0166, "champion": 0.0, "x_fav80": 0.0}, "t": 1798722108.0640965}
+{"event": "tick", "updates": 1258, "trades": 334, "equity": {"base": -2.2262, "no_live": -0.1992, "active_only": -0.0492, "no_live_active": -0.0166, "champion": 0.0, "x_fav80": 0.0}, "t": 1798722138.06571}
+{"event": "tick", "updates": 1259, "trades": 335, "equity": {"base": -2.2262, "no_live": -0.1992, "active_only": -0.0492, "no_live_active": -0.0166, "champion": 0.0, "x_fav80": 0.0}, "t": 1798722168.0669715}
+{"event": "tick", "updates": 1264, "trades": 335, "equity": {"base": -2.2262, "no_live": -0.1992, "active_only": -0.0492, "no_live_active": -0.0166, "champion": 0.0, "x_fav80": 0.0}, "t": 1798722198.0682228}
+{"event": "tick", "updates": 1292, "trades": 337, "equity": {"base": -2.2262, "no_live": -0.1992, "active_only": -0.0492, "no_live_active": -0.0166, "champion": 0.0, "x_fav80": 0.0}, "t": 1798722228.0702488}
+{"event": "tick", "updates": 1303, "trades": 341, "equity": {"base": -2.2262, "no_live": -0.1992, "active_only": -0.0492, "no_live_active": -0.0166, "champion": 0.0, "x_fav80": 0.0}, "t": 1798722258.071545}
+{"event": "tick", "updates": 1308, "trades": 341, "equity": {"base": -2.2262, "no_live": -0.1992, "active_only": -0.0492, "no_live_active": -0.0166, "champion": 0.0, "x_fav80": 0.0}, "t": 1798722288.0728004}
+{"arm": "base", "event": "fill", "slug": "aachc-nfl-wins-2027-01-10-atl-5pt5wins", "side": "BUY_LONG", "qty": 8.74, "price": 0.141, "t": 1798722304.9578102}
+{"arm": "base", "event": "fill", "slug": "aachc-nfl-wins-2027-01-10-atl-5pt5wins", "side": "BUY_LONG", "qty": 1.0, "price": 0.141, "t": 1798722304.9627192}
+{"arm": "base", "event": "fill", "slug": "aachc-nfl-wins-2027-01-10-atl-5pt5wins", "side": "BUY_LONG", "qty": 3.0, "price": 0.141, "t": 1798722304.9742043}
+{"arm": "base", "event": "fill", "slug": "aachc-nfl-wins-2027-01-10-atl-5pt5wins", "side": "BUY_LONG", "qty": 22.259999999999998, "price": 0.141, "t": 1798722304.9742491}
+{"event": "tick", "updates": 1308, "trades": 346, "equity": {"base": -2.2612, "no_live": -0.1992, "active_only": -0.0492, "no_live_active": -0.0166, "champion": 0.0, "x_fav80": 0.0}, "t": 1798722318.0732887}
+{"event": "tick", "updates": 1309, "trades": 348, "equity": {"base": -2.2612, "no_live": -0.1992, "active_only": -0.0492, "no_live_active": -0.0166, "champion": 0.0, "x_fav80": 0.0}, "t": 1798722348.0737314}
+{"event": "tick", "updates": 1309, "trades": 348, "equity": {"base": -2.2612, "no_live": -0.1992, "active_only": -0.0492, "no_live_active": -0.0166, "champion": 0.0, "x_fav80": 0.0}, "t": 1798722378.0760384}
+{"event": "tick", "updates": 1309, "trades": 349, "equity": {"base": -2.2612, "no_live": -0.1992, "active_only": -0.0492, "no_live_active": -0.0166, "champion": 0.0, "x_fav80": 0.0}, "t": 1798722408.076552}
+{"event": "tick", "updates": 1310, "trades": 349, "equity": {"base": -2.2612, "no_live": -0.1992, "active_only": -0.0492, "no_live_active": -0.0166, "champion": 0.0, "x_fav80": 0.0}, "t": 1798722438.0776327}
+{"event": "tick", "updates": 1310, "trades": 352, "equity": {"base": -2.2612, "no_live": -0.1992, "active_only": -0.0492, "no_live_active": -0.0166, "champion": 0.0, "x_fav80": 0.0}, "t": 1798722468.079483}
+{"event": "tick", "updates": 1312, "trades": 354, "equity": {"base": -2.2612, "no_live": -0.1992, "active_only": -0.0492, "no_live_active": -0.0166, "champion": 0.0, "x_fav80": 0.0}, "t": 1798722498.0803237}
+{"event": "tick", "updates": 1313, "trades": 356, "equity": {"base": -2.2612, "no_live": -0.1992, "active_only": -0.0492, "no_live_active": -0.0166, "champion": 0.0, "x_fav80": 0.0}, "t": 1798722528.081597}
+{"event": "tick", "updates": 1314, "trades": 357, "equity": {"base": -2.2612, "no_live": -0.1992, "active_only": -0.0492, "no_live_active": -0.0166, "champion": 0.0, "x_fav80": 0.0}, "t": 1798722558.0825095}
+{"event": "tick", "updates": 1323, "trades": 363, "equity": {"base": -2.2612, "no_live": -0.1992, "active_only": -0.0492, "no_live_active": -0.0166, "champion": 0.0, "x_fav80": 0.0}, "t": 1798722588.0834546}
+{"event": "tick", "updates": 1323, "trades": 371, "equity": {"base": -2.2612, "no_live": -0.1992, "active_only": -0.0492, "no_live_active": -0.0166, "champion": 0.0, "x_fav80": 0.0}, "t": 1798722618.0851185}
+{"event": "tick", "updates": 1327, "trades": 372, "equity": {"base": -2.2612, "no_live": -0.1992, "active_only": -0.0492, "no_live_active": -0.0166, "champion": 0.0, "x_fav80": 0.0}, "t": 1798722648.0856502}
+{"event": "tick", "updates": 1330, "trades": 373, "equity": {"base": -2.2612, "no_live": -0.1992, "active_only": -0.0492, "no_live_active": -0.0166, "champion": 0.0, "x_fav80": 0.0}, "t": 1798722678.0866117}
+{"event": "tick", "updates": 1331, "trades": 373, "equity": {"base": -2.2612, "no_live": -0.1992, "active_only": -0.0492, "no_live_active": -0.0166, "champion": 0.0, "x_fav80": 0.0}, "t": 1798722708.087087}
+{"event": "tick", "updates": 1331, "trades": 382, "equity": {"base": -2.2612, "no_live": -0.1992, "active_only": -0.0492, "no_live_active": -0.0166, "champion": 0.0, "x_fav80": 0.0}, "t": 1798722738.088047}
+{"event": "tick", "updates": 1331, "trades": 382, "equity": {"base": -2.2612, "no_live": -0.1992, "active_only": -0.0492, "no_live_active": -0.0166, "champion": 0.0, "x_fav80": 0.0}, "t": 1798722768.088816}
+{"event": "tick", "updates": 1347, "trades": 386, "equity": {"base": -2.2612, "no_live": -0.1992, "active_only": -0.0492, "no_live_active": -0.0166, "champion": 0.0, "x_fav80": 0.0}, "t": 1798722798.0899832}
+{"event": "tick", "updates": 1357, "trades": 386, "equity": {"base": -2.2612, "no_live": -0.1992, "active_only": -0.0492, "no_live_active": -0.0166, "champion": 0.0, "x_fav80": 0.0}, "t": 1798722828.0912788}
+{"event": "tick", "updates": 1357, "trades": 386, "equity": {"base": -2.2612, "no_live": -0.1992, "active_only": -0.0492, "no_live_active": -0.0166, "champion": 0.0, "x_fav80": 0.0}, "t": 1798722858.0935133}
+{"event": "tick", "updates": 1358, "trades": 389, "equity": {"base": -2.2612, "no_live": -0.1992, "active_only": -0.0492, "no_live_active": -0.0166, "champion": 0.0, "x_fav80": 0.0}, "t": 1798722888.0940654}
+{"event": "tick", "updates": 1362, "trades": 395, "equity": {"base": -2.2612, "no_live": -0.1992, "active_only": -0.0492, "no_live_active": -0.0166, "champion": 0.0, "x_fav80": 0.0}, "t": 1798722918.0948124}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-oroy-2027-02-11-w-fermen", "side": "SELL_LONG", "qty": 4.039999999999999, "price": 0.189, "t": 1798722918.2602398}
+{"arm": "no_live", "event": "fill", "slug": "tec-nfl-oroy-2027-02-11-w-fermen", "side": "SELL_LONG", "qty": 5.039999999999999, "price": 0.189, "t": 1798722918.2603097}
+{"arm": "active_only", "event": "fill", "slug": "tec-nfl-oroy-2027-02-11-w-fermen", "side": "SELL_LONG", "qty": 5.04, "price": 0.189, "t": 1798722918.2603374}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-oroy-2027-02-11-w-fermen", "side": "SELL_LONG", "qty": 5.04, "price": 0.189, "t": 1798722918.2603528}
+{"arm": "no_live", "event": "fill", "slug": "tec-nfl-oroy-2027-02-11-w-cartat", "side": "BUY_LONG", "qty": 1.25, "price": 0.801, "t": 1798722918.6451986}
+{"arm": "no_live", "event": "fill", "slug": "tec-nfl-oroy-2027-02-11-w-cartat", "side": "BUY_LONG", "qty": 4.75, "price": 0.801, "t": 1798722918.6452842}
+{"event": "tick", "updates": 1373, "trades": 404, "equity": {"base": -2.1845, "no_live": -0.1094, "active_only": 0.0466, "no_live_active": 0.0792, "champion": 0.0, "x_fav80": 0.0}, "t": 1798722948.095269}
+{"event": "tick", "updates": 1377, "trades": 405, "equity": {"base": -2.1845, "no_live": -0.1094, "active_only": 0.0466, "no_live_active": 0.0792, "champion": 0.0, "x_fav80": 0.0}, "t": 1798722978.097404}
+{"event": "tick", "updates": 1397, "trades": 409, "equity": {"base": -2.1845, "no_live": -0.1094, "active_only": 0.0466, "no_live_active": 0.0792, "champion": 0.0, "x_fav80": 0.0}, "t": 1798723008.0987165}
+{"event": "tick", "updates": 1399, "trades": 410, "equity": {"base": -2.1845, "no_live": -0.1094, "active_only": 0.0466, "no_live_active": 0.0792, "champion": 0.0, "x_fav80": 0.0}, "t": 1798723038.0996702}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-47500", "side": "BUY_LONG", "qty": 0.01, "price": 0.231, "t": 1798723049.6874864}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-47500", "side": "BUY_LONG", "qty": 20.99, "price": 0.231, "t": 1798723049.7300022}
+{"event": "tick", "updates": 1406, "trades": 412, "equity": {"base": -2.1845, "no_live": -0.1094, "active_only": -0.6044, "no_live_active": 0.0792, "champion": 0.0, "x_fav80": 0.0}, "t": 1798723068.1019988}
+{"event": "tick", "updates": 1416, "trades": 415, "equity": {"base": -2.1845, "no_live": -0.1094, "active_only": -0.6044, "no_live_active": 0.0792, "champion": 0.0, "x_fav80": 0.0}, "t": 1798723098.102776}
+{"event": "tick", "updates": 1424, "trades": 417, "equity": {"base": -2.1845, "no_live": -0.1094, "active_only": -0.6044, "no_live_active": 0.0792, "champion": 0.0, "x_fav80": 0.0}, "t": 1798723128.1051097}
+{"event": "tick", "updates": 1427, "trades": 417, "equity": {"base": -2.1845, "no_live": -0.1094, "active_only": -0.6044, "no_live_active": 0.0792, "champion": 0.0, "x_fav80": 0.0}, "t": 1798723158.106161}
+{"event": "tick", "updates": 1427, "trades": 418, "equity": {"base": -2.1845, "no_live": -0.1094, "active_only": -0.6044, "no_live_active": 0.0792, "champion": 0.0, "x_fav80": 0.0}, "t": 1798723188.1070027}
+{"event": "tick", "updates": 1427, "trades": 418, "equity": {"base": -2.1845, "no_live": -0.1094, "active_only": -0.6044, "no_live_active": 0.0792, "champion": 0.0, "x_fav80": 0.0}, "t": 1798723218.1093726}
+{"event": "tick", "updates": 1429, "trades": 419, "equity": {"base": -2.1845, "no_live": -0.1094, "active_only": -0.6044, "no_live_active": 0.0792, "champion": 0.0, "x_fav80": 0.0}, "t": 1798723248.1102006}
+{"event": "tick", "updates": 1429, "trades": 420, "equity": {"base": -2.1845, "no_live": -0.1094, "active_only": -0.6044, "no_live_active": 0.0792, "champion": 0.0, "x_fav80": 0.0}, "t": 1798723278.1115236}
+{"event": "tick", "updates": 1432, "trades": 422, "equity": {"base": -2.1845, "no_live": -0.1094, "active_only": -0.6044, "no_live_active": 0.0792, "champion": 0.0, "x_fav80": 0.0}, "t": 1798723308.1121356}
+{"event": "tick", "updates": 1433, "trades": 424, "equity": {"base": -2.1845, "no_live": -0.1094, "active_only": -0.6044, "no_live_active": 0.0792, "champion": 0.0, "x_fav80": 0.0}, "t": 1798723338.113084}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-47500", "side": "SELL_LONG", "qty": 0.01, "price": 0.219, "t": 1798723340.2251022}
+{"event": "tick", "updates": 1441, "trades": 425, "equity": {"base": -2.1845, "no_live": -0.1094, "active_only": -0.3943, "no_live_active": 0.0792, "champion": 0.0, "x_fav80": 0.0}, "t": 1798723368.113645}
+{"event": "tick", "updates": 1441, "trades": 425, "equity": {"base": -2.1845, "no_live": -0.1094, "active_only": -0.3943, "no_live_active": 0.0792, "champion": 0.0, "x_fav80": 0.0}, "t": 1798723398.11519}
+{"event": "tick", "updates": 1445, "trades": 428, "equity": {"base": -2.1845, "no_live": -0.1094, "active_only": -0.3943, "no_live_active": 0.0792, "champion": 0.0, "x_fav80": 0.0}, "t": 1798723428.1155515}
+{"event": "tick", "updates": 1461, "trades": 430, "equity": {"base": -2.1845, "no_live": -0.1094, "active_only": -0.1844, "no_live_active": 0.0792, "champion": 0.0, "x_fav80": 0.0}, "t": 1798723458.1173422}
+{"event": "tick", "updates": 1464, "trades": 433, "equity": {"base": -2.1845, "no_live": -0.1094, "active_only": -0.1844, "no_live_active": 0.0792, "champion": 0.0, "x_fav80": 0.0}, "t": 1798723488.118516}
+{"event": "tick", "updates": 1465, "trades": 433, "equity": {"base": -2.1845, "no_live": -0.1094, "active_only": -0.1844, "no_live_active": 0.0792, "champion": 0.0, "x_fav80": 0.0}, "t": 1798723518.1202228}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-47500", "side": "SELL_LONG", "qty": 0.01, "price": 0.229, "t": 1798723537.373871}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-47500", "side": "BUY_LONG", "qty": 21, "price": 0.231, "t": 1798723546.1888459}
+{"event": "tick", "updates": 1469, "trades": 434, "equity": {"base": -2.1845, "no_live": -0.1094, "active_only": -0.4154, "no_live_active": 0.0792, "champion": 0.0, "x_fav80": 0.0}, "t": 1798723548.1208851}
+{"event": "tick", "updates": 1469, "trades": 437, "equity": {"base": -2.1845, "no_live": -0.1094, "active_only": -0.4154, "no_live_active": 0.0792, "champion": 0.0, "x_fav80": 0.0}, "t": 1798723578.1220317}
+{"event": "tick", "updates": 1471, "trades": 441, "equity": {"base": -2.1845, "no_live": -0.1094, "active_only": -0.4154, "no_live_active": 0.0792, "champion": 0.0, "x_fav80": 0.0}, "t": 1798723608.1225407}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-52500", "side": "BUY_LONG", "qty": 0.01, "price": 0.731, "t": 1798723616.0744677}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-52500", "side": "BUY_LONG", "qty": 5.99, "price": 0.731, "t": 1798723616.074553}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-afcchamp-2027-01-31-w-jacjag", "side": "BUY_LONG", "qty": 26, "price": 0.191, "t": 1798723622.39117}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-nfceast-2027-01-10-w-was", "side": "BUY_LONG", "qty": 0.01, "price": 0.201, "t": 1798723625.145482}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-nfceast-2027-01-10-w-was", "side": "BUY_LONG", "qty": 23.99, "price": 0.201, "t": 1798723625.1455753}
+{"event": "tick", "updates": 1479, "trades": 447, "equity": {"base": -2.4745, "no_live": -0.1094, "active_only": -0.4814, "no_live_active": 0.0792, "champion": 0.0, "x_fav80": 0.0}, "t": 1798723638.12373}
+{"event": "tick", "updates": 1479, "trades": 448, "equity": {"base": -2.4745, "no_live": -0.1094, "active_only": -0.4814, "no_live_active": 0.0792, "champion": 0.0, "x_fav80": 0.0}, "t": 1798723668.1250727}
+{"arm": "base", "event": "fill", "slug": "tec-cfb-champ-2027-01-25-w-uga", "side": "BUY_LONG", "qty": 10, "price": 0.491, "t": 1798723668.7966418}
+{"arm": "no_live", "event": "fill", "slug": "tec-cfb-champ-2027-01-25-w-uga", "side": "BUY_LONG", "qty": 10, "price": 0.491, "t": 1798723668.7967014}
+{"event": "tick", "updates": 1481, "trades": 450, "equity": {"base": -2.4845, "no_live": -0.1194, "active_only": -0.4814, "no_live_active": 0.0792, "champion": 0.0, "x_fav80": 0.0}, "t": 1798723698.1255713}
+{"event": "tick", "updates": 1488, "trades": 451, "equity": {"base": -2.4845, "no_live": -0.1194, "active_only": -0.0616, "no_live_active": 0.0792, "champion": 0.0, "x_fav80": 0.0}, "t": 1798723728.126546}
+{"event": "tick", "updates": 1491, "trades": 455, "equity": {"base": -2.4845, "no_live": -0.1194, "active_only": -0.0616, "no_live_active": 0.0792, "champion": 0.0, "x_fav80": 0.0}, "t": 1798723758.1275454}
+{"event": "tick", "updates": 1491, "trades": 455, "equity": {"base": -2.4845, "no_live": -0.1194, "active_only": -0.0616, "no_live_active": 0.0792, "champion": 0.0, "x_fav80": 0.0}, "t": 1798723788.1281993}
+{"event": "tick", "updates": 1492, "trades": 462, "equity": {"base": -2.4845, "no_live": -0.1194, "active_only": -0.0616, "no_live_active": 0.0792, "champion": 0.0, "x_fav80": 0.0}, "t": 1798723818.1289055}
+{"event": "tick", "updates": 1494, "trades": 464, "equity": {"base": -2.4845, "no_live": -0.1194, "active_only": -0.0616, "no_live_active": 0.0792, "champion": 0.0, "x_fav80": 0.0}, "t": 1798723848.1303227}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-47500", "side": "SELL_LONG", "qty": 41.98, "price": 0.239, "t": 1798723862.830202}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-47500", "side": "BUY_LONG", "qty": 0.01, "price": 0.241, "t": 1798723863.6413116}
+{"event": "tick", "updates": 1513, "trades": 467, "equity": {"base": -2.4845, "no_live": -0.1194, "active_only": 0.0764, "no_live_active": 0.0792, "champion": 0.0, "x_fav80": 0.0}, "t": 1798723878.1314883}
+{"event": "tick", "updates": 1520, "trades": 468, "equity": {"base": -2.4845, "no_live": -0.1194, "active_only": 0.0764, "no_live_active": 0.0792, "champion": 0.0, "x_fav80": 0.0}, "t": 1798723908.1326516}
+{"event": "tick", "updates": 1527, "trades": 469, "equity": {"base": -2.4845, "no_live": -0.1194, "active_only": 0.0764, "no_live_active": 0.0792, "champion": 0.0, "x_fav80": 0.0}, "t": 1798723938.1335175}
+{"event": "tick", "updates": 1530, "trades": 470, "equity": {"base": -2.4845, "no_live": -0.1194, "active_only": 0.0764, "no_live_active": 0.0792, "champion": 0.0, "x_fav80": 0.0}, "t": 1798723968.134726}
+{"event": "tick", "updates": 1531, "trades": 471, "equity": {"base": -2.4845, "no_live": -0.1194, "active_only": 0.0764, "no_live_active": 0.0792, "champion": 0.0, "x_fav80": 0.0}, "t": 1798723998.135835}
+{"event": "tick", "updates": 1532, "trades": 471, "equity": {"base": -2.4845, "no_live": -0.1194, "active_only": 0.0764, "no_live_active": 0.0792, "champion": 0.0, "x_fav80": 0.0}, "t": 1798724028.1366563}
+{"event": "tick", "updates": 1537, "trades": 472, "equity": {"base": -2.4845, "no_live": -0.1194, "active_only": 0.0764, "no_live_active": 0.0792, "champion": 0.0, "x_fav80": 0.0}, "t": 1798724058.1377978}
+{"event": "tick", "updates": 1540, "trades": 472, "equity": {"base": -2.4845, "no_live": -0.1194, "active_only": 0.0764, "no_live_active": 0.0792, "champion": 0.0, "x_fav80": 0.0}, "t": 1798724088.1384525}
+{"event": "tick", "updates": 1554, "trades": 483, "equity": {"base": -2.4845, "no_live": -0.1194, "active_only": 0.0764, "no_live_active": 0.0792, "champion": 0.0, "x_fav80": 0.0}, "t": 1798724118.1396933}
+{"event": "tick", "updates": 1560, "trades": 483, "equity": {"base": -2.4845, "no_live": -0.1194, "active_only": 0.0764, "no_live_active": 0.0792, "champion": 0.0, "x_fav80": 0.0}, "t": 1798724148.1405954}
+{"event": "tick", "updates": 1560, "trades": 484, "equity": {"base": -2.4845, "no_live": -0.1194, "active_only": 0.0764, "no_live_active": 0.0792, "champion": 0.0, "x_fav80": 0.0}, "t": 1798724178.1416664}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-47500", "side": "SELL_LONG", "qty": 0.01, "price": 0.279, "t": 1798724205.6675093}
+{"event": "tick", "updates": 1562, "trades": 488, "equity": {"base": -2.4845, "no_live": -0.1194, "active_only": 0.0766, "no_live_active": 0.0792, "champion": 0.0, "x_fav80": 0.0}, "t": 1798724208.1424558}
+{"arm": "active_only", "event": "fill", "slug": "aec-cfb-iowa-nd-2027-01-01", "side": "BUY_LONG", "qty": 2.5, "price": 0.221, "t": 1798724225.3817208}
+{"arm": "no_live_active", "event": "fill", "slug": "aec-cfb-iowa-nd-2027-01-01", "side": "BUY_LONG", "qty": 2.5, "price": 0.221, "t": 1798724225.3817775}
+{"event": "tick", "updates": 1563, "trades": 491, "equity": {"base": -2.4845, "no_live": -0.1194, "active_only": 0.0741, "no_live_active": 0.0767, "champion": 0.0, "x_fav80": 0.0}, "t": 1798724238.1437047}
+{"event": "tick", "updates": 1575, "trades": 492, "equity": {"base": -2.4845, "no_live": -0.1194, "active_only": 0.0741, "no_live_active": 0.0767, "champion": 0.0, "x_fav80": 0.0}, "t": 1798724268.1457865}
+{"arm": "base", "event": "fill", "slug": "tec-ucl-final-2026-06-05-w-psg", "side": "BUY_LONG", "qty": 0.08, "price": 0.131, "t": 1798724276.0595207}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-47500", "side": "BUY_LONG", "qty": 0.01, "price": 0.251, "t": 1798724289.5397074}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-47500", "side": "BUY_LONG", "qty": 14.0, "price": 0.251, "t": 1798724289.5397816}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-47500", "side": "BUY_LONG", "qty": 4.989999999999998, "price": 0.251, "t": 1798724289.5398161}
+{"event": "tick", "updates": 1587, "trades": 500, "equity": {"base": -2.4845, "no_live": -0.1194, "active_only": 0.0551, "no_live_active": 0.0767, "champion": 0.0, "x_fav80": 0.0}, "t": 1798724298.1462898}
+{"event": "tick", "updates": 1593, "trades": 504, "equity": {"base": -2.4845, "no_live": -0.1194, "active_only": 0.2451, "no_live_active": 0.0767, "champion": 0.0, "x_fav80": 0.0}, "t": 1798724328.147831}
+{"event": "tick", "updates": 1598, "trades": 509, "equity": {"base": -2.4845, "no_live": -0.1194, "active_only": 0.2451, "no_live_active": 0.0767, "champion": 0.0, "x_fav80": 0.0}, "t": 1798724358.1498823}
+{"event": "tick", "updates": 1606, "trades": 509, "equity": {"base": -2.4845, "no_live": -0.1194, "active_only": 0.2451, "no_live_active": 0.0767, "champion": 0.0, "x_fav80": 0.0}, "t": 1798724388.1509435}
+{"arm": "active_only", "event": "fill", "slug": "aec-cfb-iowa-nd-2027-01-01", "side": "BUY_LONG", "qty": 15.02, "price": 0.221, "t": 1798724416.2690766}
+{"arm": "no_live_active", "event": "fill", "slug": "aec-cfb-iowa-nd-2027-01-01", "side": "BUY_LONG", "qty": 15.02, "price": 0.221, "t": 1798724416.2691185}
+{"event": "tick", "updates": 1608, "trades": 533, "equity": {"base": -2.4845, "no_live": -0.1194, "active_only": 0.2301, "no_live_active": 0.0617, "champion": 0.0, "x_fav80": 0.0}, "t": 1798724418.151967}
+{"event": "tick", "updates": 1608, "trades": 533, "equity": {"base": -2.4845, "no_live": -0.1194, "active_only": 0.2301, "no_live_active": 0.0617, "champion": 0.0, "x_fav80": 0.0}, "t": 1798724448.154487}
+{"event": "tick", "updates": 1627, "trades": 534, "equity": {"base": -2.4853, "no_live": -0.1194, "active_only": 0.2301, "no_live_active": 0.0617, "champion": 0.0, "x_fav80": 0.0}, "t": 1798724478.1548746}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "BUY_LONG", "qty": 0.01, "price": 0.141, "t": 1798724484.2097743}
+{"event": "tick", "updates": 1634, "trades": 539, "equity": {"base": -2.4853, "no_live": -0.1194, "active_only": 0.2301, "no_live_active": 0.0616, "champion": 0.0, "x_fav80": 0.0}, "t": 1798724508.1566763}
+{"event": "tick", "updates": 1635, "trades": 540, "equity": {"base": -2.4853, "no_live": -0.1194, "active_only": 0.2301, "no_live_active": 0.0616, "champion": 0.0, "x_fav80": 0.0}, "t": 1798724538.1576276}
+{"event": "tick", "updates": 1635, "trades": 542, "equity": {"base": -2.4853, "no_live": -0.1194, "active_only": 0.2301, "no_live_active": 0.0616, "champion": 0.0, "x_fav80": 0.0}, "t": 1798724568.158916}
+{"arm": "active_only", "event": "fill", "slug": "aec-cfb-iowa-nd-2027-01-01", "side": "BUY_LONG", "qty": 4.48, "price": 0.221, "t": 1798724588.4569068}
+{"arm": "no_live_active", "event": "fill", "slug": "aec-cfb-iowa-nd-2027-01-01", "side": "BUY_LONG", "qty": 4.48, "price": 0.221, "t": 1798724588.4569604}
+{"event": "tick", "updates": 1645, "trades": 544, "equity": {"base": -2.4853, "no_live": -0.1194, "active_only": 0.2256, "no_live_active": 0.0571, "champion": 0.0, "x_fav80": 0.0}, "t": 1798724598.160038}
+{"event": "tick", "updates": 1645, "trades": 544, "equity": {"base": -2.4853, "no_live": -0.1194, "active_only": 0.2256, "no_live_active": 0.0571, "champion": 0.0, "x_fav80": 0.0}, "t": 1798724628.162552}
+{"event": "tick", "updates": 1648, "trades": 545, "equity": {"base": -2.4853, "no_live": -0.1194, "active_only": 0.2256, "no_live_active": 0.0571, "champion": 0.0, "x_fav80": 0.0}, "t": 1798724658.1628797}
+{"event": "tick", "updates": 1650, "trades": 546, "equity": {"base": -2.4849, "no_live": -0.1194, "active_only": 0.2256, "no_live_active": 0.0571, "champion": 0.0, "x_fav80": 0.0}, "t": 1798724688.1637428}
+{"event": "tick", "updates": 1650, "trades": 553, "equity": {"base": -2.4849, "no_live": -0.1194, "active_only": 0.2256, "no_live_active": 0.0571, "champion": 0.0, "x_fav80": 0.0}, "t": 1798724718.1650462}
+{"event": "tick", "updates": 1650, "trades": 553, "equity": {"base": -2.4849, "no_live": -0.1194, "active_only": 0.2256, "no_live_active": 0.0571, "champion": 0.0, "x_fav80": 0.0}, "t": 1798724748.1659765}
+{"event": "tick", "updates": 1650, "trades": 553, "equity": {"base": -2.4849, "no_live": -0.1194, "active_only": 0.2256, "no_live_active": 0.0571, "champion": 0.0, "x_fav80": 0.0}, "t": 1798724778.166513}
+{"event": "tick", "updates": 1659, "trades": 554, "equity": {"base": -2.4849, "no_live": -0.1194, "active_only": 0.2256, "no_live_active": 0.0571, "champion": 0.0, "x_fav80": 0.0}, "t": 1798724808.167408}
+{"event": "tick", "updates": 1660, "trades": 555, "equity": {"base": -2.4849, "no_live": -0.1194, "active_only": 0.2256, "no_live_active": 0.0571, "champion": 0.0, "x_fav80": 0.0}, "t": 1798724838.168718}
+{"event": "tick", "updates": 1661, "trades": 560, "equity": {"base": -2.4849, "no_live": -0.1194, "active_only": 0.2256, "no_live_active": 0.0571, "champion": 0.0, "x_fav80": 0.0}, "t": 1798724868.169723}
+{"event": "tick", "updates": 1664, "trades": 560, "equity": {"base": -2.4849, "no_live": -0.1194, "active_only": 0.2256, "no_live_active": 0.0571, "champion": 0.0, "x_fav80": 0.0}, "t": 1798724898.1708903}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 0.01, "price": 0.149, "t": 1798724900.2285798}
+{"event": "tick", "updates": 1664, "trades": 561, "equity": {"base": -2.4849, "no_live": -0.1194, "active_only": 0.2256, "no_live_active": 0.0573, "champion": 0.0, "x_fav80": 0.0}, "t": 1798724928.1728384}
+{"event": "tick", "updates": 1664, "trades": 562, "equity": {"base": -2.4849, "no_live": -0.1194, "active_only": 0.2256, "no_live_active": 0.0573, "champion": 0.0, "x_fav80": 0.0}, "t": 1798724958.1740894}
+{"event": "tick", "updates": 1669, "trades": 566, "equity": {"base": -2.4849, "no_live": -0.1194, "active_only": 0.4156, "no_live_active": 0.0573, "champion": 0.0, "x_fav80": 0.0}, "t": 1798724988.175464}
+{"event": "tick", "updates": 1669, "trades": 567, "equity": {"base": -2.4849, "no_live": -0.1194, "active_only": 0.4156, "no_live_active": 0.0573, "champion": 0.0, "x_fav80": 0.0}, "t": 1798725018.1766288}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-nfceast-2027-01-10-w-nyg", "side": "BUY_LONG", "qty": 6, "price": 0.791, "t": 1798725037.0957105}
+{"event": "tick", "updates": 1669, "trades": 568, "equity": {"base": -2.4909, "no_live": -0.1194, "active_only": 0.4156, "no_live_active": 0.0573, "champion": 0.0, "x_fav80": 0.0}, "t": 1798725048.1773992}
+{"event": "tick", "updates": 1670, "trades": 568, "equity": {"base": -2.4909, "no_live": -0.1194, "active_only": 0.4156, "no_live_active": 0.0573, "champion": 0.0, "x_fav80": 0.0}, "t": 1798725078.178593}
+{"event": "tick", "updates": 1671, "trades": 568, "equity": {"base": -2.4909, "no_live": -0.1194, "active_only": 0.4156, "no_live_active": 0.0573, "champion": 0.0, "x_fav80": 0.0}, "t": 1798725108.1797214}
+{"event": "tick", "updates": 1672, "trades": 569, "equity": {"base": -2.4909, "no_live": -0.1194, "active_only": 0.4156, "no_live_active": 0.0573, "champion": 0.0, "x_fav80": 0.0}, "t": 1798725138.180364}
+{"event": "tick", "updates": 1672, "trades": 573, "equity": {"base": -2.4909, "no_live": -0.1194, "active_only": 0.4156, "no_live_active": 0.0573, "champion": 0.0, "x_fav80": 0.0}, "t": 1798725168.1816368}
+{"event": "tick", "updates": 1673, "trades": 575, "equity": {"base": -2.4909, "no_live": -0.1194, "active_only": 0.4156, "no_live_active": 0.0573, "champion": 0.0, "x_fav80": 0.0}, "t": 1798725198.1825676}
+{"event": "tick", "updates": 1673, "trades": 575, "equity": {"base": -2.4909, "no_live": -0.1194, "active_only": 0.4156, "no_live_active": 0.0573, "champion": 0.0, "x_fav80": 0.0}, "t": 1798725228.183589}
+{"event": "tick", "updates": 1673, "trades": 575, "equity": {"base": -2.4909, "no_live": -0.1194, "active_only": 0.4156, "no_live_active": 0.0573, "champion": 0.0, "x_fav80": 0.0}, "t": 1798725258.1856122}
+{"event": "tick", "updates": 1673, "trades": 575, "equity": {"base": -2.4909, "no_live": -0.1194, "active_only": 0.4156, "no_live_active": 0.0573, "champion": 0.0, "x_fav80": 0.0}, "t": 1798725288.1877475}
+{"event": "tick", "updates": 1683, "trades": 579, "equity": {"base": -2.4909, "no_live": -0.1194, "active_only": 0.4156, "no_live_active": 0.0573, "champion": 0.0, "x_fav80": 0.0}, "t": 1798725318.1887355}
+{"event": "tick", "updates": 1684, "trades": 580, "equity": {"base": -2.4909, "no_live": -0.1194, "active_only": 0.4156, "no_live_active": 0.0573, "champion": 0.0, "x_fav80": 0.0}, "t": 1798725348.1899166}
+{"event": "tick", "updates": 1685, "trades": 581, "equity": {"base": -2.4909, "no_live": -0.1194, "active_only": 0.4156, "no_live_active": 0.0573, "champion": 0.0, "x_fav80": 0.0}, "t": 1798725378.191174}
+{"event": "tick", "updates": 1685, "trades": 581, "equity": {"base": -2.4909, "no_live": -0.1194, "active_only": 0.4156, "no_live_active": 0.0573, "champion": 0.0, "x_fav80": 0.0}, "t": 1798725408.1916645}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-dpoy-2027-02-11-w-jefsim", "side": "BUY_LONG", "qty": 0.01, "price": 0.421, "t": 1798725428.115058}
+{"arm": "champion", "event": "fill", "slug": "tec-nfl-dpoy-2027-02-11-w-jefsim", "side": "BUY_LONG", "qty": 0.01, "price": 0.421, "t": 1798725428.1151047}
+{"event": "tick", "updates": 1692, "trades": 583, "equity": {"base": -2.4909, "no_live": -0.1194, "active_only": 0.4156, "no_live_active": 0.0573, "champion": -0.0, "x_fav80": 0.0}, "t": 1798725438.1940446}
+{"event": "tick", "updates": 1702, "trades": 586, "equity": {"base": -2.4909, "no_live": -0.1194, "active_only": 0.4156, "no_live_active": 0.0573, "champion": -0.0, "x_fav80": 0.0}, "t": 1798725468.1962261}
+{"event": "tick", "updates": 1715, "trades": 588, "equity": {"base": -2.4909, "no_live": -0.1194, "active_only": -0.1544, "no_live_active": 0.0573, "champion": -0.0, "x_fav80": 0.0}, "t": 1798725498.197099}
+{"event": "tick", "updates": 1717, "trades": 588, "equity": {"base": -2.4909, "no_live": -0.1194, "active_only": -0.1544, "no_live_active": 0.0573, "champion": -0.0, "x_fav80": 0.0}, "t": 1798725528.198609}
+{"event": "tick", "updates": 1718, "trades": 588, "equity": {"base": -2.4909, "no_live": -0.1194, "active_only": -0.1544, "no_live_active": 0.0573, "champion": -0.0, "x_fav80": 0.0}, "t": 1798725558.2000725}
+{"event": "tick", "updates": 1719, "trades": 590, "equity": {"base": -2.4909, "no_live": -0.1194, "active_only": -0.1544, "no_live_active": 0.0573, "champion": -0.0, "x_fav80": 0.0}, "t": 1798725588.2017775}
+{"event": "tick", "updates": 1725, "trades": 594, "equity": {"base": -2.4909, "no_live": -0.1194, "active_only": -0.1544, "no_live_active": 0.0573, "champion": -0.0, "x_fav80": 0.0}, "t": 1798725618.2033155}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-52500", "side": "SELL_LONG", "qty": 0.01, "price": 0.689, "t": 1798725629.723712}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-52500", "side": "SELL_LONG", "qty": 5.99, "price": 0.689, "t": 1798725629.7579107}
+{"event": "tick", "updates": 1730, "trades": 595, "equity": {"base": -2.4909, "no_live": -0.1194, "active_only": -0.1004, "no_live_active": 0.0573, "champion": -0.0, "x_fav80": 0.0}, "t": 1798725648.204576}
+{"event": "tick", "updates": 1753, "trades": 597, "equity": {"base": -2.4909, "no_live": -0.1194, "active_only": -0.6704, "no_live_active": 0.0573, "champion": -0.0, "x_fav80": 0.0}, "t": 1798725678.2055035}
+{"event": "tick", "updates": 1762, "trades": 602, "equity": {"base": -2.4909, "no_live": -0.1194, "active_only": -0.6704, "no_live_active": 0.0573, "champion": -0.0, "x_fav80": 0.0}, "t": 1798725708.207232}
+{"event": "tick", "updates": 1765, "trades": 611, "equity": {"base": -2.4909, "no_live": -0.1194, "active_only": -0.6704, "no_live_active": 0.0573, "champion": -0.0, "x_fav80": 0.0}, "t": 1798725738.2086055}
+{"arm": "active_only", "event": "fill", "slug": "aec-cfb-iowa-nd-2027-01-01", "side": "SELL_LONG", "qty": 22.0, "price": 0.229, "t": 1798725742.8962479}
+{"arm": "no_live_active", "event": "fill", "slug": "aec-cfb-iowa-nd-2027-01-01", "side": "SELL_LONG", "qty": 22.0, "price": 0.229, "t": 1798725742.8962986}
+{"event": "tick", "updates": 1770, "trades": 612, "equity": {"base": -2.4909, "no_live": -0.1194, "active_only": -0.4724, "no_live_active": 0.2553, "champion": -0.0, "x_fav80": 0.0}, "t": 1798725768.21005}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-47500", "side": "SELL_LONG", "qty": 0.01, "price": 0.219, "t": 1798725773.059469}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-47500", "side": "SELL_LONG", "qty": 18.99, "price": 0.219, "t": 1798725773.0759506}
+{"event": "tick", "updates": 1787, "trades": 617, "equity": {"base": -2.4909, "no_live": -0.1194, "active_only": -0.3014, "no_live_active": 0.2553, "champion": -0.0, "x_fav80": 0.0}, "t": 1798725798.2106447}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "BUY_LONG", "qty": 0.01, "price": 0.141, "t": 1798725799.6459877}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "BUY_LONG", "qty": 34.99, "price": 0.141, "t": 1798725799.646063}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-47500", "side": "BUY_LONG", "qty": 0.01, "price": 0.241, "t": 1798725822.6890786}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-47500", "side": "BUY_LONG", "qty": 19.99, "price": 0.241, "t": 1798725822.730288}
+{"event": "tick", "updates": 1798, "trades": 622, "equity": {"base": -2.4909, "no_live": -0.1194, "active_only": -0.9214, "no_live_active": -0.1297, "champion": -0.0, "x_fav80": 0.0}, "t": 1798725828.2114513}
+{"event": "reconnect", "fails": 0, "t": 1798725858.2210608}
+{"event": "tick", "updates": 1798, "trades": 623, "equity": {"base": -2.4909, "no_live": -0.1194, "active_only": -0.9214, "no_live_active": -0.1297, "champion": -0.0, "x_fav80": 0.0}, "t": 1798725858.577753}
+{"event": "tick", "updates": 1800, "trades": 627, "equity": {"base": -2.4909, "no_live": -0.1194, "active_only": -0.9214, "no_live_active": -0.1297, "champion": -0.0, "x_fav80": 0.0}, "t": 1798725888.5790584}
+{"event": "tick", "updates": 1800, "trades": 627, "equity": {"base": -2.4909, "no_live": -0.1194, "active_only": -0.9214, "no_live_active": -0.1297, "champion": -0.0, "x_fav80": 0.0}, "t": 1798725918.5803318}
+{"event": "tick", "updates": 1801, "trades": 629, "equity": {"base": -2.4909, "no_live": -0.1194, "active_only": -0.9214, "no_live_active": -0.1297, "champion": -0.0, "x_fav80": 0.0}, "t": 1798725948.5807548}
+{"event": "tick", "updates": 1803, "trades": 632, "equity": {"base": -2.4909, "no_live": -0.1194, "active_only": -0.9214, "no_live_active": -0.1297, "champion": -0.0, "x_fav80": 0.0}, "t": 1798725978.5817142}
+{"event": "tick", "updates": 1803, "trades": 634, "equity": {"base": -2.4909, "no_live": -0.1194, "active_only": -0.9214, "no_live_active": -0.1297, "champion": -0.0, "x_fav80": 0.0}, "t": 1798726008.582606}
+{"event": "tick", "updates": 1803, "trades": 635, "equity": {"base": -2.4909, "no_live": -0.1194, "active_only": -0.9214, "no_live_active": -0.1297, "champion": -0.0, "x_fav80": 0.0}, "t": 1798726038.5834982}
+{"event": "tick", "updates": 1807, "trades": 637, "equity": {"base": -2.4909, "no_live": -0.1194, "active_only": -0.9214, "no_live_active": -0.1297, "champion": -0.0, "x_fav80": 0.0}, "t": 1798726068.583903}
+{"event": "tick", "updates": 1812, "trades": 640, "equity": {"base": -2.4909, "no_live": -0.1194, "active_only": -0.9214, "no_live_active": -0.1297, "champion": -0.0, "x_fav80": 0.0}, "t": 1798726098.5857134}
+{"event": "tick", "updates": 1815, "trades": 641, "equity": {"base": -2.4909, "no_live": -0.1194, "active_only": -0.9214, "no_live_active": -0.1297, "champion": -0.0, "x_fav80": 0.0}, "t": 1798726128.5871193}
+{"event": "tick", "updates": 1817, "trades": 648, "equity": {"base": -2.4909, "no_live": -0.1194, "active_only": -0.9214, "no_live_active": -0.1297, "champion": -0.0, "x_fav80": 0.0}, "t": 1798726158.5884254}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-47500", "side": "BUY_LONG", "qty": 24, "price": 0.201, "t": 1798726162.454867}
+{"event": "tick", "updates": 1828, "trades": 654, "equity": {"base": -2.4909, "no_live": -0.1194, "active_only": -1.1454, "no_live_active": -0.1297, "champion": -0.0, "x_fav80": 0.0}, "t": 1798726188.5894735}
+{"arm": "base", "event": "fill", "slug": "enwc-uspres-nom-rep-2028-rondes", "side": "BUY_LONG", "qty": 0.52, "price": 0.111, "t": 1798726211.166593}
+{"arm": "base", "event": "fill", "slug": "enwc-uspres-nom-rep-2028-rondes", "side": "BUY_LONG", "qty": 17.0, "price": 0.111, "t": 1798726211.1666877}
+{"arm": "base", "event": "fill", "slug": "enwc-uspres-nom-rep-2028-rondes", "side": "BUY_LONG", "qty": 0.1, "price": 0.111, "t": 1798726211.1667287}
+{"arm": "base", "event": "fill", "slug": "enwc-uspres-nom-rep-2028-rondes", "side": "BUY_LONG", "qty": 27.379999999999995, "price": 0.111, "t": 1798726211.1667626}
+{"event": "tick", "updates": 1829, "trades": 661, "equity": {"base": -2.9859, "no_live": -0.1194, "active_only": -1.1454, "no_live_active": -0.1297, "champion": -0.0, "x_fav80": 0.0}, "t": 1798726218.5915167}
+{"arm": "base", "event": "fill", "slug": "enwc-uspres-nom-dem-2028-gavnew", "side": "BUY_LONG", "qty": 0.32, "price": 0.111, "t": 1798726241.1720083}
+{"arm": "base", "event": "fill", "slug": "enwc-uspres-nom-dem-2028-gavnew", "side": "BUY_LONG", "qty": 44.68, "price": 0.111, "t": 1798726241.172101}
+{"event": "tick", "updates": 1833, "trades": 669, "equity": {"base": -3.0309, "no_live": -0.1194, "active_only": -1.1454, "no_live_active": -0.1297, "champion": -0.0, "x_fav80": 0.0}, "t": 1798726248.5922194}
+{"arm": "active_only", "event": "fill", "slug": "enwc-uspres-nom-rep-2028-rondes", "side": "BUY_LONG", "qty": 1.13, "price": 0.101, "t": 1798726255.2950835}
+{"arm": "active_only", "event": "fill", "slug": "enwc-uspres-nom-rep-2028-rondes", "side": "BUY_LONG", "qty": 0.05, "price": 0.101, "t": 1798726255.295164}
+{"arm": "active_only", "event": "fill", "slug": "enwc-uspres-nom-rep-2028-rondes", "side": "BUY_LONG", "qty": 40.0, "price": 0.101, "t": 1798726255.2952042}
+{"arm": "active_only", "event": "fill", "slug": "enwc-uspres-nom-rep-2028-rondes", "side": "BUY_LONG", "qty": 7.82, "price": 0.101, "t": 1798726255.2952387}
+{"arm": "base", "event": "fill", "slug": "aachc-epl-2027-05-30-topscorer-eplerlihaa", "side": "BUY_LONG", "qty": 0.01, "price": 0.671, "t": 1798726261.802727}
+{"arm": "base", "event": "fill", "slug": "aachc-epl-2027-05-30-topscorer-eplerlihaa", "side": "BUY_LONG", "qty": 0.31, "price": 0.671, "t": 1798726261.8028147}
+{"event": "tick", "updates": 1843, "trades": 677, "equity": {"base": -3.0313, "no_live": -0.1194, "active_only": -1.1944, "no_live_active": -0.1297, "champion": -0.0, "x_fav80": 0.0}, "t": 1798726278.592915}
+{"event": "tick", "updates": 1853, "trades": 680, "equity": {"base": -3.0313, "no_live": -0.1194, "active_only": -1.1944, "no_live_active": -0.1297, "champion": -0.0, "x_fav80": 0.0}, "t": 1798726308.5942914}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 19.71, "price": 0.139, "t": 1798726308.7821558}
+{"event": "tick", "updates": 1855, "trades": 681, "equity": {"base": -3.0313, "no_live": -0.1194, "active_only": -1.1944, "no_live_active": 0.0477, "champion": -0.0, "x_fav80": 0.0}, "t": 1798726338.5956898}
+{"event": "tick", "updates": 1856, "trades": 681, "equity": {"base": -3.0313, "no_live": -0.1194, "active_only": -1.1944, "no_live_active": 0.0477, "champion": -0.0, "x_fav80": 0.0}, "t": 1798726368.5962818}
+{"arm": "active_only", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "BUY_LONG", "qty": 3.47, "price": 0.131, "t": 1798726377.8242161}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "BUY_LONG", "qty": 3.47, "price": 0.131, "t": 1798726377.8242612}
+{"arm": "active_only", "event": "fill", "slug": "tec-nfl-dpoy-2027-02-11-w-jefsim", "side": "BUY_LONG", "qty": 1.0, "price": 0.421, "t": 1798726394.310363}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-dpoy-2027-02-11-w-jefsim", "side": "BUY_LONG", "qty": 1.0, "price": 0.421, "t": 1798726394.3104405}
+{"event": "tick", "updates": 1861, "trades": 693, "equity": {"base": -3.0313, "no_live": -0.1194, "active_only": -1.1988, "no_live_active": 0.0432, "champion": -0.0, "x_fav80": 0.0}, "t": 1798726398.5968587}
+{"event": "tick", "updates": 1867, "trades": 693, "equity": {"base": -3.0313, "no_live": -0.1194, "active_only": -1.2088, "no_live_active": 0.0331, "champion": -0.0001, "x_fav80": 0.0}, "t": 1798726428.5977442}
+{"arm": "base", "event": "fill", "slug": "aachc-epl-2027-05-30-topscorer-eplerlihaa", "side": "BUY_LONG", "qty": 0.01, "price": 0.671, "t": 1798726456.2939556}
+{"event": "tick", "updates": 1867, "trades": 695, "equity": {"base": -3.0313, "no_live": -0.1194, "active_only": -1.2088, "no_live_active": 0.0331, "champion": -0.0001, "x_fav80": 0.0}, "t": 1798726458.5984974}
+{"arm": "active_only", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "BUY_LONG", "qty": 0.25, "price": 0.131, "t": 1798726466.4070768}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "BUY_LONG", "qty": 0.25, "price": 0.131, "t": 1798726466.4071224}
+{"event": "tick", "updates": 1871, "trades": 704, "equity": {"base": -3.0313, "no_live": -0.1194, "active_only": -1.1991, "no_live_active": 0.0429, "champion": -0.0, "x_fav80": 0.0}, "t": 1798726488.6005096}
+{"event": "tick", "updates": 1878, "trades": 713, "equity": {"base": -3.0313, "no_live": -0.1194, "active_only": -1.1991, "no_live_active": 0.0429, "champion": -0.0, "x_fav80": 0.0}, "t": 1798726518.6018407}
+{"event": "tick", "updates": 1878, "trades": 713, "equity": {"base": -3.0313, "no_live": -0.1194, "active_only": -1.1991, "no_live_active": 0.0429, "champion": -0.0, "x_fav80": 0.0}, "t": 1798726548.603536}
+{"event": "tick", "updates": 1879, "trades": 713, "equity": {"base": -3.0313, "no_live": -0.1194, "active_only": -1.1991, "no_live_active": 0.0429, "champion": -0.0, "x_fav80": 0.0}, "t": 1798726578.6047387}
+{"event": "tick", "updates": 1880, "trades": 714, "equity": {"base": -3.0313, "no_live": -0.1194, "active_only": -1.1991, "no_live_active": 0.0429, "champion": -0.0, "x_fav80": 0.0}, "t": 1798726608.6057265}
+{"event": "tick", "updates": 1881, "trades": 716, "equity": {"base": -3.0313, "no_live": -0.1194, "active_only": -1.1991, "no_live_active": 0.0429, "champion": -0.0, "x_fav80": 0.0}, "t": 1798726638.6065009}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 4.29, "price": 0.139, "t": 1798726654.9026628}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 11.0, "price": 0.139, "t": 1798726654.9027364}
+{"event": "tick", "updates": 1892, "trades": 720, "equity": {"base": -3.0313, "no_live": -0.1194, "active_only": -1.1991, "no_live_active": 0.1806, "champion": -0.0, "x_fav80": 0.0}, "t": 1798726668.6077626}
+{"event": "tick", "updates": 1899, "trades": 721, "equity": {"base": -3.0313, "no_live": -0.1194, "active_only": -1.1991, "no_live_active": 0.1806, "champion": -0.0, "x_fav80": 0.0}, "t": 1798726698.6090431}
+{"event": "tick", "updates": 1914, "trades": 725, "equity": {"base": -3.0313, "no_live": -0.1194, "active_only": -1.1991, "no_live_active": 0.1806, "champion": -0.0, "x_fav80": 0.0}, "t": 1798726728.609616}
+{"event": "tick", "updates": 1916, "trades": 725, "equity": {"base": -3.0313, "no_live": -0.1194, "active_only": -1.1991, "no_live_active": 0.1806, "champion": -0.0, "x_fav80": 0.0}, "t": 1798726758.6107464}
+{"arm": "no_live_active", "event": "fill", "slug": "rdc-usfed-fomc-2027-01-27-nochng", "side": "BUY_LONG", "qty": 0.01, "price": 0.101, "t": 1798726760.9641602}
+{"arm": "no_live_active", "event": "fill", "slug": "rdc-usfed-fomc-2027-01-27-nochng", "side": "BUY_LONG", "qty": 48.99, "price": 0.101, "t": 1798726761.025013}
+{"event": "tick", "updates": 1918, "trades": 731, "equity": {"base": -3.9313, "no_live": -1.0194, "active_only": -1.1991, "no_live_active": -0.3584, "champion": -0.0, "x_fav80": 0.0}, "t": 1798726788.6118884}
+{"event": "tick", "updates": 1918, "trades": 732, "equity": {"base": -3.9313, "no_live": -1.0194, "active_only": -1.1991, "no_live_active": -0.3584, "champion": -0.0, "x_fav80": 0.0}, "t": 1798726818.6133995}
+{"event": "tick", "updates": 1918, "trades": 732, "equity": {"base": -3.9313, "no_live": -1.0194, "active_only": -1.1991, "no_live_active": -0.3584, "champion": -0.0, "x_fav80": 0.0}, "t": 1798726848.6145551}
+{"event": "tick", "updates": 1920, "trades": 735, "equity": {"base": -3.9313, "no_live": -1.0194, "active_only": -1.1991, "no_live_active": -0.3584, "champion": -0.0, "x_fav80": 0.0}, "t": 1798726878.6167052}
+{"event": "tick", "updates": 1922, "trades": 736, "equity": {"base": -3.9313, "no_live": -1.0194, "active_only": -1.1991, "no_live_active": -0.3584, "champion": -0.0, "x_fav80": 0.0}, "t": 1798726908.6175325}
+{"event": "tick", "updates": 1923, "trades": 738, "equity": {"base": -3.9313, "no_live": -1.0194, "active_only": -1.1991, "no_live_active": -0.3584, "champion": -0.0, "x_fav80": 0.0}, "t": 1798726938.6195505}
+{"event": "tick", "updates": 1927, "trades": 739, "equity": {"base": -3.9313, "no_live": -1.0194, "active_only": -1.1991, "no_live_active": -0.3584, "champion": -0.0, "x_fav80": 0.0}, "t": 1798726968.6205983}
+{"event": "tick", "updates": 1927, "trades": 740, "equity": {"base": -3.9313, "no_live": -1.0194, "active_only": -1.1991, "no_live_active": -0.3584, "champion": -0.0, "x_fav80": 0.0}, "t": 1798726998.6210792}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-47500", "side": "SELL_LONG", "qty": 0.01, "price": 0.209, "t": 1798727018.4896917}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-47500", "side": "SELL_LONG", "qty": 43.99, "price": 0.209, "t": 1798727018.515017}
+{"event": "tick", "updates": 1931, "trades": 743, "equity": {"base": -3.9313, "no_live": -1.0194, "active_only": -0.8031, "no_live_active": -0.3584, "champion": -0.0, "x_fav80": 0.0}, "t": 1798727028.621875}
+{"arm": "base", "event": "fill", "slug": "enwc-uspres-nom-rep-2028-rondes", "side": "SELL_LONG", "qty": 20.1, "price": 0.109, "t": 1798727044.611068}
+{"arm": "active_only", "event": "fill", "slug": "enwc-uspres-nom-rep-2028-rondes", "side": "SELL_LONG", "qty": 20.1, "price": 0.109, "t": 1798727044.611128}
+{"arm": "base", "event": "fill", "slug": "enwc-uspres-nom-rep-2028-rondes", "side": "SELL_LONG", "qty": 24.9, "price": 0.109, "t": 1798727044.6111708}
+{"arm": "active_only", "event": "fill", "slug": "enwc-uspres-nom-rep-2028-rondes", "side": "SELL_LONG", "qty": 28.9, "price": 0.109, "t": 1798727044.611215}
+{"event": "tick", "updates": 1942, "trades": 747, "equity": {"base": -3.5263, "no_live": -1.0194, "active_only": -0.3621, "no_live_active": -0.3584, "champion": -0.0, "x_fav80": 0.0}, "t": 1798727058.6226795}
+{"event": "tick", "updates": 1943, "trades": 747, "equity": {"base": -3.5263, "no_live": -1.0194, "active_only": -0.3621, "no_live_active": -0.3584, "champion": -0.0, "x_fav80": 0.0}, "t": 1798727088.6239574}
+{"event": "tick", "updates": 1946, "trades": 747, "equity": {"base": -3.5263, "no_live": -1.0194, "active_only": -0.3621, "no_live_active": -0.3584, "champion": -0.0, "x_fav80": 0.0}, "t": 1798727118.624964}
+{"arm": "active_only", "event": "fill", "slug": "tec-nfl-dpoy-2027-02-11-w-jefsim", "side": "SELL_LONG", "qty": 1.0, "price": 0.429, "t": 1798727146.364625}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-dpoy-2027-02-11-w-jefsim", "side": "SELL_LONG", "qty": 1.01, "price": 0.429, "t": 1798727146.3646781}
+{"event": "tick", "updates": 1947, "trades": 754, "equity": {"base": -3.5263, "no_live": -1.0194, "active_only": -0.3531, "no_live_active": -0.3494, "champion": -0.0, "x_fav80": 0.0}, "t": 1798727148.6257994}
+{"event": "tick", "updates": 1948, "trades": 755, "equity": {"base": -3.5263, "no_live": -1.0194, "active_only": -0.3531, "no_live_active": -0.3494, "champion": -0.0, "x_fav80": 0.0}, "t": 1798727178.6273713}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-47500", "side": "BUY_LONG", "qty": 5.0, "price": 0.221, "t": 1798727202.8477287}
+{"event": "tick", "updates": 1957, "trades": 762, "equity": {"base": -3.5263, "no_live": -1.0194, "active_only": -0.3081, "no_live_active": -0.3494, "champion": -0.0, "x_fav80": 0.0}, "t": 1798727208.628586}
+{"event": "tick", "updates": 1960, "trades": 767, "equity": {"base": -3.5263, "no_live": -1.0194, "active_only": -0.3081, "no_live_active": -0.3494, "champion": -0.0, "x_fav80": 0.0}, "t": 1798727238.6294029}
+{"event": "tick", "updates": 1961, "trades": 767, "equity": {"base": -3.5263, "no_live": -1.0194, "active_only": -0.3081, "no_live_active": -0.3494, "champion": -0.0, "x_fav80": 0.0}, "t": 1798727268.630707}
+{"event": "tick", "updates": 1964, "trades": 767, "equity": {"base": -3.5263, "no_live": -1.0194, "active_only": -0.3081, "no_live_active": -0.3494, "champion": -0.0, "x_fav80": 0.0}, "t": 1798727298.6321151}
+{"event": "tick", "updates": 1970, "trades": 770, "equity": {"base": -3.5263, "no_live": -1.0194, "active_only": -0.3081, "no_live_active": -0.3494, "champion": -0.0, "x_fav80": 0.0}, "t": 1798727328.6330051}
+{"event": "tick", "updates": 1972, "trades": 771, "equity": {"base": -3.5263, "no_live": -1.0194, "active_only": -0.3081, "no_live_active": -0.3494, "champion": -0.0, "x_fav80": 0.0}, "t": 1798727358.6339676}
+{"event": "tick", "updates": 1973, "trades": 771, "equity": {"base": -3.5263, "no_live": -1.0194, "active_only": -0.3081, "no_live_active": -0.3494, "champion": -0.0, "x_fav80": 0.0}, "t": 1798727388.6353211}
+{"event": "tick", "updates": 1976, "trades": 773, "equity": {"base": -3.5263, "no_live": -1.0194, "active_only": -0.2581, "no_live_active": -0.3494, "champion": -0.0, "x_fav80": 0.0}, "t": 1798727418.6359258}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-47500", "side": "BUY_LONG", "qty": 0.01, "price": 0.241, "t": 1798727425.3952847}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-47500", "side": "BUY_LONG", "qty": 19.99, "price": 0.241, "t": 1798727425.4819536}
+{"event": "tick", "updates": 2007, "trades": 776, "equity": {"base": -3.5263, "no_live": -1.0194, "active_only": -1.0281, "no_live_active": -0.3494, "champion": -0.0, "x_fav80": 0.0}, "t": 1798727448.636887}
+{"event": "tick", "updates": 2034, "trades": 778, "equity": {"base": -3.5263, "no_live": -1.0194, "active_only": -1.0281, "no_live_active": -0.3494, "champion": -0.0, "x_fav80": 0.0}, "t": 1798727478.637992}
+{"event": "tick", "updates": 2038, "trades": 778, "equity": {"base": -3.5263, "no_live": -1.0194, "active_only": -1.0281, "no_live_active": -0.3494, "champion": -0.0, "x_fav80": 0.0}, "t": 1798727508.639738}
+{"event": "tick", "updates": 2041, "trades": 778, "equity": {"base": -3.5263, "no_live": -1.0194, "active_only": -1.0281, "no_live_active": -0.3494, "champion": -0.0, "x_fav80": 0.0}, "t": 1798727538.6404068}
+{"event": "tick", "updates": 2045, "trades": 779, "equity": {"base": -3.5263, "no_live": -1.0194, "active_only": -1.0281, "no_live_active": -0.3494, "champion": -0.0, "x_fav80": 0.0}, "t": 1798727568.641735}
+{"event": "tick", "updates": 2047, "trades": 781, "equity": {"base": -3.5263, "no_live": -1.0194, "active_only": -1.0281, "no_live_active": -0.3494, "champion": -0.0, "x_fav80": 0.0}, "t": 1798727598.6437695}
+{"event": "tick", "updates": 2051, "trades": 782, "equity": {"base": -3.5263, "no_live": -1.0194, "active_only": -1.0281, "no_live_active": -0.3494, "champion": -0.0, "x_fav80": 0.0}, "t": 1798727628.6449575}
+{"event": "tick", "updates": 2055, "trades": 782, "equity": {"base": -3.5263, "no_live": -1.0194, "active_only": -1.0281, "no_live_active": -0.3494, "champion": -0.0, "x_fav80": 0.0}, "t": 1798727658.6463556}
+{"event": "tick", "updates": 2061, "trades": 784, "equity": {"base": -3.5263, "no_live": -1.0194, "active_only": -1.0281, "no_live_active": -0.3494, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798727688.6476068}
+{"event": "tick", "updates": 2065, "trades": 785, "equity": {"base": -3.5263, "no_live": -1.0194, "active_only": -1.0281, "no_live_active": -0.3494, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798727718.6480265}
+{"event": "tick", "updates": 2073, "trades": 785, "equity": {"base": -3.5263, "no_live": -1.0194, "active_only": -1.0281, "no_live_active": -0.3494, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798727748.6485963}
+{"event": "tick", "updates": 2078, "trades": 825, "equity": {"base": -3.5963, "no_live": -1.0894, "active_only": -1.0281, "no_live_active": -0.3494, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798727778.649378}
+{"event": "tick", "updates": 2084, "trades": 826, "equity": {"base": -3.5263, "no_live": -1.0194, "active_only": -1.0281, "no_live_active": -0.3494, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798727808.6501381}
+{"arm": "active_only", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 3.28, "price": 0.139, "t": 1798727832.5551796}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 3.28, "price": 0.139, "t": 1798727832.5552251}
+{"event": "tick", "updates": 2086, "trades": 827, "equity": {"base": -3.5263, "no_live": -1.0194, "active_only": -0.9986, "no_live_active": -0.3198, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798727838.6512861}
+{"arm": "active_only", "event": "fill", "slug": "rdc-usfed-fomc-2027-01-27-hike25", "side": "BUY_LONG", "qty": 5, "price": 0.891, "t": 1798727846.5402317}
+{"arm": "no_live_active", "event": "fill", "slug": "rdc-usfed-fomc-2027-01-27-hike25", "side": "BUY_LONG", "qty": 5, "price": 0.891, "t": 1798727846.54029}
+{"event": "tick", "updates": 2092, "trades": 843, "equity": {"base": -3.5263, "no_live": -1.0194, "active_only": -1.0036, "no_live_active": -0.3248, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798727868.6521215}
+{"event": "tick", "updates": 2095, "trades": 844, "equity": {"base": -3.5263, "no_live": -1.0194, "active_only": -1.0036, "no_live_active": -0.3248, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798727898.653138}
+{"arm": "active_only", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-bropur", "side": "BUY_LONG", "qty": 0.01, "price": 0.631, "t": 1798727904.4062088}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-bropur", "side": "BUY_LONG", "qty": 0.01, "price": 0.631, "t": 1798727904.4062572}
+{"event": "tick", "updates": 2099, "trades": 857, "equity": {"base": -3.5263, "no_live": -1.0194, "active_only": -1.0036, "no_live_active": -0.3248, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798727928.6539757}
+{"event": "tick", "updates": 2102, "trades": 860, "equity": {"base": -3.5263, "no_live": -1.0194, "active_only": -1.0036, "no_live_active": -0.3248, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798727958.655172}
+{"event": "tick", "updates": 2105, "trades": 863, "equity": {"base": -3.5263, "no_live": -1.0194, "active_only": -1.0036, "no_live_active": -0.3248, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798727988.655768}
+{"arm": "active_only", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 0.4400000000000004, "price": 0.139, "t": 1798727999.0524845}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 0.43999999999999906, "price": 0.139, "t": 1798727999.0525417}
+{"event": "tick", "updates": 2108, "trades": 865, "equity": {"base": -3.5263, "no_live": -1.0194, "active_only": -0.9996, "no_live_active": -0.3209, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798728018.6570926}
+{"arm": "active_only", "event": "fill", "slug": "aec-cfb-iowa-nd-2027-01-01", "side": "BUY_LONG", "qty": 12.51, "price": 0.221, "t": 1798728021.0353165}
+{"arm": "no_live_active", "event": "fill", "slug": "aec-cfb-iowa-nd-2027-01-01", "side": "BUY_LONG", "qty": 12.51, "price": 0.221, "t": 1798728021.03536}
+{"event": "tick", "updates": 2113, "trades": 867, "equity": {"base": -3.5263, "no_live": -1.0194, "active_only": -1.0121, "no_live_active": -0.3334, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798728048.6582346}
+{"event": "tick", "updates": 2115, "trades": 867, "equity": {"base": -3.5267, "no_live": -1.0194, "active_only": -1.0121, "no_live_active": -0.3334, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798728078.6592386}
+{"event": "tick", "updates": 2125, "trades": 868, "equity": {"base": -3.5271, "no_live": -1.0194, "active_only": -1.0121, "no_live_active": -0.3334, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798728108.6605859}
+{"event": "tick", "updates": 2132, "trades": 870, "equity": {"base": -3.5271, "no_live": -1.0194, "active_only": -1.0121, "no_live_active": -0.3334, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798728138.6617374}
+{"event": "tick", "updates": 2134, "trades": 871, "equity": {"base": -3.5271, "no_live": -1.0194, "active_only": -1.0121, "no_live_active": -0.3334, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798728168.6629887}
+{"event": "tick", "updates": 2138, "trades": 872, "equity": {"base": -3.5271, "no_live": -1.0194, "active_only": -0.9496, "no_live_active": -0.2708, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798728198.6638188}
+{"event": "tick", "updates": 2140, "trades": 872, "equity": {"base": -3.5271, "no_live": -1.0194, "active_only": -0.9496, "no_live_active": -0.2708, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798728228.6647568}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-47500", "side": "SELL_LONG", "qty": 0.01, "price": 0.219, "t": 1798728235.5935175}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-47500", "side": "SELL_LONG", "qty": 0.2, "price": 0.219, "t": 1798728235.607202}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-47500", "side": "SELL_LONG", "qty": 24.79, "price": 0.219, "t": 1798728235.6597815}
+{"event": "tick", "updates": 2146, "trades": 875, "equity": {"base": -3.5271, "no_live": -1.0194, "active_only": -0.7246, "no_live_active": -0.2708, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798728258.6657166}
+{"event": "tick", "updates": 2150, "trades": 879, "equity": {"base": -3.5271, "no_live": -1.0194, "active_only": -0.7246, "no_live_active": -0.2708, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798728288.666431}
+{"event": "tick", "updates": 2153, "trades": 881, "equity": {"base": -3.5271, "no_live": -1.0194, "active_only": -0.7246, "no_live_active": -0.2708, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798728318.6672432}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-47500", "side": "BUY_LONG", "qty": 0.01, "price": 0.241, "t": 1798728341.8458624}
+{"event": "tick", "updates": 2188, "trades": 882, "equity": {"base": -3.5271, "no_live": -1.0194, "active_only": -0.7249, "no_live_active": -0.2708, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798728348.6682274}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-47500", "side": "BUY_LONG", "qty": 0.01, "price": 0.211, "t": 1798728377.5855422}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-47500", "side": "BUY_LONG", "qty": 0.01, "price": 0.211, "t": 1798728378.1150837}
+{"event": "tick", "updates": 2211, "trades": 884, "equity": {"base": -3.5271, "no_live": -1.0194, "active_only": -0.7258, "no_live_active": -0.2708, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798728378.670561}
+{"event": "tick", "updates": 2218, "trades": 885, "equity": {"base": -3.5271, "no_live": -1.0194, "active_only": -0.7258, "no_live_active": -0.2708, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798728408.671819}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-bropur", "side": "SELL_LONG", "qty": 4.54, "price": 0.639, "t": 1798728427.016735}
+{"arm": "no_live", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-bropur", "side": "SELL_LONG", "qty": 4.54, "price": 0.639, "t": 1798728427.016785}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-bropur", "side": "SELL_LONG", "qty": 1.97, "price": 0.639, "t": 1798728427.0168326}
+{"arm": "no_live", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-bropur", "side": "SELL_LONG", "qty": 1.97, "price": 0.639, "t": 1798728427.0168452}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-bropur", "side": "SELL_LONG", "qty": 0.49, "price": 0.639, "t": 1798728427.0260582}
+{"arm": "no_live", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-bropur", "side": "SELL_LONG", "qty": 0.49, "price": 0.639, "t": 1798728427.0261059}
+{"event": "tick", "updates": 2225, "trades": 893, "equity": {"base": -3.4641, "no_live": -0.9564, "active_only": -0.7258, "no_live_active": -0.2708, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798728438.6729314}
+{"event": "tick", "updates": 2230, "trades": 893, "equity": {"base": -3.4641, "no_live": -0.9564, "active_only": -0.7258, "no_live_active": -0.2708, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798728468.674426}
+{"event": "tick", "updates": 2245, "trades": 897, "equity": {"base": -3.4641, "no_live": -0.9564, "active_only": -0.7255, "no_live_active": -0.2708, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798728498.6748252}
+{"arm": "base", "event": "fill", "slug": "aqc-nfl-2027-01-10-playoffq-cle", "side": "BUY_LONG", "qty": 0.01, "price": 0.401, "t": 1798728504.7826135}
+{"arm": "base", "event": "fill", "slug": "aqc-nfl-2027-01-10-playoffq-cle", "side": "BUY_LONG", "qty": 3.19, "price": 0.401, "t": 1798728504.7827}
+{"event": "tick", "updates": 2261, "trades": 901, "equity": {"base": -3.4673, "no_live": -0.9564, "active_only": -0.7255, "no_live_active": -0.2708, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798728528.6763458}
+{"event": "tick", "updates": 2266, "trades": 902, "equity": {"base": -3.4673, "no_live": -0.9564, "active_only": -0.7255, "no_live_active": -0.2708, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798728558.6772783}
+{"event": "tick", "updates": 2269, "trades": 904, "equity": {"base": -3.4673, "no_live": -0.9564, "active_only": -0.7255, "no_live_active": -0.2708, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798728588.677857}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-52500", "side": "BUY_LONG", "qty": 0.01, "price": 0.721, "t": 1798728606.9575996}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-47500", "side": "SELL_LONG", "qty": 0.01, "price": 0.199, "t": 1798728616.3850863}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-47500", "side": "SELL_LONG", "qty": 0.019999999999999997, "price": 0.199, "t": 1798728616.4703727}
+{"event": "tick", "updates": 2298, "trades": 908, "equity": {"base": -3.4673, "no_live": -0.9564, "active_only": -0.7258, "no_live_active": -0.2708, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798728618.678903}
+{"event": "tick", "updates": 2346, "trades": 908, "equity": {"base": -3.4673, "no_live": -0.9564, "active_only": -0.7259, "no_live_active": -0.2708, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798728648.680551}
+{"event": "tick", "updates": 2359, "trades": 908, "equity": {"base": -3.4673, "no_live": -0.9564, "active_only": -0.7258, "no_live_active": -0.2708, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798728678.6815202}
+{"arm": "base", "event": "fill", "slug": "aqc-nfl-2027-01-10-playoffq-cle", "side": "BUY_LONG", "qty": 0.01, "price": 0.401, "t": 1798728706.341845}
+{"event": "tick", "updates": 2371, "trades": 909, "equity": {"base": -3.4673, "no_live": -0.9564, "active_only": -0.7258, "no_live_active": -0.2708, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798728708.6825876}
+{"event": "tick", "updates": 2376, "trades": 909, "equity": {"base": -3.4673, "no_live": -0.9564, "active_only": -0.7258, "no_live_active": -0.2708, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798728738.6833627}
+{"event": "tick", "updates": 2387, "trades": 911, "equity": {"base": -3.4673, "no_live": -0.9564, "active_only": -0.7258, "no_live_active": -0.2708, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798728768.684127}
+{"event": "tick", "updates": 2398, "trades": 916, "equity": {"base": -3.4673, "no_live": -0.9564, "active_only": -0.7258, "no_live_active": -0.2708, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798728798.6856198}
+{"event": "tick", "updates": 2408, "trades": 919, "equity": {"base": -3.4673, "no_live": -0.9564, "active_only": -0.7258, "no_live_active": -0.2708, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798728828.6862106}
+{"event": "tick", "updates": 2418, "trades": 919, "equity": {"base": -3.4673, "no_live": -0.9564, "active_only": -0.7258, "no_live_active": -0.2708, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798728858.6880288}
+{"event": "tick", "updates": 2421, "trades": 923, "equity": {"base": -3.4673, "no_live": -0.9564, "active_only": -0.7258, "no_live_active": -0.2708, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798728888.6892798}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-47500", "side": "BUY_LONG", "qty": 16, "price": 0.301, "t": 1798728894.8985915}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-47500", "side": "SELL_LONG", "qty": 0.01, "price": 0.299, "t": 1798728894.905361}
+{"event": "tick", "updates": 2427, "trades": 924, "equity": {"base": -3.4673, "no_live": -0.9564, "active_only": -1.3814, "no_live_active": -0.2708, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798728918.6903594}
+{"event": "tick", "updates": 2430, "trades": 924, "equity": {"base": -3.4673, "no_live": -0.9564, "active_only": -1.3814, "no_live_active": -0.2708, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798728948.6911087}
+{"event": "tick", "updates": 2434, "trades": 924, "equity": {"base": -3.4673, "no_live": -0.9564, "active_only": -1.2215, "no_live_active": -0.2708, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798728978.6917}
+{"event": "tick", "updates": 2438, "trades": 924, "equity": {"base": -3.4673, "no_live": -0.9564, "active_only": -1.0616, "no_live_active": -0.2708, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798729008.6925137}
+{"event": "tick", "updates": 2441, "trades": 925, "equity": {"base": -3.4673, "no_live": -0.9564, "active_only": -1.0616, "no_live_active": -0.2708, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798729038.69301}
+{"event": "tick", "updates": 2443, "trades": 925, "equity": {"base": -3.4673, "no_live": -0.9564, "active_only": -1.0616, "no_live_active": -0.2708, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798729068.6939182}
+{"event": "tick", "updates": 2451, "trades": 927, "equity": {"base": -3.4673, "no_live": -0.9564, "active_only": -1.0616, "no_live_active": -0.2708, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798729098.694872}
+{"event": "tick", "updates": 2463, "trades": 931, "equity": {"base": -3.4673, "no_live": -0.9564, "active_only": -1.0616, "no_live_active": -0.2708, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798729128.6957548}
+{"event": "tick", "updates": 2467, "trades": 933, "equity": {"base": -3.4673, "no_live": -0.9564, "active_only": -1.0616, "no_live_active": -0.2708, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798729158.696545}
+{"event": "tick", "updates": 2471, "trades": 937, "equity": {"base": -3.4673, "no_live": -0.9564, "active_only": -1.0616, "no_live_active": -0.2708, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798729188.6977308}
+{"event": "tick", "updates": 2475, "trades": 939, "equity": {"base": -3.4673, "no_live": -0.9564, "active_only": -1.1242, "no_live_active": -0.3334, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798729218.6987362}
+{"event": "tick", "updates": 2487, "trades": 942, "equity": {"base": -3.4673, "no_live": -0.9564, "active_only": -1.6039, "no_live_active": -0.3334, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798729248.6992884}
+{"event": "tick", "updates": 2494, "trades": 942, "equity": {"base": -3.4673, "no_live": -0.9564, "active_only": -1.6039, "no_live_active": -0.3334, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798729278.6999524}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "BUY_LONG", "qty": 0.01, "price": 0.141, "t": 1798729288.80368}
+{"arm": "active_only", "event": "fill", "slug": "aec-cfb-iowa-nd-2027-01-01", "side": "SELL_LONG", "qty": 12.51, "price": 0.229, "t": 1798729305.1288488}
+{"arm": "no_live_active", "event": "fill", "slug": "aec-cfb-iowa-nd-2027-01-01", "side": "SELL_LONG", "qty": 12.51, "price": 0.229, "t": 1798729305.128958}
+{"event": "tick", "updates": 2501, "trades": 947, "equity": {"base": -3.6973, "no_live": -1.1864, "active_only": -1.4913, "no_live_active": -0.2209, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798729308.7012057}
+{"event": "tick", "updates": 2505, "trades": 948, "equity": {"base": -3.6973, "no_live": -1.1864, "active_only": -1.4913, "no_live_active": -0.2209, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798729338.7021568}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-52500", "side": "BUY_LONG", "qty": 0.01, "price": 0.661, "t": 1798729339.9679544}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-52500", "side": "BUY_LONG", "qty": 6.99, "price": 0.661, "t": 1798729339.975094}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-52500", "side": "SELL_LONG", "qty": 7.01, "price": 0.659, "t": 1798729349.3187509}
+{"event": "tick", "updates": 2528, "trades": 953, "equity": {"base": -3.6973, "no_live": -1.1864, "active_only": -1.5053, "no_live_active": -0.2209, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798729368.702793}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-josall", "side": "SELL_LONG", "qty": 1.09, "price": 0.209, "t": 1798729383.438579}
+{"arm": "no_live", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-josall", "side": "SELL_LONG", "qty": 1.09, "price": 0.209, "t": 1798729383.4386287}
+{"event": "tick", "updates": 2538, "trades": 954, "equity": {"base": -3.6875, "no_live": -1.1766, "active_only": -1.5053, "no_live_active": -0.2209, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798729398.704479}
+{"event": "tick", "updates": 2540, "trades": 957, "equity": {"base": -3.6875, "no_live": -1.1766, "active_only": -1.5053, "no_live_active": -0.2209, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798729428.7052984}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-josall", "side": "SELL_LONG", "qty": 21.9, "price": 0.209, "t": 1798729433.9943094}
+{"arm": "no_live", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-josall", "side": "SELL_LONG", "qty": 21.9, "price": 0.209, "t": 1798729433.9943562}
+{"event": "tick", "updates": 2545, "trades": 961, "equity": {"base": -3.4904, "no_live": -0.9795, "active_only": -1.5053, "no_live_active": -0.2209, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798729458.705948}
+{"event": "tick", "updates": 2549, "trades": 963, "equity": {"base": -3.4904, "no_live": -0.9795, "active_only": -1.5053, "no_live_active": -0.2209, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798729488.7079115}
+{"event": "tick", "updates": 2552, "trades": 965, "equity": {"base": -3.4904, "no_live": -0.9795, "active_only": -1.5053, "no_live_active": -0.2209, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798729518.708345}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-josall", "side": "BUY_LONG", "qty": 0.01, "price": 0.201, "t": 1798729531.510589}
+{"event": "tick", "updates": 2555, "trades": 967, "equity": {"base": -3.4904, "no_live": -0.9795, "active_only": -1.5053, "no_live_active": -0.2209, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798729548.709059}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-47500", "side": "SELL_LONG", "qty": 6.99, "price": 0.269, "t": 1798729558.3899293}
+{"event": "tick", "updates": 2567, "trades": 969, "equity": {"base": -3.4904, "no_live": -0.9795, "active_only": -1.4625, "no_live_active": -0.2209, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798729578.7103288}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-josall", "side": "SELL_LONG", "qty": 0.010000000000001563, "price": 0.209, "t": 1798729578.8348498}
+{"arm": "no_live", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-josall", "side": "SELL_LONG", "qty": 0.010000000000001563, "price": 0.209, "t": 1798729578.8349242}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 0.01, "price": 0.149, "t": 1798729603.5016518}
+{"event": "tick", "updates": 2571, "trades": 974, "equity": {"base": -3.4903, "no_live": -0.9794, "active_only": -1.3725, "no_live_active": -0.2207, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798729608.7115219}
+{"event": "tick", "updates": 2578, "trades": 978, "equity": {"base": -3.4903, "no_live": -0.9794, "active_only": -1.3725, "no_live_active": -0.2207, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798729638.7127922}
+{"event": "tick", "updates": 2581, "trades": 978, "equity": {"base": -3.4903, "no_live": -0.9794, "active_only": -1.2825, "no_live_active": -0.2207, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798729668.714978}
+{"event": "tick", "updates": 2586, "trades": 981, "equity": {"base": -3.4903, "no_live": -0.9794, "active_only": -1.2825, "no_live_active": -0.2207, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798729698.7159858}
+{"arm": "active_only", "event": "fill", "slug": "aec-cfb-iowa-nd-2027-01-01", "side": "BUY_LONG", "qty": 1.11, "price": 0.221, "t": 1798729698.7772849}
+{"arm": "no_live_active", "event": "fill", "slug": "aec-cfb-iowa-nd-2027-01-01", "side": "BUY_LONG", "qty": 1.11, "price": 0.221, "t": 1798729698.7773225}
+{"event": "tick", "updates": 2588, "trades": 982, "equity": {"base": -3.4903, "no_live": -0.9794, "active_only": -1.2836, "no_live_active": -0.2218, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798729728.7168097}
+{"event": "tick", "updates": 2594, "trades": 982, "equity": {"base": -3.4903, "no_live": -0.9794, "active_only": -1.2836, "no_live_active": -0.2218, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798729758.7172675}
+{"arm": "base", "event": "fill", "slug": "aqc-nfl-2027-01-10-playoffq-cle", "side": "BUY_LONG", "qty": 2.18, "price": 0.401, "t": 1798729766.4033015}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-52500", "side": "BUY_LONG", "qty": 0.01, "price": 0.661, "t": 1798729771.252067}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-52500", "side": "BUY_LONG", "qty": 0.2, "price": 0.661, "t": 1798729771.2521465}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-52500", "side": "BUY_LONG", "qty": 6.79, "price": 0.661, "t": 1798729771.2580588}
+{"event": "tick", "updates": 2601, "trades": 987, "equity": {"base": -3.4924, "no_live": -0.9794, "active_only": -1.5706, "no_live_active": -0.2218, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798729788.7180676}
+{"arm": "active_only", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-bropur", "side": "SELL_LONG", "qty": 0.01, "price": 0.649, "t": 1798729818.5924888}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-bropur", "side": "SELL_LONG", "qty": 0.01, "price": 0.649, "t": 1798729818.5925376}
+{"event": "tick", "updates": 2606, "trades": 992, "equity": {"base": -3.4924, "no_live": -0.9794, "active_only": -1.5704, "no_live_active": -0.2217, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798729818.7205763}
+{"event": "tick", "updates": 2608, "trades": 992, "equity": {"base": -3.4924, "no_live": -0.9794, "active_only": -1.5704, "no_live_active": -0.2217, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798729848.721969}
+{"event": "tick", "updates": 2613, "trades": 997, "equity": {"base": -3.4924, "no_live": -0.9794, "active_only": -1.5704, "no_live_active": -0.2217, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798729878.7226863}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-bropur", "side": "BUY_LONG", "qty": 0.01, "price": 0.641, "t": 1798729890.4499826}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-josall", "side": "BUY_LONG", "qty": 0.01, "price": 0.201, "t": 1798729890.4544876}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "BUY_LONG", "qty": 0.01, "price": 0.141, "t": 1798729890.4742205}
+{"event": "reconnect", "fails": 0, "t": 1798729908.7324817}
+{"event": "tick", "updates": 2619, "trades": 1003, "equity": {"base": -3.4924, "no_live": -0.9794, "active_only": -1.5704, "no_live_active": -0.2219, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798729909.1016204}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-bropur", "side": "SELL_LONG", "qty": 0.01, "price": 0.649, "t": 1798729934.4895108}
+{"event": "tick", "updates": 2623, "trades": 1005, "equity": {"base": -3.4924, "no_live": -0.9794, "active_only": -1.5704, "no_live_active": -0.2217, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798729939.103318}
+{"event": "tick", "updates": 2625, "trades": 1006, "equity": {"base": -3.4924, "no_live": -0.9794, "active_only": -1.5704, "no_live_active": -0.2217, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798729969.1048994}
+{"event": "tick", "updates": 2628, "trades": 1006, "equity": {"base": -3.4924, "no_live": -0.9794, "active_only": -1.5704, "no_live_active": -0.2217, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798729999.1062021}
+{"event": "tick", "updates": 2630, "trades": 1006, "equity": {"base": -3.4924, "no_live": -0.9794, "active_only": -1.5704, "no_live_active": -0.2217, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798730029.1067927}
+{"event": "tick", "updates": 2633, "trades": 1011, "equity": {"base": -3.4924, "no_live": -0.9794, "active_only": -1.5704, "no_live_active": -0.2217, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798730059.1075394}
+{"event": "tick", "updates": 2640, "trades": 1015, "equity": {"base": -3.4924, "no_live": -0.9794, "active_only": -1.5704, "no_live_active": -0.2217, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798730089.108717}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-47500", "side": "SELL_LONG", "qty": 0.01, "price": 0.269, "t": 1798730109.1346092}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-47500", "side": "SELL_LONG", "qty": 0.01, "price": 0.269, "t": 1798730109.1346898}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-47500", "side": "SELL_LONG", "qty": 8.98, "price": 0.269, "t": 1798730109.2555559}
+{"event": "tick", "updates": 2652, "trades": 1020, "equity": {"base": -3.4924, "no_live": -0.9794, "active_only": -1.4894, "no_live_active": -0.2217, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798730119.1095343}
+{"event": "tick", "updates": 2661, "trades": 1027, "equity": {"base": -3.4924, "no_live": -1.0394, "active_only": -1.4894, "no_live_active": -0.2217, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798730149.1102238}
+{"event": "tick", "updates": 2677, "trades": 1028, "equity": {"base": -3.4924, "no_live": -1.0394, "active_only": -1.4894, "no_live_active": -0.2217, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798730179.1117194}
+{"arm": "base", "event": "fill", "slug": "apdc-jenhua-nvda-ceo-again-2027-03-31", "side": "BUY_LONG", "qty": 2.0, "price": 0.191, "t": 1798730199.8174894}
+{"event": "tick", "updates": 2683, "trades": 1031, "equity": {"base": -3.4945, "no_live": -1.0394, "active_only": -1.4894, "no_live_active": -0.2217, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798730209.1132438}
+{"event": "tick", "updates": 2689, "trades": 1038, "equity": {"base": -3.4945, "no_live": -0.9794, "active_only": -1.4894, "no_live_active": -0.2217, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798730239.1142445}
+{"event": "tick", "updates": 2690, "trades": 1041, "equity": {"base": -3.4945, "no_live": -0.9794, "active_only": -1.4894, "no_live_active": -0.2217, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798730269.1151845}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-bropur", "side": "BUY_LONG", "qty": 2.58, "price": 0.641, "t": 1798730292.7292402}
+{"event": "tick", "updates": 2700, "trades": 1045, "equity": {"base": -3.4945, "no_live": -0.9794, "active_only": -1.4894, "no_live_active": -0.2243, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798730299.115661}
+{"arm": "active_only", "event": "fill", "slug": "aec-cfb-iowa-nd-2027-01-01", "side": "BUY_LONG", "qty": 6.25, "price": 0.221, "t": 1798730307.080423}
+{"arm": "no_live_active", "event": "fill", "slug": "aec-cfb-iowa-nd-2027-01-01", "side": "BUY_LONG", "qty": 6.25, "price": 0.221, "t": 1798730307.0804696}
+{"event": "tick", "updates": 2704, "trades": 1048, "equity": {"base": -3.4945, "no_live": -0.9794, "active_only": -1.4957, "no_live_active": -0.2305, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798730329.1170642}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-bropur", "side": "BUY_LONG", "qty": 4.42, "price": 0.641, "t": 1798730352.3094482}
+{"event": "tick", "updates": 2707, "trades": 1049, "equity": {"base": -3.4945, "no_live": -0.9794, "active_only": -1.4957, "no_live_active": -0.3049, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798730359.1185915}
+{"event": "tick", "updates": 2711, "trades": 1049, "equity": {"base": -3.4945, "no_live": -0.9794, "active_only": -1.4957, "no_live_active": -0.3049, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798730389.1196952}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 0.01, "price": 0.139, "t": 1798730417.12906}
+{"event": "tick", "updates": 2724, "trades": 1053, "equity": {"base": -3.4945, "no_live": -0.9794, "active_only": -1.7757, "no_live_active": -0.3049, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798730419.1202974}
+{"event": "tick", "updates": 2729, "trades": 1054, "equity": {"base": -3.4945, "no_live": -0.9794, "active_only": -1.7757, "no_live_active": -0.3049, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798730449.1217718}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-bropur", "side": "SELL_LONG", "qty": 0.01, "price": 0.639, "t": 1798730471.7741904}
+{"event": "tick", "updates": 2753, "trades": 1057, "equity": {"base": -3.4945, "no_live": -0.9794, "active_only": -1.7757, "no_live_active": -0.3048, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798730479.1225836}
+{"event": "tick", "updates": 2757, "trades": 1057, "equity": {"base": -3.4945, "no_live": -0.9794, "active_only": -1.7757, "no_live_active": -0.3048, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798730509.1242473}
+{"event": "tick", "updates": 2762, "trades": 1058, "equity": {"base": -3.4945, "no_live": -0.9794, "active_only": -1.7757, "no_live_active": -0.3048, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798730539.1254044}
+{"event": "tick", "updates": 2770, "trades": 1062, "equity": {"base": -3.4945, "no_live": -0.9794, "active_only": -1.7757, "no_live_active": -0.3048, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798730569.1262515}
+{"arm": "active_only", "event": "fill", "slug": "aec-cfb-iowa-nd-2027-01-01", "side": "SELL_LONG", "qty": 7.36, "price": 0.229, "t": 1798730598.6258852}
+{"arm": "no_live_active", "event": "fill", "slug": "aec-cfb-iowa-nd-2027-01-01", "side": "SELL_LONG", "qty": 7.36, "price": 0.229, "t": 1798730598.6259358}
+{"event": "tick", "updates": 2783, "trades": 1069, "equity": {"base": -3.4945, "no_live": -0.9794, "active_only": -1.7094, "no_live_active": -0.2385, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798730599.1278532}
+{"event": "tick", "updates": 2787, "trades": 1071, "equity": {"base": -3.4945, "no_live": -0.9794, "active_only": -1.7094, "no_live_active": -0.2385, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798730629.1288884}
+{"event": "tick", "updates": 2795, "trades": 1071, "equity": {"base": -3.4945, "no_live": -0.9794, "active_only": -1.7094, "no_live_active": -0.2385, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798730659.1295714}
+{"event": "tick", "updates": 2799, "trades": 1071, "equity": {"base": -3.4945, "no_live": -0.9794, "active_only": -1.7094, "no_live_active": -0.2385, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798730689.1317906}
+{"event": "tick", "updates": 2809, "trades": 1073, "equity": {"base": -3.4945, "no_live": -0.9794, "active_only": -1.7094, "no_live_active": -0.2385, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798730719.1323147}
+{"event": "tick", "updates": 2813, "trades": 1074, "equity": {"base": -3.4945, "no_live": -0.9794, "active_only": -1.7094, "no_live_active": -0.2385, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798730749.1333508}
+{"event": "tick", "updates": 2816, "trades": 1077, "equity": {"base": -3.4945, "no_live": -0.9794, "active_only": -1.7094, "no_live_active": -0.2385, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798730779.1343746}
+{"event": "tick", "updates": 2819, "trades": 1079, "equity": {"base": -3.4945, "no_live": -0.9794, "active_only": -1.7094, "no_live_active": -0.2385, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798730809.1354582}
+{"event": "tick", "updates": 2826, "trades": 1084, "equity": {"base": -3.4945, "no_live": -0.9794, "active_only": -1.7094, "no_live_active": -0.2385, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798730839.1368241}
+{"event": "tick", "updates": 2829, "trades": 1086, "equity": {"base": -3.4945, "no_live": -0.9794, "active_only": -1.7094, "no_live_active": -0.2385, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798730869.1381834}
+{"event": "tick", "updates": 2839, "trades": 1086, "equity": {"base": -3.4945, "no_live": -0.9794, "active_only": -1.7094, "no_live_active": -0.2385, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798730899.1390717}
+{"event": "tick", "updates": 2855, "trades": 1086, "equity": {"base": -3.4945, "no_live": -0.9794, "active_only": -1.7094, "no_live_active": -0.2385, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798730929.1396835}
+{"event": "tick", "updates": 2857, "trades": 1086, "equity": {"base": -3.4945, "no_live": -0.9794, "active_only": -1.7094, "no_live_active": -0.2385, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798730959.140393}
+{"event": "tick", "updates": 2860, "trades": 1086, "equity": {"base": -3.4945, "no_live": -0.9794, "active_only": -1.7094, "no_live_active": -0.2385, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798730989.1414626}
+{"event": "tick", "updates": 2861, "trades": 1086, "equity": {"base": -3.4945, "no_live": -0.9794, "active_only": -1.7094, "no_live_active": -0.2385, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798731019.1419957}
+{"event": "tick", "updates": 2864, "trades": 1087, "equity": {"base": -3.4945, "no_live": -0.9794, "active_only": -1.7094, "no_live_active": -0.2385, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798731049.1435277}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-bropur", "side": "SELL_LONG", "qty": 0.01, "price": 0.639, "t": 1798731059.9287078}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-bropur", "side": "SELL_LONG", "qty": 6.98, "price": 0.639, "t": 1798731059.9287853}
+{"event": "tick", "updates": 2868, "trades": 1091, "equity": {"base": -3.4945, "no_live": -0.9794, "active_only": -1.7094, "no_live_active": -0.1756, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798731079.144332}
+{"event": "tick", "updates": 2873, "trades": 1095, "equity": {"base": -3.4945, "no_live": -0.9794, "active_only": -1.7094, "no_live_active": -0.1756, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798731109.145786}
+{"event": "tick", "updates": 2876, "trades": 1096, "equity": {"base": -3.4945, "no_live": -0.9794, "active_only": -1.7094, "no_live_active": -0.1756, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798731139.1465988}
+{"event": "tick", "updates": 2889, "trades": 1096, "equity": {"base": -3.4945, "no_live": -0.9794, "active_only": -1.7094, "no_live_active": -0.1756, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798731169.147301}
+{"event": "tick", "updates": 2906, "trades": 1100, "equity": {"base": -3.4945, "no_live": -0.9794, "active_only": -1.7094, "no_live_active": -0.1756, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798731199.1487324}
+{"event": "tick", "updates": 2911, "trades": 1102, "equity": {"base": -3.4945, "no_live": -0.9794, "active_only": -1.7094, "no_live_active": -0.1756, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798731229.1497595}
+{"event": "tick", "updates": 2914, "trades": 1102, "equity": {"base": -3.4945, "no_live": -0.9794, "active_only": -1.7094, "no_live_active": -0.1756, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798731259.1504266}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-52500", "side": "BUY_LONG", "qty": 0.01, "price": 0.581, "t": 1798731276.471557}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-52500", "side": "BUY_LONG", "qty": 7.99, "price": 0.581, "t": 1798731276.5675578}
+{"event": "tick", "updates": 2922, "trades": 1107, "equity": {"base": -3.4945, "no_live": -0.9794, "active_only": -2.3174, "no_live_active": -0.1756, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798731289.1512535}
+{"event": "tick", "updates": 2923, "trades": 1108, "equity": {"base": -3.4945, "no_live": -0.9794, "active_only": -2.3174, "no_live_active": -0.1756, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798731319.1527338}
+{"event": "tick", "updates": 2926, "trades": 1108, "equity": {"base": -3.4945, "no_live": -0.9794, "active_only": -2.3174, "no_live_active": -0.1756, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798731349.1545932}
+{"event": "tick", "updates": 2930, "trades": 1108, "equity": {"base": -3.4945, "no_live": -0.9794, "active_only": -2.3174, "no_live_active": -0.1756, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798731379.1550274}
+{"event": "tick", "updates": 2932, "trades": 1111, "equity": {"base": -3.4945, "no_live": -0.9794, "active_only": -2.3174, "no_live_active": -0.1756, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798731409.1560922}
+{"event": "tick", "updates": 2943, "trades": 1119, "equity": {"base": -3.4945, "no_live": -0.9794, "active_only": -2.3174, "no_live_active": -0.1756, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798731439.1570919}
+{"event": "tick", "updates": 2948, "trades": 1122, "equity": {"base": -3.4945, "no_live": -0.9794, "active_only": -2.3174, "no_live_active": -0.1756, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798731469.1583173}
+{"arm": "active_only", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "BUY_LONG", "qty": 0.01, "price": 0.141, "t": 1798731488.2818162}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "BUY_LONG", "qty": 0.01, "price": 0.141, "t": 1798731488.2818637}
+{"arm": "active_only", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "BUY_LONG", "qty": 34.99, "price": 0.141, "t": 1798731488.3293753}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "BUY_LONG", "qty": 34.99, "price": 0.141, "t": 1798731488.3294625}
+{"event": "tick", "updates": 2962, "trades": 1127, "equity": {"base": -3.4945, "no_live": -0.9794, "active_only": -2.7024, "no_live_active": -0.5606, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798731499.1592135}
+{"event": "tick", "updates": 2967, "trades": 1128, "equity": {"base": -3.4945, "no_live": -0.9794, "active_only": -2.7024, "no_live_active": -0.5606, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798731529.1599634}
+{"event": "tick", "updates": 2969, "trades": 1131, "equity": {"base": -3.4945, "no_live": -0.9794, "active_only": -2.7024, "no_live_active": -0.5606, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798731559.1612155}
+{"event": "tick", "updates": 2983, "trades": 1132, "equity": {"base": -3.495, "no_live": -0.9794, "active_only": -2.7924, "no_live_active": -0.5606, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798731589.1636102}
+{"event": "tick", "updates": 2992, "trades": 1134, "equity": {"base": -3.495, "no_live": -0.9794, "active_only": -3.5424, "no_live_active": -0.5606, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798731619.164456}
+{"event": "tick", "updates": 2998, "trades": 1136, "equity": {"base": -3.495, "no_live": -0.9794, "active_only": -3.5424, "no_live_active": -0.5606, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798731649.1656063}
+{"arm": "base", "event": "fill", "slug": "aqc-nfl-2027-01-10-playoffq-cle", "side": "BUY_LONG", "qty": 1.0, "price": 0.401, "t": 1798731676.876513}
+{"event": "tick", "updates": 3019, "trades": 1142, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -3.5424, "no_live_active": -0.5606, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798731679.1664276}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-josall", "side": "BUY_LONG", "qty": 23.979999999999997, "price": 0.201, "t": 1798731686.6087658}
+{"event": "tick", "updates": 3032, "trades": 1151, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -3.5424, "no_live_active": -0.8246, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798731709.167232}
+{"event": "tick", "updates": 3035, "trades": 1152, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -3.5424, "no_live_active": -0.8246, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798731739.1683533}
+{"event": "tick", "updates": 3038, "trades": 1153, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -3.5424, "no_live_active": -0.8246, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798731769.1688576}
+{"event": "tick", "updates": 3047, "trades": 1154, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -3.5424, "no_live_active": -0.8246, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798731799.1697674}
+{"event": "tick", "updates": 3051, "trades": 1154, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -3.5424, "no_live_active": -0.8246, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798731829.1705081}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-josall", "side": "BUY_LONG", "qty": 0.01, "price": 0.191, "t": 1798731838.2210937}
+{"event": "tick", "updates": 3054, "trades": 1155, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -3.5424, "no_live_active": -0.8246, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798731859.1718102}
+{"event": "tick", "updates": 3058, "trades": 1157, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -3.5424, "no_live_active": -0.8246, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798731889.173104}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-josall", "side": "SELL_LONG", "qty": 9.2, "price": 0.199, "t": 1798731913.4256516}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-josall", "side": "SELL_LONG", "qty": 14.799999999999997, "price": 0.199, "t": 1798731916.0014908}
+{"event": "tick", "updates": 3059, "trades": 1163, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -3.5424, "no_live_active": -0.6086, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798731919.1740122}
+{"event": "tick", "updates": 3067, "trades": 1166, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -3.5424, "no_live_active": -0.6086, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798731949.1750667}
+{"event": "tick", "updates": 3073, "trades": 1169, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -3.5424, "no_live_active": -0.6086, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798731979.1759193}
+{"event": "tick", "updates": 3076, "trades": 1170, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -3.5424, "no_live_active": -0.6086, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798732009.176996}
+{"arm": "active_only", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 35.0, "price": 0.149, "t": 1798732038.6684337}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 35.0, "price": 0.149, "t": 1798732038.6684823}
+{"event": "tick", "updates": 3092, "trades": 1176, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -2.8774, "no_live_active": 0.0564, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798732039.1784716}
+{"event": "tick", "updates": 3095, "trades": 1176, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -2.8774, "no_live_active": 0.0564, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798732069.1792195}
+{"event": "tick", "updates": 3097, "trades": 1180, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -2.8774, "no_live_active": 0.0564, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798732099.1802583}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-52500", "side": "SELL_LONG", "qty": 0.01, "price": 0.499, "t": 1798732123.0688217}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-52500", "side": "SELL_LONG", "qty": 14.99, "price": 0.499, "t": 1798732123.0913308}
+{"event": "tick", "updates": 3106, "trades": 1182, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -2.7424, "no_live_active": 0.0564, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798732129.1817625}
+{"event": "tick", "updates": 3110, "trades": 1183, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -2.7424, "no_live_active": 0.0564, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798732159.182656}
+{"event": "tick", "updates": 3114, "trades": 1183, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -2.7424, "no_live_active": 0.0564, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798732189.1835797}
+{"event": "tick", "updates": 3116, "trades": 1183, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -2.7424, "no_live_active": 0.0564, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798732219.185167}
+{"event": "tick", "updates": 3136, "trades": 1190, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -2.7424, "no_live_active": 0.0564, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798732249.1856413}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-52500", "side": "BUY_LONG", "qty": 0.01, "price": 0.511, "t": 1798732261.4670558}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-52500", "side": "BUY_LONG", "qty": 8.99, "price": 0.511, "t": 1798732261.4912496}
+{"event": "tick", "updates": 3160, "trades": 1196, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -3.2014, "no_live_active": 0.0564, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798732279.1863577}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-52500", "side": "BUY_LONG", "qty": 0.01, "price": 0.461, "t": 1798732287.9975555}
+{"arm": "active_only", "event": "fill", "slug": "cpc-btc-pricerange-yr-12-31-2026-52500", "side": "BUY_LONG", "qty": 9.99, "price": 0.461, "t": 1798732288.0313923}
+{"event": "tick", "updates": 3166, "trades": 1198, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -3.4014, "no_live_active": 0.0564, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798732309.1875029}
+{"event": "tick", "updates": 3170, "trades": 1200, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -3.4014, "no_live_active": 0.0564, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798732339.188072}
+{"event": "tick", "updates": 3182, "trades": 1206, "equity": {"base": -3.496, "no_live": -1.0394, "active_only": -4.3514, "no_live_active": 0.0564, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798732369.1891541}
+{"event": "tick", "updates": 3186, "trades": 1207, "equity": {"base": -3.496, "no_live": -1.0394, "active_only": -4.3514, "no_live_active": 0.0564, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798732399.1898456}
+{"event": "tick", "updates": 3193, "trades": 1228, "equity": {"base": -3.496, "no_live": -1.0394, "active_only": -4.3514, "no_live_active": 0.0564, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798732429.1908855}
+{"event": "tick", "updates": 3198, "trades": 1230, "equity": {"base": -3.496, "no_live": -1.0394, "active_only": -4.3514, "no_live_active": 0.0564, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798732459.192265}
+{"event": "tick", "updates": 3204, "trades": 1232, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -4.3514, "no_live_active": 0.0564, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798732489.193367}
+{"event": "tick", "updates": 3207, "trades": 1232, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -4.3514, "no_live_active": 0.0564, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798732519.1943738}
+{"event": "tick", "updates": 3210, "trades": 1234, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -4.3514, "no_live_active": 0.0564, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798732549.1955872}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "BUY_LONG", "qty": 38, "price": 0.131, "t": 1798732555.4220183}
+{"event": "tick", "updates": 3275, "trades": 1237, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -5.1114, "no_live_active": 0.0184, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798732579.1960874}
+{"event": "tick", "updates": 3277, "trades": 1243, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -5.1114, "no_live_active": 0.0184, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798732609.1974409}
+{"event": "tick", "updates": 3280, "trades": 1244, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -5.1114, "no_live_active": 0.0184, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798732639.198332}
+{"event": "tick", "updates": 3281, "trades": 1245, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -5.1114, "no_live_active": 0.0184, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798732669.200167}
+{"event": "tick", "updates": 3284, "trades": 1246, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -5.1114, "no_live_active": 0.0184, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798732699.2007473}
+{"event": "tick", "updates": 3288, "trades": 1249, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -5.1114, "no_live_active": 0.0184, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798732729.2013621}
+{"event": "tick", "updates": 3291, "trades": 1250, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -5.1114, "no_live_active": 0.0184, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798732759.2018728}
+{"event": "tick", "updates": 3296, "trades": 1251, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -5.1114, "no_live_active": 0.0184, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798732789.2027504}
+{"event": "tick", "updates": 3297, "trades": 1254, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -5.1114, "no_live_active": 0.0184, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798732819.2043831}
+{"event": "tick", "updates": 3386, "trades": 1260, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -6.4414, "no_live_active": 0.0184, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798732849.2052362}
+{"event": "tick", "updates": 3398, "trades": 1261, "equity": {"base": -3.496, "no_live": -1.0394, "active_only": -6.2514, "no_live_active": 0.0184, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798732879.2064528}
+{"event": "tick", "updates": 3401, "trades": 1264, "equity": {"base": -3.496, "no_live": -1.0394, "active_only": -6.2514, "no_live_active": 0.0184, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798732909.20736}
+{"event": "tick", "updates": 3419, "trades": 1264, "equity": {"base": -3.496, "no_live": -1.0394, "active_only": -6.2514, "no_live_active": 0.0184, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798732939.209537}
+{"event": "tick", "updates": 3421, "trades": 1269, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -6.2514, "no_live_active": 0.0184, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798732969.2101808}
+{"event": "tick", "updates": 3437, "trades": 1276, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -5.8714, "no_live_active": 0.0184, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798732999.211391}
+{"event": "tick", "updates": 3446, "trades": 1276, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -5.8714, "no_live_active": 0.0184, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798733029.2121882}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "BUY_LONG", "qty": 38, "price": 0.131, "t": 1798733052.750859}
+{"event": "tick", "updates": 3448, "trades": 1280, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -5.8714, "no_live_active": -0.0196, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798733059.2131114}
+{"event": "tick", "updates": 3487, "trades": 1286, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -5.8714, "no_live_active": -0.0196, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798733089.2142894}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 0.01, "price": 0.139, "t": 1798733110.7794359}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 37.99, "price": 0.139, "t": 1798733110.7795398}
+{"event": "tick", "updates": 3490, "trades": 1291, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -5.6814, "no_live_active": 0.3224, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798733119.2153096}
+{"event": "tick", "updates": 3499, "trades": 1294, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -4.9214, "no_live_active": 0.3224, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798733149.217241}
+{"event": "tick", "updates": 3505, "trades": 1294, "equity": {"base": -3.496, "no_live": -1.0394, "active_only": -4.9214, "no_live_active": 0.3224, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798733179.2188594}
+{"event": "tick", "updates": 3528, "trades": 1297, "equity": {"base": -3.496, "no_live": -1.0394, "active_only": -4.9214, "no_live_active": 0.3224, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798733209.2200668}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "BUY_LONG", "qty": 20.32, "price": 0.131, "t": 1798733218.4375808}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "BUY_LONG", "qty": 13.22, "price": 0.131, "t": 1798733218.4376578}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "BUY_LONG", "qty": 0.01, "price": 0.131, "t": 1798733218.4376965}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "BUY_LONG", "qty": 4.449999999999999, "price": 0.131, "t": 1798733218.4427562}
+{"event": "tick", "updates": 3542, "trades": 1308, "equity": {"base": -3.496, "no_live": -1.0394, "active_only": -7.7714, "no_live_active": 0.2844, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798733239.2208376}
+{"event": "tick", "updates": 3598, "trades": 1310, "equity": {"base": -3.496, "no_live": -1.0394, "active_only": -7.2014, "no_live_active": 0.2844, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798733269.2213864}
+{"event": "tick", "updates": 3624, "trades": 1316, "equity": {"base": -3.496, "no_live": -1.0394, "active_only": -7.2014, "no_live_active": 0.2844, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798733299.2221584}
+{"event": "tick", "updates": 3635, "trades": 1319, "equity": {"base": -3.496, "no_live": -1.0394, "active_only": -7.2014, "no_live_active": 0.2844, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798733329.2233047}
+{"arm": "active_only", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-bropur", "side": "BUY_LONG", "qty": 7, "price": 0.641, "t": 1798733353.4295616}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-bropur", "side": "BUY_LONG", "qty": 7, "price": 0.641, "t": 1798733353.4296148}
+{"event": "tick", "updates": 3639, "trades": 1325, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -7.2784, "no_live_active": 0.2074, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798733359.2247448}
+{"event": "tick", "updates": 3643, "trades": 1329, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -7.2784, "no_live_active": 0.2074, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798733389.225962}
+{"event": "tick", "updates": 3644, "trades": 1332, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -7.2784, "no_live_active": 0.2074, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798733419.2272422}
+{"event": "tick", "updates": 3647, "trades": 1334, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -7.2784, "no_live_active": 0.2074, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798733449.2282658}
+{"event": "tick", "updates": 3651, "trades": 1339, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -7.2084, "no_live_active": 0.2774, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798733479.2290056}
+{"event": "tick", "updates": 3658, "trades": 1340, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -7.2084, "no_live_active": 1.0374, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798733509.2302933}
+{"event": "tick", "updates": 3664, "trades": 1343, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -7.2084, "no_live_active": 1.0374, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798733539.2310762}
+{"event": "tick", "updates": 3665, "trades": 1344, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -7.2084, "no_live_active": 1.0374, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798733569.2317078}
+{"event": "tick", "updates": 3670, "trades": 1346, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -7.2084, "no_live_active": 1.0374, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798733599.2331188}
+{"event": "tick", "updates": 3673, "trades": 1348, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -7.2084, "no_live_active": 1.0374, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798733629.2343738}
+{"event": "tick", "updates": 3679, "trades": 1354, "equity": {"base": -3.496, "no_live": -0.9794, "active_only": -7.2084, "no_live_active": 1.0374, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798733659.2354805}
+{"arm": "base", "event": "fill", "slug": "tec-nfl-nfceast-2027-01-10-w-was", "side": "SELL_LONG", "qty": 24.0, "price": 0.199, "t": 1798733678.044006}
+{"event": "tick", "updates": 3685, "trades": 1362, "equity": {"base": -3.28, "no_live": -0.9794, "active_only": -7.2084, "no_live_active": 1.0374, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798733689.2363386}
+{"event": "tick", "updates": 3695, "trades": 1362, "equity": {"base": -3.28, "no_live": -0.9794, "active_only": -7.2084, "no_live_active": 1.0374, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798733719.2375681}
+{"event": "tick", "updates": 3701, "trades": 1367, "equity": {"base": -3.28, "no_live": -0.9794, "active_only": -7.2084, "no_live_active": 1.0374, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798733749.2383974}
+{"arm": "no_live_active", "event": "fill", "slug": "tec-nfl-mvp-2027-02-11-w-jaxsmi", "side": "SELL_LONG", "qty": 12.2, "price": 0.149, "t": 1798733770.0350103}
+{"event": "tick", "updates": 3705, "trades": 1369, "equity": {"base": -3.28, "no_live": -0.9794, "active_only": -7.2084, "no_live_active": 1.1472, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798733779.2390075}
+{"event": "tick", "updates": 3707, "trades": 1370, "equity": {"base": -3.28, "no_live": -0.9794, "active_only": -7.2084, "no_live_active": 1.1472, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798733809.2397492}
+{"event": "tick", "updates": 3711, "trades": 1374, "equity": {"base": -3.28, "no_live": -0.9794, "active_only": -7.2084, "no_live_active": 1.1472, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798733839.2407494}
+{"arm": "no_live", "event": "fill", "slug": "aimc-openai-gpt-7-2027-12-31", "side": "BUY_LONG", "qty": 5, "price": 0.881, "t": 1798733856.3551235}
+{"arm": "base", "event": "fill", "slug": "ewc-usp-2028-11-07-jonoss", "side": "BUY_LONG", "qty": 1.82, "price": 0.161, "t": 1798733856.4923944}
+{"event": "tick", "updates": 3717, "trades": 1376, "equity": {"base": -3.2819, "no_live": -0.9844, "active_only": -7.2084, "no_live_active": 1.1472, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798733869.2412748}
+{"event": "tick", "updates": 3739, "trades": 1381, "equity": {"base": -3.2819, "no_live": -0.9844, "active_only": -7.9684, "no_live_active": 1.1472, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798733899.24177}
+{"event": "tick", "updates": 3766, "trades": 1386, "equity": {"base": -3.2819, "no_live": -0.9844, "active_only": -7.9684, "no_live_active": 1.1472, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798733929.2438061}
+{"event": "tick", "updates": 3784, "trades": 1390, "equity": {"base": -3.2819, "no_live": -0.9844, "active_only": -7.9684, "no_live_active": 1.1472, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798733959.2448046}
+{"event": "tick", "updates": 3798, "trades": 1391, "equity": {"base": -3.2819, "no_live": -0.9844, "active_only": -7.9684, "no_live_active": 1.1472, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798733989.2459095}
+{"event": "tick", "updates": 3802, "trades": 1395, "equity": {"base": -3.2819, "no_live": -0.9844, "active_only": -7.9684, "no_live_active": 1.1472, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798734019.2483077}
+{"event": "tick", "updates": 3821, "trades": 1399, "equity": {"base": -3.2819, "no_live": -0.9844, "active_only": -7.9684, "no_live_active": 1.1472, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798734049.2503338}
+{"event": "tick", "updates": 3835, "trades": 1400, "equity": {"base": -3.2819, "no_live": -0.9844, "active_only": -7.9684, "no_live_active": 1.1472, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798734079.25128}
+{"event": "tick", "updates": 3841, "trades": 1402, "equity": {"base": -3.2819, "no_live": -0.9844, "active_only": -7.9684, "no_live_active": 1.1472, "champion": 0.0001, "x_fav80": 0.0}, "t": 1798734109.2518284}

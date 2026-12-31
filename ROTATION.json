@@ -489,11 +489,19 @@
    "pnl": null,
    "fills": null,
    "action": "KEEP (active strategy was not in this run)"
+  },
+  {
+   "run_id": 1798714005,
+   "t": "2026-12-31 16:22 UTC",
+   "active": "x_fav80",
+   "pnl": 0.0,
+   "fills": 0,
+   "action": "KEEP (no trades)"
   }
  ],
  "pooled": {
   "x_ao_sz2": 135.754,
-  "active_only": 103.218,
+  "active_only": 94.462,
   "x_ao_pfx": 69.919,
   "x_fav80": 31.555,
   "x_fav85": 25.157,
@@ -518,9 +526,9 @@
   "x_no_sports": -48.938,
   "x_ao_newlow300": -51.366,
   "champion": -53.933,
-  "no_live_active": -65.821,
-  "no_live": -212.66,
-  "base": -608.349
+  "no_live_active": -65.633,
+  "no_live": -214.566,
+  "base": -614.373
  },
- "updated": "2026-12-31 10:46 UTC"
+ "updated": "2026-12-31 16:22 UTC"
 }
