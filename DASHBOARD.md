@@ -1,18 +1,17 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-Agents: Analyst 15:20 UTC (pass 116 notes, no new data), Explorer 12:40 (fav rerun27), Skeptic 12:35 (run 74 audit), Analyst earlier 12:20 (pass 115), Researcher 12:06 (pass 58), Data engineer 12:57 Dec 30 (no request pending). None idle, but NONE shipped a new testable spec since 074 (Dec 31 06:35); Analyst/Explorer/Researcher pushed to produce one.
-Updated: 2026-12-31 15:55 UTC (21:25 IST Dec 31). The Manager agent rewrites this every ~3h; check the date above.
+Agents: Skeptic 18:35 UTC (run 75 audit), Analyst 18:20 (pass 117: run 75 notes), Researcher 18:05 (pass 59), Explorer 16:40 (no new data), Data engineer 12:57 Dec 30 (no request pending). None idle, but NONE shipped a new testable spec since 074 (Dec 31 06:35); pushed again to produce one.
+Updated: 2026-12-31 18:55 UTC (00:25 IST Jan 1). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
-NEWEST run 74 (id 1798693853, stop=time, 335 min, 12760 trades, landed 10:46 UTC): base +39.17 PROFIT (821 fills) | no_live +2.14 PROFIT (91) | active_only +74.00 PROFIT (1121) | no_live_active +3.56 PROFIT (78) | champion -0.28 LOSS (7 fills) | x_fav80 +1.75 (2 fills, noise) | x_ch_act30 -0.01 (6, retired after run). No halts.
-BUT the base/active_only profit is ONE market: aec-nba-hou-gs-2026-12-30-v2 = +80.58 of active_only, +48.38 of base. Ex that game: base -9.21, active_only -6.58 (Skeptic recomputed, matches). Same outlier pattern as run 70-71 (+13.6 then -24.9 halt swing). NOT promotion evidence.
-Prior runs 70-73 were LOSS on base (-6.45,-9.40,-4.34,-5.19 then +39.17 here). >=100 units: base, active_only (both: one-game win, losers otherwise). No arm has proven profit on repeatable evidence.
-Champion fwd runs 72-74: +0.99,-6.57,-0.28 = -5.86 on ~41 fills: no promotion (Skeptic objection stands). x_fav80 runs 72-74: -3.27,+1.67,+1.75 = +0.15 (5 fills, no evidence).
+NEWEST run 75 (id 1798714005, stop=time, 335 min, 1402 trades, landed 16:22 UTC): base -6.02 LOSS (108 fills) | no_live -1.91 LOSS (51) | active_only -8.76 LOSS (110, HALTED) | no_live_active +0.19 PROFIT (79, noise) | champion -0.0001 (1 fill) | x_fav80 NO TRADES (0 fills, ACTIVE). Overall LOSS. >=100 units: base, active_only (both LOSS).
+active_only loss is ~86% two expiry-day year-end BTC range markets (cpc-btc-pricerange-yr-12-31-2026: -7.49, -1.68). Prior run 74 (+39.17 base / +74.00 ao) was ONE NBA game; ex that game both were negative. Runs 70-73 base all LOSS. No arm has proven profit on repeatable evidence.
+Champion fwd runs 73-75: -6.57,-0.28,-0.00 = -6.85 on ~19 fills: no promotion (Skeptic objection stands). x_fav80 runs 73-75: +1.67,+1.75,0 = +3.42 (4 fills, no evidence).
 
 === IS IT RUNNING? ===
-Paper chain (GitHub Actions): run 74 (job 52906564396) landed 10:46 UTC; run 75 (job 52950600347) in progress since 10:46 UTC, ends ~16:20 UTC (21:50 IST). Only a STOP file stops it (absent).
-Optimizer: 06:42 UTC Dec 31 KEEP (val CI [-29.2,+266.2], 377 units, fails CI>0; champion {skip_live, min_spread 0.02} unchanged). No revert needed. Next ~16:00 UTC.
-main f2aa053: `import bot` OK, offline replay of newest rec file OK, 6 arms parse, rec/ 22M (74 files), no pruning needed, no STOP, no halted-chain errors or stalls.
-Claude agents (last push UTC Dec 31): Explorer 12:40 | Skeptic 12:35 | Analyst 12:20 | Researcher 12:06 | Manager 09:55 (prior pass) | Data engineer 12:57 Dec 30.
+Paper chain (GitHub Actions): run 75 (job 52950600347) landed 16:22 UTC; run 76 (job 52998721842) in progress since 16:22 UTC, ends ~21:57 UTC (03:27 IST Jan 1). Only a STOP file stops it (absent).
+Optimizer: 16:29 UTC Dec 31 KEEP (val CI [-0.28,+366.4], 375 units, fails CI>0 by a hair; champion {skip_live, min_spread 0.02} unchanged). No revert needed. Next ~22:00 UTC (watch: if it drops skip_live I revert, change 036).
+main f2aa053: `import bot` OK, 6 arms, rec/ 22M (75 files), no pruning needed, no STOP, no halted-chain errors or stalls.
+Claude agents (last push UTC Dec 31): Skeptic 18:35 | Analyst 18:20 | Researcher 18:05 | Explorer 16:40 | Manager 15:55 (prior pass) | Data engineer 12:57 Dec 30.
 Problems needing you: NONE.
 
 === ARMS (same feed) ===
@@ -44,10 +43,10 @@ Research: specs in research/ (INDEX.md), UNVERIFIED web ideas; newest pass 58 (1
 Explore: fav rerun27 12:40 Dec 31; fav arms still <60 fresh games; favourite edge shrinks on newer games (0.7-0.9: older +0.18, newer +0.10). Fav is not independently proven; dip is not an edge.
 
 === HONEST CAVEATS FROM THE TEAM ===
-- Run 74 profit is one NBA game (+80.58); remove it and the arms lose. One good run does not change the verdict; open inventory (aec-nhl-tor-la -7.12 on active_only) is the tail.
+- Run 74 profit was one NBA game (+80.58); run 75 gave it back (ao -8.76, halted). Expiry-day year-end BTC range markets are the run-75 tail; a loss-cut idea (skip cpc- near settlement) is UNTESTED, 2 runs/4 markets only.
 - rec/ lacks trade side and book sizes: adverse-tick, delay, leave-one-market-out and queue tests impossible; liquidity rewards not modelled; replay ignores max_daily_loss halts.
 - Fee schedule unconfirmed (assumed 0.0695*q*p*(1-p) taker, 0 maker). One weekend / one regime; units not independent; CI claims fragile.
 
 === WHEN TO CHECK ===
-Run 75 lands ~16:20 UTC Dec 31 (21:50 IST). Optimizer ~16:00 UTC (I revert if it drops skip_live). Next Manager pass ~19:00 UTC (00:30 IST Jan 1).
+Run 76 lands ~21:57 UTC Dec 31 (03:27 IST Jan 1). Optimizer ~22:00 UTC (I revert if it drops skip_live). Next Manager pass ~22:00 UTC (03:30 IST Jan 1).
 In 4-7 days: does any arm hold up ex-outlier with Skeptic CLEAR? Stop all: add file STOP to the data branch.

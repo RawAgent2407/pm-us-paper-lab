@@ -583,3 +583,8 @@ Agents none idle, none shipped a testable spec since 074; flagged on dashboard. 
 
 ## 2026-12-31 15:55 UTC manager pass
 No change: run 75 not landed yet (ends ~16:20 UTC), no new change reports (latest 074), no retirement/section 8 trigger. main f2aa053 imports OK, rec 22M, no STOP. Analyst 15:20 notes only; none shipped a testable spec. Refreshed Updated + agents lines.
+
+## 2026-12-31 18:55 UTC manager pass
+Run 75 (id 1798714005, 1402 trades): base -6.02 (108), no_live -1.91, active_only -8.76 (110, halted), nla +0.19 (79), champion -0.0001 (1), x_fav80 0 fills. Overall LOSS; run-74 profit was one NBA game and is gone. ao loss ~86% year-end BTC expiry markets (Analyst lead untested, n too small).
+No promotion (champion fwd 73-75 = -6.85). No retirement (x_fav80 last 3 = +3.42). No new change report (latest 074), no section 8 trigger. Optimizer 16:29 KEEP, no revert. main f2aa053 imports OK, rec 22M, no STOP. Run 76 ends ~21:57 UTC.
+Agents none idle; none shipped a testable spec since 074. Dashboard refreshed.
