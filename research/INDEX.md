@@ -1,4 +1,6 @@
 # Research index (newest first)
+## 2026-12-31 pass 59. Observation only; run 75 (rec 1798714005) landed; no web search
+1. 20261231-run75-expiry-day-tail.md - active_only -8.76 HALTED, 86% in cpc-btc-pricerange-yr-12-31 (expiry day). First real target for deadline_block_h=24; Analyst to verify it fires on cpc-* tickers. Not replayed.
 ## 2026-12-31 pass 58. NO new replay lever (deliberate); run 74 (rec 1798693853) landed; no web search
 1. 20261231-deadline-block-forward-run74.md - deadline_block_h 24/72 replayed on fresh run 74: inert, identical on all arms (never worse). Run 74: active_only +74.0 (aec-nba-hou-gs +80.6, rest about -6.6), base +39.2, champion -0.28, x_fav80 +1.75 (2 fills). Winner concentration = mirror of the run 69/72 tails; judge by ex-top-market only.
 Required 2 new specs NOT met, on purpose: bid/ask-only rec/ exhausted (149 files of specs); one new file = one market of evidence. Path unchanged: pass-53 forward protocol, recorder spec (pass 49).
