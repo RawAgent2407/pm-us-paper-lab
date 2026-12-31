@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:22:04Z",
+ "updated": "2026-12-31T21:57:37Z",
  "paper_only": true,
  "runs": [
   {
@@ -17271,6 +17271,160 @@
      "halted": false,
      "quoted_markets": 0,
      "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav"
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1798734145,
+   "tag": "ci-52998721842",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 24626,
+   "arms": {
+    "base": {
+     "pnl": -6.492,
+     "fees": 4.9061,
+     "fills": 153,
+     "volume": 281.12,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 140,
+     "top_markets": [
+      [
+       "cpc-btc-pricerange-yr-12-31-2026-52500",
+       -1.191
+      ],
+      [
+       "ewc-usp-2028-11-07-jonoss",
+       0.558
+      ],
+      [
+       "tac-oscars-nom-2027-01-31-bestpic-dunthr",
+       -0.544
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -0.683,
+     "fees": 1.5917,
+     "fills": 56,
+     "volume": 106.22,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 47,
+     "top_markets": [
+      [
+       "tec-nfl-mvp-2027-02-11-w-josall",
+       0.468
+      ],
+      [
+       "tec-cfb-champ-2027-01-25-w-utah",
+       -0.351
+      ],
+      [
+       "tec-nfl-oroy-2027-02-11-w-fermen",
+       0.345
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": -5.4742,
+     "fees": 0.2477,
+     "fills": 151,
+     "volume": 345.74,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 13,
+     "top_markets": [
+      [
+       "aec-cfb-fl-nebr-2026-12-31",
+       -3.53
+      ],
+      [
+       "cpc-btc-pricerange-yr-12-31-2026-52500",
+       -1.583
+      ],
+      [
+       "tec-nfl-opoy-2027-02-11-w-jahgib",
+       -0.249
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": 15.0708,
+     "fees": 0.9916,
+     "fills": 73,
+     "volume": 167.25,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 14,
+     "top_markets": [
+      [
+       "aimc-xai-grok-5-2026-12-31",
+       15.413
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-josall",
+       -0.291
+      ],
+      [
+       "tec-nba-champ-2027-06-18-w-sas",
+       -0.265
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": 68.6253,
+     "fees": 2.1182,
+     "fills": 12,
+     "volume": 23.43,
+     "verdict": "PROFIT",
+     "halted": true,
+     "quoted_markets": 21,
+     "top_markets": [
+      [
+       "aimc-xai-grok-5-2026-12-31",
+       68.793
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-bropur",
+       -0.167
+      ]
+     ],
+     "params": {
+      "min_spread": 0.02,
+      "skip_live": true
+     }
+    },
+    "x_fav80": {
+     "pnl": -5.0695,
+     "fees": 0.0,
+     "fills": 1,
+     "volume": 5.0,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [
+      [
+       "aec-cfb-fl-nebr-2026-12-31",
+       -5.069
+      ]
+     ],
      "params": {
       "max_daily_loss_usd": 15.0,
       "mode": "fav"

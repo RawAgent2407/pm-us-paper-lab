@@ -1,17 +1,17 @@
 # Paper lab report
 
-runs=74  total_minutes=24465 (~407.8 h)  trades_seen=1653529  price-convention in/inverted=1644615/370
+runs=75  total_minutes=24800 (~413.3 h)  trades_seen=1678155  price-convention in/inverted=1668929/426
 
-stops: {'time': 74} 
+stops: {'time': 75} 
 
 | arm | fills | volume $ | P&L $ | P&L per $100 vol | 90% CI of P&L | vs base (paired) | verdict | halted runs |
 |---|---|---|---|---|---|---|---|---|
-| base | 13369 | 27812 | -614.386 | -2.21 | [-724.35, -495.25] | - | - | 26 |
-| no_live | 4078 | 7233 | -214.571 | -2.97 | [-247.25, -182.83] | +399.815 [+280.524, +509.830] | BETTER | 6 |
-| active_only | 23140 | 71490 | +94.461 | +0.13 | [-145.91, +357.90] | +708.848 [+504.105, +936.342] | BETTER | 26 |
-| no_live_active | 3110 | 5665 | -65.634 | -1.16 | [-110.37, -20.22] | +548.752 [+419.592, +665.556] | BETTER | 12 |
+| base | 13522 | 28093 | -620.879 | -2.21 | [-732.62, -500.63] | - | - | 26 |
+| no_live | 4134 | 7339 | -215.254 | -2.93 | [-248.43, -183.35] | +405.625 [+287.534, +515.895] | BETTER | 6 |
+| active_only | 23291 | 71836 | +88.987 | +0.12 | [-159.35, +353.80] | +709.866 [+504.917, +938.120] | BETTER | 27 |
+| no_live_active | 3183 | 5833 | -50.563 | -0.87 | [-100.55, +1.00] | +570.315 [+439.038, +690.207] | BETTER | 12 |
 
-units (run x market with activity) = 3551. 
+units (run x market with activity) = 3602. 
 
 Worst markets for the best-total arm:
   aec-nba-chi-mia-2026-12-21: -18.226
