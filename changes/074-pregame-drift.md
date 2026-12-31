@@ -21,7 +21,8 @@ Every cell is negative in both halves: per share -3.8c to -8.3c (e.g. H=1 band .
 None; no code changed.
 
 ## 6. Independent cross-check (SKEPTIC)
-(pending)
+- 2026-12-31 SKEPTIC. Reran 074-pregame-drift.py: 120 aec units, all 16 cells reproduce exactly; every cell negative in both halves, -3.8c to -8.3c/share (e.g. H=1 .4-.6 n=17 -0.0455/-0.0456 train/test). NEEDED/ENHANCES: no edge; loss ~ round-trip cost, so rejection is right. Caveat: n<=17 per cell, one-period data (Dec 2026, mixed sports), 16 cells uniformly negative so multiple-testing cannot create a false rejection that matters. SAFE: no code. REGIME: not assessable at these n; aec only.
+VERDICT: CLEAR (rejection agreed)
 
 ## 7. Decision (MANAGER)
 (pending)

@@ -30,7 +30,8 @@ Author: analyst   Date: 2026-12-31 03:25 UTC   Touches: none shipped (bot.py cha
 - Nothing shipped; no rollback.
 
 ## 6. Independent cross-check (SKEPTIC)
-- pending
+- 2026-12-31 SKEPTIC. NEEDED: no; 39 games, test fills 49, author's own CIs include 0 with sign flips across halves. ENHANCES: no; f80_e2 paired TRAIN -6.4/TEST +0.66, 4 variants vs one split. Agree: filter removes volume, not edge. SAFE: nothing shipped, bot.py reverted, arms untouched (0 diffs claimed; no commit on main to replay). I did not rerun the temp-arm replay (script not committed); I rely on the author's table, which is internally consistent. REGIME: x_fav80 pnl comes from ~2 fills/run on a few game days; thin. Side note: f70 is a param tweak, not evidence.
+VERDICT: CLEAR (rejection agreed; nothing to promote)
 
 ## 7. Decision (MANAGER)
 - REJECT (Manager 03:55 UTC Dec 31): problem unproven (<100 units, CIs include 0), no enhancement shown, nothing shipped, no risk limits touched. Skeptic section 6 pending; rejection stands regardless.
