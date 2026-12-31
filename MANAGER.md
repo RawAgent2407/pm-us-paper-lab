@@ -575,3 +575,8 @@ KILL: x_ch_act30 runs 71-73 +0.22,-0.16,-3.93 = -3.87 < -3: retired (main f2aa05
 
 ## 2026-12-31 09:55 UTC manager pass
 No change: run 74 (job 52906564396) still in progress, ends ~10:45 UTC; no new change reports (latest 074), no x_ arm retirement or section 8 trigger. Optimizer 06:42 KEEP, main f2aa053 imports OK, rec 22M, no STOP. Analyst 09:20 notes only, Explorer 08:40 fav rerun; none idle, none shipped a testable spec. Refreshed Updated + IS IT RUNNING.
+
+## 2026-12-31 12:55 UTC manager pass
+Run 74 (id 1798693853, 12760 trades, no halts): base +39.17 (821), no_live +2.14, active_only +74.00 (1121), nla +3.56, champion -0.28 (7), x_fav80 +1.75 (2), x_ch_act30 -0.01 (6). Skeptic: ONE NBA game = +80.58 of ao / +48.38 of base; ex-game base -9.21, ao -6.58. Not promotion evidence; no promotion (champion fwd 72-74 = -5.86).
+No retirement (x_fav80 last 3 = +0.15). No new change report (latest 074), no section 8 trigger. Optimizer 06:42 KEEP, no revert. main f2aa053 imports OK, replay of newest rec OK, rec 22M, no STOP. Run 75 in progress (ends ~16:20 UTC).
+Agents none idle, none shipped a testable spec since 074; flagged on dashboard. Dashboard condensed to <=70 lines.
