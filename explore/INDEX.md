@@ -93,3 +93,4 @@ NEW 2026-12-28: 20261228-ao-prefix-filter.md - active_only quote only prefixes a
 - 20261217-sibling-leadlag-and-vol-profile.md - sibling lead-lag: no co-jump events (0 at >=2c) => untestable/inert; spread<1.1c markets have abs 5-min move 2.75c >> half-spread 0.43c (descriptive, consistent with min_spread idea, not new).
 ## Data requests (block more hypotheses)
 aggressor side & bid/ask sizes in 't'/'b' rows; settlement outcomes per slug; more pregame (<48h) sports coverage.
+(2026-12-31 16:40 run: 77 rec files, 119/123 games, no new data; 20261231e-no-new-games.md identical to rerun27, queue unchanged.)
