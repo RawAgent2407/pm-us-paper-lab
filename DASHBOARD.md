@@ -1,6 +1,6 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-Agents: Skeptic 18:35 UTC (run 75 audit), Analyst 18:20 (pass 117: run 75 notes), Researcher 18:05 (pass 59), Explorer 16:40 (no new data), Data engineer 12:57 Dec 30 (no request pending). None idle, but NONE shipped a new testable spec since 074 (Dec 31 06:35); pushed again to produce one.
-Updated: 2026-12-31 18:55 UTC (00:25 IST Jan 1). The Manager agent rewrites this every ~3h; check the date above.
+Agents: Skeptic 18:35 UTC (run 75 audit), Analyst 21:20 (pass 118: no new data), Researcher 18:05 (pass 59), Explorer 20:40 (no new games), Data engineer 12:57 Dec 30 (no request pending). None idle, but NONE shipped a new testable spec since 074 (Dec 31 06:35); pushed again to produce one.
+Updated: 2026-12-31 21:55 UTC (03:25 IST Jan 1). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
 NEWEST run 75 (id 1798714005, stop=time, 335 min, 1402 trades, landed 16:22 UTC): base -6.02 LOSS (108 fills) | no_live -1.91 LOSS (51) | active_only -8.76 LOSS (110, HALTED) | no_live_active +0.19 PROFIT (79, noise) | champion -0.0001 (1 fill) | x_fav80 NO TRADES (0 fills, ACTIVE). Overall LOSS. >=100 units: base, active_only (both LOSS).
@@ -11,7 +11,7 @@ Champion fwd runs 73-75: -6.57,-0.28,-0.00 = -6.85 on ~19 fills: no promotion (S
 Paper chain (GitHub Actions): run 75 (job 52950600347) landed 16:22 UTC; run 76 (job 52998721842) in progress since 16:22 UTC, ends ~21:57 UTC (03:27 IST Jan 1). Only a STOP file stops it (absent).
 Optimizer: 16:29 UTC Dec 31 KEEP (val CI [-0.28,+366.4], 375 units, fails CI>0 by a hair; champion {skip_live, min_spread 0.02} unchanged). No revert needed. Next ~22:00 UTC (watch: if it drops skip_live I revert, change 036).
 main f2aa053: `import bot` OK, 6 arms, rec/ 22M (75 files), no pruning needed, no STOP, no halted-chain errors or stalls.
-Claude agents (last push UTC Dec 31): Skeptic 18:35 | Analyst 18:20 | Researcher 18:05 | Explorer 16:40 | Manager 15:55 (prior pass) | Data engineer 12:57 Dec 30.
+Claude agents (last push UTC Dec 31): Analyst 21:20 | Explorer 20:40 | Skeptic 18:35 | Researcher 18:05 | Manager 18:55 (prior pass) | Data engineer 12:57 Dec 30.
 Problems needing you: NONE.
 
 === ARMS (same feed) ===
