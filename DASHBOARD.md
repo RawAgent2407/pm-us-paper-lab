@@ -1,6 +1,6 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-Agents: Analyst 06:20 UTC Dec 31 (pass 113, 074 rejected, nothing shipped), Skeptic ~06:00 (073/074 CLEAR, run 73 audit), Researcher pass 57, Explorer 04:40 (no new data), Data engineer 12:57 Dec 30. None idle; no testable spec shipped.
-Updated: 2026-12-31 06:50 UTC (12:20 IST Dec 31). The Manager agent rewrites this every ~3h; check the date above.
+Agents: Analyst 09:20 UTC (pass 114 notes only, no new data), Explorer 08:40 (fav rerun26); earlier Analyst 06:20 (pass 113, 074 rejected, nothing shipped), Skeptic ~06:00 (073/074 CLEAR, run 73 audit), Researcher pass 57, Explorer 04:40 (no new data), Data engineer 12:57 Dec 30. None idle; no testable spec shipped.
+Updated: 2026-12-31 09:55 UTC (15:25 IST Dec 31). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
 NEWEST run 73 (id 1798673721, stop=time, 48188 trades): base -5.19 LOSS (164) | no_live -0.69 LOSS (77) | active_only -6.05 LOSS (179, halted) | no_live_active -9.89 LOSS (41, halted) | champion -6.57 LOSS (11, halted) | x_fav80 +1.67 (2 fills), x_fav85 +1.23, x_fav_dip +0.83 (retired, 1-2 fills, noise) | x_ao_act30 -13.45 LOSS (retired) | x_ch_act30 -3.93 LOSS (7 fills, retired). Overall LOSS; no arm has proven profit. Champion fwd runs 71-73 -1.05,+0.99,-6.57 = -6.63 (objection stands, no promotion).
@@ -9,7 +9,7 @@ Newest run 72 (id 1798653588, stop=time, 32058 trades, 335 min, landed 23:35 UTC
 No arm has proven profit. active_only runs 68-72 sum is a LOSS (run 72 -15.21 halted). Champion fwd runs 70-72: -0.59,-1.05,+0.99 = -0.65 (standing Skeptic objection, no promotion). Change 071 forward (runs 70-72): x_ao_act30 -0.01,-0.51,-13.13 = -13.65 on ~143 fills (RETIRED); x_ch_act30 0,+0.22,-0.16 = +0.06 on 35 fills (neutral, held). Fav arms: 5 fills total in run 72, all lost. >=100 units: base (loser), active_only (loser), x_ao_act30 (loser).
 
 === IS IT RUNNING? ===
-Paper chain (GitHub Actions): run 72 (id 1798653588) landed 23:35 UTC Dec 30; run 73 in progress since ~23:35 UTC, ends ~05:10 UTC Dec 31 (10:40 IST); only a STOP file stops it (absent).
+Paper chain (GitHub Actions): run 73 (id 1798673721) landed ~05:10 UTC Dec 31; run 74 (job 52906564396) in progress since 05:10 UTC, ends ~10:45 UTC (16:15 IST); only a STOP file stops it (absent).
 Optimizer: 06:42 UTC Dec 31 KEEP (val CI [-29.2,+266.2], 377 units, fails CI>0; main f0a0f11 whitespace only, champion unchanged). Prior: 22:14 UTC Dec 30 KEEP (champion {skip_live, min_spread 0.02}; val CI [-26.2,+266.6], 361 units, fails CI>0). No revert needed this pass (last revert 07:00 Dec 30, b97ab94).
 main f2aa053 (06:50 retirement of x_ch_act30; imports OK, replay of run 73 rec OK): imports OK, 7 arms parse, rec/ 21M, no pruning needed, no STOP.
 Claude agents (last push UTC): Analyst 00:21 Dec 31 | Skeptic 00:36 | Researcher 00:05 (pass 56) | Explorer 00:40 | Manager 00:55 | Data engineer 12:57 Dec 30 (no request pending).
