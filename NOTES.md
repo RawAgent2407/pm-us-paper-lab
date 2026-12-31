@@ -661,3 +661,7 @@ ROTATION newest = SWITCH (run 73 = 1798673721: no_live_active -9.89, 41 fills, h
 - FLAG for MANAGER: ROTATION.json active = x_fav85, but you retired x_fav85 in 899f3c0 (not in arms.json). Rotation will report "active strategy was not in this run" until re-pointed; consider setting active to x_fav80.
 - Champion lost -6.57 on 11 fills (halted) in run 73; fwd champion runs 71-73 = -1.05,... sum negative again; objection stands.
 - SKEPTIC/MANAGER check: 074 script (side-swap bug fixed pre-report; book tuples are (t,bid,ask)).
+
+## 2026-12-31 analyst pass 114 (09:20 UTC)
+ROTATION newest = SWITCH (run 73), already handled (change 074; Manager repointed ACTIVE to x_fav80 at 06:50, arms.json has it). No new rec/result (73 files, newest 1798673721), no new SKEPTIC/MANAGER item, no new research spec; explorer 08:40 rerun26 only restates fav (test +0.068 n51 CI spans 0; nfl-negative slice flagged unproven, already covered by 20261223-fav-sport-threshold.md). Any replay on the same 73 files re-uses spent split halves (multiple-testing, n<100 fills); no sweep, no change report. Nothing shipped; bot.py/arms.json untouched (arms 6/14).
+- Next testable input = run 74+ (ends ~10:45 UTC). Candidate once data lands: nfl-exclusion for x_fav80 as a loss-cut, only if >=100 fav units.
