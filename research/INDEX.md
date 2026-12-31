@@ -1,4 +1,7 @@
 # Research index (newest first)
+## 2026-12-31 pass 58. NO new replay lever (deliberate); run 74 (rec 1798693853) landed; no web search
+1. 20261231-deadline-block-forward-run74.md - deadline_block_h 24/72 replayed on fresh run 74: inert, identical on all arms (never worse). Run 74: active_only +74.0 (aec-nba-hou-gs +80.6, rest about -6.6), base +39.2, champion -0.28, x_fav80 +1.75 (2 fills). Winner concentration = mirror of the run 69/72 tails; judge by ex-top-market only.
+Required 2 new specs NOT met, on purpose: bid/ask-only rec/ exhausted (149 files of specs); one new file = one market of evidence. Path unchanged: pass-53 forward protocol, recorder spec (pass 49).
 ## 2026-12-31 pass 57. ONE tested spec (loss cut for active_only/champion); no web search (nothing new to look up); run 73 (rec 1798673721) landed
 1. 20261231-deadline-block-result.md - deadline_block_h=24 (non-sports BUY block within H h of event time): active_only +7.8, champion +2.5 over 72 files, TRAIN identical, gain only in TEST and mostly one market (aimrc-google), worst run unchanged, never worse. Forward-judge as x_ao_dl24 / x_ch_dl24. MEDIUM-LOW.
 Run 73: active_only -6.05 HALTED, x_ao_act30 -13.45 (aec-cfb-mia-utah -9.6, 3rd run of cfb tails), champion -6.57 (aimrc-google -3.9). Required 2nd new spec NOT met: bid/ask-only rec/ exhausted.
