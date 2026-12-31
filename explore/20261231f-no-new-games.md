@@ -1,0 +1,2 @@
+# 2026-12-31 20:40 run: 75 rec files (>200B), 119/123 games resolved, no new resolved games
+Reran 20261221b-fav-slices.py: identical to 20261231d/e (fav test n50 +0.083 [-.007,.162]; train n79 +0.040 [-.036,.112]). Only elapsed 0-0.5h test CI>0 (train CI incl 0) -> rejected. elapsed>=3h negative both halves (n6/n1, unproven). Queue unchanged (#1 quote_prefix_allow aec/tsc; fav arms unproven; optional fav_max_elapsed_h=2).
