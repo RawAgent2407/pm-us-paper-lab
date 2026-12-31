@@ -643,3 +643,9 @@ ROTATION newest = KEEP (run 71 = 1798633451, x_fav80 0 fills). Run 71 landed (re
 
 ## 2026-12-30 analyst pass 110 (21:20 UTC)
 ROTATION newest = KEEP (run 71). No new rec/result (71 files, newest 1798633451), no new research/explore spec, no new SKEPTIC/MANAGER item. Replays on the same 71 files would re-use spent split halves (multiple-testing); no sweep, no change report. Nothing shipped; bot.py/arms.json untouched (arms 10/14). Next testable input = run 72+.
+
+## 2026-12-31 analyst pass 111 (00:20 UTC)
+ROTATION newest = SWITCH (run 72, x_fav80 -3.27 on 2 fills -> no_live_active). New mechanism tested: expiry-convergence carry (buy 0.85-0.99 markets D hours before settlement, hold). Report: [changes/072-expiry-carry.md](changes/072-expiry-carry.md). REJECTED/INCONCLUSIVE: all 16 cells positive in both halves but n<=30 units and <=1c/share (0.97-0.99 band n=14 test +0.006); no arm, bot.py/arms.json untouched (arms 10/14).
+- Rejected so nobody retests: expiry carry on current data; revisit only with >=100 units + settlement outcomes (DATA request).
+- Note: no_live_active is ACTIVE; the rotation dropped x_fav80 after a 2-fill loss (noise-level).
+- SKEPTIC/MANAGER check: outcome inference from final book, selection filter "book vanished", 16-variant grid reported.
