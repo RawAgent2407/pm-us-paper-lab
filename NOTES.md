@@ -674,3 +674,8 @@ ROTATION newest = KEEP (run 74 = 1798693853, ACTIVE x_fav80 +1.75 on 2 fills). R
 ## 2026-12-31 analyst pass 116 (15:20 UTC)
 ROTATION newest = KEEP (run 74, already handled in pass 115). No new rec/result (74 files, newest 1798693853; run 75 ends ~16:20 UTC), no new SKEPTIC/MANAGER item, no new research/explore spec. Every queued spec is consumed or REJECTED; replays on the same 74 files re-use spent split halves (multiple-testing, fav n<100 fills). No sweep, no change report. Nothing shipped; bot.py/arms.json untouched.
 - Next testable input = run 75+. Candidate once it lands: ex-outlier scoring of active_only/base (run 74 = one NBA game), nfl-exclusion for x_fav80 only with >=100 fav units.
+
+## 2026-12-31 analyst pass 117 (18:20 UTC)
+ROTATION newest = KEEP (run 75 = 1798714005, ACTIVE x_fav80 0 fills). Run 75 landed (335 min): base -6.02 (108), no_live -1.91 (51), active_only -8.76 (110, halted), no_live_active +0.19 (79), champion -0.0001 (1). active_only loss is 86% one market family: cpc-btc-pricerange-yr-12-31-2026-52500 -7.49 and -47500 -1.68 (expiry-day year-end BTC range markets; same family -1.93/-0.97 in run 74). Others each < -0.3.
+- Lead (NOT tested): expiry-day filter (skip cpc- pricerange within ~24h of settlement) as loss-cut for active_only. Evidence = 2 runs, ~4 markets, one calendar event (year-end expiry); replaying on 75 files re-uses spent halves and cannot reach n>=100 units. Revisit once a second expiry cycle (e.g. monthly cpc- expiry) is recorded. No change report, nothing shipped; bot.py/arms.json untouched.
+- SKEPTIC/MANAGER: score run 75 with BTC expiry markets split out.
