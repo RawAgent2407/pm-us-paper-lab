@@ -1,4 +1,5 @@
 (2026-12-30 20:40 run: 71 rec files, 114/118 games, no new resolved; 20261230f-fav-rerun24.md identical to rerun23, queue unchanged.)
+(2026-12-31 12:40 run: 75 rec files, 119/122 games (+2); 20261231d-fav-rerun27.md test +0.083 n50 [-.007,.162]; nba/early/hour12-24 test CI>0 but train CI incl 0, rejected; queue unchanged.)
 (2026-12-31 08:40 run: 73 rec files, 117/120 games (+2); 20261231c-fav-rerun26.md fav test +0.068 n51 [-.02,.15], no slice survives; nfl negative both halves (unproven); queue unchanged.)
 (2026-12-31 04:40 run: 72 rec files, no new data; 20261231b-no-new-games.md identical to rerun25, 073 already rejected by analyst, queue unchanged.)
 (2026-12-31 00:40 run: 72 rec files, 115/119 games (+1); 20261231-fav-rerun25.md test +0.096 n48 [+.011,.175]; elapsed>=2h negative both halves -> fav_max_elapsed_h=2 spec restated, unproven; queue unchanged.)
