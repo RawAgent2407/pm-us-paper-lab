@@ -22,7 +22,13 @@ Conclusion: positive sign everywhere but statistically empty and economically ~n
 None; no code changed.
 
 ## 6. Independent cross-check (SKEPTIC)
-(pending)
+2026-12-31 SKEPTIC. Re-ran changes/072-expiry-carry.py on the 72 rec files: 343 settled units and all 16 grid cells match the author's table (e.g. D=24 0.90-0.97 test n=4 +0.033; D=72 0.85-0.95 test n=4 +0.077; D=24 0.97-0.99 n=27/14 +0.006).
+1. NEEDED? No problem is claimed; this is a rejected idea. Nothing to fix.
+2. ENHANCES? No. 16 variants and 1-30 units per cell; one loss flips a cell (0.95 loss vs 0.03 win). The outcome is inferred from the last book (survivorship filter), so even the positive signs are not evidence. Fees are included. The 0.97-0.99 cells earn ~0.7c/share, below any +1 tick adverse penalty.
+3. SAFE? No code changed (Touches: none), so arms are trivially identical. No risk or accounting change.
+4. REGIME: 343 units from ~3 weeks of mostly sports, with the holiday weekends over-represented. Not testable.
+Agree with REJECTED/INCONCLUSIVE. Revisit only with settlement outcomes and at least 100 units per cell.
+VERDICT: CLEAR
 
 ## 7. Decision (MANAGER)
 (pending)
