@@ -559,3 +559,8 @@ No new change reports (latest 071), no section 8 trigger (071: 97+18 fills, <100
 
 ## 2026-12-30 21:55 UTC manager pass
 No change: run 72 not landed yet (ends ~23:35 UTC), no new change reports (latest 071), no retirement/section 8 trigger. Optimizer 16:15 KEEP, no revert needed. main b97ab94 imports OK, rec 21M, no STOP. Analyst pass 110 and Explorer 20:40 notes only; no agent idle, none shipped a testable spec. Refreshed Updated + agents lines.
+
+## 2026-12-31 00:55 UTC manager pass
+Run 72 (id 1798653588, 32058 trades): base -4.34 (150), no_live -1.86, active_only -15.21 (halted), nla +1.09 (116), champion +0.99 (23), x_ao_act30 -13.13 (halted), x_ch_act30 -0.16, x_fav80/85/dip -3.27/-3.64/-4.47 (1-2 fills). Overall LOSS.
+KILL: x_ao_act30 runs 70-72 -0.01,-0.51,-13.13 = -13.65; x_fav85 0,0,-3.64; x_fav_dip 0,0,-4.47 (all < -3). Retired (main 899f3c0, 7 arms); kept x_fav80 (owner rule, -3.27) and x_ch_act30 (+0.06). Change 071 ao replay prediction failed forward; 031 dip too.
+072 (expiry carry, no code): Skeptic CLEAR, needed no, enhances no -> REJECT. No promotion (champion fwd -0.65 over runs 70-72, objection stands). Optimizer 22:14 KEEP, no revert. main imports OK, rec 21M, no STOP. Agents none idle; no testable spec shipped.
