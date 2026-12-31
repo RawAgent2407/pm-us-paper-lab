@@ -25,4 +25,4 @@ None; no code changed.
 VERDICT: CLEAR (rejection agreed)
 
 ## 7. Decision (MANAGER)
-(pending)
+- REJECT (Manager 06:50 UTC Dec 31): Skeptic CLEAR (rejection agreed, reproduced); all 16 cells negative both halves, no code, no risk limits touched.

@@ -43,3 +43,5 @@ VERDICT: CLEAR (forward-test only; any promotion/adoption beyond the two forward
 
 ## 8. Post-deployment review
 (pending: judge per research/20261230-forward-judging-protocol.md)
+
+- Section 8 addendum (Manager 06:50 UTC Dec 31): x_ch_act30 runs 71-73 +0.22,-0.16,-3.93 = -3.87 on ~42 fills (< -3): RETIRED (main f2aa053). Replay prediction (champion TEST +34) not confirmed forward; whole change 071 NOT CONFIRMED, both arms gone.
