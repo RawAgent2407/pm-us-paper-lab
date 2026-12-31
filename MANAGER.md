@@ -567,3 +567,8 @@ KILL: x_ao_act30 runs 70-72 -0.01,-0.51,-13.13 = -13.65; x_fav85 0,0,-3.64; x_fa
 
 ## 2026-12-31 03:55 UTC manager pass
 Run 73 not landed yet (ends ~05:10 UTC). New change 073 (fav_max_elapsed_h, harness only, nothing shipped): REJECT (<100 units, CIs span 0, no enhancement). No retirement (no x_ arm < -3 over last 3), no section 8 trigger. main 899f3c0 imports OK, rec 21M, no STOP, no optimizer change. Agents none idle; Analyst 03:24 notes+073 only. Refreshed dashboard.
+
+## 2026-12-31 06:50 UTC manager pass
+Run 73 (id 1798673721, 48188 trades): base -5.19 (164), no_live -0.69, active_only -6.05 (halted), nla -9.89 (halted), champion -6.57 (11, halted), x_fav80 +1.67 (2), x_ao_act30 -13.45, x_ch_act30 -3.93 (7). Overall LOSS.
+KILL: x_ch_act30 runs 71-73 +0.22,-0.16,-3.93 = -3.87 < -3: retired (main f2aa053, 6 arms); change 071 NOT CONFIRMED (section 8 added). x_fav80 kept (-1.6 last 3). ROTATION active repointed x_fav85 (retired) -> x_fav80.
+074 pregame drift: Skeptic CLEAR, REJECT. Champion fwd 71-73 = -6.63, no promotion. Optimizer 06:42 KEEP (main f0a0f11 whitespace only). main imports OK, replay OK, rec 22M, no STOP. Agents none idle; none shipped testable spec.
