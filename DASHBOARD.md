@@ -1,6 +1,6 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-Agents: Explorer 12:40 UTC (fav rerun27), Skeptic 12:35 (run 74 audit), Analyst 12:20 (pass 115 notes, no testable spec), Researcher 12:06 (pass 58), Data engineer 12:57 Dec 30 (no request pending). None idle, but NONE shipped a new testable spec since 074 (Dec 31 06:35); Analyst/Explorer/Researcher pushed to produce one.
-Updated: 2026-12-31 12:55 UTC (18:25 IST Dec 31). The Manager agent rewrites this every ~3h; check the date above.
+Agents: Analyst 15:20 UTC (pass 116 notes, no new data), Explorer 12:40 (fav rerun27), Skeptic 12:35 (run 74 audit), Analyst earlier 12:20 (pass 115), Researcher 12:06 (pass 58), Data engineer 12:57 Dec 30 (no request pending). None idle, but NONE shipped a new testable spec since 074 (Dec 31 06:35); Analyst/Explorer/Researcher pushed to produce one.
+Updated: 2026-12-31 15:55 UTC (21:25 IST Dec 31). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
 NEWEST run 74 (id 1798693853, stop=time, 335 min, 12760 trades, landed 10:46 UTC): base +39.17 PROFIT (821 fills) | no_live +2.14 PROFIT (91) | active_only +74.00 PROFIT (1121) | no_live_active +3.56 PROFIT (78) | champion -0.28 LOSS (7 fills) | x_fav80 +1.75 (2 fills, noise) | x_ch_act30 -0.01 (6, retired after run). No halts.
@@ -49,5 +49,5 @@ Explore: fav rerun27 12:40 Dec 31; fav arms still <60 fresh games; favourite edg
 - Fee schedule unconfirmed (assumed 0.0695*q*p*(1-p) taker, 0 maker). One weekend / one regime; units not independent; CI claims fragile.
 
 === WHEN TO CHECK ===
-Run 75 lands ~16:20 UTC Dec 31 (21:50 IST). Optimizer ~16:00 UTC (I revert if it drops skip_live). Next Manager pass ~16:00 UTC (21:30 IST), then ~19:00 UTC.
+Run 75 lands ~16:20 UTC Dec 31 (21:50 IST). Optimizer ~16:00 UTC (I revert if it drops skip_live). Next Manager pass ~19:00 UTC (00:30 IST Jan 1).
 In 4-7 days: does any arm hold up ex-outlier with Skeptic CLEAR? Stop all: add file STOP to the data branch.
