@@ -38,31 +38,6 @@
   }
  },
  {
-  "name": "x_fav85",
-  "params": {
-   "mode": "fav",
-   "fav_th": 0.85,
-   "max_daily_loss_usd": 15.0
-  }
- },
- {
-  "name": "x_fav_dip",
-  "params": {
-   "mode": "fav",
-   "max_daily_loss_usd": 15.0,
-   "dip_pk": 0.85,
-   "dip_lo": 0.7,
-   "dip_hi": 0.85
-  }
- },
- {
-  "name": "x_ao_act30",
-  "params": {
-   "min_recent_trades": 3,
-   "act_n0": 30
-  }
- },
- {
   "name": "x_ch_act30",
   "params": {
    "skip_live": true,
