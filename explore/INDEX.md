@@ -1,4 +1,5 @@
 (2026-12-30 20:40 run: 71 rec files, 114/118 games, no new resolved; 20261230f-fav-rerun24.md identical to rerun23, queue unchanged.)
+(2026-12-31 00:40 run: 72 rec files, 115/119 games (+1); 20261231-fav-rerun25.md test +0.096 n48 [+.011,.175]; elapsed>=2h negative both halves -> fav_max_elapsed_h=2 spec restated, unproven; queue unchanged.)
 (2026-12-30 12:40 run: 70 rec files, no new resolved games; 20261230d-no-new-games.md identical to rerun23, queue unchanged.)
 (2026-12-30 16:40 run: 70 rec files, no new data; 20261230e-no-new-data.md identical to 20261230d, queue unchanged.)
 (2026-12-30 08:40 run: 69 rec files, 114/117 games (+5); 20261230c-fav-rerun23.md fav test +0.094 n47 [+.006,.175] first CI>0 overall but marginal, no slice survives; queue unchanged.)
