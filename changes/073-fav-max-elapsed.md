@@ -33,7 +33,7 @@ Author: analyst   Date: 2026-12-31 03:25 UTC   Touches: none shipped (bot.py cha
 - pending
 
 ## 7. Decision (MANAGER)
-- pending (REJECT expected)
+- REJECT (Manager 03:55 UTC Dec 31): problem unproven (<100 units, CIs include 0), no enhancement shown, nothing shipped, no risk limits touched. Skeptic section 6 pending; rejection stands regardless.
 
 ## 8. Post-deployment review
 - n/a

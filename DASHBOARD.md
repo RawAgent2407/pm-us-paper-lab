@@ -1,6 +1,6 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-Agents: Analyst 00:21 UTC Dec 31 (072 rejected), Skeptic 00:36 (072 CLEAR, run 72 audit), Researcher 00:05 (pass 56, no new spec), Explorer 00:40 (fav rerun25 + elapsed>=2h spec), Data engineer 12:57 Dec 30. None idle; Analyst shipped 072 (rejected, no testable arm).
-Updated: 2026-12-31 00:55 UTC (06:25 IST Dec 31). The Manager agent rewrites this every ~3h; check the date above.
+Agents: Analyst 03:24 UTC Dec 31 (073 fav_max_elapsed rejected, nothing shipped); earlier 00:21 (072 rejected), Skeptic 00:36 (072 CLEAR, run 72 audit), Researcher 00:05 (pass 56, no new spec), Explorer 00:40 (fav rerun25 + elapsed>=2h spec), Data engineer 12:57 Dec 30. None idle; Analyst shipped 072 (rejected, no testable arm).
+Updated: 2026-12-31 03:55 UTC (09:25 IST Dec 31). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
 Newest run 72 (id 1798653588, stop=time, 32058 trades, 335 min, landed 23:35 UTC Dec 30): base -4.34 LOSS (150) | no_live -1.86 LOSS (84) | active_only -15.21 LOSS (48, halted) | no_live_active +1.09 PROFIT (116) | champion +0.99 PROFIT (23) | x_ao_act30 -13.13 LOSS (46, halted) | x_ch_act30 -0.16 (17) | x_fav80 -3.27, x_fav85 -3.64, x_fav_dip -4.47 LOSS (1-2 fills each, reversals). Overall: LOSS on base/no_live/active_only; two small profits are one run.
@@ -9,7 +9,7 @@ No arm has proven profit. active_only runs 68-72 sum is a LOSS (run 72 -15.21 ha
 === IS IT RUNNING? ===
 Paper chain (GitHub Actions): run 72 (id 1798653588) landed 23:35 UTC Dec 30; run 73 in progress since ~23:35 UTC, ends ~05:10 UTC Dec 31 (10:40 IST); only a STOP file stops it (absent).
 Optimizer: 22:14 UTC Dec 30 KEEP (champion {skip_live, min_spread 0.02}; val CI [-26.2,+266.6], 361 units, fails CI>0). No revert needed this pass (last revert 07:00 Dec 30, b97ab94).
-main 899f3c0 (this pass: retired 3 arms): imports OK, 7 arms parse, rec/ 21M, no pruning needed, no STOP.
+main 899f3c0 (unchanged since 00:55 retirement of 3 arms; re-checked 03:55): imports OK, 7 arms parse, rec/ 21M, no pruning needed, no STOP.
 Claude agents (last push UTC): Analyst 00:21 Dec 31 | Skeptic 00:36 | Researcher 00:05 (pass 56) | Explorer 00:40 | Manager 00:55 | Data engineer 12:57 Dec 30 (no request pending).
 Problems needing you: NONE.
 
@@ -103,6 +103,7 @@ Optimizer re-promoted min_spread 0.02 at 05:24 (provisional; 019 Skeptic CLEAR a
 068 | inv_px_k inventory price skew on champion (no code) | weak (champion TEST -17.4) | NO: TEST negative all k (-12..-15), paired CI spans 0, worst file worse | CLEAR (06:50) | REJECT (Manager 06:55) | n/a
 071 | act_n0 activity-scaled BUY size, arms x_ao_act30, x_ch_act30 | partly (champion TEST -25.9, ao worst file -20) | replay TEST paired ao +107.5 [+3.4,+241.2], ch +34.1 [+19.0,+50.9]; TRAIN CIs span 0 | CLEAR (forward only; promotion objection) | APPROVE forward test only (Manager 07:00 Dec 30); x_ao_act30 RETIRED 00:55 Dec 31 | x_ao_act30 runs 70-72 -13.65 LOSS (replay prediction failed); x_ch_act30 +0.06 on 35 fills, held
 072 | expiry-convergence carry on any 0.85-0.99 market (no code) | no (idea only) | NO: 343 units, cells n<=30, survivorship-filtered outcomes, <=1c/share, 16 variants | CLEAR (rejection) | REJECT (Manager 00:55) | n/a
+073 | fav_max_elapsed_h: skip fav entries once game >=2h (harness only, nothing shipped) | weak (39 games, <100 units) | NO (Analyst REJECTED; existing arms 0 diffs) | pending (no section 6 yet) | REJECT (Manager 03:55) | n/a
 OPT-0644 | optimizer: drop skip_live (15th time) | no | halt-blind; champion fwd runs 67-69 +0.47,-0.81,+0.02 | OBJECTION (036) | REVERTED by Manager 07:00 Dec 30 (b97ab94) | next run
 
 === RESEARCH / EXPLORE ===

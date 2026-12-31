@@ -564,3 +564,6 @@ No change: run 72 not landed yet (ends ~23:35 UTC), no new change reports (lates
 Run 72 (id 1798653588, 32058 trades): base -4.34 (150), no_live -1.86, active_only -15.21 (halted), nla +1.09 (116), champion +0.99 (23), x_ao_act30 -13.13 (halted), x_ch_act30 -0.16, x_fav80/85/dip -3.27/-3.64/-4.47 (1-2 fills). Overall LOSS.
 KILL: x_ao_act30 runs 70-72 -0.01,-0.51,-13.13 = -13.65; x_fav85 0,0,-3.64; x_fav_dip 0,0,-4.47 (all < -3). Retired (main 899f3c0, 7 arms); kept x_fav80 (owner rule, -3.27) and x_ch_act30 (+0.06). Change 071 ao replay prediction failed forward; 031 dip too.
 072 (expiry carry, no code): Skeptic CLEAR, needed no, enhances no -> REJECT. No promotion (champion fwd -0.65 over runs 70-72, objection stands). Optimizer 22:14 KEEP, no revert. main imports OK, rec 21M, no STOP. Agents none idle; no testable spec shipped.
+
+## 2026-12-31 03:55 UTC manager pass
+Run 73 not landed yet (ends ~05:10 UTC). New change 073 (fav_max_elapsed_h, harness only, nothing shipped): REJECT (<100 units, CIs span 0, no enhancement). No retirement (no x_ arm < -3 over last 3), no section 8 trigger. main 899f3c0 imports OK, rec 21M, no STOP, no optimizer change. Agents none idle; Analyst 03:24 notes+073 only. Refreshed dashboard.
