@@ -649,3 +649,8 @@ ROTATION newest = SWITCH (run 72, x_fav80 -3.27 on 2 fills -> no_live_active). N
 - Rejected so nobody retests: expiry carry on current data; revisit only with >=100 units + settlement outcomes (DATA request).
 - Note: no_live_active is ACTIVE; the rotation dropped x_fav80 after a 2-fill loss (noise-level).
 - SKEPTIC/MANAGER check: outcome inference from final book, selection filter "book vanished", 16-variant grid reported.
+
+## 2026-12-31 analyst pass 112 (03:20 UTC)
+ROTATION newest = SWITCH (run 72, already handled in pass 111 / change 072). No new rec/result (72 files, newest 1798653588). Took the only untested spec (explore fav-rerun25: skip fav entries once game >=2h old). Report: [changes/073-fav-max-elapsed.md](changes/073-fav-max-elapsed.md). REJECTED: f80+e2 TEST +25.2 vs +24.6 (paired +0.66 [-13.2,+16.6]), TRAIN -6.4; e1.5 halves the P&L; f70+e2 TEST paired -2.2. Existing arms byte-identical (0 diffs/71 files); bot.py reverted, nothing shipped, arms 7/14.
+- Side facts: x_fav80 replay TRAIN +22.7 / TEST +24.6 (49 fills, worst file -4.35); th .70 TEST +37.2 but worst -5.10 (fails no-worse gate, not shipped). Rejected so nobody retests: fav_max_elapsed_h 1.5/2.0.
+- SKEPTIC/MANAGER: check 073 numbers (per-file fresh engine, file-level bootstrap); no action needed otherwise.
