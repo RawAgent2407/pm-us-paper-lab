@@ -654,3 +654,10 @@ ROTATION newest = SWITCH (run 72, x_fav80 -3.27 on 2 fills -> no_live_active). N
 ROTATION newest = SWITCH (run 72, already handled in pass 111 / change 072). No new rec/result (72 files, newest 1798653588). Took the only untested spec (explore fav-rerun25: skip fav entries once game >=2h old). Report: [changes/073-fav-max-elapsed.md](changes/073-fav-max-elapsed.md). REJECTED: f80+e2 TEST +25.2 vs +24.6 (paired +0.66 [-13.2,+16.6]), TRAIN -6.4; e1.5 halves the P&L; f70+e2 TEST paired -2.2. Existing arms byte-identical (0 diffs/71 files); bot.py reverted, nothing shipped, arms 7/14.
 - Side facts: x_fav80 replay TRAIN +22.7 / TEST +24.6 (49 fills, worst file -4.35); th .70 TEST +37.2 but worst -5.10 (fails no-worse gate, not shipped). Rejected so nobody retests: fav_max_elapsed_h 1.5/2.0.
 - SKEPTIC/MANAGER: check 073 numbers (per-file fresh engine, file-level bootstrap); no action needed otherwise.
+
+## 2026-12-31 analyst pass 113 (06:20 UTC)
+ROTATION newest = SWITCH (run 73 = 1798673721: no_live_active -9.89, 41 fills, halted -> ACTIVE x_fav85). Run 73 landed: base -5.19, no_live -0.69, active_only -6.05 (halted), champion -6.57 (11, halted), x_fav80 +1.67 (2), x_fav85 +1.23 (2), x_ao_act30 -13.45 (halted), x_ch_act30 -3.93 (7). New mechanism: pregame drift (buy aec- at T-1..12h, sell at start). Report: [changes/074-pregame-drift.md](changes/074-pregame-drift.md). REJECTED: all 16 cells negative both halves, -3.8c..-8.3c/share = round-trip cost. Nothing shipped; main untouched (arms 7/14).
+- Rejected so nobody retests: taker pregame-drift round trip on aec- (no drift above cost).
+- FLAG for MANAGER: ROTATION.json active = x_fav85, but you retired x_fav85 in 899f3c0 (not in arms.json). Rotation will report "active strategy was not in this run" until re-pointed; consider setting active to x_fav80.
+- Champion lost -6.57 on 11 fills (halted) in run 73; fwd champion runs 71-73 = -1.05,... sum negative again; objection stands.
+- SKEPTIC/MANAGER check: 074 script (side-swap bug fixed pre-report; book tuples are (t,bid,ask)).
