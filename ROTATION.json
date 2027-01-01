@@ -513,16 +513,24 @@
    "pnl": 1.2087,
    "fills": 68,
    "action": "KEEP (made $1.21)"
+  },
+  {
+   "run_id": 1798774407,
+   "t": "2027-01-01 09:08 UTC",
+   "active": "champion",
+   "pnl": 0.7917,
+   "fills": 8,
+   "action": "KEEP (made $0.79)"
   }
  ],
  "pooled": {
+  "active_only": 712.028,
   "x_ao_sz2": 135.754,
-  "active_only": 81.71,
   "x_ao_pfx": 69.919,
-  "x_fav80": 29.358,
+  "x_fav80": 25.491,
   "x_fav85": 25.157,
+  "champion": 16.693,
   "x_fav_dip": 16.284,
-  "champion": 15.901,
   "x_fav90": 2.663,
   "x_boring": -1.935,
   "x_depth03": -3.039,
@@ -540,11 +548,11 @@
   "x_crypto": -20.852,
   "x_ao_act30": -27.114,
   "x_band": -45.807,
-  "no_live_active": -48.845,
+  "no_live_active": -48.203,
   "x_no_sports": -48.938,
   "x_ao_newlow300": -51.366,
-  "no_live": -221.039,
-  "base": -631.463
+  "no_live": -221.865,
+  "base": -627.36
  },
- "updated": "2027-01-01 03:33 UTC"
+ "updated": "2027-01-01 09:08 UTC"
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T03:33:07Z",
+ "updated": "2027-01-01T09:08:38Z",
  "paper_only": true,
  "runs": [
   {
@@ -17589,6 +17589,172 @@
       [
        "aec-cfb-bayl-missr-2026-12-31#NO",
        0.549
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav"
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1798774407,
+   "tag": "ci-53082796737",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 51644,
+   "arms": {
+    "base": {
+     "pnl": 4.1028,
+     "fees": 2.7614,
+     "fills": 386,
+     "volume": 983.82,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 142,
+     "top_markets": [
+      [
+       "aec-nfl-bal-cin-2026-12-31-v2",
+       9.521
+      ],
+      [
+       "aec-nba-ny-pho-2026-12-31-v2",
+       -4.059
+      ],
+      [
+       "asc-cfb-bayl-missr-2026-12-31-pos-3pt5",
+       1.217
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -0.8262,
+     "fees": 1.0816,
+     "fills": 49,
+     "volume": 73.26,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 47,
+     "top_markets": [
+      [
+       "ipcc-openai-2027-06-30",
+       0.384
+      ],
+      [
+       "tec-nba-champ-2027-06-18-w-bos",
+       -0.328
+      ],
+      [
+       "tec-nba-champ-2027-06-18-w-sas",
+       -0.243
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": 630.3179,
+     "fees": 0.6486,
+     "fills": 3496,
+     "volume": 13028.02,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 25,
+     "top_markets": [
+      [
+       "aec-nfl-bal-cin-2026-12-31-v2",
+       636.536
+      ],
+      [
+       "aec-nba-ny-pho-2026-12-31-v2",
+       -8.886
+      ],
+      [
+       "asc-cfb-bayl-missr-2026-12-31-pos-3pt5",
+       2.203
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": 0.6417,
+     "fees": 0.2202,
+     "fills": 63,
+     "volume": 96.78,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 11,
+     "top_markets": [
+      [
+       "aec-cfb-iowa-nd-2027-01-01",
+       1.178
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-jaxsmi",
+       -0.381
+      ],
+      [
+       "tec-nfl-cbpoty-2027-02-11-w-patmah",
+       -0.278
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": 0.7917,
+     "fees": 0.4049,
+     "fills": 8,
+     "volume": 6.32,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 18,
+     "top_markets": [
+      [
+       "tec-nba-mvp-2027-05-17-w-lukdon",
+       0.864
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-josall",
+       -0.047
+      ],
+      [
+       "tec-nfl-cbpoty-2027-02-11-w-patmah",
+       -0.023
+      ]
+     ],
+     "params": {
+      "min_spread": 0.02,
+      "skip_live": true
+     }
+    },
+    "x_fav80": {
+     "pnl": -3.8679,
+     "fees": 0.0,
+     "fills": 3,
+     "volume": 15.0,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 3,
+     "top_markets": [
+      [
+       "aec-nfl-bal-cin-2026-12-31-v2",
+       -5.069
+      ],
+      [
+       "aec-nba-ny-pho-2026-12-31-v2#NO",
+       0.877
+      ],
+      [
+       "aec-cfb-bayl-missr-2026-12-31#NO",
+       0.325
       ]
      ],
      "params": {
