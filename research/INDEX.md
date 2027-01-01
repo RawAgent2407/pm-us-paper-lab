@@ -1,4 +1,8 @@
 # Research index (newest first)
+## 2027-01-01 pass 62. 2 specs (fill-realism gate; per-market churn cap); run 78 (rec 1798774407) landed; no web search
+1. 20270101-queue-realism-print-floor.md - fill_min_print {10,25,100}: my replay (77 files) active_only +25.8 -> -3.4, champion +31.6 -> +15.3 at floor 25; run 78 base swings +4 -> +307, i.e. fill-rule-dependent noise. Report-only shadow arms; winners are NOT robust to a tiny-print haircut. MEDIUM (no CIs).
+2. 20270101-run78-single-market-churn-cap.md - max_fills_mkt {100,300,1000}: bounds both tails of active_only (run 78 +630 = one market, 3169 fills). Untested.
+DATA FLAG: rec/1797504921.jsonl.gz is a truncated gzip (EOFError in replay.py); any all-files replay crashes unless skipped.
 ## 2027-01-01 pass 61. NO new spec (deliberate); run 77 (rec 1798754275, 77 files) landed; 1 web search
 Web: 1 search (single-game/college-football MM adverse selection). Only NBER f243677 (Kalshi: single-name markets have highest informed price impact) and a hobby Kalshi MM page (stop quoting at event start, hard per-match inventory limit; anecdotal, UNVERIFIED). Nothing Polymarket US, nothing new rec/ can test. Per-game caps already tested NEGATIVE (pass 46); pre-start stop pass 48.
 Run 77: active_only -7.28 HALTED, 8.50 of it one market aec-cfb-usc-miss; base -10.60 HALTED; champion +1.21; x_fav80 +2.87 (3 fills). That is the 5th cfb single-game tail in 6 active runs: supports judging 20270101-cfb-live-fav-fill-cap.md (extend to active_only, not just fav) and the existing market-loss-stop / live-elapsed-cutoff levers forward, not re-tuning on 77 files (one market, spent halves).
