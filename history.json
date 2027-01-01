@@ -1275,5 +1275,29 @@
    "validate": 31
   },
   "tested": 20
+ },
+ {
+  "t": "2027-01-01 12:54 UTC",
+  "decision": "PROMOTE",
+  "champion": {
+   "min_spread": 0.02
+  },
+  "best_candidate": {
+   "min_spread": 0.02
+  },
+  "train_gain": 264.721,
+  "val_gain": 732.607,
+  "val_ci": [
+   29.776,
+   1870.689
+  ],
+  "val_units": 401,
+  "champion_val_pnl": 6.928,
+  "base_val_pnl": -202.692,
+  "files": {
+   "train": 46,
+   "validate": 32
+  },
+  "tested": 20
  }
 ]
