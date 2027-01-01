@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:57:37Z",
+ "updated": "2027-01-01T03:33:07Z",
  "paper_only": true,
  "runs": [
   {
@@ -17423,6 +17423,172 @@
       [
        "aec-cfb-fl-nebr-2026-12-31",
        -5.069
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav"
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1798754275,
+   "tag": "ci-53044763117",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 41600,
+   "arms": {
+    "base": {
+     "pnl": -10.5972,
+     "fees": 6.4157,
+     "fills": 175,
+     "volume": 475.73,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 143,
+     "top_markets": [
+      [
+       "tec-nfl-opoy-2027-02-11-w-jahgib",
+       -1.312
+      ],
+      [
+       "apdc-jenhua-nvda-ceo-again-2027-03-31",
+       -1.049
+      ],
+      [
+       "lawec-usleg-aisfty-2027-06-30",
+       -0.825
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -5.7903,
+     "fees": 2.5307,
+     "fills": 83,
+     "volume": 211.48,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 46,
+     "top_markets": [
+      [
+       "tec-nfl-opoy-2027-02-11-w-jahgib",
+       -1.564
+      ],
+      [
+       "lawec-usleg-aisfty-2027-06-30",
+       -0.825
+      ],
+      [
+       "tec-nfl-opoy-2027-02-11-w-jaxsmi",
+       -0.49
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": -7.2775,
+     "fees": 0.9631,
+     "fills": 408,
+     "volume": 1388.61,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 22,
+     "top_markets": [
+      [
+       "aec-cfb-usc-miss-2026-12-31",
+       -8.499
+      ],
+      [
+       "aimc-xai-grok-5-2026-12-31",
+       1.286
+      ],
+      [
+       "aec-nba-den-min-2026-12-31-v2",
+       1.022
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": 1.7175,
+     "fees": 0.5979,
+     "fills": 135,
+     "volume": 383.23,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 13,
+     "top_markets": [
+      [
+       "tec-nfl-mvp-2027-02-11-w-jaxsmi",
+       1.439
+      ],
+      [
+       "aimc-xai-grok-5-2026-12-31",
+       1.332
+      ],
+      [
+       "tec-nfl-opoy-2027-02-11-w-jahgib",
+       -1.246
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": 1.2087,
+     "fees": 0.9749,
+     "fills": 68,
+     "volume": 238.02,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 23,
+     "top_markets": [
+      [
+       "aimc-xai-grok-5-2026-12-31",
+       2.47
+      ],
+      [
+       "lawec-usleg-aisfty-2027-06-30",
+       -0.662
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-jaxsmi",
+       -0.342
+      ]
+     ],
+     "params": {
+      "min_spread": 0.02,
+      "skip_live": true
+     }
+    },
+    "x_fav80": {
+     "pnl": 2.8733,
+     "fees": 0.0373,
+     "fills": 3,
+     "volume": 15.0,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 3,
+     "top_markets": [
+      [
+       "aec-nba-den-min-2026-12-31-v2",
+       1.181
+      ],
+      [
+       "aec-cfb-usc-miss-2026-12-31#NO",
+       1.143
+      ],
+      [
+       "aec-cfb-bayl-missr-2026-12-31#NO",
+       0.549
       ]
      ],
      "params": {
