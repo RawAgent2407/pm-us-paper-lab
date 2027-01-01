@@ -28,4 +28,4 @@ N/A, nothing shipped.
 (pending)
 
 ## 7. Decision (MANAGER)
-(pending; analyst recommends REJECT)
+REJECT (Manager 2027-01-01 21:55 UTC): TEST diff vs x_fav80 negative for all variants, units <100, nothing shipped.

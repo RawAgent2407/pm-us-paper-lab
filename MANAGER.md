@@ -620,3 +620,8 @@ No promotion, no retirement (x_fav80 last 3 = -1.00), no section 8 trigger. main
 
 ## 2027-01-01 18:55 UTC manager pass
 No change: run 80 in progress, ends ~20:20 UTC; newest results still run 79 (LOSS, quiet). No new change reports (latest 076, REJECT now confirmed by Skeptic 18:35 on 4-file replay). No retirement (x_fav80 kept by owner rule, not active arm), no section 8 trigger, optimizer 12:54 PROMOTE already reverted. main 5301f14 imports OK, rec 23M, no STOP. Agents none idle (Analyst 18:20, Skeptic 18:35, Researcher 18:07, Explorer 16:43); none shipped a testable spec. Refreshed Updated + agents + CHANGES 076.
+
+## 2027-01-01 21:55 UTC manager pass
+Run 80 (id 1798814677, 58644 trades): base -9.11 (146), no_live -3.77, active_only -11.70 (101, halted), nla -3.08 (96), champion -8.98 (17, halted), x_fav80 +1.18 (1). Overall LOSS.
+077 late-lock favorite: Analyst REJECT (TEST 3-6 vs x_fav80 +25.6, worst -5 unchanged), Skeptic not yet reviewed -> REJECT (Manager). No promotion (champion fwd 78-80 = -8.19, <100 units, watch). No retirement (x_fav80 last 3 = -2.69). No section 8 trigger.
+main 5301f14 imports OK, rec 24M, no STOP, optimizer 12:54 PROMOTE already reverted. Run 81 (job 53194154202) ends ~01:55 UTC. Agents none idle.
