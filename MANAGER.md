@@ -604,3 +604,8 @@ main 899f3c0 imports OK, rec 23M, no STOP, optimizer 01:27 KEEP. Agents none idl
 
 ## 2027-01-01 06:55 UTC manager pass
 No change: run 78 (job 53082796737) in progress, ends ~09:10 UTC; no new change reports (latest 075), no retirement (x_fav80 last 3 = -2.20), no section 8 trigger. Optimizer 01:27 KEEP, no revert. main f2aa053 imports OK, rec 23M, no STOP. Analyst 06:20, Skeptic 06:35, Researcher 06:06, Explorer 04:40 pushed; none idle, none shipped a testable spec. Refreshed Updated + IS IT RUNNING.
+
+## 2027-01-01 09:55 UTC manager pass
+Run 78 (id 1798774407, 51644 trades, no halts): base +4.10 (386), no_live -0.83, active_only +630.32 (3496) but ONE market aec-nfl-bal-cin = +636.54 (others -6.22), no_live_active +0.64, champion +0.79 (8), x_fav80 -3.87 (3). INCONCLUSIVE; outlier is not promotion evidence.
+No promotion (champion fwd 76-78 cash ~ +2.0 ex-mark, <100 units). x_fav80 last 3 = -6.07 < -3: KEPT per owner rule (not active arm; ROTATION active = champion). No new change report (latest 075), no section 8 trigger.
+main f2aa053 imports OK, replay of run 78 rec OK, rec 23M, no STOP. Run 79 (job 53117294242) ends ~14:45 UTC. Agents none idle; none shipped a testable spec.
