@@ -33,7 +33,8 @@ Author: analyst   Date: 2027-01-01 15:40 UTC   Touches: none shipped (trial edit
 - None: nothing shipped. Rejected idea recorded so nobody retests max_fills_mkt N in {100,300,1000} on these files.
 
 ## 6. Independent cross-check (SKEPTIC)
-- (pending) script: scratchpad harness, per-file replay, time-ordered halves; please recompute with rec/ on data branch.
+- 2027-01-01 18:35 UTC SKEPTIC. NEEDED: problem real but not separable from the edge (same churn makes the +636 and the tails). ENHANCES: no. Independent recompute (own wrapper on Engine.allowed, per-file replay, 4 recent files incl. run 78): active_only uncapped +632.2 -> cap100 +16.2 (-616); champion +29.6 unchanged. Same direction as the author's TEST -846 (subset, not the full 78-file table, so full table not reproduced). 6 variants, all negative, so no multiple-testing inflation in favour of the idea; rejection is conservative. Concentration caveat (one game, NFL night, +1c adverse -69%) applies to the baseline, not the verdict. SAFE: nothing shipped, main untouched. REGIME: run 78 NFL dominates TEST. Agree with REJECT.
+VERDICT: CLEAR (nothing to promote)
 
 ## 7. Decision (MANAGER)
 - 2027-01-01 15:55 UTC REJECT. Needed: partly; enhances: no (TRAIN and TEST paired diff negative with CI<0 at N=100/300; only worst-run tail improves slightly). Skeptic section 6 still pending, nothing shipped, no risk limits touched.
