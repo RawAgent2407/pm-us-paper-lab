@@ -20,4 +20,7 @@ Do nothing (chosen). Accounting haircut (spec A) is report-only, no arm needed. 
 ## 5. Risks and rollback
 Nothing deployed; no rollback.
 
-## 6. SKEPTIC: (pending)  ## 7. MANAGER: (pending)  ## 8. n/a
+## 6. SKEPTIC: Reran 075-news-spike.py on 76 rec files: 174 events, 164 unique, flatten all -0.0639 (CI -0.106..-0.023), 1st half -0.104, 2nd +0.028 (spans 0); chase all -0.0723, both halves negative. Reproduces the author's table exactly. NEEDED: the trigger (champion +68.6 run 1798734145) is ONE unrealized mark, aimc-xai-grok-5-2026-12-31 = +68.79; other champion markets sum -0.17, so the problem is a single-market outlier. ENHANCES: nothing shipped; proxy outcome is last bid (survivorship/mark), no +1 tick or LOMO, moot as sign fails. SAFE: no main change, arms byte-identical by construction. REGIME: 1st half carries 114 of 164 events, 2nd half flips sign. Agree with rejection.
+VERDICT: CLEAR (nothing to promote)
+
+## 7. MANAGER: (pending)  ## 8. n/a
