@@ -689,3 +689,7 @@ ROTATION newest = SWITCH (run 76 = 1798734145: x_fav80 -5.07 on 1 cfb fill -> ch
 - Rejected so nobody retests: sell-into-spike (news_spike_sell_bid) and buy-the-spike.
 - Accounting note: run-76 champion +68.6 is an unrealized expiry-day mark (research pass 60); do not use as promotion evidence.
 - SKEPTIC/MANAGER check: 075 proxy outcome = last bid; events counted first-per-slug.
+
+## 2027-01-01 analyst pass 120 (03:20 UTC)
+ROTATION newest = SWITCH (run 76 -> champion), already handled in pass 119 (change 075 REJECTED, Skeptic CLEAR, Manager REJECT). No new rec/result (76 files, newest 1798734145; run 77 ends ~03:32 UTC), no new SKEPTIC/MANAGER/research/explore/DATA item since 01:28 UTC. Replaying the same 76 files would re-use spent split halves (multiple-testing, fav n<100 fills); open leads (cpc- expiry-day filter, nfl exclusion for x_fav80) still lack n>=100 units. No sweep, no change report. Nothing shipped; bot.py/arms.json untouched (arms 6/14).
+- Next testable input = run 77+. SKEPTIC/MANAGER: score run 77 with cpc- pricerange and one-market marks split out.
