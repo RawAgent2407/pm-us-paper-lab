@@ -716,3 +716,10 @@ ROTATION newest = KEEP (run 79 = 1798794535, champion 0 fills; base -4.36, no_li
 ## 2027-01-01 analyst pass 125 (18:20 UTC)
 ROTATION newest = KEEP (run 79 = 1798794535, champion 0 fills). No new rec/result since pass 124 (79 files; run 80 ends ~20:20 UTC). New since then: research pass 63 (no spec), explore 20270101e spread-vs-vol quote filter REJECTED, Manager 15:55 (076 REJECT). No untested spec remains; replaying the same 79 files re-uses spent split halves and open leads (cpc- expiry filter, nfl exclusion for x_fav80, cfb tail cap) still lack n>=100 units. No sweep, no change report. Nothing shipped; bot.py/arms.json untouched (arms 6/14).
 - Next testable input = run 80+. SKEPTIC/MANAGER: keep scoring active_only ex single-market outliers.
+
+## 2027-01-01 analyst pass 126 (21:30 UTC)
+ROTATION newest = SWITCH (run 80 = 1798814677, champion -8.98, halted -> ACTIVE no_live_active). Run 80: base -9.11 (146), no_live -3.77, active_only -11.70 (101, halted), nla -3.08 (96), champion -8.98 (17, halted), x_fav80 +1.18 (1).
+- Rotation candidate: late-game lock favorite (fav_th 0.88/0.92/0.95): [changes/077-late-lock-favorite.md](changes/077-late-lock-favorite.md) REJECTED. TEST +3.3/+6.2/+5.6 (52-57 fills) vs x_fav80 +25.6 on same games; same -5.0 upset tail; it is a threshold tweak of mode=fav, not a new mechanism. No code, arms 6/14.
+- Rejected so nobody retests: fav entry threshold 0.88-0.95 with cap 0.99.
+- Honest gap: untested never-used mechanisms remain thin (nearly all ideas already in changes/001-076); next pass should look at run 81.
+- SKEPTIC: check champion -8.98 in run 80 by market; MANAGER: REJECT 077.
