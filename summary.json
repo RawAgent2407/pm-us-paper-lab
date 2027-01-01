@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:08:38Z",
+ "updated": "2027-01-01T14:44:18Z",
  "paper_only": true,
  "runs": [
   {
@@ -17757,6 +17757,142 @@
        0.325
       ]
      ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav"
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1798794535,
+   "tag": "ci-53117294242",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 2637,
+   "arms": {
+    "base": {
+     "pnl": -4.3628,
+     "fees": 3.0053,
+     "fills": 44,
+     "volume": 103.91,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 174,
+     "top_markets": [
+      [
+       "aachc-nfl-wins-2027-01-10-cin-11pt5wins",
+       -0.867
+      ],
+      [
+       "opdc-zelenskyy-presuk-2027-06-30",
+       -0.328
+      ],
+      [
+       "apdc-jenhua-nvda-ceo-again-2027-03-31",
+       -0.321
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -1.3568,
+     "fees": 1.1279,
+     "fills": 15,
+     "volume": 42.65,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 49,
+     "top_markets": [
+      [
+       "opdc-zelenskyy-presuk-2027-06-30",
+       -0.328
+      ],
+      [
+       "ewc-pres-fra-2027-04-11-davlis",
+       -0.24
+      ],
+      [
+       "tec-nba-mvp-2027-05-17-w-vicwem",
+       -0.185
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": -1.2955,
+     "fees": 0.3458,
+     "fills": 41,
+     "volume": 40.81,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 23,
+     "top_markets": [
+      [
+       "aachc-nfl-wins-2027-01-10-cin-11pt5wins",
+       -0.788
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-jaxsmi",
+       -0.407
+      ],
+      [
+       "tec-nfl-afcwest-2027-01-10-w-den",
+       -0.102
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": -0.4055,
+     "fees": 0.2987,
+     "fills": 6,
+     "volume": 14.83,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 8,
+     "top_markets": [
+      [
+       "tec-nfl-mvp-2027-02-11-w-jaxsmi",
+       -0.407
+      ],
+      [
+       "tec-nfl-oroy-2027-02-11-w-fermen",
+       0.001
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 7,
+     "top_markets": [],
+     "params": {
+      "min_spread": 0.02,
+      "skip_live": true
+     }
+    },
+    "x_fav80": {
+     "pnl": 0.0,
+     "fees": 0.0,
+     "fills": 0,
+     "volume": 0.0,
+     "verdict": "NO TRADES",
+     "halted": false,
+     "quoted_markets": 0,
+     "top_markets": [],
      "params": {
       "max_daily_loss_usd": 15.0,
       "mode": "fav"

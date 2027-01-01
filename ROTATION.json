@@ -521,10 +521,18 @@
    "pnl": 0.7917,
    "fills": 8,
    "action": "KEEP (made $0.79)"
+  },
+  {
+   "run_id": 1798794535,
+   "t": "2027-01-01 14:44 UTC",
+   "active": "champion",
+   "pnl": 0.0,
+   "fills": 0,
+   "action": "KEEP (no trades)"
   }
  ],
  "pooled": {
-  "active_only": 712.028,
+  "active_only": 710.732,
   "x_ao_sz2": 135.754,
   "x_ao_pfx": 69.919,
   "x_fav80": 25.491,
@@ -548,11 +556,11 @@
   "x_crypto": -20.852,
   "x_ao_act30": -27.114,
   "x_band": -45.807,
-  "no_live_active": -48.203,
+  "no_live_active": -48.609,
   "x_no_sports": -48.938,
   "x_ao_newlow300": -51.366,
-  "no_live": -221.865,
-  "base": -627.36
+  "no_live": -223.222,
+  "base": -631.723
  },
- "updated": "2027-01-01 09:08 UTC"
+ "updated": "2027-01-01 14:44 UTC"
 }
