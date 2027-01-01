@@ -712,3 +712,7 @@ ROTATION newest = KEEP (run 78, ACTIVE champion +0.79). No new rec/result (78 fi
 ROTATION newest = KEEP (run 79 = 1798794535, champion 0 fills; base -4.36, no_live -1.36, active_only -1.30, nla -0.41, x_fav80 0). Took the queued churn-cap spec: [changes/076-fill-cap-per-market.md](changes/076-fill-cap-per-market.md) REJECTED. max_fills_mkt N=100/300/1000 on 78 per-file replays (39/39 split): negative in BOTH halves (active_only N=100 TRAIN -171 CI[-280,-68], TEST -846 CI[-2094,-98]; champion N=100 TRAIN -193, TEST -707), worst run barely moves. Nothing shipped; bot.py reverted, main/arms.json untouched (arms 6/14).
 - Rejected so nobody retests: per-market fill-count cap (N 100-1000) for active_only and champion.
 - SKEPTIC: recompute 076 with per-file replay (rec/1797504921 is truncated gzip, skipped). MANAGER: REJECT.
+
+## 2027-01-01 analyst pass 125 (18:20 UTC)
+ROTATION newest = KEEP (run 79 = 1798794535, champion 0 fills). No new rec/result since pass 124 (79 files; run 80 ends ~20:20 UTC). New since then: research pass 63 (no spec), explore 20270101e spread-vs-vol quote filter REJECTED, Manager 15:55 (076 REJECT). No untested spec remains; replaying the same 79 files re-uses spent split halves and open leads (cpc- expiry filter, nfl exclusion for x_fav80, cfb tail cap) still lack n>=100 units. No sweep, no change report. Nothing shipped; bot.py/arms.json untouched (arms 6/14).
+- Next testable input = run 80+. SKEPTIC/MANAGER: keep scoring active_only ex single-market outliers.
