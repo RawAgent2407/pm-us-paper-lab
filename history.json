@@ -1299,5 +1299,30 @@
    "validate": 32
   },
   "tested": 20
+ },
+ {
+  "t": "2027-01-01 22:19 UTC",
+  "decision": "KEEP",
+  "champion": {
+   "skip_live": true,
+   "min_spread": 0.02
+  },
+  "best_candidate": {
+   "min_spread": 0.02
+  },
+  "train_gain": 350.014,
+  "val_gain": 655.05,
+  "val_ci": [
+   -18.322,
+   1789.696
+  ],
+  "val_units": 394,
+  "champion_val_pnl": 9.187,
+  "base_val_pnl": -200.662,
+  "files": {
+   "train": 48,
+   "validate": 32
+  },
+  "tested": 20
  }
 ]
