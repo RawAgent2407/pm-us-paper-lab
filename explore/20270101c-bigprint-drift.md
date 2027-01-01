@@ -1,0 +1,5 @@
+# 2027-01-01 08:40 run: large-print drift (family a) - REJECTED
+Data: 77 rec files (unchanged since 04:40), 1.72M trades. Large print = qty >= P90 (316) or P97 (1032); sign by print price vs prevailing mid (book <=5s old); price 0.05-0.95; non-overlapping per market within horizon H. Train older 60% / test newer 40% by time. Bootstrap 90% CI (500). Units = prints (n 494-2794) across 43-136 markets (prints in a market are correlated, so CIs are optimistic).
+Result: signed mid move after H=30s/120s is a tiny continuation: +0.3..0.7c (CI>0 in most cells, both halves; H=120/P90 train ~0). Follow trade (taker in at ask, out at later bid, fee 0.0695p(1-p) both legs): net -2.5..-3.6c, CI<0 in every cell, both halves. Fade is strictly worse.
+Verdict: REJECTED as a taker strategy. Continuation (<1c) is below half-spread, so also not usable as a maker quote-skew trigger without evidence on fill quality (fills are adverse-selected on exactly these prints). No spec.
+Script: 20270101c-bigprint-drift.py. Queue unchanged (#1 quote_prefix_allow; x_fav* unproven, test +0.074 n53 CI incl 0 as of run 29).

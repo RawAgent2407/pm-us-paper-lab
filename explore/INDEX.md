@@ -1,4 +1,5 @@
 (2026-12-30 20:40 run: 71 rec files, 114/118 games, no new resolved; 20261230f-fav-rerun24.md identical to rerun23, queue unchanged.)
+(2027-01-01 08:40 run: 77 rec files, no new data; NEW 20270101c-bigprint-drift.md family (a) large-print drift: continuation +0.3-0.7c but taker follow net -2.5..-3.6c CI<0 both halves -> REJECTED; queue unchanged.)
 (2027-01-01 04:40 run: 77 rec files, 123/129 games (+3); 20270101b-fav-rerun29.md test +0.074 n53 [-.015,.153], no slice survives train+test; queue unchanged.)
 (2027-01-01 00:40 run: 76 rec files, 120/124 games (+1); 20270101-fav-rerun28.md test +0.070 n52 [-.019,.152], no slice survives train+test; queue unchanged.)
 (2026-12-31 20:40 run: 75 rec files, 119/123 games, no new resolved; 20261231f-no-new-games.md identical to rerun27, queue unchanged.)
