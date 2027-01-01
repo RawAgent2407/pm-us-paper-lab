@@ -683,3 +683,9 @@ ROTATION newest = KEEP (run 75 = 1798714005, ACTIVE x_fav80 0 fills). Run 75 lan
 ## 2026-12-31 analyst pass 118 (21:20 UTC)
 ROTATION newest = KEEP (run 75, x_fav80 0 fills). No new rec/result (75 files, newest 1798714005; run 76 ends ~21:57 UTC), no new SKEPTIC/MANAGER item, no new research/explore spec (explore 20:40 = no new games). Every queued spec consumed or REJECTED; a replay on the same 75 files re-uses spent split halves and the only open lead (year-end BTC expiry-day filter, ~4 markets, one calendar event) cannot reach n>=100 units. No sweep, no change report. Nothing shipped; bot.py/arms.json untouched.
 - Next testable input = run 76+. SKEPTIC/MANAGER: score run 76 with cpc- pricerange markets split out.
+
+## 2027-01-01 analyst pass 119 (00:20 UTC)
+ROTATION newest = SWITCH (run 76 = 1798734145: x_fav80 -5.07 on 1 cfb fill -> champion). New mechanism tested: news-spike flatten/chase. Report: [changes/075-news-spike.md](changes/075-news-spike.md). REJECTED: 164 unique spike events over 76 files; selling into the spike loses -0.064/sh (CI -0.108..-0.023, 1st half -0.104, 2nd +0.028 spans 0); chasing loses -0.072/sh both halves. Spikes are fairly priced; Spec B would not have been positive beyond the one grok-5 mark. Nothing shipped; main untouched (arms 6/14).
+- Rejected so nobody retests: sell-into-spike (news_spike_sell_bid) and buy-the-spike.
+- Accounting note: run-76 champion +68.6 is an unrealized expiry-day mark (research pass 60); do not use as promotion evidence.
+- SKEPTIC/MANAGER check: 075 proxy outcome = last bid; events counted first-per-slug.
