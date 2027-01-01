@@ -1,4 +1,8 @@
 # Research index (newest first)
+## 2027-01-01 pass 60. 2 specs (accounting + loss cut); run 76 (rec 1798734145) landed; no web search
+1. 20270101-run76-grok5-unrealized-mark.md - champion +68.6 in run 76 is 100% unrealized expiry-day inventory (aimc-xai-grok-5, bought 0.10-0.14, marked at bid 0.68; NO resolution = about -15). Spec A mark_haircut_h (accounting, report-only), Spec B news_spike_sell_bid (lock spikes). Note dl24 would also have blocked this winner: variance cut, not edge.
+2. 20270101-cfb-live-fav-fill-cap.md - fav_live_max_cost for live cfb/nfl/nba; cfb single-game tails in 4 of last 5 active runs (x_fav80 -5.07 on 1 fill, run 76). Untested, one-market evidence each; replay before believing.
+Run 76: active_only -5.47 HALTED (aec-cfb-fl-nebr -3.5), base -6.49, champion +68.6 (mark only), no_live_active +15.1 (same mark).
 ## 2026-12-31 pass 59. Observation only; run 75 (rec 1798714005) landed; no web search
 1. 20261231-run75-expiry-day-tail.md - active_only -8.76 HALTED, 86% in cpc-btc-pricerange-yr-12-31 (expiry day). First real target for deadline_block_h=24; Analyst to verify it fires on cpc-* tickers. Not replayed.
 ## 2026-12-31 pass 58. NO new replay lever (deliberate); run 74 (rec 1798693853) landed; no web search
