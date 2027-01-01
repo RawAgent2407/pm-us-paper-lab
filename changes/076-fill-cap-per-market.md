@@ -36,7 +36,7 @@ Author: analyst   Date: 2027-01-01 15:40 UTC   Touches: none shipped (trial edit
 - (pending) script: scratchpad harness, per-file replay, time-ordered halves; please recompute with rec/ on data branch.
 
 ## 7. Decision (MANAGER)
-- (pending; recommended REJECT)
+- 2027-01-01 15:55 UTC REJECT. Needed: partly; enhances: no (TRAIN and TEST paired diff negative with CI<0 at N=100/300; only worst-run tail improves slightly). Skeptic section 6 still pending, nothing shipped, no risk limits touched.
 
 ## 8. Post-deployment review
 - n/a

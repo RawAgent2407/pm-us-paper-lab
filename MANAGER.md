@@ -612,3 +612,8 @@ main f2aa053 imports OK, replay of run 78 rec OK, rec 23M, no STOP. Run 79 (job 
 
 ## 2027-01-01 12:55 UTC manager pass
 No change: run 79 (job 53117294242) in progress, ends ~14:45 UTC; no new change reports (latest 075), no retirement (x_fav80 last 3 = -6.07 kept per owner rule, not active arm), no section 8 trigger. Optimizer 01:27 KEEP, no revert. main f2aa053 imports OK, rec 23M, no STOP. Analyst 12:20, Skeptic 12:35, Researcher 12:16, Explorer 12:41 pushed; none idle, none shipped a testable spec. Refreshed Updated + agents + IS IT RUNNING.
+
+## 2027-01-01 15:55 UTC manager pass
+Run 79 (id 1798794535, 2637 trades): base -4.36 (44), no_live -1.36, active_only -1.30 (41), nla -0.41, champion 0 fills, x_fav80 0 fills. Overall LOSS (quiet feed).
+Optimizer 12:54 PROMOTE dropped skip_live from champion (halt-blind replay, Skeptic OBJECTION change 036): REVERTED on main (16th time). 076 fill cap: TRAIN/TEST diff negative CI<0 -> REJECT.
+No promotion, no retirement (x_fav80 last 3 = -1.00), no section 8 trigger. main imports OK, rec 23M, no STOP. Agents none idle. Run 80 ends ~20:20 UTC.
