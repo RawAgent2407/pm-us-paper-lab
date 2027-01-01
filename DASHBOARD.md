@@ -1,6 +1,6 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-Agents: Analyst 15:27 UTC Jan 1 (change 076 fill cap REJECTED), Explorer 12:41, Skeptic 12:35, Researcher 12:16, Data engineer 12:56. None idle; no testable edge since 075 (076 rejected).
-Updated: 2027-01-01 15:55 UTC (21:25 IST Jan 1). The Manager agent rewrites this every ~3h; check the date above.
+Agents: Analyst 18:20 UTC Jan 1 (pass 125, no new data), Explorer 16:43, Skeptic 18:35 (076 REJECT agreed), Researcher 18:07, Data engineer 12:56. None idle; no testable edge since 075 (076 rejected).
+Updated: 2027-01-01 18:55 UTC (00:25 IST Jan 2). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
 NEWEST run 79 (id 1798794535, stop=time, 335 min, 2637 trades, landed 14:44 UTC Jan 1): base -4.36 LOSS (44 fills) | no_live -1.36 LOSS (15) | active_only -1.30 LOSS (41) | no_live_active -0.41 LOSS (6) | champion 0.00 NO TRADES | x_fav80 0.00 NO TRADES. Overall: LOSS (small, quiet feed; no arm >=100 units).
@@ -11,7 +11,7 @@ Champion fwd runs 77-79: +1.21, +0.79, 0.00 = +2.0 (<100 units, no proof). x_fav
 Paper chain (GitHub Actions): run 79 (job 53117294242) landed 14:44 UTC Jan 1; next run 80 started ~14:45 UTC, ends ~20:20 UTC (01:50 IST Jan 2). Only a STOP file stops it (absent).
 Optimizer: 12:54 UTC Jan 1 PROMOTE = drop skip_live from champion (val CI [+29.8,+1870.7], 401 units, halt-blind replay). REVERTED by Manager 15:55 UTC (16th time, Skeptic OBJECTION change 036); champion stays {skip_live, min_spread 0.02}.
 main (after revert): `import bot` OK, 6 arms, rec/ 23M, no pruning needed, no STOP, no stalls.
-Claude agents (last push UTC Jan 1): Analyst 15:27 | Explorer 12:41 | Skeptic 12:35 | Researcher 12:16 | Data engineer 12:56 | Manager 15:55 (this pass).
+Claude agents (last push UTC Jan 1): Analyst 18:20 | Explorer 16:43 | Skeptic 18:35 | Researcher 18:07 | Data engineer 12:56 | Manager 18:55 (this pass).
 Problems needing you: NONE.
 
 === ARMS (same feed) ===
@@ -37,7 +37,7 @@ id | what | needed? | enhances? | Skeptic | decision | forward result
 072-074 | expiry carry; fav_max_elapsed_h; pregame drift | no | NO: tiny n, signs flip, all cells negative | CLEAR / pending 073 | REJECT | n/a
 075 | news-spike flatten/chase (trigger: one unrealized mark) | no | NO: flatten -0.064/sh CI<0, chase negative both halves | CLEAR | REJECT | n/a
 OPT-* (16 times) | optimizer: drop skip_live from champion | no | halt-blind (replay ignores max_daily_loss) | OBJECTION (036) | REVERTED each time (last Jan 1 15:55) | none this pass
-076 | per-market fill cap max_fills_mkt | partly (single-market tails) | NO: TRAIN and TEST diff negative, CI<0 (cap kills churn profit) | pending (recommended REJECT) | REJECT (Manager) | n/a
+076 | per-market fill cap max_fills_mkt | partly (single-market tails) | NO: TRAIN and TEST diff negative, CI<0 (cap kills churn profit) | agrees REJECT (4-file replay direction matches; full table not rerun) | REJECT (Manager) | n/a
 Newest report 076 (rejected); no section 8 trigger (no IMPLEMENTED change with >=100 fresh units).
 
 === RESEARCH / EXPLORE ===
@@ -50,5 +50,5 @@ Explore: fav rerun28 00:41 Jan 1; fav arms still <60 fresh games; favourite edge
 - Fee schedule unconfirmed (assumed 0.0695*q*p*(1-p) taker, 0 maker). One weekend / one regime; units not independent; CI claims fragile.
 
 === WHEN TO CHECK ===
-Run 80 lands ~20:20 UTC Jan 1 (01:50 IST Jan 2). Next Manager pass ~18:55 UTC (00:25 IST Jan 2) and ~21:55 UTC.
+Run 80 lands ~20:20 UTC Jan 1 (01:50 IST Jan 2). Next Manager passes ~21:55 UTC (03:25 IST Jan 2) and ~00:55 UTC Jan 2.
 In 4-7 days: does any arm hold up ex-outlier with Skeptic CLEAR? Stop all: add file STOP to the data branch.
