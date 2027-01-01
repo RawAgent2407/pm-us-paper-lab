@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:44:18Z",
+ "updated": "2027-01-01T20:20:07Z",
  "paper_only": true,
  "runs": [
   {
@@ -17893,6 +17893,163 @@
      "halted": false,
      "quoted_markets": 0,
      "top_markets": [],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav"
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1798814677,
+   "tag": "ci-53153687455",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 58644,
+   "arms": {
+    "base": {
+     "pnl": -9.1118,
+     "fees": 5.2341,
+     "fills": 146,
+     "volume": 255.62,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 172,
+     "top_markets": [
+      [
+       "opdc-trump-resig-2027-12-31",
+       -1.12
+      ],
+      [
+       "aachc-epl-2027-05-30-relegation-ful",
+       -0.975
+      ],
+      [
+       "aachc-nfl-wins-2027-01-10-cin-11pt5wins",
+       -0.616
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -3.7659,
+     "fees": 1.7555,
+     "fills": 64,
+     "volume": 130.31,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 49,
+     "top_markets": [
+      [
+       "opdc-trump-resig-2027-12-31",
+       -1.12
+      ],
+      [
+       "tec-nfl-oroy-2027-02-11-w-cartat",
+       -0.601
+      ],
+      [
+       "tec-cfb-conf-2027-01-25-w-sec",
+       -0.422
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": -11.6964,
+     "fees": 2.1687,
+     "fills": 101,
+     "volume": 133.23,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 26,
+     "top_markets": [
+      [
+       "aec-cfb-iowa-nd-2027-01-01",
+       -4.115
+      ],
+      [
+       "opdc-trump-resig-2027-12-31",
+       -2.507
+      ],
+      [
+       "asc-cfb-iowa-nd-2027-01-01-pos-9pt5",
+       -1.613
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": -3.0773,
+     "fees": 0.7281,
+     "fills": 96,
+     "volume": 176.03,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 17,
+     "top_markets": [
+      [
+       "opdc-trump-resig-2027-12-31",
+       -2.999
+      ],
+      [
+       "tec-nfl-oroy-2027-02-11-w-cartat",
+       -1.722
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-jaxsmi",
+       0.912
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": -8.983,
+     "fees": 0.6865,
+     "fills": 17,
+     "volume": 26.49,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 25,
+     "top_markets": [
+      [
+       "aec-cfb-iowa-nd-2027-01-01",
+       -4.77
+      ],
+      [
+       "asc-cfb-iowa-nd-2027-01-01-pos-9pt5",
+       -3.301
+      ],
+      [
+       "opdc-trump-resig-2027-12-31",
+       -1.504
+      ]
+     ],
+     "params": {
+      "min_spread": 0.02
+     }
+    },
+    "x_fav80": {
+     "pnl": 1.1805,
+     "fees": 0.0,
+     "fills": 1,
+     "volume": 5.0,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [
+      [
+       "aec-cfb-iowa-nd-2027-01-01#NO",
+       1.181
+      ]
+     ],
      "params": {
       "max_daily_loss_usd": 15.0,
       "mode": "fav"
