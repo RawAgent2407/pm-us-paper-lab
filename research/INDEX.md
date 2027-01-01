@@ -1,4 +1,8 @@
 # Research index (newest first)
+## 2027-01-01 pass 63. NO new spec (deliberate); run 79 (rec 1798794535, 79 files) landed; 1 web search
+Web: 1 search (PM market-making inventory/adverse selection/liquidity rewards). Only repeats: NBER f243677 (Kalshi single-name markets = highest informed impact), arXiv 2604.24366 / 2606.04217, TUM MA thesis 2025, docs.polymarket.com liquidity-rewards (INTERNATIONAL venue; no Polymarket US terms found), blogs (UNVERIFIED). Nothing rec/ can test that is not already covered.
+Run 79 read: quiet feed (2637 trades). base -4.36 (44 fills), no_live -1.36, active_only -1.30 (41), nla -0.41, champion 0 fills, x_fav80 0. No signal; run 78's +630 outlier stays judged ex-market (-6.22).
+Required 2 new specs NOT met, on purpose: hour-of-day (20261217/20261224), cooldown/stop-loss/take-profit, per-game/fill/ladder caps, inventory skew, asklow/newlow gates are all already specced or REJECTED (076 fill cap REJECTED in both halves). New variants on 78 spent split halves = multiple-testing. Path unchanged: forward-judge champion/active_only ex-top-market; recorder spec (pass 49); cfb cap spec (pass 60); print-floor gate (pass 62).
 ## 2027-01-01 pass 62. 2 specs (fill-realism gate; per-market churn cap); run 78 (rec 1798774407) landed; no web search
 1. 20270101-queue-realism-print-floor.md - fill_min_print {10,25,100}: my replay (77 files) active_only +25.8 -> -3.4, champion +31.6 -> +15.3 at floor 25; run 78 base swings +4 -> +307, i.e. fill-rule-dependent noise. Report-only shadow arms; winners are NOT robust to a tiny-print haircut. MEDIUM (no CIs).
 2. 20270101-run78-single-market-churn-cap.md - max_fills_mkt {100,300,1000}: bounds both tails of active_only (run 78 +630 = one market, 3169 fills). Untested.
