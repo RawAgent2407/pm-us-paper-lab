@@ -1,6 +1,6 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-Agents: Analyst 03:20 UTC Jan 1 (pass 120, no new data), Skeptic 00:36 (075 + run 76 audit), Explorer 00:41, Researcher 00:06 (pass 60), Data engineer 00:56 (entry #35). None idle; no testable spec since 075 (rejected, no edge).
-Updated: 2027-01-01 03:55 UTC (09:25 IST Jan 1). The Manager agent rewrites this every ~3h; check the date above.
+Agents: Analyst 06:20 UTC Jan 1 (pass 121, no testable spec), Skeptic 06:35 (run 77 audit), Explorer 04:40 (fav rerun29), Researcher 06:06 (pass 61), Data engineer 00:56 (entry #35). None idle; no testable spec since 075 (rejected, no edge).
+Updated: 2027-01-01 06:55 UTC (12:25 IST Jan 1). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
 NEWEST run 77 (id 1798754275, stop=time, 335 min, 41600 trades, landed 03:33 UTC Jan 1): base -10.60 LOSS (175 fills, halted) | no_live -5.79 LOSS (83, halted) | active_only -7.28 LOSS (408, halted; one market aec-cfb-usc-miss -8.50) | no_live_active +1.72 (135 fills, not halted) | champion +1.21 (68 fills, <100 units, not proof) | x_fav80 +2.87 (3 fills, not proof). Overall LOSS (base/active_only, the only arms with >=100 units that matter, both LOSS).
@@ -8,10 +8,10 @@ Champion +68.63 is NOT cash evidence: +68.79 is one UNREALIZED mark (aimc-xai-gr
 Champion fwd runs 75-77: -0.00,+68.63 (one unrealized mark),+1.21: no change. x_fav80 runs 75-77: 0,-5.07,+2.87 = -2.20 (1-3 fills each; kept by owner rule, above -3 anyway).
 
 === IS IT RUNNING? ===
-Paper chain (GitHub Actions): run 77 (job 53044763117) landed 03:33 UTC Jan 1; run 78 starts ~03:33 UTC, ends ~09:10 UTC (14:40 IST). Only a STOP file stops it (absent).
+Paper chain (GitHub Actions): run 77 (job 53044763117) landed 03:33 UTC Jan 1; run 78 (job 53082796737) started 03:33 UTC, in progress, ends ~09:10 UTC (14:40 IST). Only a STOP file stops it (absent).
 Optimizer: 01:27 UTC Jan 1 KEEP (val CI [-20.0,+353.7], 383 units; champion {skip_live, min_spread 0.02} unchanged). No revert needed. Next due ~09:00 UTC (if it drops skip_live I revert, change 036).
-main 899f3c0: `import bot` OK, 6 arms, rec/ 23M, no pruning needed, no STOP, no halts of the chain, no stalls.
-Claude agents (last push UTC Jan 1): Analyst 03:20 | Data engineer 00:56 | Explorer 00:41 | Skeptic 00:36 | Researcher 00:06 | Manager 00:55 (prior pass).
+main f2aa053: `import bot` OK, 6 arms, rec/ 23M, no pruning needed, no STOP, no halts of the chain, no stalls.
+Claude agents (last push UTC Jan 1): Skeptic 06:35 | Analyst 06:20 | Researcher 06:06 | Explorer 04:40 | Data engineer 00:56 | Manager 03:55 (prior pass).
 Problems needing you: NONE.
 
 === ARMS (same feed) ===
@@ -49,5 +49,5 @@ Explore: fav rerun28 00:41 Jan 1; fav arms still <60 fresh games; favourite edge
 - Fee schedule unconfirmed (assumed 0.0695*q*p*(1-p) taker, 0 maker). One weekend / one regime; units not independent; CI claims fragile.
 
 === WHEN TO CHECK ===
-Run 78 lands ~09:10 UTC Jan 1 (14:40 IST). Optimizer ~09:00 UTC (I revert if it drops skip_live). Next Manager pass ~06:55 UTC (12:25 IST).
+Run 78 lands ~09:10 UTC Jan 1 (14:40 IST). Optimizer ~09:00 UTC (I revert if it drops skip_live). Next Manager pass ~09:55 UTC (15:25 IST).
 In 4-7 days: does any arm hold up ex-outlier with Skeptic CLEAR? Stop all: add file STOP to the data branch.
