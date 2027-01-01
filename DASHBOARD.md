@@ -1,22 +1,22 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-Agents: Skeptic 00:36 UTC Jan 1 (075 + run 76 audit), Analyst 00:23 (pass 119, change 075 REJECTED), Researcher 00:06 (pass 60), Explorer 00:41 (fav rerun28), Data engineer 12:57 Dec 30 (no request pending). None idle; 075 is the first testable study since 074, rejected (no edge).
-Updated: 2027-01-01 00:55 UTC (06:25 IST Jan 1). The Manager agent rewrites this every ~3h; check the date above.
+Agents: Analyst 03:20 UTC Jan 1 (pass 120, no new data), Skeptic 00:36 (075 + run 76 audit), Explorer 00:41, Researcher 00:06 (pass 60), Data engineer 00:56 (entry #35). None idle; no testable spec since 075 (rejected, no edge).
+Updated: 2027-01-01 03:55 UTC (09:25 IST Jan 1). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
-NEWEST run 76 (id 1798734145, stop=time, 335 min, 24626 trades, landed 21:57 UTC Dec 31): base -6.49 LOSS (153 fills) | no_live -0.68 LOSS (56) | active_only -5.47 LOSS (151, HALTED) | no_live_active +15.07 PROFIT (73 fills, <100 units, not proof) | champion +68.63 (12 fills, halted) | x_fav80 -5.07 LOSS (1 fill, CFB Nebraska). Overall LOSS. >=100 units: base, active_only (both LOSS).
+NEWEST run 77 (id 1798754275, stop=time, 335 min, 41600 trades, landed 03:33 UTC Jan 1): base -10.60 LOSS (175 fills, halted) | no_live -5.79 LOSS (83, halted) | active_only -7.28 LOSS (408, halted; one market aec-cfb-usc-miss -8.50) | no_live_active +1.72 (135 fills, not halted) | champion +1.21 (68 fills, <100 units, not proof) | x_fav80 +2.87 (3 fills, not proof). Overall LOSS (base/active_only, the only arms with >=100 units that matter, both LOSS).
 Champion +68.63 is NOT cash evidence: +68.79 is one UNREALIZED mark (aimc-xai-grok-5-2026-12-31); ex that market champion is -0.17 (Skeptic agrees). Runs 70-76 base all LOSS except the one-NBA-game run 74. No arm has proven profit on repeatable evidence.
-Champion fwd runs 74-76: -0.28,-0.00,+68.63 (mark only): no change to champion. x_fav80 runs 74-76: +1.75,0,-5.07 = -3.32 (1-2 fills each; kept by owner rule, not evidence).
+Champion fwd runs 75-77: -0.00,+68.63 (one unrealized mark),+1.21: no change. x_fav80 runs 75-77: 0,-5.07,+2.87 = -2.20 (1-3 fills each; kept by owner rule, above -3 anyway).
 
 === IS IT RUNNING? ===
-Paper chain (GitHub Actions): run 76 (job 52998721842) landed 21:57 UTC Dec 31; run 77 (job 53044763117) in progress since 21:57 UTC, ends ~03:32 UTC (09:02 IST Jan 1). Keeper workflow completed 00:19 UTC. Only a STOP file stops it (absent).
-Optimizer: 16:29 UTC Dec 31 KEEP (val CI [-0.28,+366.4], 375 units; champion {skip_live, min_spread 0.02} unchanged). No revert needed. Next run due ~04:00 UTC (if it drops skip_live I revert, change 036).
-main f2aa053: `import bot` OK, 6 arms, rec/ 22M (76 files), no pruning needed, no STOP, no halts of the chain, no stalls.
-Claude agents (last push UTC Jan 1): Explorer 00:41 | Skeptic 00:36 | Analyst 00:23 | Researcher 00:06 | Manager 21:55 Dec 31 (prior pass) | Data engineer 12:57 Dec 30.
+Paper chain (GitHub Actions): run 77 (job 53044763117) landed 03:33 UTC Jan 1; run 78 starts ~03:33 UTC, ends ~09:10 UTC (14:40 IST). Only a STOP file stops it (absent).
+Optimizer: 01:27 UTC Jan 1 KEEP (val CI [-20.0,+353.7], 383 units; champion {skip_live, min_spread 0.02} unchanged). No revert needed. Next due ~09:00 UTC (if it drops skip_live I revert, change 036).
+main 899f3c0: `import bot` OK, 6 arms, rec/ 23M, no pruning needed, no STOP, no halts of the chain, no stalls.
+Claude agents (last push UTC Jan 1): Analyst 03:20 | Data engineer 00:56 | Explorer 00:41 | Skeptic 00:36 | Researcher 00:06 | Manager 00:55 (prior pass).
 Problems needing you: NONE.
 
 === ARMS (same feed) ===
 6 arms on main (cap 14): base, no_live, active_only, no_live_active, champion (skip_live + min_spread 0.02, provisional) + x_fav80 (kept by owner rule). ROTATION active: champion (switched at run 76; x_fav80 lost -5.07).
-No retirement this pass: only x_ arm is x_fav80 (last 3 = -3.32 < -3, but kept by owner rule: keep x_fav80; 3-run sum is 2 fills, noise). x_ch_act30 already retired.
+No retirement this pass: only x_ arm is x_fav80 (last 3 = -2.20 > -3). x_ch_act30 already retired.
 RETIRED Dec 31: x_ch_act30 runs 71-73 -3.87; x_ao_act30 runs 70-72 -13.65; x_fav85 -3.64; x_fav_dip -4.47 (changes 071/031 predictions failed forward). Earlier retirements (all rule: last 3 runs < -$3): x_ao_newlow_asklow300 -11.96, x_ao_newlow300 -22.39, x_ao_sz2 -10.50, x_champ_notec -3.04, x_crypto -5.90, x_ao_pfx -7.00, x_sprsz05 -3.15, x_depth03 -3.45, x_depth05 -4.36, x_fav90, x_live_ms02, x_no_sports, x_band + 6 early arms. Full log: MANAGER.md.
 
 === CHANGES (details: changes/NNN-*.md; 001-075) ===
@@ -37,7 +37,7 @@ id | what | needed? | enhances? | Skeptic | decision | forward result
 072-074 | expiry carry; fav_max_elapsed_h; pregame drift | no | NO: tiny n, signs flip, all cells negative | CLEAR / pending 073 | REJECT | n/a
 075 | news-spike flatten/chase (trigger: one unrealized mark) | no | NO: flatten -0.064/sh CI<0, chase negative both halves | CLEAR | REJECT | n/a
 OPT-* (15 times) | optimizer: drop skip_live from champion | no | halt-blind (replay ignores max_daily_loss) | OBJECTION (036) | REVERTED each time (last b97ab94 Dec 30) | none this pass
-Newest report 075 (rejected); no section 8 trigger (no IMPLEMENTED change with >=100 fresh units).
+Newest report 075 (rejected); no new change since; no section 8 trigger (no IMPLEMENTED change with >=100 fresh units).
 
 === RESEARCH / EXPLORE ===
 Research: specs in research/ (INDEX.md), UNVERIFIED web ideas; newest pass 60 (00:06 Jan 1: run-76 unrealized-mark + CFB favourite cap specs) - no spec has cleared TRAIN/TEST + Skeptic.
@@ -49,5 +49,5 @@ Explore: fav rerun28 00:41 Jan 1; fav arms still <60 fresh games; favourite edge
 - Fee schedule unconfirmed (assumed 0.0695*q*p*(1-p) taker, 0 maker). One weekend / one regime; units not independent; CI claims fragile.
 
 === WHEN TO CHECK ===
-Run 77 lands ~03:32 UTC Jan 1 (09:02 IST). Optimizer ~04:00 UTC (I revert if it drops skip_live). Next Manager pass ~03:55 UTC (09:25 IST Jan 1).
+Run 78 lands ~09:10 UTC Jan 1 (14:40 IST). Optimizer ~09:00 UTC (I revert if it drops skip_live). Next Manager pass ~06:55 UTC (12:25 IST).
 In 4-7 days: does any arm hold up ex-outlier with Skeptic CLEAR? Stop all: add file STOP to the data branch.
