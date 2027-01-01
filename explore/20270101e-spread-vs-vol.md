@@ -1,0 +1,6 @@
+# 2027-01-01 16:40 — family (b): quote only when spread >> recent realised move
+Method: 79 rec files. Proxy maker fill = print at/below bid (B) or at/above ask (A) with book <=5s old, spread>=1c, 0.05<=p<=0.95; edge = mid(t+5m) vs fill price (maker fee 0; UPPER BOUND, assumes every touch print fills us). Feature ratio = spread / sum |mid changes| over prior 10 min. Train older 60% / test newer 40% by time; market-cluster bootstrap 90% CI. 141,867 proxy fills, 436 mkts. Script: 20270101e-spread-vs-vol.py.
+Raw: ratio>=1.5 train +1.90c [1.55,2.33] n1244, test +1.68c [1.30,2.06] n843 vs baseline +0.46/+0.82c. Looks great BUT confounded with spread level.
+Control (within spread bucket): sp 1-2c ratio>=2 +0.5/+0.8c (n<=255, small); sp 2-3c ratio>=1 +0.6c vs ratio<1 +1.2c (INVERSE); sp>=3c ratio>=1 +3.0/+2.9c vs +0.8/+1.7c (holds, but only ~2% of fills, n 463-690).
+Verdict: REJECTED as independent family. The vol-ratio gain is mostly the spread effect (wide spread => fill price further from mid), already known (min_spread, downgraded). Only sp>=3c & ratio>=1 is stable both halves but tiny/upper-bound; not worth an arm. No spec.
+Also re-confirmed: proxy edge for sp 1-2c is ~0.2-0.4c CI incl 0 (pre-fee/queue), sp>=2c +1.1-1.3c CI>0 both halves (= min_spread>=0.02 idea, still unproven on real fills).

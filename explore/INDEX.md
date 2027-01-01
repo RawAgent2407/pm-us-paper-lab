@@ -1,4 +1,5 @@
 (2026-12-30 20:40 run: 71 rec files, 114/118 games, no new resolved; 20261230f-fav-rerun24.md identical to rerun23, queue unchanged.)
+(2027-01-01 16:40 run: 79 rec files (+1); NEW 20270101e-spread-vs-vol.md family (b): spread/realised-vol quote filter REJECTED - gain is spread-level confound (inverse within 2-3c bucket); queue unchanged.)
 (2027-01-01 12:40 run: 78 rec files (+1); NEW 20270101d-trade-vs-mid.md: print-vs-mid deviation predicts mid drift +1.1..2.5c CI>0 both halves (real) but taker follow net -4..-6c REJECTED; usable only as maker adverse-selection skew spec mm_trade_skew_* (default off, unproven on fills), queue #2.)
 (2027-01-01 08:40 run: 77 rec files, no new data; NEW 20270101c-bigprint-drift.md family (a) large-print drift: continuation +0.3-0.7c but taker follow net -2.5..-3.6c CI<0 both halves -> REJECTED; queue unchanged.)
 (2027-01-01 04:40 run: 77 rec files, 123/129 games (+3); 20270101b-fav-rerun29.md test +0.074 n53 [-.015,.153], no slice survives train+test; queue unchanged.)
