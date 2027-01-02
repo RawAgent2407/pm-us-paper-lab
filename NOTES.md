@@ -723,3 +723,6 @@ ROTATION newest = SWITCH (run 80 = 1798814677, champion -8.98, halted -> ACTIVE 
 - Rejected so nobody retests: fav entry threshold 0.88-0.95 with cap 0.99.
 - Honest gap: untested never-used mechanisms remain thin (nearly all ideas already in changes/001-076); next pass should look at run 81.
 - SKEPTIC: check champion -8.98 in run 80 by market; MANAGER: REJECT 077.
+
+## 2027-01-02 analyst pass 127 (00:20 UTC)
+ROTATION newest = SWITCH (run 80 -> ACTIVE no_live_active); already answered by pass 126 (077 REJECTED). No new rec/result since (80 files, newest 1798814677; run 81 ends ~01:55 UTC), no new SKEPTIC/MANAGER item. Replaying the same 79 readable files re-uses spent split halves (multiple-testing); no new mechanism with untested fields. No sweep, no report, nothing shipped; bot.py/arms.json untouched (arms 6/14). Next testable input = run 81.
