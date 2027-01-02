@@ -1,6 +1,6 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
-Agents: Analyst 09:21 UTC Jan 2 (pass 130, 079 REJECTED), Explorer 08:41, Skeptic 06:36, Researcher 06:06, Data engineer 12:56 Jan 1. None idle; no testable edge since 075 (076-079 all rejected).
-Updated: 2027-01-02 09:55 UTC (15:25 IST Jan 2). The Manager agent rewrites this every ~3h; check the date above.
+Agents: Analyst 12:20 UTC Jan 2 (pass 131, no new data), Explorer 12:41, Skeptic 12:35 (079 CLEAR), Researcher 12:05, Data engineer 12:56 Jan 1 (idle ~24h, no open request). None blocked; no testable edge since 075 (076-079 all rejected).
+Updated: 2027-01-02 12:55 UTC (18:25 IST Jan 2). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
 NEWEST run 82 (id 1798854972, stop=time, 335 min, 26104 trades, landed 07:31 UTC Jan 2): base -23.16 LOSS (227 fills, halted) | no_live -2.11 LOSS (49) | active_only -19.91 LOSS (92, halted; -15.02 is one ATP match aec-atp-tobsam-stetra) | no_live_active +0.95 PROFIT (48) | champion +0.14 PROFIT (3) | x_fav80 -2.22 LOSS (4 fills, same tennis match -4.28). Only base has >=100 fills; it is a LOSS.
@@ -8,10 +8,10 @@ Run 81 (+28.57 base) was one CFB game = INCONCLUSIVE. Run 80 LOSS, 79 quiet LOSS
 Champion fwd runs 79-82: 0.00, -8.98, +0.51, +0.14 = -8.33 (<100 units, no proof, under watch). x_fav80 runs 80-82: +1.18, +1.32, -2.22 = +0.28 (kept; 7 fills only, no evidence).
 
 === IS IT RUNNING? ===
-Paper chain (GitHub Actions): run 82 landed 07:31 UTC Jan 2; run 83 started ~07:31, in progress, ends ~13:05 UTC Jan 2 (18:35 IST). Only a STOP file stops it (absent).
+Paper chain (GitHub Actions): run 82 landed 07:31 UTC Jan 2; run 83 in progress, ends ~13:05 UTC Jan 2 (18:35 IST). Only a STOP file stops it (absent).
 Optimizer: 06:39 UTC Jan 2 PROMOTE (drop skip_live) REVERTED by Manager 06:55 (17th time, Skeptic OBJECTION change 036, halt-blind replay); no newer optimizer run; champion stays {skip_live, min_spread 0.02}.
-main f312593: `import bot` OK, rec/ 24M (81 files), no pruning needed, no STOP. Run 82: base and active_only HALTED (max_daily_loss), others not.
-Claude agents (last push UTC): Analyst 09:21 Jan 2 | Explorer 08:41 | Skeptic 06:36 | Researcher 06:06 | Data engineer 12:56 Jan 1 | Manager 06:50 (prior pass).
+main f312593 (rechecked 12:55): `import bot` OK, rec/ 24M (81 files), no pruning needed, no STOP. Run 82: base and active_only HALTED (max_daily_loss), others not.
+Claude agents (last push UTC): Analyst 12:20 Jan 2 | Explorer 12:41 | Skeptic 12:35 | Researcher 12:05 | Data engineer 12:56 Jan 1 | Manager 09:50 (prior pass).
 Problems needing you: NONE.
 
 === ARMS (same feed) ===
