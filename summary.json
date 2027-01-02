@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T20:20:07Z",
+ "updated": "2027-01-02T01:55:53Z",
  "paper_only": true,
  "runs": [
   {
@@ -18048,6 +18048,164 @@
       [
        "aec-cfb-iowa-nd-2027-01-01#NO",
        1.181
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav"
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1798834835,
+   "tag": "ci-53194154202",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 44411,
+   "arms": {
+    "base": {
+     "pnl": 28.5655,
+     "fees": 5.3873,
+     "fills": 422,
+     "volume": 933.95,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 177,
+     "top_markets": [
+      [
+       "asc-cfb-iowa-nd-2027-01-01-pos-10pt5",
+       22.068
+      ],
+      [
+       "asc-cfb-iowa-nd-2027-01-01-pos-9pt5",
+       11.304
+      ],
+      [
+       "asc-cfb-iowa-nd-2027-01-01-pos-13pt5",
+       2.522
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -2.422,
+     "fees": 1.911,
+     "fills": 64,
+     "volume": 146.87,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 48,
+     "top_markets": [
+      [
+       "tec-cfb-champ-2027-01-25-w-utah",
+       -1.28
+      ],
+      [
+       "opdc-zelenskyy-presuk-2027-06-30",
+       -0.328
+      ],
+      [
+       "tec-nba-eastconf-2027-05-19-w-phi",
+       -0.321
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": 45.4775,
+     "fees": 1.0842,
+     "fills": 746,
+     "volume": 1733.08,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 31,
+     "top_markets": [
+      [
+       "asc-cfb-iowa-nd-2027-01-01-pos-10pt5",
+       39.188
+      ],
+      [
+       "asc-cfb-iowa-nd-2027-01-01-pos-13pt5",
+       8.404
+      ],
+      [
+       "asc-cfb-iowa-nd-2027-01-01-pos-9pt5",
+       2.348
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": -0.5904,
+     "fees": 0.9959,
+     "fills": 116,
+     "volume": 198.36,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 11,
+     "top_markets": [
+      [
+       "tec-nfl-oroy-2027-02-11-w-fermen",
+       -1.53
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-jaxsmi",
+       0.931
+      ],
+      [
+       "tec-cfb-champ-2027-01-25-w-uga",
+       0.408
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": 0.511,
+     "fees": 0.2613,
+     "fills": 21,
+     "volume": 39.34,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 16,
+     "top_markets": [
+      [
+       "tec-cfb-champ-2027-01-25-w-uga",
+       0.511
+      ],
+      [
+       "tec-cfb-conf-2027-01-25-w-sec",
+       -0.0
+      ]
+     ],
+     "params": {
+      "min_spread": 0.02,
+      "skip_live": true
+     }
+    },
+    "x_fav80": {
+     "pnl": 1.3221,
+     "fees": 0.0,
+     "fills": 2,
+     "volume": 10.0,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 2,
+     "top_markets": [
+      [
+       "aec-nba-sa-was-2027-01-01-v2",
+       0.83
+      ],
+      [
+       "aec-cfb-byu-ga-2027-01-01#NO",
+       0.492
       ]
      ],
      "params": {
