@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:31:30Z",
+ "updated": "2027-01-02T13:07:01Z",
  "paper_only": true,
  "runs": [
   {
@@ -18360,6 +18360,148 @@
       [
        "aec-nba-orl-det-2027-01-01-v2#NO",
        0.652
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav"
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1798875105,
+   "tag": "ci-53266580755",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 2070,
+   "arms": {
+    "base": {
+     "pnl": -15.8678,
+     "fees": 3.4641,
+     "fills": 221,
+     "volume": 416.14,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 173,
+     "top_markets": [
+      [
+       "aec-wta-martim-jiltei-2027-01-01",
+       -9.382
+      ],
+      [
+       "arankc-epl-2027-05-30-top4-mnc",
+       -1.387
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-jaxsmi",
+       -0.66
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -1.5243,
+     "fees": 1.5867,
+     "fills": 44,
+     "volume": 79.19,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 50,
+     "top_markets": [
+      [
+       "tec-nba-mvp-2027-05-17-w-lukdon",
+       -0.436
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-jaxsmi",
+       0.388
+      ],
+      [
+       "tec-nfl-opoy-2027-02-11-w-jaxsmi",
+       -0.292
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": -9.6724,
+     "fees": 0.0528,
+     "fills": 94,
+     "volume": 315.79,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 1,
+     "top_markets": [
+      [
+       "aec-wta-martim-jiltei-2027-01-01",
+       -9.672
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": -0.7051,
+     "fees": 0.6785,
+     "fills": 16,
+     "volume": 24.8,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 8,
+     "top_markets": [
+      [
+       "tec-nfl-mvp-2027-02-11-w-jaxsmi",
+       -0.337
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-josall",
+       -0.265
+      ],
+      [
+       "asc-cfb-tx-wake-2027-01-01-neg-3pt5",
+       -0.091
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": 0.0223,
+     "fees": 0.1107,
+     "fills": 2,
+     "volume": 4.42,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 8,
+     "top_markets": [
+      [
+       "tec-cfb-conf-2027-01-25-w-sec",
+       0.022
+      ]
+     ],
+     "params": {
+      "min_spread": 0.02,
+      "skip_live": true
+     }
+    },
+    "x_fav80": {
+     "pnl": -4.7777,
+     "fees": 0.0205,
+     "fills": 1,
+     "volume": 5.0,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 1,
+     "top_markets": [
+      [
+       "aec-wta-martim-jiltei-2027-01-01",
+       -4.778
       ]
      ],
      "params": {
