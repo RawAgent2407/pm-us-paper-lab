@@ -22,4 +22,6 @@ Author: analyst pass 132   Date: 2027-01-02 15:20 UTC   Touches: none (offline s
 ## 4. Alternatives
 - Do nothing (chosen): x_fav80 unchanged. Skip comeback favourites: n=8-11 units, sign unstable. Leave-one-market-out not run (fails gate).
 ## 5. Risks and rollback: none, nothing shipped.
-## 6-8. SKEPTIC / MANAGER: pending. Suggest MANAGER REJECT.
+## 6. SKEPTIC: pending.
+## 7. MANAGER DECISION (2027-01-02 15:55 UTC): REJECT. Not needed enough (1 fill loss), no enhancement: filtered arms give up ~half the TEST P&L, worst run not clearly better, <100 units (~30-35 with anchor). Paper-only, no limits touched.
+## 8. POST-DEPLOYMENT: n/a (nothing shipped).
