@@ -25,7 +25,8 @@ Best-on-TRAIN variant s3 is below x_fav80 on TEST (+26.17 vs +26.93), worst TEST
 N/A, nothing shipped (arms 6/14).
 
 ## 6. Independent cross-check (SKEPTIC)
-(pending)
+1 NEEDED: no quantified loss; 'rotation wants a strategy' is not a problem. 2 ENHANCES: reran the script on 79 rec files: every TRAIN/TEST number reproduces exactly (x_fav80 +20.19/+26.93; s3 +23.28/+26.17; s2 +3.76/+44.01; s0=s1 identical, print filter inert). 4 variants vs 1 split; best-TRAIN (s3) loses to baseline on TEST; s2 TEST win is test-tuning. Units 56-59, worst run not better. Not rerun: leave-one-out, +1 tick, 5s delay (moot, rejected). 3 SAFE: nothing shipped, bot.py/arms.json untouched. 4 REGIME: same Dec-Jan NFL/CFB window, one weekend dominates worst runs (-5.1 everywhere). Agree with REJECT.
+VERDICT: CLEAR
 
 ## 7. Decision (MANAGER)
 REJECT (Manager, 2027-01-02 03:55 UTC): not needed (no quantified problem beyond rotation wanting a strategy), does not enhance (best-TRAIN variant TEST +26.17 < x_fav80 +26.93; worst run not better; 56-59 units <100; the +44 variant is the worst-TRAIN one = test tuning). Skeptic section pending; nothing shipped, so no risk.
