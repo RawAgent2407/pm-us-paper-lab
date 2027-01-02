@@ -1,0 +1,10 @@
+# 2027-01-02 12:40 run: 81 rec files, no new data. NEW slice on winners: game-history lead changes before fav entry
+Script 20270102d-fav-volhist.py. Same setup as 20270102c (aec, in-game first-passage entry 0.70-0.90, outcomes inferred from final book, fee 0.0695p(1-p), slip +1c, unit = game-side entry, train older 60% / test newer 40%, 90% bootstrap CI). Feature = number of mid crossings of 0.50 since game start, computed only from book updates BEFORE entry (no look-ahead).
+- cross==0 (favourite led the whole game so far): train n52 +0.092 [.012,.164]; test n31 +0.105 [.013,.181]  -> CI>0 BOTH halves.
+- cross 1-2: n7/n5, CI wide incl 0 (too few). cross>=3: train n27 -0.028, test n21 -0.019, CI incl 0 (no edge).
+- By thirds of game start: cross0 +0.152 [.065,.225] / -0.001 [-.13,.12] / +0.153 [.08,.21]; cross>=1 +0.002 / -0.039 / +0.042 (all CI incl 0). Middle third is flat -> not uniformly stable.
+- cross0 at +3c slip (all, n83): +0.077 [.019,.132] -> survives heavier slippage, unlike the unfiltered fav arm (+0.037, CI incl 0).
+- Alt feature (sum of abs mid moves): mv<.15 +0.08/+0.09 CI incl 0; mv>=.4 ~+0.04 -> weaker; cross count is the cleaner cut.
+Caveats (honest): ~6 slices looked at this pass (multiple testing), n83 cross0 entries over ~80 games, middle third ~0, outcomes inferred from final book, cross0 mixes pregame favourites that never got challenged. Effect is the first filter in this series CI>0 on both train AND test, but still PROMISING/UNPROVEN, not proven.
+SPEC for ANALYST (default OFF, paper arm only, do not size up): `fav_max_lead_changes` (int, default -1 = off). Track per market since game start (first in-game book update) the count of sign changes of (mid-0.50); block an x_fav* entry when count > fav_max_lead_changes. Suggested test arm x_fav70 with fav_max_lead_changes=0 beside existing x_fav70. Judge on fresh games only (>=40 new cross0 entries) net of fee+2c slip; kill if fresh n>=30 mean <= +0.02.
+Queue: new #1 (arms-only) = fav_max_lead_changes=0; others unchanged.

@@ -1,4 +1,5 @@
 (2026-12-30 20:40 run: 71 rec files, 114/118 games, no new resolved; 20261230f-fav-rerun24.md identical to rerun23, queue unchanged.)
+(2027-01-02 12:40 run: 81 rec files, no new data; NEW 20270102d-fav-volhist.md: fav entries only when no lead change yet (mid never crossed 0.50 since start): train +0.092 n52 [.01,.16], test +0.105 n31 [.01,.18] CI>0 both halves, survives +3c slip; middle third flat, ~6 slices looked at -> PROMISING/UNPROVEN, spec fav_max_lead_changes=0 default off, queue #1.)
 (2027-01-02 08:40 run: 81 rec files, no new data; NEW 20270102c-fav-conservative-fill.md: fav edge survives print-confirmed fills (+0.061 test, CI incl 0), gone at +3c slip; delay test selection-biased; queue unchanged.)
 (2027-01-02 08:40 run: 81 rec files, 130/135 games (+2); 20270102b-fav-rerun30.md test +0.059 n56 [-.025,.138]; nba test CI>0 but train CI incl 0, nfl negative both halves (unproven); no slice survives; queue unchanged.)
 (2027-01-02 00:40 run: 80 rec files, no new data; NEW 20270102-price-size-markout.md family (g') maker markout by price bucket/print size REJECTED - signs flip across halves, no bucket CI>0 both; fav drill unchanged; queue unchanged.)
