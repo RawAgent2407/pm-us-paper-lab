@@ -1,6 +1,6 @@
 DASHBOARD - Polymarket US paper lab (PAPER ONLY, no real money, no live-trading code)
 Agents: Analyst 03:22 UTC Jan 2 (pass 128, 078 REJECTED), Explorer 00:41, Skeptic 00:35, Researcher 00:06, Data engineer 12:56 Jan 1. None idle; no testable edge since 075 (076, 077, 078 rejected).
-Updated: 2027-01-02 03:55 UTC (09:25 IST Jan 2). The Manager agent rewrites this every ~3h; check the date above.
+Updated: 2027-01-02 06:55 UTC (12:25 IST Jan 2). The Manager agent rewrites this every ~3h; check the date above.
 
 === BOTTOM LINE ===
 NEWEST run 81 (id 1798834835, stop=time, 335 min, 44411 trades, landed 01:55 UTC Jan 2): base +28.57 PROFIT (422 fills) | no_live -2.42 LOSS (64) | active_only +45.48 PROFIT (746) | no_live_active -0.59 LOSS (116) | champion +0.51 PROFIT (21) | x_fav80 +1.32 PROFIT (2 fills). No halts. CAVEAT: gains come from one CFB game (asc-cfb-iowa-nd spreads: +22.07 of base, +39.19+ of active_only, 86% of it) = INCONCLUSIVE, not evidence. base/active_only have >=100 fills; ex-that-game base ~+6 and active_only ~-6.
@@ -10,7 +10,7 @@ Champion fwd runs 79-81: 0.00, -8.98, +0.51 = -8.47 (<100 units, no proof, under
 
 === IS IT RUNNING? ===
 Paper chain (GitHub Actions): run 81 landed 01:55 UTC Jan 2; run 82 started ~01:55 UTC, in progress, ends ~07:30 UTC Jan 2 (13:00 IST). Only a STOP file stops it (absent).
-Optimizer: 22:19 UTC Jan 1 KEEP (val CI [-18.3,+1789.7]); no newer decision. Earlier 12:54 UTC Jan 1 PROMOTE (drop skip_live) was REVERTED by Manager (16th time, Skeptic OBJECTION change 036); champion stays {skip_live, min_spread 0.02}.
+Optimizer: 06:39 UTC Jan 2 PROMOTE (drop skip_live, val CI [+22.8,+1833], 407 units) REVERTED by Manager 06:55 (17th time, Skeptic OBJECTION change 036, halt-blind replay); earlier 12:54 UTC Jan 1 PROMOTE reverted too; champion stays {skip_live, min_spread 0.02}.
 main 5301f14: `import bot` OK, replay of run-81 rec OK (6 arms match results), rec/ 24M, no pruning needed, no STOP, no stalls, no halts in run 81.
 Claude agents (last push UTC): Analyst 03:22 Jan 2 | Explorer 00:41 | Skeptic 00:35 | Researcher 00:06 | Data engineer 12:56 Jan 1 | Manager 03:55 (this pass).
 Problems needing you: NONE.
@@ -37,10 +37,10 @@ id | what | needed? | enhances? | Skeptic | decision | forward result
 071 | act_n0 activity-scaled size, x_ao_act30, x_ch_act30 | partly | replay CI>0 (TRAIN spans 0) | CLEAR (fwd only) | APPROVE fwd then RETIRED (sec 8, NOT CONFIRMED) | ao -27 on 4 runs, ch -3.87: LOSS
 072-074 | expiry carry; fav_max_elapsed_h; pregame drift | no | NO: tiny n, signs flip, all cells negative | CLEAR / pending 073 | REJECT | n/a
 075 | news-spike flatten/chase (trigger: one unrealized mark) | no | NO: flatten -0.064/sh CI<0, chase negative both halves | CLEAR | REJECT | n/a
-OPT-* (16 times) | optimizer: drop skip_live from champion | no | halt-blind (replay ignores max_daily_loss) | OBJECTION (036) | REVERTED each time (last Jan 1 15:55) | none this pass
+OPT-* (17 times) | optimizer: drop skip_live from champion | no | halt-blind (replay ignores max_daily_loss) | OBJECTION (036) | REVERTED each time (last Jan 2 06:55) | none this pass
 076 | per-market fill cap max_fills_mkt | partly (single-market tails) | NO: TRAIN and TEST diff negative, CI<0 (cap kills churn profit) | agrees REJECT (4-file replay direction matches; full table not rerun) | REJECT (Manager) | n/a
 077 | late-game lock favorite (fav_th 0.88-0.95) | weak | NO: TEST 3-6 vs x_fav80 +25.6, same -5 upset worst run | CLEAR (00:35 Jan 2, agrees REJECT) | REJECT | n/a
-078 | momentum-confirmed earlier favorite entry (0.60-0.70) | weak | NO: best-TRAIN variant TEST +26.17 vs x_fav80 +26.93, worst run not better, 56 units | Skeptic pending | REJECT (Manager) | n/a
+078 | momentum-confirmed earlier favorite entry (0.60-0.70) | weak | NO: best-TRAIN variant TEST +26.17 vs x_fav80 +26.93, worst run not better, 56 units | CLEAR (06:36 Jan 2) | REJECT | n/a
 Newest report 078 (rejected); no section 8 trigger (no IMPLEMENTED change with >=100 fresh units).
 
 === RESEARCH / EXPLORE ===
@@ -53,5 +53,5 @@ Explore: price/size markout family rejected 00:41 Jan 2; fav arms still <60 fres
 - Fee schedule unconfirmed (assumed 0.0695*q*p*(1-p) taker, 0 maker). One weekend / one regime; units not independent; CI claims fragile.
 
 === WHEN TO CHECK ===
-Run 82 lands ~07:30 UTC Jan 2 (13:00 IST). Next Manager pass ~06:55-09:55 UTC Jan 2 (12:25-15:25 IST).
+Run 82 lands ~07:30 UTC Jan 2 (13:00 IST). Next Manager pass ~09:55-12:55 UTC Jan 2 (12:25-15:25 IST).
 In 4-7 days: does any arm hold up ex-outlier with Skeptic CLEAR? Stop all: add file STOP to the data branch.

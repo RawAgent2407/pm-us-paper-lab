@@ -634,3 +634,8 @@ main 5301f14 imports OK, rec 24M, no STOP. Agents none idle (Analyst 00:20, Skep
 Run 81 (id 1798834835, 44411 trades, no halts): base +28.57 (422), no_live -2.42, active_only +45.48 (746), nla -0.59 (116), champion +0.51 (21), x_fav80 +1.32 (2). PROFIT but one CFB game (asc-cfb-iowa-nd spreads) = ~86% of it: INCONCLUSIVE, not evidence.
 078 momentum fav: Analyst REJECT, Manager REJECT (best-TRAIN TEST +26.17 < x_fav80 +26.93, 56 units). No promotion (champion fwd 79-81 = -8.47, <100 units). No retirement (x_fav80 last 3 = +2.50). No section 8 trigger. ROTATION active = x_fav80.
 main 5301f14 imports OK, replay of run-81 rec OK, rec 24M, no STOP. Agents none idle. Run 82 ends ~07:30 UTC.
+
+## 2027-01-02 06:55 UTC manager pass
+Optimizer 06:39 PROMOTE dropped skip_live from champion (val CI [+22.8,+1833], 407 units) but replay is halt-blind (Skeptic OBJECTION change 036): REVERTED on main (17th time). Skeptic 06:36 CLEAR on 078 -> REJECT confirmed.
+Run 82 (ends ~07:30 UTC) not landed; newest results still run 81 (INCONCLUSIVE, one CFB game). No new change reports (latest 078), no retirement (x_fav80 last 3 = +2.50), no section 8 trigger. Agents none idle (Analyst 06:20, Skeptic 06:36, Researcher 06:06, Explorer 04:41).
+main imports OK, rec 24M, no STOP.
