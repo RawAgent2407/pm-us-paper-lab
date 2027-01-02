@@ -21,6 +21,8 @@ Do nothing (chosen): tennis favourite upsets are the same tail as the NFL bal-ci
 n/a, nothing shipped.
 
 ## 6. Independent cross-check (SKEPTIC)
+2027-01-02 12:35 UTC. NEEDED: run 82 figures reproduce from results json (active_only -19.91, atp-tobsam-stetra -15.02 = 75%; x_fav80 -2.22, same match -4.28): one match, one run = outlier, problem not established. ENHANCES: nothing shipped; the half-split sign flip (tennis +3.1 TRAIN, -4.3 TEST; 9 markets) plus one variant on n<100 is noise, not a signal; rerun of the sport split not repeated, direction consistent with results. SAFE: no code, existing arms untouched. REGIME: one match, one day. Agree with REJECT.
+VERDICT: CLEAR
 
 ## 7. Decision (MANAGER)
 
