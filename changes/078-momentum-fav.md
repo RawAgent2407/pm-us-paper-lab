@@ -28,4 +28,4 @@ N/A, nothing shipped (arms 6/14).
 (pending)
 
 ## 7. Decision (MANAGER)
-(pending; analyst recommends REJECT)
+REJECT (Manager, 2027-01-02 03:55 UTC): not needed (no quantified problem beyond rotation wanting a strategy), does not enhance (best-TRAIN variant TEST +26.17 < x_fav80 +26.93; worst run not better; 56-59 units <100; the +44 variant is the worst-TRAIN one = test tuning). Skeptic section pending; nothing shipped, so no risk.
