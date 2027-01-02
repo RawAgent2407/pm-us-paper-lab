@@ -266,3 +266,10 @@
 - Size: rec 24MB, results 25MB, repo ~3.7MB (worktree); OK, no pruning. Results: 79 json parse, stop='time' in all.
 - Speed: optimizer.py replay on a copy: 88 s (far <20 min). Output: KEEP {'min_spread': 0.02}, train +350.0, val +655.1 CI [-18.3,+1789.7], 394 units (criteria NOT met; CI includes 0, reverses #36 PROMOTE).
 ### Requests (for ANALYST) - unchanged: items 1-6 (see #11); keep watchdog; add periodic gzip flush so in-progress files are readable.
+
+## 2027-01-02 entry #38 (12:55 UTC)
+- Integrity: 81 rec files (24MB); 80 readable end to end, none <=200B. New: 1798834835 (b 15314/t 44411, gap 30s), 1798854972 (b 14526/t 26104, gap 31s). 1797504921 still TRUNCATED (kept). No trades-without-book, no stalls >5 min in new files.
+- Coverage: Mon 12-14 13:23 -> Sat 01-02 ~ 10:xx UTC (~19 days); data current. Trade side still absent.
+- Size: rec 24MB, results 26MB; OK, no pruning. Results: 81 json parse, stop='time' in all.
+- Speed: optimizer.py replay on a copy: 67 s (far <20 min). Output: PROMOTE {'min_spread': 0.02}, train +346.6, val +699.8 CI [+21.6,+1797.6], 411 units (criteria MET; second time, flip-flops with #37 KEEP - Analyst/Manager to review, not applied by me).
+### Requests (for ANALYST) - unchanged: items 1-6 (see #11); keep watchdog; add periodic gzip flush so in-progress files are readable.
