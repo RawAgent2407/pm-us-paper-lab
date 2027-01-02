@@ -1,4 +1,5 @@
 (2026-12-30 20:40 run: 71 rec files, 114/118 games, no new resolved; 20261230f-fav-rerun24.md identical to rerun23, queue unchanged.)
+(2027-01-02 00:40 run: 80 rec files, no new data; NEW 20270102-price-size-markout.md family (g') maker markout by price bucket/print size REJECTED - signs flip across halves, no bucket CI>0 both; fav drill unchanged; queue unchanged.)
 (2027-01-01 20:40 run: 80 rec files, 128/134 games (+5); NEW 20270101f-class-select.md family (f') market-class selection (prefix/sport/hour/live/spread) REJECTED - no class CI>0 both halves; fav test +0.061 n55 [-.03,.14], no slice survives, fav_max_elapsed_h=2 restated (unproven); queue unchanged.)
 (2027-01-01 16:40 run: 79 rec files (+1); NEW 20270101e-spread-vs-vol.md family (b): spread/realised-vol quote filter REJECTED - gain is spread-level confound (inverse within 2-3c bucket); queue unchanged.)
 (2027-01-01 12:40 run: 78 rec files (+1); NEW 20270101d-trade-vs-mid.md: print-vs-mid deviation predicts mid drift +1.1..2.5c CI>0 both halves (real) but taker follow net -4..-6c REJECTED; usable only as maker adverse-selection skew spec mm_trade_skew_* (default off, unproven on fills), queue #2.)
