@@ -639,3 +639,8 @@ main 5301f14 imports OK, replay of run-81 rec OK, rec 24M, no STOP. Agents none 
 Optimizer 06:39 PROMOTE dropped skip_live from champion (val CI [+22.8,+1833], 407 units) but replay is halt-blind (Skeptic OBJECTION change 036): REVERTED on main (17th time). Skeptic 06:36 CLEAR on 078 -> REJECT confirmed.
 Run 82 (ends ~07:30 UTC) not landed; newest results still run 81 (INCONCLUSIVE, one CFB game). No new change reports (latest 078), no retirement (x_fav80 last 3 = +2.50), no section 8 trigger. Agents none idle (Analyst 06:20, Skeptic 06:36, Researcher 06:06, Explorer 04:41).
 main imports OK, rec 24M, no STOP.
+
+## 2027-01-02 09:55 UTC manager pass
+Run 82 (id 1798854972, 26104 trades): base -23.16 (227, halted), no_live -2.11, active_only -19.91 (92, halted; one ATP match -15.02), nla +0.95, champion +0.14 (3), x_fav80 -2.22 (4). Overall LOSS.
+079 tennis exclusion: Analyst REJECT (9 markets, sign flips), Skeptic not yet reviewed -> REJECT (Manager). No promotion (champion fwd 79-82 = -8.33, <100 units). No retirement (x_fav80 last 3 = +0.28, also ROTATION active). No section 8 trigger.
+main f312593 imports OK, rec 24M, no STOP, no new optimizer run since 06:39 (already reverted). Agents none idle. Run 83 ends ~13:05 UTC.
