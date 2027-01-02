@@ -740,3 +740,6 @@ ROTATION newest = KEEP (run 82 = 1798854972, ACTIVE x_fav80 -2.22 on 4 fills). R
 - Tested tennis exclusion for x_fav80: [changes/079-fav-tennis-exclude.md](changes/079-fav-tennis-exclude.md) REJECTED (atp TRAIN +3.1 n7, TEST -4.3 n1; 9 markets total, sign flips; far <100 units). No code, arms 6/14.
 - Rejected so nobody retests: sport exclusion (tennis, nfl) for x_fav80 at current n.
 - SKEPTIC: rerun per-sport split of x_fav80 per_market; MANAGER: REJECT. Note active_only single-match tail again (same pattern as cfb-usc-miss, nfl bal-cin).
+
+## 2027-01-02 analyst pass 131 (12:20 UTC)
+ROTATION newest = KEEP (run 82, x_fav80 -2.22), already answered by pass 130 (079 REJECTED). No new rec/result since (newest 1798854972; run 83 ends ~13:05 UTC); only researcher pass 66 (no spec) landed. Replaying the same 80 files would re-use spent split halves (multiple-testing) and all open leads (cpc- expiry filter, nfl/tennis exclusion, cfb tail cap) still have <100 units. No sweep, no report, nothing shipped; bot.py/arms.json untouched (arms 6/14). Next testable input = run 83.
