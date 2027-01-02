@@ -1,6 +1,6 @@
 {
- "active": "no_live",
- "since_run": 1798875105,
+ "active": "champion",
+ "since_run": 1798895236,
  "history": [
   {
    "run_id": 1797480401,
@@ -561,16 +561,24 @@
    "pnl": -4.7777,
    "fills": 1,
    "action": "SWITCH -> no_live (lost $-4.78; last 3 runs $-5.68; no_live last 6 runs $-12.01, median run $-1.82)"
+  },
+  {
+   "run_id": 1798895236,
+   "t": "2027-01-02 18:42 UTC",
+   "active": "no_live",
+   "pnl": -3.1824,
+   "fills": 57,
+   "action": "SWITCH -> champion (lost $-3.18; last 3 runs $-6.82; champion last 6 runs $-8.21, median run $+0.06)"
   }
  ],
  "pooled": {
-  "active_only": 714.933,
+  "active_only": 717.609,
   "x_ao_sz2": 135.754,
   "x_ao_pfx": 69.919,
   "x_fav85": 25.157,
-  "x_fav80": 20.991,
+  "x_fav80": 20.888,
   "x_fav_dip": 16.284,
-  "champion": 8.387,
+  "champion": 8.487,
   "x_fav90": 2.663,
   "x_boring": -1.935,
   "x_depth03": -3.039,
@@ -589,10 +597,10 @@
   "x_ao_act30": -27.114,
   "x_band": -45.807,
   "x_no_sports": -48.938,
+  "no_live_active": -50.266,
   "x_ao_newlow300": -51.366,
-  "no_live_active": -52.028,
-  "no_live": -233.047,
-  "base": -651.296
+  "no_live": -236.23,
+  "base": -659.328
  },
- "updated": "2027-01-02 13:07 UTC"
+ "updated": "2027-01-02 18:42 UTC"
 }
