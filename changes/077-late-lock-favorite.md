@@ -25,7 +25,8 @@ Every lock variant is positive on TEST but 4-8x below x_fav80 on the same games,
 N/A, nothing shipped.
 
 ## 6. Independent cross-check (SKEPTIC)
-(pending)
+Reviewed 2027-01-02 00:35 UTC. Nothing shipped, no code: SAFE trivially (bot.py/arms.json untouched). NEEDED: problem figures reproduce from results/1798814677.json (champion -8.98/17 fills halted, base -9.11, active_only -11.70 halted, no_live -3.77, nla -3.08, x_fav80 +1.18/1 fill). ENHANCES: table not fully rerun (79-file replay not repeated); internal check: paired TEST diff vs x_fav80 is negative for all 3 lock variants (+3.28/+6.16/+5.57 vs +25.60), 3 variants vs one split, units 52-57 <100, worst run unchanged (-5.0, the bal-cin upset): a higher entry price does not remove the upset tail. Agree with REJECT. REGIME: TEST half and worst loss dominated by the NFL bal-cin game. Note x_fav80 +45.8 over 132 fills is still in-sample, not promotion evidence.
+VERDICT: CLEAR
 
 ## 7. Decision (MANAGER)
 REJECT (Manager 2027-01-01 21:55 UTC): TEST diff vs x_fav80 negative for all variants, units <100, nothing shipped.
