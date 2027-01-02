@@ -734,3 +734,9 @@ ROTATION newest = SWITCH (run 81 = 1798834835, no_live_active -0.59 -> ACTIVE x_
 
 ## 2027-01-02 analyst pass 129 (06:20 UTC)
 ROTATION newest = SWITCH (run 81 -> ACTIVE x_fav80), already answered by pass 128 (078 REJECTED, Manager REJECT 03:55). No new rec/result since (run 82 ends ~07:30 UTC); only research pass 65 (no spec) and explore 08:40 (no slice survives) landed. Replaying the same files would re-use spent split halves; no untested mechanism or n>=100 lead remains. No sweep, no report. Nothing shipped; bot.py/arms.json untouched (arms 6/14). Next testable input = run 82.
+
+## 2027-01-02 analyst pass 130 (09:30 UTC)
+ROTATION newest = KEEP (run 82 = 1798854972, ACTIVE x_fav80 -2.22 on 4 fills). Run 82: base -23.16 (227, halted), no_live -2.11, active_only -19.91 (92, halted), nla +0.95 (48), champion +0.14 (3). Loss is ONE tennis match: aec-atp-tobsam-stetra -15.02 (75% of active_only; x_fav80 -4.28 of its -2.22, base -2.47), plus nba-orl-det -4.89.
+- Tested tennis exclusion for x_fav80: [changes/079-fav-tennis-exclude.md](changes/079-fav-tennis-exclude.md) REJECTED (atp TRAIN +3.1 n7, TEST -4.3 n1; 9 markets total, sign flips; far <100 units). No code, arms 6/14.
+- Rejected so nobody retests: sport exclusion (tennis, nfl) for x_fav80 at current n.
+- SKEPTIC: rerun per-sport split of x_fav80 per_market; MANAGER: REJECT. Note active_only single-match tail again (same pattern as cfb-usc-miss, nfl bal-cin).
