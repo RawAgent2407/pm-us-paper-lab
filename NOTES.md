@@ -743,3 +743,8 @@ ROTATION newest = KEEP (run 82 = 1798854972, ACTIVE x_fav80 -2.22 on 4 fills). R
 
 ## 2027-01-02 analyst pass 131 (12:20 UTC)
 ROTATION newest = KEEP (run 82, x_fav80 -2.22), already answered by pass 130 (079 REJECTED). No new rec/result since (newest 1798854972; run 83 ends ~13:05 UTC); only researcher pass 66 (no spec) landed. Replaying the same 80 files would re-use spent split halves (multiple-testing) and all open leads (cpc- expiry filter, nfl/tennis exclusion, cfb tail cap) still have <100 units. No sweep, no report, nothing shipped; bot.py/arms.json untouched (arms 6/14). Next testable input = run 83.
+
+## 2027-01-02 analyst pass 132 (15:20 UTC)
+ROTATION newest = SWITCH (run 83, x_fav80 -4.78 on 1 fill -> ACTIVE no_live). New mechanism tested: pregame-anchor favourite (pregame favourite stays favourite vs comeback favourite): [changes/080-pregame-anchor-fav.md](changes/080-pregame-anchor-fav.md) REJECTED. 81 files 40/41 split: anchor>=0.5 TEST +10.2 (21 fills) vs x_fav80 +18.8 (63); comeback TEST -5.95 (8 fills, sign flips vs TRAIN +0.84). Only ~35 of 139 fav entries have a pregame snapshot => far <100 units. Nothing shipped, arms 6/14.
+- Rejected so nobody retests: pregame-anchor gate (>=0.5, >=0.6, <=0.5, <=0.4) on x_fav80 at current n. Revisit only once recordings carry pregame snapshots for >=100 fav entries.
+- SKEPTIC: rerun changes/080-pregame-anchor-fav.py; MANAGER: REJECT.
