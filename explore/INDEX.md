@@ -1,4 +1,5 @@
 (2026-12-30 20:40 run: 71 rec files, 114/118 games, no new resolved; 20261230f-fav-rerun24.md identical to rerun23, queue unchanged.)
+(2027-01-02 08:40 run: 81 rec files, no new data; NEW 20270102c-fav-conservative-fill.md: fav edge survives print-confirmed fills (+0.061 test, CI incl 0), gone at +3c slip; delay test selection-biased; queue unchanged.)
 (2027-01-02 08:40 run: 81 rec files, 130/135 games (+2); 20270102b-fav-rerun30.md test +0.059 n56 [-.025,.138]; nba test CI>0 but train CI incl 0, nfl negative both halves (unproven); no slice survives; queue unchanged.)
 (2027-01-02 00:40 run: 80 rec files, no new data; NEW 20270102-price-size-markout.md family (g') maker markout by price bucket/print size REJECTED - signs flip across halves, no bucket CI>0 both; fav drill unchanged; queue unchanged.)
 (2027-01-01 20:40 run: 80 rec files, 128/134 games (+5); NEW 20270101f-class-select.md family (f') market-class selection (prefix/sport/hour/live/spread) REJECTED - no class CI>0 both halves; fav test +0.061 n55 [-.03,.14], no slice survives, fav_max_elapsed_h=2 restated (unproven); queue unchanged.)
