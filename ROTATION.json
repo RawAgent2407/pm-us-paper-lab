@@ -545,16 +545,24 @@
    "pnl": -0.5904,
    "fills": 116,
    "action": "SWITCH -> x_fav80 (lost $-0.59; last 3 runs $-4.07; x_fav80 last 6 runs $-3.56, median run $+0.59)"
+  },
+  {
+   "run_id": 1798854972,
+   "t": "2027-01-02 07:31 UTC",
+   "active": "x_fav80",
+   "pnl": -2.2245,
+   "fills": 4,
+   "action": "KEEP (lost $-2.22 this run, but last 3 runs still $+0.28)"
   }
  ],
  "pooled": {
-  "active_only": 744.513,
+  "active_only": 724.605,
   "x_ao_sz2": 135.754,
   "x_ao_pfx": 69.919,
-  "x_fav80": 27.993,
+  "x_fav80": 25.769,
   "x_fav85": 25.157,
   "x_fav_dip": 16.284,
-  "champion": 8.221,
+  "champion": 8.365,
   "x_fav90": 2.663,
   "x_boring": -1.935,
   "x_depth03": -3.039,
@@ -573,10 +581,10 @@
   "x_ao_act30": -27.114,
   "x_band": -45.807,
   "x_no_sports": -48.938,
+  "no_live_active": -51.322,
   "x_ao_newlow300": -51.366,
-  "no_live_active": -52.276,
-  "no_live": -229.41,
-  "base": -612.269
+  "no_live": -231.523,
+  "base": -635.428
  },
- "updated": "2027-01-02 01:55 UTC"
+ "updated": "2027-01-02 07:31 UTC"
 }

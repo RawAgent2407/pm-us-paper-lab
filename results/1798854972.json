@@ -1,0 +1,537 @@
+{
+ "run_id": 1798854972,
+ "tag": "ci-53232459344",
+ "minutes": 335.0,
+ "stop": "time",
+ "updates": 14526,
+ "trades": 26104,
+ "price_in_book": 25987,
+ "price_inverted": 11,
+ "arms": {
+  "base": {
+   "params": {},
+   "pnl": -23.1595,
+   "fees": 7.2569,
+   "fills": 227,
+   "volume": 517.78,
+   "verdict": "LOSS",
+   "halted": true,
+   "quoted_markets": 171,
+   "per_market": {
+    "enwc-uspres-nom-rep-2028-jdvan": -0.2539,
+    "tec-nfl-champ-2027-02-14-w-bufbil": -0.2909,
+    "enwc-uspres-nom-dem-2028-jonoss": -0.2795,
+    "tec-nfl-nfcchamp-2027-01-31-w-chi": -0.5618,
+    "tac-oscars-03-14-2027-bestpic-youcan": -0.2236,
+    "tec-nba-smoy-2027-06-18-w-paypri": -0.2455,
+    "aec-nba-orl-det-2027-01-01-v2": -4.8913,
+    "opdc-zelenskyy-presuk-2027-06-30": -0.3279,
+    "tec-ucl-final-2026-06-05-w-psg": -0.1347,
+    "pic-congress-impeach-2027-06-30-hegseth": -0.0663,
+    "ewc-usp-2028-11-07-jonoss": -0.3041,
+    "tec-nfl-champ-2027-02-14-w-saners": -0.2646,
+    "aachc-nfl-wins-2027-01-10-sea-11pt5wins": -0.0007,
+    "tec-nfl-dpoy-2027-02-11-w-jefsim": -0.1306,
+    "tac-oscars-03-14-2027-bestpic-odysse": -0.1651,
+    "tec-cfb-champ-2027-01-25-w-nd": -0.2666,
+    "tec-nfl-nfcnorth-2027-01-10-w-chi": -0.1146,
+    "tec-nfl-oroy-2027-02-11-w-fermen": -0.0048,
+    "apdc-jenhua-nvda-ceo-again-2027-12-31": -0.1687,
+    "enwc-uspres-nom-rep-2028-marrub": -0.0155,
+    "astatc-nfl-rectds-2027-01-10-amobro-9pt5tds": -0.0002,
+    "tec-nhl-cendiv-2027-04-10-w-col": -0.7445,
+    "nocufc-ufc-ilitop-nextopp-2027-12-31-padpim": -1.3884,
+    "ewc-usp-party-2028-11-07-rep": -0.2539,
+    "apdc-jenhua-nvda-ceo-again-2027-03-31": -0.304,
+    "tec-nfl-mvp-2027-02-11-w-josall": -0.3134,
+    "aqc-nfl-2027-01-10-playoffq-cle": 0.0198,
+    "aqc-cfb-cfp-2027-01-25-finalq-ga": -0.1399,
+    "tec-nfl-afcchamp-2027-01-31-w-jacjag": -0.5527,
+    "tec-nfl-opoy-2027-02-11-w-jaxsmi": -0.1811,
+    "tec-nba-champ-2027-06-18-w-sas": -0.2646,
+    "rdc-usfed-fomc-2027-01-27-hike25": -0.0363,
+    "aec-atp-tobsam-stetra-2027-01-01": -2.4655,
+    "rahec-usrealwage-v-infl-2026-yes": -2.0486,
+    "aqc-nfl-2027-01-10-playoffq-ne": -0.0776,
+    "tac-oscars-nom-2027-01-31-bestpic-dunthr": -0.3527,
+    "astatc-nfl-rushyds-2027-01-10-kenwal-1250pt5yds": -0.0023,
+    "tec-cfb-champ-2027-01-25-w-uga": -0.1638,
+    "tec-nfl-nfcchamp-2027-01-31-w-sf": -0.1994,
+    "tac-oscars-nom-bstdoc-2027-01-21-youcan": -0.0727,
+    "aachc-nfl-mostpassyds-2027-01-10-jorlov": -2.6654,
+    "lawec-usleg-aisfty-2027-06-30": -0.1425,
+    "ipcc-openai-2027-06-30": -0.1146,
+    "trc-yr-httst-rnk-glbl-2027-1st": -0.0001,
+    "tec-nba-eastconf-2027-05-19-w-bos": -0.2495,
+    "apdc-nvda-board-departure-2027-06-30": -0.7868,
+    "atc-lal-esp-fcb-2027-01-02-fcb": -0.104,
+    "aqc-cfb-cfp-2027-01-25-finalq-nd": -0.1846,
+    "tec-nba-champ-2027-06-18-w-bos": -0.6601
+   },
+   "markout": {
+    "1m": {
+     "all": {
+      "qty": 1156.2,
+      "usd": -2.5605,
+      "c_per_share": -0.221
+     },
+     "culture": {
+      "qty": 38.26,
+      "usd": 0.1017,
+      "c_per_share": 0.266
+     },
+     "other": {
+      "qty": 229.17,
+      "usd": -0.7733,
+      "c_per_share": -0.337
+     },
+     "sports": {
+      "qty": 888.77,
+      "usd": -1.8889,
+      "c_per_share": -0.213
+     }
+    },
+    "5m": {
+     "all": {
+      "qty": 1156.2,
+      "usd": -6.4439,
+      "c_per_share": -0.557
+     },
+     "culture": {
+      "qty": 38.26,
+      "usd": 0.0504,
+      "c_per_share": 0.132
+     },
+     "other": {
+      "qty": 229.17,
+      "usd": -1.1933,
+      "c_per_share": -0.521
+     },
+     "sports": {
+      "qty": 888.77,
+      "usd": -5.301,
+      "c_per_share": -0.596
+     }
+    },
+    "30m": {
+     "all": {
+      "qty": 1150.2,
+      "usd": -6.3513,
+      "c_per_share": -0.552
+     },
+     "culture": {
+      "qty": 38.26,
+      "usd": 0.0504,
+      "c_per_share": 0.132
+     },
+     "other": {
+      "qty": 229.17,
+      "usd": -1.4033,
+      "c_per_share": -0.612
+     },
+     "sports": {
+      "qty": 882.77,
+      "usd": -4.9984,
+      "c_per_share": -0.566
+     }
+    }
+   },
+   "open_pos": {
+    "apdc-jenhua-nvda-ceo-again-2027-03-31": 27.0,
+    "opdc-zelenskyy-presuk-2027-06-30": 35,
+    "aec-nba-orl-det-2027-01-01-v2": 47.0,
+    "atc-lal-esp-fcb-2027-01-02-fcb": 5,
+    "lawec-usleg-aisfty-2027-06-30": 8,
+    "tec-ucl-final-2026-06-05-w-psg": 15.2,
+    "apdc-jenhua-nvda-ceo-again-2027-12-31": 9.41,
+    "tec-nfl-opoy-2027-02-11-w-jaxsmi": 7.0,
+    "enwc-uspres-nom-rep-2028-jdvan": 16,
+    "tec-nba-champ-2027-06-18-w-bos": 35,
+    "tec-cfb-champ-2027-01-25-w-nd": 19,
+    "tec-nfl-champ-2027-02-14-w-saners": 18,
+    "tec-nba-eastconf-2027-05-19-w-bos": 16.0,
+    "enwc-uspres-nom-rep-2028-marrub": 1.24,
+    "tec-nfl-champ-2027-02-14-w-bufbil": 24.0,
+    "tec-nhl-cendiv-2027-04-10-w-col": 11.0,
+    "tec-nfl-mvp-2027-02-11-w-josall": 29.0,
+    "tec-cfb-champ-2027-01-25-w-uga": 9,
+    "tec-nfl-nfcchamp-2027-01-31-w-sf": 11,
+    "ewc-usp-2028-11-07-jonoss": 26.0,
+    "enwc-uspres-nom-dem-2028-jonoss": 21.0,
+    "rahec-usrealwage-v-infl-2026-yes": 45.0,
+    "aachc-nfl-mostpassyds-2027-01-10-jorlov": 12.0,
+    "tec-nfl-oroy-2027-02-11-w-fermen": 0.22,
+    "tec-nfl-dpoy-2027-02-11-w-jefsim": 4.62,
+    "tec-nba-smoy-2027-06-18-w-paypri": 15.0,
+    "tac-oscars-03-14-2027-bestpic-youcan": 13.0,
+    "tac-oscars-nom-2027-01-31-bestpic-dunthr": 10.26,
+    "rdc-usfed-fomc-2027-01-27-hike25": 5,
+    "tec-nba-champ-2027-06-18-w-sas": 18.0,
+    "aqc-cfb-cfp-2027-01-25-finalq-ga": 6.0,
+    "astatc-nfl-rushyds-2027-01-10-kenwal-1250pt5yds": 0.02,
+    "tec-nfl-nfcnorth-2027-01-10-w-chi": 7,
+    "astatc-nfl-rectds-2027-01-10-amobro-9pt5tds": 0.01,
+    "nocufc-ufc-ilitop-nextopp-2027-12-31-padpim": 7.0,
+    "trc-yr-httst-rnk-glbl-2027-1st": 0.01,
+    "tac-oscars-nom-bstdoc-2027-01-21-youcan": 6.0,
+    "tac-oscars-03-14-2027-bestpic-odysse": 9.0,
+    "ewc-usp-party-2028-11-07-rep": 16,
+    "tec-nfl-afcchamp-2027-01-31-w-jacjag": 26,
+    "pic-congress-impeach-2027-06-30-hegseth": 4.51,
+    "ipcc-openai-2027-06-30": 7,
+    "aqc-nfl-2027-01-10-playoffq-cle": 11.0,
+    "apdc-nvda-board-departure-2027-06-30": 8.0,
+    "aqc-cfb-cfp-2027-01-25-finalq-nd": 7.0,
+    "tec-nfl-nfcchamp-2027-01-31-w-chi": 27,
+    "aachc-nfl-wins-2027-01-10-sea-11pt5wins": 0.04,
+    "aqc-nfl-2027-01-10-playoffq-ne": 6
+   }
+  },
+  "no_live": {
+   "params": {
+    "skip_live": true
+   },
+   "pnl": -2.113,
+   "fees": 1.8607,
+   "fills": 49,
+   "volume": 89.64,
+   "verdict": "LOSS",
+   "halted": false,
+   "quoted_markets": 47,
+   "per_market": {
+    "tec-nfl-mvp-2027-02-11-w-josall": -0.058,
+    "tec-cfb-champ-2027-01-25-w-uga": -0.1638,
+    "tec-nfl-dpoy-2027-02-11-w-jefsim": -0.0781,
+    "lawec-usleg-aisfty-2027-06-30": -0.1425,
+    "ipcc-openai-2027-06-30": -0.1146,
+    "tac-oscars-03-14-2027-bestpic-odysse": -0.1651,
+    "tec-cfb-champ-2027-01-25-w-nd": -0.2666,
+    "tec-nba-eastconf-2027-05-19-w-bos": -0.2495,
+    "tec-nfl-opoy-2027-02-11-w-jaxsmi": 0.0601,
+    "tec-nba-champ-2027-06-18-w-sas": -0.2646,
+    "rdc-usfed-fomc-2027-01-27-hike25": -0.0363,
+    "tac-oscars-03-14-2027-bestpic-youcan": -0.2236,
+    "tec-nfl-oroy-2027-02-11-w-fermen": -0.0026,
+    "atc-lal-esp-fcb-2027-01-02-fcb": -0.01,
+    "opdc-zelenskyy-presuk-2027-06-30": -0.3279,
+    "tec-nba-champ-2027-06-18-w-bos": -0.07
+   },
+   "markout": {
+    "1m": {
+     "all": {
+      "qty": 299.08,
+      "usd": 0.8796,
+      "c_per_share": 0.294
+     },
+     "culture": {
+      "qty": 22.0,
+      "usd": 0.088,
+      "c_per_share": 0.4
+     },
+     "other": {
+      "qty": 55.0,
+      "usd": 0.22,
+      "c_per_share": 0.4
+     },
+     "sports": {
+      "qty": 222.08,
+      "usd": 0.5716,
+      "c_per_share": 0.257
+     }
+    },
+    "5m": {
+     "all": {
+      "qty": 299.08,
+      "usd": 0.8535,
+      "c_per_share": 0.285
+     },
+     "culture": {
+      "qty": 22.0,
+      "usd": 0.088,
+      "c_per_share": 0.4
+     },
+     "other": {
+      "qty": 55.0,
+      "usd": 0.22,
+      "c_per_share": 0.4
+     },
+     "sports": {
+      "qty": 222.08,
+      "usd": 0.5455,
+      "c_per_share": 0.246
+     }
+    },
+    "30m": {
+     "all": {
+      "qty": 299.08,
+      "usd": 0.8535,
+      "c_per_share": 0.285
+     },
+     "culture": {
+      "qty": 22.0,
+      "usd": 0.088,
+      "c_per_share": 0.4
+     },
+     "other": {
+      "qty": 55.0,
+      "usd": 0.22,
+      "c_per_share": 0.4
+     },
+     "sports": {
+      "qty": 222.08,
+      "usd": 0.5455,
+      "c_per_share": 0.246
+     }
+    }
+   },
+   "open_pos": {
+    "opdc-zelenskyy-presuk-2027-06-30": 35,
+    "lawec-usleg-aisfty-2027-06-30": 8,
+    "tec-cfb-champ-2027-01-25-w-nd": 19,
+    "tec-nba-eastconf-2027-05-19-w-bos": 16.0,
+    "tec-cfb-champ-2027-01-25-w-uga": 9,
+    "tec-nfl-dpoy-2027-02-11-w-jefsim": 2.62,
+    "tac-oscars-03-14-2027-bestpic-youcan": 13.0,
+    "rdc-usfed-fomc-2027-01-27-hike25": 5,
+    "tec-nba-champ-2027-06-18-w-sas": 18.0,
+    "tac-oscars-03-14-2027-bestpic-odysse": 9.0,
+    "ipcc-openai-2027-06-30": 7
+   }
+  },
+  "active_only": {
+   "params": {
+    "min_recent_trades": 3
+   },
+   "pnl": -19.9081,
+   "fees": 0.2041,
+   "fills": 92,
+   "volume": 369.91,
+   "verdict": "LOSS",
+   "halted": true,
+   "quoted_markets": 3,
+   "per_market": {
+    "aec-nba-orl-det-2027-01-01-v2": -4.8913,
+    "aec-atp-tobsam-stetra-2027-01-01": -15.0168
+   },
+   "markout": {
+    "1m": {
+     "all": {
+      "qty": 596.66,
+      "usd": -10.2687,
+      "c_per_share": -1.721
+     },
+     "sports": {
+      "qty": 596.66,
+      "usd": -10.2687,
+      "c_per_share": -1.721
+     }
+    },
+    "5m": {
+     "all": {
+      "qty": 596.66,
+      "usd": -14.2603,
+      "c_per_share": -2.39
+     },
+     "sports": {
+      "qty": 596.66,
+      "usd": -14.2603,
+      "c_per_share": -2.39
+     }
+    },
+    "30m": {
+     "all": {
+      "qty": 596.66,
+      "usd": -13.9735,
+      "c_per_share": -2.342
+     },
+     "sports": {
+      "qty": 596.66,
+      "usd": -13.9735,
+      "c_per_share": -2.342
+     }
+    }
+   },
+   "open_pos": {
+    "aec-atp-tobsam-stetra-2027-01-01": 24.0,
+    "aec-nba-orl-det-2027-01-01-v2": 47.0
+   }
+  },
+  "no_live_active": {
+   "params": {
+    "skip_live": true,
+    "min_recent_trades": 3
+   },
+   "pnl": 0.954,
+   "fees": 0.4055,
+   "fills": 48,
+   "volume": 100.93,
+   "verdict": "PROFIT",
+   "halted": false,
+   "quoted_markets": 11,
+   "per_market": {
+    "tec-nfl-mvp-2027-02-11-w-josall": 0.1602,
+    "atc-lal-esp-fcb-2027-01-02-fcb": -0.0738,
+    "asc-cfb-tx-wake-2027-01-01-neg-3pt5": -0.2366,
+    "tec-nfl-opoy-2027-02-11-w-jaxsmi": 0.0041,
+    "tec-nfl-mvp-2027-02-11-w-jaxsmi": 1.1001
+   },
+   "markout": {
+    "1m": {
+     "all": {
+      "qty": 547.22,
+      "usd": 0.7876,
+      "c_per_share": 0.144
+     },
+     "sports": {
+      "qty": 547.22,
+      "usd": 0.7876,
+      "c_per_share": 0.144
+     }
+    },
+    "5m": {
+     "all": {
+      "qty": 547.22,
+      "usd": 0.4378,
+      "c_per_share": 0.08
+     },
+     "sports": {
+      "qty": 547.22,
+      "usd": 0.4378,
+      "c_per_share": 0.08
+     }
+    },
+    "30m": {
+     "all": {
+      "qty": 547.22,
+      "usd": 0.9776,
+      "c_per_share": 0.179
+     },
+     "sports": {
+      "qty": 547.22,
+      "usd": 0.9776,
+      "c_per_share": 0.179
+     }
+    }
+   },
+   "open_pos": {
+    "asc-cfb-tx-wake-2027-01-01-neg-3pt5": 20,
+    "atc-lal-esp-fcb-2027-01-02-fcb": 6.0
+   }
+  },
+  "champion": {
+   "params": {
+    "min_spread": 0.02,
+    "skip_live": true
+   },
+   "pnl": 0.144,
+   "fees": 0.0,
+   "fills": 3,
+   "volume": 9.92,
+   "verdict": "PROFIT",
+   "halted": false,
+   "quoted_markets": 10,
+   "per_market": {
+    "tsc-cfb-tx-wake-2027-01-01-total-45pt5": 0.144
+   },
+   "markout": {
+    "1m": {
+     "all": {
+      "qty": 16.0,
+      "usd": 0.104,
+      "c_per_share": 0.65
+     },
+     "sports": {
+      "qty": 16.0,
+      "usd": 0.104,
+      "c_per_share": 0.65
+     }
+    },
+    "5m": {
+     "all": {
+      "qty": 16.0,
+      "usd": 0.104,
+      "c_per_share": 0.65
+     },
+     "sports": {
+      "qty": 16.0,
+      "usd": 0.104,
+      "c_per_share": 0.65
+     }
+    },
+    "30m": {
+     "all": {
+      "qty": 16.0,
+      "usd": 0.144,
+      "c_per_share": 0.9
+     },
+     "sports": {
+      "qty": 16.0,
+      "usd": 0.144,
+      "c_per_share": 0.9
+     }
+    }
+   },
+   "open_pos": {}
+  },
+  "x_fav80": {
+   "params": {
+    "max_daily_loss_usd": 15.0,
+    "mode": "fav"
+   },
+   "pnl": -2.2245,
+   "fees": 0.0495,
+   "fills": 4,
+   "volume": 20.0,
+   "verdict": "LOSS",
+   "halted": false,
+   "quoted_markets": 4,
+   "per_market": {
+    "aec-nba-bos-uta-2027-01-01-v2": 1.173,
+    "aec-nba-phi-mil-2027-01-01-v2": 0.2251,
+    "aec-nba-orl-det-2027-01-01-v2#NO": 0.6524,
+    "aec-atp-tobsam-stetra-2027-01-01": -4.275
+   },
+   "markout": {
+    "1m": {
+     "all": {
+      "qty": 17.4,
+      "usd": -0.8708,
+      "c_per_share": -5.005
+     },
+     "sports": {
+      "qty": 17.4,
+      "usd": -0.8708,
+      "c_per_share": -5.005
+     }
+    },
+    "5m": {
+     "all": {
+      "qty": 17.4,
+      "usd": 0.1177,
+      "c_per_share": 0.676
+     },
+     "sports": {
+      "qty": 17.4,
+      "usd": 0.1177,
+      "c_per_share": 0.676
+     }
+    },
+    "30m": {
+     "all": {
+      "qty": 17.4,
+      "usd": -4.3153,
+      "c_per_share": -24.8
+     },
+     "sports": {
+      "qty": 17.4,
+      "usd": -4.3153,
+      "c_per_share": -24.8
+     }
+    }
+   },
+   "open_pos": {
+    "aec-atp-tobsam-stetra-2027-01-01": 5.92
+   }
+  }
+ }
+}

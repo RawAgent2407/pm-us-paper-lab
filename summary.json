@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T01:55:53Z",
+ "updated": "2027-01-02T07:31:30Z",
  "paper_only": true,
  "runs": [
   {
@@ -18206,6 +18206,160 @@
       [
        "aec-cfb-byu-ga-2027-01-01#NO",
        0.492
+      ]
+     ],
+     "params": {
+      "max_daily_loss_usd": 15.0,
+      "mode": "fav"
+     }
+    }
+   }
+  },
+  {
+   "run_id": 1798854972,
+   "tag": "ci-53232459344",
+   "minutes": 335.0,
+   "stop": "time",
+   "trades": 26104,
+   "arms": {
+    "base": {
+     "pnl": -23.1595,
+     "fees": 7.2569,
+     "fills": 227,
+     "volume": 517.78,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 171,
+     "top_markets": [
+      [
+       "aec-nba-orl-det-2027-01-01-v2",
+       -4.891
+      ],
+      [
+       "aachc-nfl-mostpassyds-2027-01-10-jorlov",
+       -2.665
+      ],
+      [
+       "aec-atp-tobsam-stetra-2027-01-01",
+       -2.466
+      ]
+     ],
+     "params": {}
+    },
+    "no_live": {
+     "pnl": -2.113,
+     "fees": 1.8607,
+     "fills": 49,
+     "volume": 89.64,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 47,
+     "top_markets": [
+      [
+       "opdc-zelenskyy-presuk-2027-06-30",
+       -0.328
+      ],
+      [
+       "tec-cfb-champ-2027-01-25-w-nd",
+       -0.267
+      ],
+      [
+       "tec-nba-champ-2027-06-18-w-sas",
+       -0.265
+      ]
+     ],
+     "params": {
+      "skip_live": true
+     }
+    },
+    "active_only": {
+     "pnl": -19.9081,
+     "fees": 0.2041,
+     "fills": 92,
+     "volume": 369.91,
+     "verdict": "LOSS",
+     "halted": true,
+     "quoted_markets": 3,
+     "top_markets": [
+      [
+       "aec-atp-tobsam-stetra-2027-01-01",
+       -15.017
+      ],
+      [
+       "aec-nba-orl-det-2027-01-01-v2",
+       -4.891
+      ]
+     ],
+     "params": {
+      "min_recent_trades": 3
+     }
+    },
+    "no_live_active": {
+     "pnl": 0.954,
+     "fees": 0.4055,
+     "fills": 48,
+     "volume": 100.93,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 11,
+     "top_markets": [
+      [
+       "tec-nfl-mvp-2027-02-11-w-jaxsmi",
+       1.1
+      ],
+      [
+       "asc-cfb-tx-wake-2027-01-01-neg-3pt5",
+       -0.237
+      ],
+      [
+       "tec-nfl-mvp-2027-02-11-w-josall",
+       0.16
+      ]
+     ],
+     "params": {
+      "skip_live": true,
+      "min_recent_trades": 3
+     }
+    },
+    "champion": {
+     "pnl": 0.144,
+     "fees": 0.0,
+     "fills": 3,
+     "volume": 9.92,
+     "verdict": "PROFIT",
+     "halted": false,
+     "quoted_markets": 10,
+     "top_markets": [
+      [
+       "tsc-cfb-tx-wake-2027-01-01-total-45pt5",
+       0.144
+      ]
+     ],
+     "params": {
+      "min_spread": 0.02,
+      "skip_live": true
+     }
+    },
+    "x_fav80": {
+     "pnl": -2.2245,
+     "fees": 0.0495,
+     "fills": 4,
+     "volume": 20.0,
+     "verdict": "LOSS",
+     "halted": false,
+     "quoted_markets": 4,
+     "top_markets": [
+      [
+       "aec-atp-tobsam-stetra-2027-01-01",
+       -4.275
+      ],
+      [
+       "aec-nba-bos-uta-2027-01-01-v2",
+       1.173
+      ],
+      [
+       "aec-nba-orl-det-2027-01-01-v2#NO",
+       0.652
       ]
      ],
      "params": {
