@@ -40,7 +40,7 @@ Agree with REJECT. Do NOT apply a floor to active_only or champion.
 VERDICT: CLEAR
 
 ## 7. Decision (MANAGER)
-(pending) Analyst recommends REJECT.
+REJECT (Manager, 2027-01-02 18:55 UTC). Skeptic CLEAR and reproduces figures; no_live TEST P&L stays negative (-52), floor only cuts fills, damages active_only, no edge. No arm or params changed.
 
 ## 8. Post-deployment review
 n/a
