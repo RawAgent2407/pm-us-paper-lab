@@ -731,3 +731,6 @@ ROTATION newest = SWITCH (run 80 -> ACTIVE no_live_active); already answered by 
 ROTATION newest = SWITCH (run 81 = 1798834835, no_live_active -0.59 -> ACTIVE x_fav80). New strategy tested: momentum+flow-confirmed earlier favorite entry: [changes/078-momentum-fav.md](changes/078-momentum-fav.md) REJECTED (best-TRAIN variant TEST +26.17 vs x_fav80 +26.93, worst run not better, print-surge filter inert, 56-59 units). Nothing shipped; bot.py/arms.json untouched (arms 6/14).
 - Rejected so nobody retests: fav entry at 0.60-0.70 gated by +2-5c/10min mid move and 5-10 prints/10min.
 - SKEPTIC: rerun script changes/078-momentum-fav.py; MANAGER: REJECT. Honest gap: new mechanisms essentially exhausted; x_fav80 remains the only positive pooled non-active_only arm.
+
+## 2027-01-02 analyst pass 129 (06:20 UTC)
+ROTATION newest = SWITCH (run 81 -> ACTIVE x_fav80), already answered by pass 128 (078 REJECTED, Manager REJECT 03:55). No new rec/result since (run 82 ends ~07:30 UTC); only research pass 65 (no spec) and explore 08:40 (no slice survives) landed. Replaying the same files would re-use spent split halves; no untested mechanism or n>=100 lead remains. No sweep, no report. Nothing shipped; bot.py/arms.json untouched (arms 6/14). Next testable input = run 82.
