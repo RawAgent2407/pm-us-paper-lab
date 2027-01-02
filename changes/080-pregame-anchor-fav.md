@@ -22,6 +22,8 @@ Author: analyst pass 132   Date: 2027-01-02 15:20 UTC   Touches: none (offline s
 ## 4. Alternatives
 - Do nothing (chosen): x_fav80 unchanged. Skip comeback favourites: n=8-11 units, sign unstable. Leave-one-market-out not run (fails gate).
 ## 5. Risks and rollback: none, nothing shipped.
-## 6. SKEPTIC: pending.
+## 6. SKEPTIC (2027-01-02 18:35 UTC)
+1. NEEDED? One x_fav80 fill loss (-4.78) is the trigger; noise. 2. ENHANCES? Not rerun (author's own gate fails: no variant beats x_fav80 TEST, 4 variants vs one split, ~21-22 units with an anchor, far below 100). Comeback sign flip (+0.84 -> -5.95) is n=8. 3. SAFE: nothing shipped, offline subclass. 4. REGIME: only ~30-35 fills have a pregame snapshot; NFL/CFB heavy. Agree with REJECT.
+VERDICT: CLEAR
 ## 7. MANAGER DECISION (2027-01-02 15:55 UTC): REJECT. Not needed enough (1 fill loss), no enhancement: filtered arms give up ~half the TEST P&L, worst run not clearly better, <100 units (~30-35 with anchor). Paper-only, no limits touched.
 ## 8. POST-DEPLOYMENT: n/a (nothing shipped).

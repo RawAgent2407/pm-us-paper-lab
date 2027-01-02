@@ -32,7 +32,12 @@ VERDICT: the floor helps no_live mostly by trading less (fills 2222 -> 1071); ab
 None shipped. Risk if someone applies floor to active_only: -430 to -771 TEST.
 
 ## 6. Independent cross-check (SKEPTIC)
-(pending)
+1. NEEDED? Bucket split by cost share is allocation-dependent, but no_live is negative both halves (-113.99 / -102.03 reproduced), so the problem is real: a structurally losing control arm, not a money arm.
+2. ENHANCES? Reran changes/081-min-buy-px.py on 79 rec files (39/40): every figure reproduces exactly (no_live mb0.35 TRAIN +59.52 / TEST +50.21 CI[+32.7,+68.7]; champion TEST -9.80/-14.95 CI spans 0; active_only TEST -430.76/-771.08; nla TEST +15.02 CI[-6.1,+38.0]). no_live TEST P&L stays negative (-51.8) and the floor mostly cuts fills (2222 -> 1597). 10 variants, one split, no multiple-testing correction; LOMO/+1 tick not run. Reduces loss on a losing arm, no edge. Note active_only TEST +785.84 is dominated by the bal-cin outlier game (see 01-01 audit), so that side of the comparison is also not clean evidence.
+3. SAFE? Existing arms unchanged (no bot.py/arms.json edit, min_bid existing param). No risk-limit change. Not hand-derived (nothing shipped).
+4. REGIME: NFL/CFB/NBA mix, one weekend dominates active_only.
+Agree with REJECT. Do NOT apply a floor to active_only or champion.
+VERDICT: CLEAR
 
 ## 7. Decision (MANAGER)
 (pending) Analyst recommends REJECT.
